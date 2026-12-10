@@ -1,0 +1,25 @@
+Date: 2026-12-09
+Corpus: /home/bonobo/flyxion-corpus
+
+Total TeX files: 4915
+Unique TeX contents: 3878
+Redundant exact copies: 1037
+Standalone document candidates: 1851
+Explicitly attributed files: 1459
+Repository disk usage: 431 MB
+
+Previously identified local unique contents: 3691
+Previously identified additional remote contents: 263
+Previously identified combined contents: 3954
+
+Excluded repositories:
+wingj
+NumericalAnalysis
+svn-mirror-r46223
+
+Notes:
+Exact content identity does not establish work identity.
+Unattributed manuscripts are not necessarily externally authored.
+Standalone documents may include multiple revisions.
+Monograph fragments are retained.
+Remote inventory remains incomplete.

@@ -1,0 +1,1163 @@
+#1\\[0.3em]\large #2
+% Procedural Generation of Attention:\\ Gaze Trajectories and the Grammar of Cinematic Space%
+% Recomposable Fragmentation:\\[4pt] \large A Field-Theoretic Critique of the Clip Economy
+% The Geometry of Distinction\\ \large Information, Representation, and Structure Across Mathematics
+% The Relativistic Scalar--Vector Plenum\\ {\large Constraint, History, and Entropy in a Non-Expanding Universe}
+% \Huge\bfseries RSVP Cosmology\\[12pt] \Large Field Equations, Admissibility, and the Geometry of Distinction
+% \LARGE\bfseries Accessibility Relaxation and Friedmann Instability\\[6pt] \large An RSVP Reinterpretation of Cosmological Saddle Geometry
+% \LARGE\bfseries Distinction Reorganization and the\\ Geometry of Understanding%
+% \checkenv\titlepage \vbox{\titlefonts \raggedtitlesettings #1\par}% % print a rule at the page bottom also. \finishedtitlepagefalse \vskip4pt \hrule height 4pt width \hsize \vskip4pt
+% \large\scshape A Multimodal Flash--Reluctance Engine:\\[0.4em] \normalfont\large Thermodynamic, Electromagnetic, and Mechanical Coupling\\ in a Regulated Rotational Energy Transducer%
+% \textbf{Admissibility Geometry and the MOND Transition}\\[0.4em] \large Reconstruction Obstruction as an Alternative to Dark Matter
+% \textbf{Against Latent Fundamentalism}\\[0.5em] {\large\itshape Admissibility Distortion and the Missing Criterion\\ in Representation Learning for Planning}%
+% \textbf{Biodiversity as Infrastructure}\\[0.5em] \large Toward the Universalization of Living Roofs:\\[0.2em] A Thermodynamic and Ecological Argument for Architectural Necessity
+% \textbf{Computation Beyond Data}\\[0.4em] \large Constraints, Reachability, and Memory\\ as Foundations of Complex Systems
+% \textbf{Computação Além dos Dados}\\[0.4em] \large Restrições, Acessibilidade e Memória como\\ Fundamentos de Sistemas Complexos
+% \textbf{Kernel Operators, Memory, and Field-Theoretic Dynamics}\\[0.5em] \large Dynamics as Functionals of Trajectories
+% \textbf{Process, Distinction, and Reachability}\\[0.6em] \large A Comprehensive Briefing on the Flyxion Research Program\\[0.3em] \normalsize Covering RSVP, Admissibility, Distinguishability Geometry,\\ Repair Theory, CPR, and the Broader Software and Creative Ecosystem
+% \textbf{Spherepop as an Entropy-Decreasing Rewriting Category:\\ Axiomatic Foundations, Functorial Geometry, and the RSVP Embedding}
+% \textbf{The Armillary Sphere and the Thought Experiment}\\[0.4em] \large On Proposals That Are Neither Blueprints Nor Metaphors
+% \textbf{The Flyxion Dependency Atlas}\\[0.4em] \large Definitions, Theorems, Machinery, Applications,\\ and Equivalence Candidates Across the Corpus
+% \textbf{The Geometry of Admissibility}\\[0.5em] {\large\itshape Quotients, Lattices, Sheaves, and Functorial Reachability}%
+% \textbf{The Unreadability of Dynamic Readability:}\\ \large An Explicit Specification of a Conceptualization\\[0.5em] \normalsize\textit{With Progressive Methodological Refinement and\\ Increasingly Rigorous Framework Instantiation}
+% \textbf{Too Coherent to Be Real}\\[0.4em] \large Szukalski, Creative Obstinacy, Documentary Unreality,\\ and the Problem of the Frictionless Subject
+% \textbf{Urban Expansion in the Earth System}\\[4pt] \large A Reduced-Form Eco-Climate Laboratory for\\ Infrastructure--Carbon--Climate Feedbacks
+% \textbf{Volume 0}\\[0.5em] \large\textit{Internal Consistency Document}\\[0.3em] \normalsize Canonical Symbols, Proof Sketches, Equivalence Briefs,\\ and the Master Claim Formalization\\[1em] \normalsize\textit{Flyxion Fifteen-Volume Curriculum --- Pre-Publication Archive}
+% \textbf{When Systems Change Their Minds}\\[0.4em] \large Distributed Agency, Institutional Attractors,\\ and the Reconfiguration of Economic Priorities
+% \vspace{-1.5cm}% \textbf{Readability Is Freedom:}\\ \large A Case Against Proprietary Math Empires\\ \normalsize A Philosophical Defense of Open-Source Computation
+% \vspace{-1em}% \textbf{Repair Pressure and the Lifecycle of Distinctions}%
+% {\Huge\bfseries Reasonless Computation}\\[1.2ex] {\LARGE Manifold-Aligned Generative Inference,\\ Computational Faithfulness,\\ and the Limits of Statistical Authority}
+% {\Large\itshape A Monograph on Constraint, Displacement, and the Structure of Physical Reality}\\[1.5ex] {\Huge\bfseries Energy as Contradiction}\\[1ex] {\large\itshape Constraint Propagation, the Mortality of Resolution,\\ and the Ontology of Unfinished Physics}
+2D Graphics with Asymptote
+A Box of Wool and Metal Is Not a Laboratory Instrument: Wilhelm Reich's Orgone Accumulator
+A Categorical Reading of Scope and Warrant
+A Categorical and Bioeconomic Framework for Useful Computation as Heat, Semantic Merging, and Polycomputational Agency
+A Contested Effect
+A Credential Is Not a Sample: Bob Lazar, Element 115, and the Gravity Wave Amplifier
+A Discharge Tube Is Not a New State of Matter: The Chernetsky Plasma Generator
+A Fair Test
+A Feasibility Study Is Not a Discovery: Boeing's GRASP Program and the Antigravity Rumor It Generated
+A Figure Across Three Traditions
+A Filed Patent Application Is a Claim, Not a Confirmation: The Pais Patents on Inertial Mass Reduction
+A Fireball Has a Trajectory: The Kecksburg Incident and the Satellite That Was Due That Night
+A Garage Full of Transmitters: The Hutchison Effect and the Problem of Uncontrolled Apparatus
+A Gauge Freedom Is Not a Hidden Weapon: Thomas Bearden's Scalar Electromagnetics
+A Ground State Is Not a Suggestion: Randell Mills, Hydrinos, and BlackLight Power
+A Manifest Protocol for Verification Inheritance \\ \large Locators, Claim Graphs, and Policy-Qualified Trust for Transformed Scholarly Artifacts
+A Memo Is Not a Measurement: Wilbert Smith and Project Magnet
+A Microscope Cannot Keep a Secret Forever: Royal Rife's Frequency Machine
+A Motor That Speeds Up Under Load Is a Wiring Fault, Not a Discovery: Thane Heins and the Perepiteia Effect
+A Multi-Modal RAG Memory System: Personas, Routing, and Curatorial Control
+A Photon Count Is Not a Life Force: Mitogenetic Radiation From Gurwitsch to Kaznacheyev
+A Press Release Is Not a Weapon: Tesla's Teleforce and the Seized Papers That Were Not Lost
+A Programmed Text on Argued Claims
+A Proof of the Wrong Thing\\[4pt] \large What a Verified Derivation Certifies and What It Leaves Open
+A Radio Receiver Is Not a Generator: The Hendershot Fuelless Generator
+A Relativistic Theory of Longevity
+A Resonant Cavity Is Not a New Category: The Nassikas Thruster and the EmDrive Family Resemblance
+A Roadmap for Implementing Utilities in Spherepop Calculus
+A Self-Assessment: Lightweight Skeletons, Mercury Batteries, Solar Slingshots, and Magnetic Floors
+A Ship's Deck Log Does Not Show a Gap: The Philadelphia Experiment and Its Traceable Origin
+A Single Author's Sources Are Not a Documentary Record: Die Glocke and the Nazi Bell Legend
+A Spoonful of Poison: How Toxic Scaffolds Shape Genius
+A Staged Pilot for Corrective Navigation:\\ Separating the Ledger from the Geometry
+A Trade Secret Is Not a Reaction Product: Andrea Rossi's E-Cat and the Missing Ash
+A Unified Outline of RSVP Research Projects
+A Vacuum With Everything In It Explains Nothing In Particular: Gennady Shipov's Physical Vacuum Theory
+A Vision Is Not a Schematic: David Hamel's Spinning Wheel and the Undemonstrated Craft
+A Weak Force Is Still a Force, Not a Cosmic Antenna: Philip Callahan's Soil Paramagnetism
+AGI by [Year]
+AI Minds Decoded: The Math Linking Brains and Machines
+Abstraction Before Representation:\\ Deterministic Replay, Semantic Equivalence, and the Ontology of Intelligence
+Abstraction as Reduction: Philosophical Version
+Abstraction as Stabilized Replay:\\ Memory, Equivalence, and Semantic Depth
+Accommodation Before Prediction
+Admissibility and the Structure of Physical Symmetry: From Groups to Groupoids
+Admissible Degradation\\ \large A Mathematical Theory of Priority, Refusal, Recovery, and Continuation Under Constraint
+Admissible Histories and the Neural Structure of Error
+Admissible Histories as a Unifying Principle of Neural Decision-Making
+Admissible Histories: Incongruent Neurons and the Temporal Structure of Decision-Making
+Admissible Histories:\\ The Incongruent Neuron and the Ontological Structure of Error
+Adversaria in Forty Frames
+Adversarial Epistemic Closure\\[0.4em] \large Independent Criticism, Correlated Error, and the Conditions of Theoretical Revision
+Aesthetic Saturation and the Erosion of Voluntary Attention in Algorithmic Social Media
+Affect Before Architecture: Anthropomorphic Interfaces as a Proxy for Capability
+Against Indiscriminate Visibility:\\ On the Structural Risks of Virality, Publicity, and Exposure
+Against Namespace Laundering
+Against the Extinction Thesis: \\ Coupling, Dependence, and the Limits of Detached Optimization
+Against the Extinction Thesis:\ Intelligence as an Integrative Ecological Operator\ A Systematic Rebuttal to Soares and Yudkowsky from the RSVP Perspective
+Against the Kitchen Sink: On Vendor-Gravity Languages, Cognitive Load, and What Spherepop Proves
+Against the Wave Machine\\ \large A Forensic Critique of the Marine Algorithm, MEM-8, and the Manufacture of Technical Legitimacy
+Agency Is Not Computation\\ \large Why Irreversibility, Not Intelligence, Defines the Limit of Artificial Systems
+Altered Records and Available Actions:\\ Counterfactual Search in Knowledge Tracing and the Limits of Educational Recourse
+Ambiguity as a Deferred Commitment
+Amortized Deliberation: Practice and the Dual-Process Partition
+Amplitwist Cortical Columns as Universal Geometric Operators
+Amplitwist Operators in Neurogeometric Design: From Trust to Perceptual Stability
+An Automap for Essays
+An Engine That Killed Its Own Witnesses Is Not a Data Point: The Papp Noble Gas Engine
+An Insect's Exoskeleton Is Not a Flight Platform: Viktor Grebennikov's Cavity Structure Effect
+Appendices: Morlock Sheaf Theory
+Arrangements and Their Authors:\\Responsibility for the Design of Institutions
+Artificial Scarcity: Market-Preserving Destruction and Withholding
+Aspirational Exhaust: Semantic Entropy and the Collapse of Identity on Engagement-Optimized Platforms
+Attention as a Minimal Relational Interaction\\ in Entropy-Regulated Field Dynamics:\\ \large A Derived Geometric and BV-Theoretic Formulation of RSVP
+Attentional Cladistics Revisited: Evolutionary Thresholds in Multi-Agent Learning Environments
+Authoritative History and the Limits of Autoregressive Intelligence
+Authorization and Its Remainder
+Availability Before Residency: \\ A Free-Theorem Reading of Agent Skill Delivery
+Averaging and Correcting:\\Explicit Transformations in Mathematical Problem Solving
+Before We Ban the Gene, Ban the Lawn: \\Visible Authorship and the Politics of Engineered Emptiness
+Benchmark Leaderboards
+Beyond Optimal Foraging
+Beyond Optimal Foraging: Representation Repair and the Structural Consequences of AI-Augmented Research
+Beyond Prediction Error:\\ Toward an Ecological and Topological Theory of Cognition
+Beyond the Token Budget:\\[0.3em] \large Formal Reasoning, Representation, and the Economics of Computational Scale
+Binding Before Revision: Symbolic Structure and the Admissibility Boundary in Neural Representations
+Borrowed Climate: Environments Maintained Against a Local Reference Trajectory
+Borrowing Against a Universe That Is Not a Bank: The Woodward-Mach Effect Thruster
+Bounded Exposure and the Carrying of Open Claims:\\Trust, Suspicion, and the Allocation of Attention Under Uncertainty
+Bounded Immersion in Mythic Computation: Entropy Limits on Narrative Recursion
+Building Forth from Spherepop Primitives:\\ Stacks, Continuations, and Recursive Control
+Burdens of Proof in Claims about Recursive Self-Improvement and Institutional Control: An Evidentiary Analysis of the Tegmark Interview
+CLIO: A Unified Architecture of Feeling, Cognition, and Coherence\\[6pt] \large Solmsian Affective Neuroscience, RSVP Field Theory, and Recursive Inference
+Capacity, Dissipation, and the Onset of\\ Motility-Induced Phase Separation:\\ \large An Empirical Test of RSVP Field Dynamics
+Causal Mechanistic Interpretability: From Inspection to Event-Historical Structures, Two-Channel Mediation, and Resilience in Neural and Knowledge Systems
+Causal Mechanistic Interpretability:\\ From Inspection to Event-Historical Structures,\\ Two-Channel Mediation, and Resilience in Neural and Knowledge Systems
+Causal Mediation, Event Structure, and Regime-Sensitive Mechanistic Interpretability
+Certified Chance\\[4pt] \large What a Physical Entropy Source Has to Prove, and to Whom
+Chips That Route Chips\\[4pt] \large Lineage, Self-Application, and Tools That Help Make Their Successors
+Chokepoint Capitalism in Knowledge Infrastructures: An RSVP-Theoretic Analysis
+Closure Conditions on the Description of Bounded Systems\\[0.4em]\large Markov Blankets in Graphical Models and Dynamical Systems
+Cognition as Constraint-Historical Computation:\\ \large A Formalization of the Info--Computational Framework
+Coherence Before Engagement:\\ An Architecture for Persistent Meaning in Digital Systems
+Common Decency and the Segmented Self:\\ Liberal Doubling, Reciprocity, and the Limits of a Conservative Left
+Compaction and the Evidentiary Record
+Complexity Before Control
+Compressed Records and the Queries They Can Answer:\\ Forwarding Tables, Deadline Counters and Event Lists
+Compression, Abstraction, and Semantic Construction:\\ A Structural Response to the Mathematical Foundations of Intelligence
+Computation After Storage:\\ Toward an Entropic Theory of Semantic Infrastructure
+Computation Without Extraction\\[0.6em] \large A Treatise on Distributed Intelligence, Thermodynamic Work,\\ and the Long-Term Economics of Existing Infrastructure
+Computation as Semantic Maintenance:\\ Embodied Knowledge, Structural Capability, and the Laws of Development
+Computation, Constraint, and Resource Geometry \\ in the Flash--Reluctance Engine
+Computational Asymmetry and the Physical Limits of Cryptographic Inversion
+Computational Dispossession: Resource Utilization, Infrastructural Dependency, and the Erosion of Independent Productive Capacity
+Compute Access and Research Diversity
+Compute as Deterrent
+Computing with Spherepop:\\ Foundations of Geometric Merge--Collapse Computation
+Computing with Spherepop:\\A Geometric Merge--Collapse Calculus
+Concealing Content and Concealing Existence:\\ Encryption, Steganography, and Circuit Models of Hidden Structure
+Concurrent Engagement and the Enclosed Application
+Conditional Optimality under Scalar Objectives:\\ Expected Value, Candidate Sets, and Institutional Thresholds
+Conditioned Emptiness: Realized Use as the Correct Denominator for Embodied Burden
+Confidence Is Not Certification\\[0.5em] \large Calibration, Evidentiary Sufficiency, and the Authorization of Autonomous Systems
+Consciousness as Constrained Continuation\\[0.4em]\large Worldhood, Admissibility, and the Limits of a Structural Account
+Consciousness as Gait: The RSVP--CPG Framework for Cyclical Cognition, Memory, and Sleep
+Consensus Without Independence: Sycophancy, Context Reification, and Positive Feedback in Persona Ensembles
+Conservation Is Not Optional: The EmDrive and the Persistence of Reactionless Thrust Claims
+Consistency Constraints and the Geometry of Learned Representations
+Consistency Without Contribution:\\Fees, Selection, and the Accounting of Work
+Constraint Before Capability:\\ Admissibility, Governance Failure, and the Structure of Intelligent Processes
+Constraint Before Optimization:\\ Toward a Thermodynamics of Trust and Meaning
+Constraint Before Reference:\\ Operator Semantics, Reification, and Symbolic Conflict
+Constraint Closure and Entropic Decimation:\\ Toward a Unified Field Theory of Computation, Cognition, and Cosmology
+Constraint Geometry and Semantic Dynamics:\\[6pt] A Unified Field Theory of Hierarchical Inference,\\ Cognitive Transformation, and Alignment
+Constraint Regimes and the Structure of Surviving Objects\\ \large On the Invariance of Selection Pressure Across Censorship, Feed Dynamics, and Cognitive Strategy
+Constraint, Continuity, and Cognitive Structure:\\ A Unified Framework Linking Autoregressive Minds,\\ Relativistic Field Dynamics, and the Geometry of Distinction
+Constraints Without Commitment:\\ On the Limits of Algebraic Unification in Contemporary Deep Learning
+Continuation Fields: Waves, Admissibility, and the Selection of Thought
+Continuation Operators: A Formal Model of Prompt Chains
+Continuity Spaces\\[0.4em] \large History, Interface, and Authority in a Shared Semantic Environment
+Continuous Microsurgery\\[0.5em] \large The Ethics of Never Putting the Knife Down
+Contrast as Control: Proxy Teachers and Prioritized Semantic Attention
+Coordination After Storage: Git, Agent Concurrency, and the Boundary of Admissibility
+Corporate Authorship and Verification Externalities in Automated Mathematical Research
+Correct Relative to Its Inputs:\\Responsibility for the Domain of Automated Decisions
+Corrections to the Washout Bound in \emph{Axial Holonomy and Visibility-Weighted Coherence} (draft 03)
+Corrigible Civilizations\\[0.4em]\large Warning, Alignment, and the Responsibility of Intellectuals
+Cosmological Constraints on Institutional Recursion: Deriving Entropy from RSVP Primitives
+Counterfactual Explanation as Perceptual Control
+Counting Edges and Counting Equations\\[4pt]\large What the Dimension-Matching Result Establishes, and What the Network Experiments Can and Cannot Confirm
+Cultural Narrative Bounds: Preventing Singularity in Evolutionary Myths
+Culture and Structural Power:\\ Mute Compulsion as a General Theory of Social Reproduction
+Curvature Contraction in Ethical Futarchies: A Field-Theoretic Approach to Moral Decision-Making
+Curvature Symmetry in Social Liberation: Field-Theoretic Dismantling of Hierarchies
+Cutaway Reader\\[0.4em] \large Spatial Memory, Append-Only Place, and the Navigation of a Written Corpus
+Dangerous-Sounding Speech:\\ Semantic Proximity and the Inversion of Safety
+Dark Patterns:\\ Generative Music Platforms as Predatory Cultural Infrastructure
+Decadence as Transformation:\\Nietzsche, Voltaire, and Rousseau on Decline
+Deferred Failure, Verification Cost, and Organizational Competence Under Automation
+Degenerate Lattice Cores in Solar Interiors: Beyond the Point-Mass Approximation
+Delayed Correction and Accountable Disposition:\\ A Protocol for Testing Whether Required Review Improves Resolution of Correction Consequences
+Deliberate Ignorance and the Law:\\Where Philosophical and Doctrinal Willful Blindness Diverge
+Depth Before Derivation: Meta-Level Modification in Orthographic and Morphological Stabilization
+Developer Lifecycles and Language Ecosystem Dynamics on GitHub:\\ A Large-Scale Analysis of a Follow Network
+Developmental Opacity
+Diagnosis Before Inference: The Initial Power Spectrum as an Admissibility Certificate in Cosmological Reconstruction
+Dialogue on the Unit
+Differential Calculus for Datatypes
+Digital Root Is Not a Field Equation: Marko Rodin's Vortex-Based Mathematics and Coil
+Disagreement Has Four Causes
+Displaced Harm: Suffering Metrics and Their Limits
+Disposable Ceremony: Destruction, Consumption, and the Recursion of Recognition
+Distinction Holonomy on Marine's Salience Map
+Distinction and Continuation \\[0.3em] \large Admissibility, Repair, and the Limits of Local Coherence
+Distinction and Continuation\\[0.4em]\large Admissibility, Memory, and the Structure of Change
+Distributed Material Archives:\\ Multidimensional Optical Encoding, Embedded Manufacture,\\ and the Physical Replication of Public Knowledge
+Divided We Stand: RSVP and the Limits of Coherence in AI Safety
+Divided We Stand: \\ Epistemic Over-Coherence in the Case for AI Extinction
+Document Repositories
+Duplication and Universality in the Circle Calculus
+Earth Is a Protected Historical Site
+Easy Consciousness and Its Unpaid Premises
+Effort as Evidence
+Electrolysis Has a Known Price: Stanley Meyer's Water Fuel Cell
+Embodied Constraint and Minimal Assembly:\\[0.5em] \large Articulation, Markedness, and the Economy of Stroke in the Arabic Script
+Emotional Differentiation\\ \large Categorization, Prediction, and the Formation of Conscious Feeling
+Empathic Killing Machines
+Energy–Trust Duality in Geozotic Networks: Hysteresis in Sustainable Power Sharing
+English in Arabic Script\\[4pt]\large Notation, Evidence and Tools
+Ensemble Before Selection \\ \large Redundancy, Random Sampling, and the Limits of Recoverability
+Entropic Paradoxes in Big Tech Critique: A Formal Analysis Through the RSVP Framework
+Entropic Smoothing and Relational Geodesics: A Sheaf--Functor Equivalence between RSVP Field Dynamics and Barbour's Configuration Space
+Entropy Budgets in Cognitive Architectures: Preventing Over-Recursion in Human–AI Symbiosis
+Entropy as Infrastructure: A Categorical and Bioeconomic Framework for Useful Computation as Heat, Semantic Merging, and Polycomputational Agency
+Entropy's Edge\\[0.4em]\large A Specification for a Game of Organized Structure, Costly Time, Nested Boundaries, and Delayed Consequence
+Entropy-Limited Myths in Digital Cultures: Bounded Recursion for Narrative Sustainability
+Entropy-Regulated Permeability in Bioforge Incubators: Trust in Biotechnological Networks
+Ephemeral Feeds and the Erasure of Context:\\ Memory, Auditability, and the Design of Algorithmic Attention
+Epistemic Immutability: Provenance, Counterexamples, and Selective Continuation
+Event--Historical Aggregation:\\ Map--Reduce as Commitment in Spherepop
+Event-Nodes and Texture-Nodes:\\ Extending Causal Mechanistic Interpretability with Event-Historical Structure
+Event-Nodes and Texture-Nodes:\\ Extending Causal Mechanistic Interpretability with Irreversible Structure
+Event-Nodes, Texture-Nodes, and Causal Structure:\\ From State Intervention to Event-Historical Mechanistic Explanation
+Everyone as Founder: Colonial Roots, Patriarchy, and Field-Theoretic Society
+Evidential Dependence and Institutional Correction
+Evidentiary Authority and the Acceleration of AI:\\ Safety Claims, Attribution, and Revisable Judgment
+Evolutionary Attention Dynamics: Cladistic Pathways in Adaptive Learning Networks
+Evolutionary Development in the Relativistic Scalar Vector Plenum:\\ An Entropic Field Theory of Complex Systems
+Exact Integer Execution of a Small Transformer:\\ Specification, Conformance, and Number Formats
+Executable Diagnostic Coordinates: A Reference Implementation of the Repair-Warrant Objective
+Execution Is Not Validation:\\Authority and Verification in AI-Assisted Policymaking
+Execution, History, and Reduction:\\ A Minimal Operational Kernel for Computation
+Execution, History, and Reduction:\\ Toward a Minimal Operational Kernel of Computation
+Experimental Program for Corrective Navigation:\\ Conditions, Tasks, and Measures
+Exposure Before Evidence: \\ The Statistical Epistemology of AI Incident Ledgers
+Expyrotic Cosmology: Memory-Mediated Relaxation and Spectral Reintegration
+Extending ``Wordless Imageless Thought'':\\ Modal Cognition in the Relativistic Scalar--Vector Plenum
+Extrapolated Riemannian Curvature of Semantic Manifolds
+Facebook and the Degradation of Social Reality:\\ Advertising, Attention, and Structural Harm
+Facebook and the Structural Degradation of Social Reality:\\ Advertising, Attention, and Civilizational Risk
+Fast spherical Bessel functions in \code{FlatBessels}: origin and flow of the current \code{BJL} approximation
+Field Ontologies of the RSVP Stack:\\From Scalar Smoothing to Cognitive Closure (Revised)
+Field-Theoretic Patriarchy: Colonial Roots and Radical RSVP Solutions
+Fluency and Feasibility in Human Computing
+Following the Evaluator:\\An ASCII Language for Bounded State Transition
+Formal Failure and Ontological Overreach\\[0.4em]\large Lean, Choice, and the Limits of Foundational Criticism
+Fractal Agency in Ecological Triads: Entropy Coherence Across Scales
+From Catharsis to Geometric Bayesianism: RSVP and the Demise of the Hydraulic Model
+From Catharsis to Geometric Bayesianism: RSVP and the Demise of the Hydraulic Model of Emotion
+From Corpus to Argument:\\[0.3em] \large Classification, Evidence Retrieval, and Obligated Composition
+From Frailty and Waste to Informational Security: RSVP as a Foundation for Idea Routing and Civic Coherence
+From Frailty and Waste to Informational Security:\\ RSVP as a Foundation for Idea Routing and Civic Coherence
+From Gossip to Chokepoint Capitalism: Cycles of Semantic Constraint
+From Inspection to Intervention:\\ Causal Mechanisms and Algorithmic Understanding in Neural Networks
+From Irreversible Constraint to Metric Interface Dynamics
+From Minerals to Minds:\\ Irreversibility and the Physical Origins of Intelligence
+From RSVP Field Dynamics to TAG Multi-Agent Hierarchies
+From RSVP Fields to Mechanistic Self-Aware Machines
+From Sets to Parts:\\ Operational Mereology via Event--Sourced Semantics
+From Verification to Commitment:\\Histories, Repair Warrants, and Admissible Continuation in Agentic Systems
+Functorial Integration of Bennett's Mechanistic AI Model into RSVP Theory: From Non-Diverging Gr"uneisen Parameters to Self-Aware Agents
+Functorial Integration of Bennett's Mechanistic AI Model into RSVP Theory: From Non-Diverging Gr\"uneisen Parameters to Self-Aware Agents
+Galactic Lettering as a Reading Environment\\[0.4em] \large Hand drawing, character encodings, and procedural transformation\\ in Flyxion's font collection
+Gallery Before Feed:\\ Why Engagement-Optimized Interfaces Destroy Coherence\\ and How Merge-Aware Systems Restore Meaning
+Gaps That Observation Cannot Close: Distributed Relations and Institutional Facts
+Geometric Memory as Trajectory Influence on a Generative Substrate
+Geometry as an Executable Specification:\\ Procedural Construction of Articulated and Static\\ Objects in Blender
+Geometry from Entropy Flow:\\ Renormalization, Plenum Dynamics, and the Emergence of Physical Structure
+Glossfero and Popo: Safe Repository Cartography and a Grammar for Naming Under Exception
+Goodhart's Law as Boundary Entropy Collapse in Spherepop: \\ A Playcosmic Interpretation of Metric Flattening
+Graded Evidence for Prehistoric Music:\\Lithophones, Tuning Methods, and Experimental Paradigms
+Gravity Has No Off Switch: A Survey of Patent-Office Antigravity Claims
+Gravity as Entropic Descent: The RSVP Plenum, Coherent Polarization, Symbolic Provenance, and the Magnetization Bridge
+Hallucination Is Normal:\\ \large A Geometric Theory of Manifold-Aligned Semantic Dynamics
+Hierarchical Continuation and the Geometry of Locomotion
+Hierarchical Synchronization\\[0.4em] \large Local Training, Global State, and the Composition of Updates
+High Voltage, Low Content: Lifters, Asymmetric Capacitors, and the Ion Wind Problem Revisited
+Histories That Rewrite Their Own Possibilities\\[0.4em] \large Organization Without a Prior Plan
+History as Identity:\\ The Append-Only Algebra of Spherepop
+History-Preserving and History-Erasing Operators: \\ A Theory of Information Retention in Continuation Processes
+Holocoordinate Systems:\\ Multidifference Observation, Transition Structure,\\ and Residual Growth in Enriched Atlases
+Homotopy Throttles in Knowledge Amplification: Sustainable Semantic Scaling
+Homotopy and Identity\\ \large A Dynamical Foundation for Upper-Level Ontology
+Homotopy-Based Governance: Sheaf Consistency in Recursive Futarchies
+Human in the Loop
+Hyperpleonastic Legibility:\\ Selector Fields, Recoverable Information Density,\\ and Civilizational Incompressibility
+Hyperspherical Bessel functions in CAMB: Olver mapping, recurrence fallback, shifted-\(\nu\), and Numerov source integration
+Identifiability and Perturbation Closure in a QCD Vacuum Dark Energy Model
+Identity After Authenticity:\\ Physiological Realism, Invariant Structure, and the Social Representation
+Identity After Authenticity:\\ \large Physiological Realism, Invariant Structure, and the Social Representation
+Identity as Event History:\\ A Worked Introduction to Spherepop
+Identity as Namespace:\\ Entropy, Reputation, and Metric Collapse in Platform Architectures
+Implementation Plan for Corrective Navigation:\\ Ledger, Projection Key, and Audit First
+Incompleteness, Null Signals, and the Cosmological Plenum
+Increments Are Not Contributions:\\Sequential Ablation, Interaction, and What a Table Can Establish
+Indivisibility and Entropy in Quantum Theory\\ Wave Functions as Compression Artifacts of a Thermodynamic Plenum
+Induced Homogeneity\\ {\normalsize Aspirational Pages and the Collapse of Meaning Under Engagement Optimization}
+Inflation without Expansion
+Information on Argument Graphs
+Information, Entropy, and Semantic Stability:\\ Abstraction Beyond Compression
+Inheritance of Possibility and Demonstrated Function
+Inscription and Authority
+Institutional Cosmology: Entropy Equations for Organizational Longevity
+Institutional Incentives and the Recurrence of Harm
+Instrumented Illegibility:\\ Epistemic Tooling, Semantic Impedance, and the Design of Non-Didactic Interfaces
+Intelligence Is a Trajectory
+Intelligence Under Constraint:\\ Construction, Legibility, and Boundary Conditions
+Intelligence as Structural Compression:\\ A Theory of Mind Recognition via Effective Assembly
+Intelligence as Structural Compression:\\Construction Cost, Reuse, and Recovery in Generated Systems
+Interface Analysis: Stars! Planet Screen
+Interface Ecologies:\\ \large Motor Language, Process Invocation, and Computational Universality
+Interface Opacity and the Suppression of Agency:\\ Dark Patterns in Contemporary AI Interaction
+Interlude: Iteration Without Materialization
+Interlude: Modules as Legibility Boundaries
+Interlude: Move, Copy, and Clone --- Three Kinds of Apparent Duplication
+Interlude: Scope and Drop as Continuation Closure
+Interpretation and Its Overcoming:\\[0.4em] \large Nietzsche, Active Inference, and the Organization of Experience
+Interpretive Temperature in Automated Narratives: Yarncrawler for Coherent Generation
+Introducción a Spherepop\\ Un cálculo de historia de eventos
+Introducción a Spherepop\\ \large Un cálculo de historia de eventos
+Ionized Air and Borrowed Momentum: A Critique of the Biefeld-Brown Effect as a Gravitational Phenomenon
+Ionized Air and Borrowed Momentum: The Biefeld-Brown Effect as a Gravitational Phenomenon
+Irreversibility as Architecture:\\ Physics, Computation, and the Limits of Transformation
+Irreversibility as Structure: A Scalar--Vector--Entropy Framework for Physical Law
+Irreversible Dynamics of Entropic Manifolds
+Irreversible Histories as Ontological Primitives:\\ A Constraint-First Foundation for Dynamic Ontologies
+Issuance Against Improvement:\\A Monetary Theory of Certified Built Capacity
+Labeling Semantics Compared
+Language Model Construction in \sph{}\\[0.4em]\large Computation, Learning, and Checked Execution
+Ledger and Junk: Opacity as the Condition of Generativity in Computational Systems
+Ledger and Recoverable Distinction
+Legibility Under a Better Vocabulary\\\large Description, Instruments, and Development in Neural Interpretability
+Liquid Light and the Unsupported Nucleus:\\ \large A 2021 Private Cosmology as a Baseline for Generative Completion
+Local Failure Mechanisms and Global Forecasts in Accounts of Accelerating AI Development
+Local Symbolic Swarm\\[0.5em]\large A Formal Specification of Certified Rewriting\\over Immutable Workspace Snapshots
+Local Tractability and Global Dysfunction\\ Epistemic Efficiency, Institutional Ritual, and the Logic of Non-Intervention
+Local Tractability and Global Dysfunction\\ Institutional Mediation, Epistemic Efficiency, and the Rationality of Non-Intervention
+Local Transitions and Global Admissibility:\\ Composing Learned Atmospheric Update Operators
+Lossless Projection\\[0.5em]\large Factorization, Fibers, and Recoverability
+Lower Vertebrates:\\ Structure, Constraint, and the Material Basis of Form
+MAGI and the Geometry of Learning:\\ A Stratified Riemannian Framework Extending SGDM
+MAGI as a Geometric Generalization of Momentum-Based Optimization
+Magnetic Fluidic Computing\\[0.4em] {\large Admissible Circulation, Thermal Transport, and Contracts at Module Boundaries}
+Magnificent Monotony and the Non-Player Character:\\Swotting, Grinding, and the Supervision of Purpose
+Manufactured Leisure and the Neglect of the Living World
+Manufactured Necessity: A Counterfactual Formalism for Structural Waste in Discretionary Infrastructure
+Mapping Two Ontologies
+Master Portfolio: Interdisciplinary Projects in Physics, Computation, and Semantics
+Mathematical Proof for the Existence of God\\[0.3em]\large A Study in Constraint Theology
+Mechanical Power and the N-Machine Claim
+Mechanistic Interpretability as Causal Reverse Engineering
+Mem\textbar8: A Working Substrate for Xylomorphic Computation
+Memorable Interfaces
+Merchants of Lack: Advertising and the Construction of the Reference State
+Merger, Coordinate, and Legibility: \\ Why Ensemble Casts Fail to Cohere
+Merit Without Mercy: Functional Reduction, Organizational Blindness, and the End of Human Justification
+Metered Memory:\\Unpaid Labour and the Administration of Personal Archives
+Metered Memory:\\[0.3em] \large Storage, Compute, and the Argument for Charging Nothing for Either
+Metric Engineering Without an Engineer: The Alcubierre Drive as a Solved Equation Mistaken for a Blueprint
+Mimesis and Mechanical Coupling in the Bodily Response to Sound:\\ An Oscillatory Account
+Mind at Work: Detecting Agency through Assembly and Action
+Mind at Work: Detecting Agentic Intelligence through the Effective Assembly Index and Praxicon Framework
+Mixed Up and Sorted Out
+Modal Editing:\\ Compositional Constraint in Text Interaction
+Modular GPU Clouds with Optical Interconnect:\\ A Specification of Placement, Exchange, and Recovery
+Momentum Before Position: Recoverable Distinction in a Physically-Embedded NAND Gate
+Monetizing Uncertainty:\\ Institutional Foreseeability and the Political Economy of Platform Fraud
+Monod-Inspired Stochastic Revision Models for Document Evolution, Generative Writing Dynamics, and Visualization Pipelines
+Moral Coherence and the Boundary of the Moral Community\\[0.6ex] \large Animal Killing, Institutional Concealment, and Necrocapitalism
+Multi-Scale Temporal Dynamics in Agency Detection: From Assembly to Forest-Scale Cognition
+My Title
+Narrative Before Mechanism: \\ Underdetermined Incidents and the Fictional Prehistory of AI Risk
+Narrative Coherence in Media Ecologies: Operator Dynamics for Generative Stories
+Needless Miles: Displacement That Purchases Too Little Additional Capability
+Negation Before Logic:\\ Inferential Fields, Orientation Reversal,\\ and the Geometry of Admissible Inference
+Negative One Indexing:\\ On Intentional Regression, Cognitive Safety, and the Ethics of Deletion
+Negentropic Care in AI Evolution: Spectrum Thresholds for Mutual Adaptation
+Negentropic Shocks in Institutional Renewal: Overcoming Hysteresis in Bureaucratic Systems
+Neural Commit Semantics and the Algebraic Structure of Language
+Neurogeometric Phase Alignment: Amplitwist Applications in Cognitive Interfaces
+Nineteen Million Possible Essays:\\[0.3em] \large Recombining a Corpus, and What a Count of Combinations Does and Does Not Count
+No Scalar, No Problem
+Non-Markovian Generative Influence: A Unified Framework for Cognition, Cosmology, and Spectroscopy
+Normalization Without Convergence:\\[6pt] Large Language Models, Linguistic Entropy,\\ and the Myth of Cognitive Homogenization
+Notes Left on a Shared Board:\\[2pt] \large Stigmergy, Agent Coordination, and the Narration of Mind
+Nothing Shields What Isn't a Field: A Critique of Podkletnov's Rotating Superconductor Claims
+Nothing Shields What Isn't a Field: The Podkletnov Rotating Superconductor Claims
+Null Results as Claims
+Oblicosm:\\ Constraint-Oriented Computation Through Admissibility Geometry and Semantic Field Dynamics
+Occupational Suffering and the Priorities of Technological Innovation
+On Mental Imagery
+On the Formation of Structural Ideas:\\ Constraint Accumulation, Projection, and Convergence Across Domains
+On the Reception of the Study of Pseudo-Profound Bullshit:\\ Definitions, Elementary Results, and an Empirical Programme\\ for the Measurement of Unwarranted Disbelief
+One Claim, Five Encyclopedias
+One Man and a Block and Tackle: Coral Castle and the Antigravity Attribution
+Onset location for hyperspherical Bessel functions\\[3pt] \large Airy/action derivation and numerical calibration of practical start rules
+Open Threads Ledger\\[0.3em]\large Where the Essays Need References, Proofs, and Detail
+Open, Except for the Open Parts
+Operator Ecology
+Operator Ecology in Generative Cinema: Coherence Beyond Chokepoints
+Optimization Without Restraint\\[0.5em] {\large Gradient Amplification and Extractive Convergence in Digital Platform Systems}
+Optimization of the Wrong World\\[0.5em] \large Computational Sophistication and the Misallocation\\ of Civilizational Intelligence
+Overlapping Error Bars Prove Nothing\\[4pt] \large Paired Inference and the Unit of Replication
+Ownership Without Understanding:\\ Obstruction, Deskilling, and the Sheaf-Theoretic Geometry of Extraction
+Paintings as Sheaves of Latent Physical Structure
+Participation Without Guarantee:\\ A Field-Theoretic Critique of Upwork\\ as a Probabilistic Marketplace
+Percolation Screening on the Cross-Boundary Shadow Graph
+Persistence Without Reachability\\ \large A Reading of \emph{Aniara} Through the Sociology of Unreachable Futures
+Persistence and Accountable Authorship in Language Model Systems
+Persistent Learning Systems:\\[0.5em]\large Correction, Anticipatory Construction, and Shared World Models
+Phase-Lock Collapse in Collaborative AI: Entropy Bounds on Multi-Model Consensus
+Physics After Spacetime\\ \large Deriving Physical Law from Irreversible Entropy Flow
+Planetary Autocatalysis: Hierarchical Selection, Entropy Fields, and the Emergence of Complexity
+Platform Control and the Political Economy of Audience Access
+Please Verify That You're Human
+PlenumHub — Semantic Plenum
+PlenumHub: A Formal Semantic Compute Substrate for Modular Knowledge Systems
+PlenumHub: A Homotopy–Coherent Substrate for Semantic Versioning, Proof-Carrying Merges, and Entropy-Laxed Knowledge Evolution
+PlenumHub: Typed Semantic Calculus (Stage 1)
+Pointing Pipes at Clouds That Were Already Moving: Wilhelm Reich's Cloudbuster
+Policy Alignment via Homotopy: Governance in Layered Recursions
+Policy Selection in the Latent Action Space: A Unifying Theory of Thought, Inference, and Sparse Agency
+Polyglot Modular Computation via Sheaf Cohomology:\\A Monumental Categorical Treatise with Historical, Computational, and Epistemic Depth
+Position-Dependent Admissibility in Combinatory Reduction:\\Confluence with Replayable Evidence\\and the Limits of Supervision
+Prebiotic Cognition: The Modular Continuum of Consciousness from Autocatalytic Networks to Institutional Mind
+Prediction Before Interpretation:\\ A Criterion for Field-Like Constructs in Complex Systems
+Prefigurative Play as Pre-Compilable Affordance Spheres in Spherepop: \\ A Playcosmic Formalization
+Preliminary Analysis of Developer Activity and Language Ecosystems\\ in a Large GitHub Follow Network
+Preorders Are Not a Product: The Perendev Magnetic Motor and the Financing-First Pattern
+Preservation Without Collapse: \\Distinction Holonomy, Silence, and Reorientation in Biological and Artificial Memory
+Presheaf Repair in Fragmented Cognition: Operator Ecology for Mental Integration
+Primordial Distinctions and Cosmological Memory:\\ Galactic Spin as Persistence Under Transformation
+Privileged Teachers\\[4pt] \large What an Oracle Label Teaches a Selector Under Partial Observation
+Process, Projection, and Propagative Reality:\\ Whiteheadian Occasions, RSVP Fields, and the Geometry of Recursive Stabilization
+Programmable Material Organization:\\ Process History, Structural Constraint, and Functional Manufacturing\\[0.4em] \large A Research Program in the Control of Internal State During Fabrication
+Proof Spine for \emph{Distinction and Continuation} and \emph{The Shape of Possibility}
+Proof Terms and Exponential Bounds on Perpetual Motion
+Proof of the Anti-Admissibility Theorem via Composed Ritual and Cryptographic Resistances in Spherepop Calculus
+Provenance Without Ownership: A Theory of Authorship as Historical Relation
+Provenance and Projection in Generative and Sensing Systems
+Publishing an Untested Design:\\[0.3em] \large A Debate over Two Essays on Corpus Recombination and Obligated Composition
+Pulse Charging and the Energy Balance in Bedini Motor Claims
+Pulsed Electrolysis and the Evidence Required for a Low-Energy Claim
+Punitive Signals in Socio-Symbolic Fields: A RSVP Intervention for Governance Reform
+Purple People Eaters
+Quantifying Paradox and Coherence in Structured Systems
+Quantum Mechanics from Admissible Probabilistic Composition\\ \large A Reconstruction via Unistochastic Matrices
+Question-Relative Sufficiency in Learned World Models\\[0.6em] \large From Safe Control to Independent Audit
+RSVP Study Guide: A Comprehensive Framework for Relativistic Scalar Vector Plenum
+Rain on the Parade\\[0.3em]\large Why Wanting Affection Is Not the Same as Craving Oxytocin
+Reader's Guide to a Claim Page
+Reasons Are Not Permissions:\\Admissibility, Statistical Authority, and the Agentic Execution Boundary
+Recency as Salience: Observable Distance as a Proxy for Relational Distance
+Recharging One Battery With Another Is Not a New Category: John Bedini's Motor-Generator Claims
+Recognition Without Understanding:\\ Fragmentary Evidence and the Epistemics of Public Appraisal
+Recursive Amplification in Semantic Infrastructure: Throttling for Sustainable Scaling
+Recursive Futarchy
+Regularity Without Invariance:\\The Limits of the Interhemispheric Monsoon Dipole
+Rehearsable Abstraction:\\ Editable Expansion as a Regime of Implementation Visibility
+Relativistic Scalar Vector Plenum: Unified Encodings Across Physics, Cognition, and Semantic Systems
+Relegated Structure:\\Practice, Attention, and the Dual-Process Partition
+Repair Categories and the Local Geometry of Continuation
+Repair, Not Reconstruction: On the Structure of Reinforcement-Learning Adaptation in Transformers
+Repartitioning Convention: Pebbles, Punched Cards, and the Migration of Schema
+Replay and Anchors
+Replay and Invariance:\\ Toward a Structural Geometry of Semantic Systems
+Replayable Construction and the Computational Basis of Abstraction
+Replayable Memory and the Cognitive Basis of Abstraction
+Replottable, Not Rerunnable\\[4pt] \large What a Figure Repository Lets a Reader Check
+Representation Is Not Execution\\[0.6em] \large Exact Arithmetic, Language Design, and the Costs of Computation
+Representation Without Faithfulness\[1em] \Large Projection Failure, Distinction Preservation,\ and the Geometry of Explanation
+Representational Complexity:\\[0.4em] Documentary, Dramatization, and the\\Grammaticalization of Historical Agency
+Resonance Without Regulation:\\[0.3em] Quantum Interpretation and Functional Inference\\[0.2em] in Mitochondrial Biology
+Restorability Boundaries
+Retention Before Retrieval: \\ Sparse Distinction and the Cost of Carrying a Past
+Retraction Is an Operation
+Return Paths and Residual Deposits\\ in Distributed Exploration
+Revenue Without Returns:\\ Platform Income Under Negative Financial Returns
+Revenue from Weakness: Corrective Taxation and the Problem of Fiscal Dependence
+Reversibility and Standing
+Revision-Native Media\\[0.4em] \large Persistent Identity, Continuous Mastering, and the Architecture of Audiovisual Publication
+Roads Not Taken: Encoding Ratchets in Cinema, Computation, and Cosmology
+Rollers Without Rails: The Searl Effect Generator and the Standard of Evidence It Has Never Met
+Rotating a Magnet Does Not Alter the Power Balance: The Tewari Generator Claim
+Rotating a Magnet Faster Does Not Rotate the Rule Book: Paramahamsa Tewari's Space Power Generator
+Rotating the Electrodes Does Not Rotate the Bond Energy: Philipp Kanarev's Low-Energy Water Electrolysis
+Rotation Before Number:\\ Admissibility, Geometry, and the Quotient Structure of Quantum Mechanics
+Routing Is Not Adjudication
+Safe Mode: Security Vocabulary and the Platforms That Execute Belief
+Safety Reports to Revenue
+Same Backbone, Different Everything\\[4pt] \large Attributing a Benchmark Gain to an Interface, a Search Budget, and a Test-Time Portfolio
+Same Inventor, Same Substitution: Bruce DePalma's N-Machine Homopolar Generator
+Scalar Extraction in Platform Capitalism:\\ \large From Social Network to Probabilistic Extraction Machine
+Scope Memeplexes:\\ The Enshittification Crisis as an Interface War
+Scope as Geometry in Time-Bound Systems\\ A History-First Foundation for Computation and Meaning
+Scoped Structural Rules in Combinatory Reduction
+Selection Without Specification:\\ \textit{Deadly by Default} and the Limits of Its Inference
+Selective Retention and the Geometry of Continuation
+Self-Report and the Underdetermination of Mechanism
+Self-Triggerable Reward and Motor Resonance:\\A Dynamical Account of Attraction Without Specified Targets
+Semantic Consistency as a Systems Invariant:\\ Replay, Abstraction, and Event-Sourced Computation
+Semantic Distinction\\\large Behavioral Consequences and Contextual Neural Differentiation
+Semantic Entropy Formalism
+Semantic Geometry and Corrective Navigation:\\ Event Semantics, Spatial Projection, and Admissible Continuation
+Semantic Infrastructure: Entropy-Respecting Computation in a Modular Universe
+Shadows That Tell Time
+Shared Omissions:\\Attribution When Information Losses Interact
+Sheaf-Theoretic Coherence in Distributed Cognition: Bridging RSVP and Operator Ecology
+Shuffled Decks
+Signal Correction in Punitive Socio-Fields: RSVP for Restorative Justice
+Signed Identifications and the Obstruction Region
+Silence and Reorientation: \\Non-Destructive Control in the Custodian Architecture
+Simulated Agency as Active Control:\\ A Unified Framework Integrating Choice Theory,\\ Perceptual Control Theory, the Free Energy Principle,\\ Sparse Semantic Projection, and Sheaf-Theoretic Coherence
+Simulation as Civic Infrastructure\\ Preference Revelation and the End of Narrative Coordination
+Sliding Thermal Carriers for Segmented Accelerators:\\ Heat Transport, Admissibility, and Degraded Operation
+Small Models, Big Things
+Software Degradation and the Loss of Taste
+Something Went Wrong
+Sorting the Living
+Specification Is Not Realisation\\[0.4em] \large An Inventory of the Arguments in a Proposed Solution to Normative Superalignment
+Specification of the Distinction-First Pipeline: \\ Continuation, Accretion, and Externalized Memory \\ in a Local-Model Essay-Writing System
+Specimens for a Procedural Typography\\[0.4em] \large The Galactic faces set against their own framework sentences
+Spelled by Ear\\[0.4em]\large A Coined Name, Its Pronunciation, and Round-Trip Transcription
+Spherepop Calculus
+Spherepop Calculus and Amplitwistor Computation:\\ A Geometric--Thermodynamic Foundation for AI
+Spherepop Calculus: A Formal Framework for Technological Dynamics, Resistance, and Prefiguration
+Spherepop Calculus: A Geometric and Probabilistic Extension of Lambda Calculus
+Spherepop Calculus: Internalizing Probability, Concurrency, and Geometry
+Spherepop Experiment Spec: Multi-Timescale Continuation
+Spherepop OS: A Deterministic Semantic Operating System\ \large Formal Specification and Architectural Rationale
+Spherepop OS: A Deterministic Semantic Operating System\\ \large Formal Specification and Architectural Rationale
+Spherepop OS: Deterministic Semantic Computation Below Language
+Spherepop OS:\\ A Deterministic Semantic Operating System\\ \large Formal Specification, Architectural Rationale, and Foundations of Pre-Linguistic Intelligence
+Spherepop Trajectory Collapse:\\ A First-Person Game for Visualizing Semantic Uncertainty
+Spherepop in Haskell:\\Core and Parallel Variants
+Spherepop in Python:\\Usage and Development Notes
+Spherepop in Racket:\\A Short Tutorial
+Spherepop on the Commodore\\\large A Practical Introduction to PET and C64 Programming with VICE
+Spherepop: A Language for Geometric Computation\\ \large Unified Rigorous Specification
+Spin Without a Source: A Critique of Torsion Field Claims as a Gravitational Mechanism
+Spin Without a Source: Torsion Field Claims as a Gravitational Mechanism
+Stable Side Conditions and the Confluence of the Scope Constructor
+Standing Without Scores
+Status at Zero Inspection Cost\\[4pt] \large Filenames as a Deliberately Built Berm
+Steam-Formed Cellulose Domes:\\ Morphogenetic Construction Using Intermittent Steam Inflation\\ and Magnet-Directed Reinforcement
+Stochastic Revision Models for Document Evolution, Generative Writing Dynamics, and Visualization Pipelines
+Structural Semantics
+Stylometric Proxies
+Substrate Independent Thinking Hypothesis (SITH):\\ Life, Meaning, and the Autocatalytic Closure of Information
+Sufficiency Without Standing: Corporate Law and the Sale of a Public Square
+Sufficiency of Local Exchange:\\ Continuation and Admissibility in Distributed Computation
+Sufficient Conditions for Anti-Admissibility via Composed Ritual and Cryptographic Resistances in Spherepop Pop Regimes
+Sufficient Projections
+Symbolic Correspondence Generation:\\A Formal Specification with Scoped Certificates\\and Reproducible Batch Semantics
+Symmetry Does Not Care Who Denies It: Stefan Marinov's Asymmetric Homopolar Claims
+Synchronization and Resource Viability in Stuart--Landau Oscillator Networks:\\[0.4ex] \large Certified Expenditure Bounds and Validated Enclosures
+Synchrony and Release\\[0.6em] \large Hierarchical Oscillator Theory with Pneumatic Paper Robots
+Syntactitude and Semantic Trajectories
+Tacit Knowledge as Cryptographic Boundary Entropy in Spherepop: \\ A Playcosmic Formalization of Polanyi
+Takeoff Trajectories in the Stars! RSVP Tech Tree Simulator:\\ Implications for AI Alignment, Civilizational Scaling, and Morphogenetic Governance
+Task-Sufficient Preservation\\[4pt] \large Continuation, Compression, and the Limits of Equivalence
+Temporal Diversification Weekly Playbook
+Temporal Synchronization in Multi-Agent Agency: CLIO Operators for Detection
+Tensorial Ethics in Recursive Markets: Curvature Metrics for Fair Futarchy
+Text as Substrate:\\ On Semantic Compression and the Emergence\\ of a Universal Representational Medium
+The Admissible Subspace:\\ Reductions, Representations, and the Counterfeit Possibilities\\ of Transformed Spaces
+The Ajar Door and the Ideal of Intermediate Aperture
+The Algebra of Binding\\[0.3em]\large Distinction, Interaction, and Admissible Collapse\\ from Elementary Identities to General Systems
+The Allocation of Uncertainty\\[0.4em] \large Continuation, Control, and Evidence in the Politics of Loss
+The Assumption of Surplus:\\ Startup Culture, Advertising Economies, and the Boundary Conditions of Growth
+The Autonomy of Refusal \\ \large Constraint, Residue, and the Geometry of Persistence
+The Ball That Fell Faster: Bruce DePalma's Spin Experiments and the Timing Problem
+The Bicameral Illusion: Spectral Attractors and Autoregressive Cognition
+The Calculus of Commitment\\ \large A Structural Theory of Computation
+The Care–Domestication Spectrum: Thresholds in AI-Human Evolutionary Creativity
+The Center of Mass Does Not Negotiate: The Dean Drive and the Recurring Appeal of Oscillating-Mass Propulsion
+The Charity Trap\\[0.3em]\large Trust, Attribution, Emotional Dysregulation, and the Hidden Costs of Explaining Other People's Behavior
+The Clone Has No Legal Standing
+The Cognitive Action: Reinforcement as Field
+The Combinatorial Impossibility of Universal Self-Promotion\\\large Reciprocal Audiences, Finite Attention, and the Cost of Justification
+The Comparison Table\\[4pt] \large Boundaries, Estimates, and the Revision of a Benchmark
+The Conditions of Standing\\[0.4em] \large Generation, Inscription, Evaluation, Authorization,\\and Commitment as Distinct Transitions
+The Consensus Engine
+The Continuation Geometry of Circuits
+The Coordination Engine:\\ \large Civilization as an Error-Correcting System
+The Coordination Engine\\ \large Civilization as an Error-Correcting System
+The Cosmic Linear Anisotropy Solving System (CLASS)
+The Cost of Being Legible
+The Cost of Future Admissibility:\\ Compression, Policy Revision, and the Limits of Retained History
+The Cost of Not Building It
+The Counterfeit Observation\\[0.4em] \large Synthetic Evidence, Industrialized Spectacle, and the Destruction of Observational Trust
+The Criminalization of Association:\\ Surveillance, Infrastructural Identity, and the Manufacture of Conspiracy
+The Custodian's Paired Operators: \\How Silence and Reorientation Prevent Compulsory Propagation
+The Deliberate Collapse of Cognitive Multiplicity:\\ Event-Driven Intelligence, Spherepop, and the Reckless Design of Big Tech Interfaces
+The Deliberate Collapse of Cognitive Multiplicity:\\ Event-History, Architectural Constraint, and the Economics of Memory
+The Demonstration That Never Left the Room: The Yildiz Motor and the Over-Unity Pattern
+The Device That Was Smashed With a Hammer: T. Henry Moray's Radiant Energy Device
+The Disposition Boundary: Formalizing ADVANCE, SILENCE, and REFUSE
+The Domain and Its Establishment:\\Information Acquisition and the Boundary of Responsibility
+The Easy Phase\\[4pt] \large Instance Hardness, Released Data, and a Photonic Ising Machine
+The Ecology of Neoteny\\[0.5em] \large Protected Time, Developmental Freedom, and the Architecture of Care
+The Economics of Viable Continuation
+The Economy of Replaced Things: Withdrawn Admissibility When Physical Capability Persists
+The Emergency That Requires a Product Launch
+The Engineers Who Left No Drawings: Electrogravitic UFO Reverse-Engineering Narratives
+The Epistemology of Repair
+The Ergonomics of Prediction: Gesture, Ergodicity, and the Cost of Micro-Friction in Trace-based Keyboards
+The Ergonomics of Prediction:\\ Gesture, Ergodicity, and the Cost of Micro-Friction in Trace-Based Keyboards
+The Etiology of Progress\\[0.3em]\large Admissibility Across Brains, Molecules, Energy, and Institutions
+The Evolution of RSVP\\[1em] \Large From Language to Plenum\\ The Development of a Constraint-Based Research Program
+The Failure of Project Xanadu
+The Fall of Space: Entropic Relaxation and Structure Without Expansion in a Scalar-Vector Plenum
+The Forgotten Specification\\[0.4em] \large Human Imitation, Continuation Gain, and the Geometry of Technological Progress
+The Forkability of Time
+The Geometry of Cellular Possibility\\[4pt] \large Two Admissibilities: Lineage Restriction, Multimodal Witness, and the History of the Reachable
+The Geometry of Concealment
+The Geometry of Outrage:\\ A Field-Theoretic Analysis of the Attention Economy
+The Geometry of Recognition
+The Geometry of Scope\\[0.5em]\large Context, Visibility, and Translation Across Formal Systems
+The History of Spherepop:\\ From Language Games to Universal Computation
+The Hostile Interface: Advertising Saturation and the Collapse of the Social Information Environment
+The Human in the Loop
+The Infantilization of Artificial Intelligence\\[0.5em]\large Delegated Authority, Computational Literacy, and Non-Acquisition Competence
+The Joy of Spherepop:\\ \large An Event--History Calculus for a Finite World
+The Ladder and the Artifact: \\ Publication as Projection
+The Landing Gear Was a Chicken Brooder Warmer: George Adamski's Contactee Propulsion Claims
+The Last Human Job
+The Latency of Evidence \\ \large Why Facts Can Exist Before a System Becomes Capable of Knowing Them
+The Launch That Was Postponed Forever: Otis T. Carr's OTC-X1
+The Limits of Interpretability
+The Live Demonstration That Went Live: Steorn's Orbo and the Jury That Said No
+The Location of Chance\\[4pt] \large Locality, Naming, and the Parts of a Hybrid Machine
+The Logic of Redundancy
+The Mach Effect Thruster and the Problem of Vibration Artifacts
+The Maintenance Convergence Hypothesis:\\[0.4em] \large Long-Run Dynamics of Occupational Structure\\ Under Technological Automation
+The Manufacture of Participation:\\[0.4em] \large Revenue-Sharing Publishing, Search Governance, and the Substitution of Generated Answers for Published Documents
+The Manufacture of Significance:\\Corporate AI Research and the Interpretation of Human Judgment
+The Mereological Space Ontology:\\ Glyphs, Scales, and the Observer in a Layered Part--Whole Universe
+The Model Did It
+The Moon Should Not Be a Computer
+The Mortality of Computation:\\ A Structural Theory of Displacement
+The Myth of Dual Cognition\\ Automaticity, Attention, and the Misreading of System~1
+The Narrow Path Between Domination and Chaos:\\ Consent, Coordination, and Structural Control in the Age of Accelerating Intelligence
+The Nassikas Thruster and the Need for a Verifiable Test Record
+The Never-Ending Ticker\\[0.6em]\large Quantification, Attentional Jurisdiction, and the Right to Finish
+The Noise Tax: Entropy, Responsibility, and the Economics of Coherence
+The Notebooks Were Not Hidden: Tesla, Wardenclyffe, and the Suppressed Free Energy Narrative
+The Objective as Domain:\\Responsibility for What a Decision Procedure Optimizes
+The Obligation to Grow
+The Obligations of an Operating System\\[1ex] \large Contracts, Conformance, and the Cost of General Use
+The Order of Arrival:\\[4pt] \large Density, Balance, and Transient Structure in the Evolution of Random Graphs
+The Paradox of Permeability: Trust Hysteresis in Geozotic Power Systems
+The Patent Office Was Right the First Time: Joe Newman's Energy Machine
+The Perepiteia Effect and the Evidence Required for a Lenz's Law Claim
+The Performance of Legitimacy:\\[0.4em] \large Moral Authority, Institutional Corruption,\\ and the Manufacture of Public Trust
+The Perpetual Renovation Theorem\\[0.5em] \large Urban Saturation, Gratuitous Replacement, and the Acoustic Commons
+The Person Behind the Interface:\\[0.3em] \large Authorship, Identity, and the Attribution of Mind to AI
+The Playcosm Meets the Technological Society: \\ Privilege Gates as Pop Regimes and Prefigurative Affordances as Anti-Admissible Spheres
+The Polemic Debt\\ \large Critical Momentum and the Cognitive Economics of Refutation
+The Politics of Oracle-Free Evaluation:\\ Constraint, Generativity, and the Problem of Validation
+The Portable Warrant\\\large Evidence at the Boundary
+The Power of Paranoia \\ \large Privacy, Publicity, Causal Explosion, and the Institutions of Disciplined Distrust
+The Power to Choose the Counterfactual:\\ Effective Demand, Intersubjectivity Collapse, and the\\ Architecture of Global Deprivation
+The Preservation of Corrective Processes:\\[0.4em] \large Selection, Evidence, and the Transmission of Inquiry
+The Privatization of Existence\\[0.5em] \large Hyper-Individualism, Duplicated Labour, and the Failure of Cooperation
+The Publication Decision in the Calculus of Constructions:\\[0.3em] \large Rebound Effects, Gamed Proxies, and a Hypothesis That Remains Unproved
+The Publication Projection\\[0.4em] \large Public Utility Without Public Access
+The RSVP Manifold
+The RSVP Treatise: Semantic Infrastructure and Modular Computation in an Entropy-Respecting Universe
+The Recursive Singularity in Cultural Evolution: Bounded Narratives for Long-Term Coherence
+The Rerouted Observable\\[0.3em] \large Self-Interaction, Scalar Sirens, and the Inverse Probe of Invisible Populations
+The Retrospective Collapse of Anonymity:\\ Environmental Side Channels and the Relational Nature of Privacy
+The Reversibility Gate\\[4pt]\large Evidence, Delay, and Action Under Unsettled Claims
+The Role of Silence in Knowledge Systems
+The Room and the Ecosystem:\\ Personal Maintenance and the Standing to Object
+The Roots of Optimism
+The Ruler Is Never Exact
+The Screen Went Dark When the Prism Was Removed in the Dark: N-Rays and the Blondlot Affair
+The Self-Undermining Character of Intelligence\\[0.5em] \large Metric Optimization, Cognitive Shortcuts, and the Geometry of Learning
+The Semantic Singularity: When Recursive Interpretation Exceeds Dissipative Capacity
+The Semantic State:\\ MEMNET, Institutional Routing, and the Governance of Meaning
+The Shape of Possibility\\[0.4em]\large Memory, Constraint, and Admissible Change
+The Shape of Search\\[4pt] \large Reachability, Measurement, and Attraction in Physical, Cognitive, and Conversational Systems
+The Ship's Computer
+The Smoothness Paradox\\[0.3em] \large From Primordial Regularity to Heat Death
+The Sociality of Computation:\\ From Educational Systems to Persistent Digital Worlds
+The Solvency of Appearances\\[0.4em] \large Trust, Concealed Liabilities, Debt Spirals, and the Mathematics of Selective Repayment
+The Spherepop Development Protocol:\\ A Formal Specification for History-Preserving Software Engineering
+The Spin Count\\[4pt] \large Component, System, and Composed Capacity in a 96,000-Spin Ising Machine
+The Stack Capture Race
+The Stone Piano Hypothesis:\\ Neanderthal Lithophones and the Acoustic Interpretation\\ of the Bruniquel Cave Structures
+The Substitution of Judgement:\\ Credentials, Provenance, and Categorical Contempt
+The Superuser Guide to LaTeX
+The Surveillance State After Scarcity\\[0.5em] \large Information Integration, Institutional Limits, and the Mathematics of Ubiquitous Observation
+The Technological Society as a Pop-Optimizing Regime: \\ Ellul's Structural Thesis and the Playcosm Bridge
+The Termite–Neuron–Forest Triad: Marginalized Intelligences in Ecological Agency
+The Topology of Failure \\ \large Constraint, Refusal, and the Discovery of Structure
+The Unattempted Alternative:\\[0.3em] \large AI, Engineering Complexity, and the Expansion of Feasible Work
+The Unchosen Adjacency
+The Unequal Error:\\ Precision, Propagation, and the Architecture of Consequence
+The Unit of Knowledge
+The Unit of Scrutiny:\\Delegated Inscription and Workflow Authorship
+The Useless Work Problem in Blockchain Economies:\\ Thermodynamics, Semantic Structure, and Cognitive Control
+The Uses of the Unfinished:\\[0.3em] \large Continuation, Foreclosure, and the Architecture of Commitment
+The Vacuum Owes You Nothing: Zero-Point Energy Extraction and Its Antigravity Hybrids
+The Value of Floods\\[0.4em] \large Private Protection and Differential Survivability
+The Warrant Question:\\Three Cases of Guarded Crossing
+The Waste Is in the Boundary:\\ Residuals, Admissibility, and the Architecture of Continuation
+There Are No Windows on the Space Station
+Thermodynamic Reachability\\ \large Geometric Bayesianism with Sparse Heuristics in Dynamically Constrained Systems
+Things That Push Back
+Thinking Like Rust
+Three Pages and One Name
+Throwing the Game:\\ Refusal, Event-Driven Cognition, and the Survival of Value\\ Beyond Autoregressive Intelligence
+Time Is Not a Substance to Be Focused: Nikolai Kozyrev's Causal Mechanics and Mirror Experiments
+Time as Irreversible Constraint Accumulation:\\ An Event-Based Interpretation of Proper Time, Entropy, and Dissipative Structure
+Toward Scalable Alignment:\\ \Large A Theory of Invariant Objectives Under Optimization and Scale\\[5pt] \normalsize (A Revolutionary Formalism for True AI Alignment)
+Toward Scalable Alignment:\\A Theory of Invariant Objectives Under Optimization and Scale
+Toward a Distributed Industrial Cloud \\[0.5em] \large Peer-to-Peer Infrastructure for Material Production, Storage, and Compute
+Toward a Top-Level Ontology of Entropic Histories:\\ A Scalar--Vector--Entropy Foundation for Ontology Engineering
+Toward an Evolutionary History of Terrestrial Oxygen\\[0.4em] \large Impact Mixing, Reservoir Formation, and the Limits of Historical Reconstruction
+Transformation Before Representation:\\ A Compositional Operator Basis for Cognition, Gesture, and Narrative
+Transformational Familiarity:\\Food Neophobia, Autonomy, and the Construction of Taste
+Transport and Gluing
+Trigonometry and Transformation
+Trust Optimization in Biotech Ecosystems: SITH for Entropy-Regulated Innovation
+Two Games in One Reader
+Two Unproven Effects Do Not Average to One Proven Effect: Cold Fusion and Antigravity Hybrid Claims
+Two-Channel Causal Mediation, Regime Structure, and\\ Resilience in Mechanistic and Knowledge Networks
+Two-Channel Causal Mediation:\\ Event-Nodes, Texture-Nodes, and Irreversibility in Mechanistic Interpretability
+Unauthorized Futures:\\ Possibility, Demonstration, and the Limits of Retroactive Vindication
+Unfinishable Games: Real-Time Structure as a Distinct Mechanism of Extraction
+Unfinishedness as Interface\\[0.5em] \large Completion, Restraint, and Projection in Open Source Corpora
+Unrefusable Prompts and Assigned Credit in Consumer Software
+User Friendliness as an Ecological Danger: The Predatory Enshittification of Digital Interfaces
+User Friendliness as an Ecological Danger:\\ The Predatory Enshittification of Digital Interfaces
+Variable and Polarized Radio Emission from the T6 Brown Dwarf WISEP~J112254.73$+$255021.5
+Variational Curvature, Predictive Geometry, and the Maintenance of Agency
+Verification Boundaries\ \large Local Tests, Global Properties, and the Failure of Composition
+Verification Inheritance Under Transformation \\ \large Robust Commitments, Claim Correspondence, and Epistemic Validity in Mathematical Documents
+Viewpoint Diversity: Cultural Constructs and the Architecture of Mind
+Visions and Boundaries: Swedenborg, Kant, and the Modern Crisis of Mind
+Warranted Passage: Capability, Authority, Evidence, and Commitment in Institutional Action
+Water Does Not Remember Being Free: Viktor Schauberger's Vortex and Implosion Claims
+We Take This Seriously
+We Value Your Feedback
+What Averaging Discards: Multi-Anchor Exploration\\and the Limits of Its Evidence
+What Collapse Should Forget: A Retention Calculus for Spherepop
+What Memory Cannot Supply: Budgeted Repair and Convention Inheritance in Small Systems
+What a Boundary Leaves Undetermined:\\ Realizability and Residue for Marked Sheets
+What a Correlation of 0.18 Carries\\[4pt] \large Pooled Cohorts and the Step From a Culture Experiment to a Population Pattern
+What a Network Edit Licenses\\[0.4em]\large Reading, Constructing, and Repairing Trained Networks Through Their Parameters
+What the Metric Can See\\[4pt] \large Positive Controls, Dynamic Range, and the Interpretation of Null Benchmarks
+What to Do with Superintelligence\\[0.4em] \Large A Program for Human-Directed Civilization
+When Correction Becomes Reproduction\\[0.5ex] \large Recursive Blame, Corrective Institutions, and the Conditions of Repair
+When Engagement Stops Pointing:\\ Goodhart’s Law and the Collapse of Social Discovery
+When Failure Becomes a Signal:\\ Frustration, Refractory Time, and Collective Pattern\\ in \emph{Myxococcus xanthus}
+When to Stop Looking:\\Sequential Inquiry and the Diligence Threshold
+Where Covariance Comes From\\[4pt] \large Log-Scale Slopes, Raw-Scale Slopes, and the Attribution of Correlation to the Asymptomatic
+Where the Averaging Goes\\[4pt] \large Endpoint Regression, Local Velocity Fields, and the Last Euler Step
+Where the Energy Goes
+Where the Water Goes
+Which Trials Count\\[4pt] \large Inclusion Rules, Influence, and the Reproducibility of a Pooled Estimate
+Why No One Talks Backwards: \\ Developmental Exploration, Reachability, and the Absence of \\ Temporal Reversal as a Grammatical Operation
+Why We Can't Walk Through Walls
+World Models, Structural Constraints, and Deterministic Histories:\\ A Unified Critique of Autoregressive Intelligence
+Worldline Selection Under Constraint:\\ Equilibrium Pruning in an Event-Historical Framework
+Xylomorphic Computation and Thermodynamic Infrastructure
+Yarncrawler Dynamics: Semantic Recursion in Essay Generation Pipelines
+You're All Caught Up
+Your Meeting Has Been Summarized
+\Huge A Viability Theory of Fusion Reactors \\[0.3em] \large Beyond the Lawson Criterion
+\Huge Adaptive Trust Dynamics Corpus
+\Huge Admissible Continuation\\[1em] \Large A Mathematical Theory of Persistent Systems
+\Huge An Introduction to SpherePOP\\[10pt] \Large Nested Circles, Typed Operators, and Reduction
+\Huge Behavioural Capture and Authoritarianism: \\ \Large A Field Theory of Autonomy in the Predictive Age
+\Huge Constitutional Cybernetics\\[1em] \Large A Control-Theoretic Theory of Government
+\Huge Delta--Sigma Modulators and Data Converters:\\[6pt] \Large A Field-Theoretic Approach to Quantization, Noise Shaping, and Information Flow
+\Huge Ecce Flyxion\\[1.2ex]\Large How One Becomes What One Has Already Formally Specified\\[2ex]\large A Philosophical Autobiography in Four Books, with a Preface, an Interlude, and an Epilogue
+\Huge Intelligence as Perspectival Convergence
+\Huge Learn to Reason About History\\[0.3em]\large A Seven-Volume Git Curriculum\\[0.3em]\normalsize Series Plan and Chapter Outlines
+\Huge Scalar Extraction in Platform Capitalism:\\ \Large A Field-Theoretic, Economic, and Algorithmic Theory of\\ Extractive Social Networks and Their Non-Extractive Redesign
+\Huge Self-Improving Systems and Media Quines\\[0.3em] \Large An Admissibility-Theoretic Approach to Recursive Generation
+\Huge The Abolition of the Button\\[1.5ex]\Large A Treatise on the Conservation of Interface Work
+\Huge Thinking in Vim\\[0.3em]\Large A Structural Reference to Modal Editing
+\Huge Univalent Photonics \\ \vspace{0.5em} \Large Coherence, Transport, and Admissibility Geometry
+\Huge What Survives Reconstruction\\[0.4em] \Large Admissibility, Irreversibility, and the Architecture\\ of Externalized Structure
+\Huge \textbf{Magic Kingdom}\\[4pt] \Large A Companion Treatise to \emph{The Life of Doctorow}
+\Huge \textbf{Magic Kingdom}\\[6pt] \Large Eloi Form of the Ancient Park Structures
+\Huge \textbf{Magic Kingdom}\\[6pt] \Large Morlock Reconstruction of the Ancient Park Regions
+\Huge \textbf{PROTOCOL ZERO}\\[6pt] \large The Algorithmic Deconstruction of Arabic\\[2pt] \large A Manifesto in Ten Lectures
+\Huge \textbf{The Admissibility Log} \\[0.5em] \Large \textit{Resolution, Commitment, and the Geometry of Action}
+\Huge \textbf{The Life of Doctorow} \Large A Circular Biography Reconstructed in the Deep Green Era
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Appendix A: Counting and Matching\\[0.4ex] \large Working Draft
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Appendix B: Verification Scripts\\[0.4ex] \large Working Draft
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Appendix C: Notation and Relation to the Earlier Volume\\[0.4ex] \large Working Draft
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Chapter Eight: Amendments, Footprints, and Correction Events\\[0.4ex] \large Working Draft
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Chapter Eighteen: Open Problems\\[0.4ex] \large Working Draft
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Chapter Eleven: Locales and the Worldwide Premiere\\[0.4ex] \large Working Draft
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Chapter Fifteen: Exclusion and Reference Corpora\\[0.4ex] \large Working Draft
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Chapter Five: Continuity Beyond Neighbors\\[0.4ex] \large Working Draft
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Chapter Four: Slots, Takes, and the Graph of Editions\\[0.4ex] \large Working Draft
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Chapter Fourteen: Sequence and Reinterpretation\\[0.4ex] \large Working Draft
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Chapter Nine: Capacity and Robustness\\[0.4ex] \large Working Draft
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Chapter One: The Space of Possible Films\\[0.4ex] \large Working Draft
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Chapter Seven: Reports and Adjudication\\[0.4ex] \large Working Draft
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Chapter Seventeen: Case Studies\\[0.4ex] \large Working Draft
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Chapter Six: Sound, Dialogue, and Time\\[0.4ex] \large Working Draft
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Chapter Sixteen: Generation Under Constraint\\[0.4ex] \large Working Draft
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Chapter Ten: Allocation Under Change\\[0.4ex] \large Working Draft
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Chapter Thirteen: The Lifetime Repertoire\\[0.4ex] \large Working Draft
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Chapter Three: Histories, Folds, and What a Scene Commits To\\[0.4ex] \large Working Draft
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Chapter Twelve: Ledgers, Archives, and the Release Slider\\[0.4ex] \large Working Draft
+\Huge\bfseries A Cinema of Individual Editions\\[1.2ex] \large Chapter Two: Perceptual Equivalence and the Measurement of Difference\\[0.4ex] \large Working Draft
+\Huge\bfseries Adversaria\\[0.6em] \Large A Specification for a Public Claim Graph
+\Huge\bfseries Blender as an Experimental Workshop\\[0.6em] \Large Modeling, Procedural Construction,\\ and the Formation of Persistent Worlds
+\Huge\bfseries Distinction Under Constraint\\[0.6em] \Large\mdseries Admissibility, Irreversibility, and Reconstruction\\ in a Family of Research Frameworks
+\Huge\bfseries Fixed--Point Causality\\[0.35em] \Large Physics, Consciousness, and Computation in the Relativistic Scalar--Vector Plenum
+\Huge\bfseries Generative Film\\[0.6ex] \Large Categories, Sheaves, and Types for Cinema
+\Huge\bfseries Hypernormal Cinema\\[1.2ex] \large Individual Editions and the Limits of Correction
+\Huge\bfseries RSVP Dynamics:\\ Scalar--Vector--Entropy Fields, Observer Holography,\\ and the Architecture of Synthetic Cognition\\[6pt] \Large A Unified Mathematical and Philosophical Monograph Incorporating the RSVP Labs 1--40
+\Huge\bfseries RSVP--POLYXAN UNIFIED HYPERSTRUCTURE:\\[0.5em] \Large A Field-Theoretic, Categorical, Computational,\\ and Verification Framework for Semantic Galaxies
+\Huge\bfseries RSVP--Polyxan:\\ A Unified Field Theory of Semantic Hyperstructures
+\Huge\bfseries The Thermodynamics of Knowledge Ecosystems\\ \vspace{0.5em}\large\itshape Entropy, Freedom, and the Ethics of Repair
+\Huge\bfseries Verification and Proof Manual for the RSVP--Polyxan Architecture
+\Huge\textbf{Adaptive Trust Dynamics Exhibit Hysteresis}\\[0.5em] \Large Implications for AI Governance and Institutional Design
+\Huge\textbf{Adaptive Trust Dynamics: Complete Corpus}\\[0.5em] \Large First Cycle (Essays 1--20) $\cdot$ Renewal Sequence (Essays 1--20)
+\Huge\textbf{An Introduction to Typing Tutors}\\[0.6em] \Large From Shorthand to Letter Invaders:\\ The Machines, Exercises, and Games That Taught Us to Type
+\Huge\textbf{Desire as Field Dynamics:}\\[0.4em] \Large The RSVP Interpretation of the Free Energy Principle
+\Huge\textbf{Quantum SpherePop:\\ The RSVP Field in Complex Phase Space}
+\Huge\textbf{Quantum SpherePop}\\[0.35em] \Large The RSVP Field in Complex Phase Space
+\Huge\textbf{The Geometry of Spherepop}\\ \vspace{0.4em} \Large A Recursive Geometry of Coherence in the RSVP Framework\\ \vspace{0.4em} \normalsize With Applications to AGI Safety, Trust, and the Paradox of Precaution
+\Huge\textbf{The Paradox of Precaution}\\ \vspace{0.3em} \Large How AGI Safety Could Erode Human Trust\\ \vspace{0.3em} \normalsize A Thermodynamic Theory of Mutual Corrigibility\\ \vspace{0.3em} \small Extended Version
+\Huge\textbf{Waves of Collapse}\\[1em] \LARGE Compression as the Geometry of Reachable Description\\[2em] \large A Monograph on Hierarchical Templates, Continual Rematching,\\ and the Convergence of Archives into World Models
+\Huge\textbf{Wordless Imageless Thought}\\[0.35em] \Large A Field-Theoretic Interpretation of Aphantasia, Anendophasia, and Embodied Stigmergy within the Relativistic Scalar--Vector Plenum
+\LARGE \textbf{Never Predict Noise:}\\ \large Manifold-Aligned Prediction as Generative Inference
+\LARGE\bfseries Correspondents and Residents\\[6pt] \large A Mathematical Treatise on Sampling Regimes, Suspension Observability,\\ and the Obligations of Interfaces
+\LARGE\textbf{Entropic Redshift and the RSVP Stack: \\ A Unified Field Ontology for Cosmology, Cognition, and Institutions}
+\LARGE\textbf{Supplementary Material: \\ Entropic Redshift and the RSVP Stack}
+\Large Manufacturing Stability:\\[0.5em] \large Structural Foundations for Digital Infrastructure
+\Large Order and Obfuscation\\[0.5em] \normalsize Abstraction, Layering, and the Architecture of Computation
+\Large Semantic Trajectory Encoding for Generative Music Reconstruction:\\ A Formal Specification and Theoretical Foundation
+\Large \textbf{ The Dynamics of Learning: \\ Excess Capacity, Interpolation, \\ and Cognitive Structure }
+\Large \textbf{ The Geometry of Rewiring:\\ Ecological Networks, Admissible Trajectories,\\ and the Conservation of Transformability }
+\Large\bfseries Axioms for a Falling Universe:\\ The Uniqueness of the RSVP Lagrangian and the Emergence\\ of Einstein Gravity from Entropic Flow
+\Large\bfseries Complexity-Weighted Surprise Minimization as a Variational Field Theory:\\ Continuous, Functional-Analytic, and Information-Geometric Foundations
+\Large\bfseries Global Constraints, Geometric Mass, and Evolutionary Relaxation:\\ A Unified Historical and Theoretical Monograph
+\Large\bfseries Hypernormal Cinema\\[0.5ex]\normalsize Individual Editions and the Limits of Correction\\[0.5ex]\normalsize Outline of the Monograph
+\Large\bfseries Memeplexes as Collectively Autocatalytic Sets of Theory-Laden Facts\\ \large\itshape — with RSVP embedding, hypergraph extension, and global stability analysis
+\Large\bfseries POLYXAN--RSVP STARSPACE \\ A Formal Specification for a Xanadu--RSVP Social Hyperstructure \\ with Multi-Galaxy Semantic Dynamics and Generative Field Algorithms
+\Large\bfseries Recursive Agency and the Geometry of the Relativistic Scalar--Vector Plenum:\\ A Unified Field Theory of Representation, Semantics, and Computational Life
+\Large\bfseries Spectral Universality in Complex Systems:\\ Random Matrices, Cortical Resonance, and RSVP Dynamics
+\Large\bfseries Surprise Minimization, Solomonoff Induction, and Expected Free Energy:\\ A Formal Analysis with Curvature Dynamics, Variational Flow, and Minimal-Complexity Niches
+\Large\bfseries The Physics of Understanding:\\ Fixed-Point Causality, Cognitive Resource Theory,\\ and the Thermodynamics of Learning
+\Large\bfseries Xylomorphic Computation:\\ Thermodynamic Closure as a Stability Condition\\ for Large-Scale Computational Infrastructure
+\Large\textbf{Autobiographical Erasure in Scientific Writing}\\[0.3em] \large Interpretive Drift, Compression, and the Search for Invariants
+\Large\textbf{Compression After Expansion:\\ On Skill, Misattribution, and the Ethics of Visible Structure}
+\Large\textbf{Entropic Redshift and the RSVP Stack:\\A Unified Field Ontology for Cosmos, Mind, and Society}
+\Large\textbf{Meta-Ontological Reproduction and the Ecology of Visible Seams}\\[0.3em] \large What Civilizations Reproduce When They Reproduce Themselves
+\SP{} in Action: Scope, Reduction, and Admissible Replacement in Series-Parallel Networks
+\bfseries Access Before Storage: \\ A Continuation-Ontology Reading of Parametric Factuality
+\bfseries Computation on Evolving Substrates:\\ Dynamic Admissibility and the Path-Dependence of Constraint Geometry
+\bfseries Contradiction and Continuation:\\[0.3em] \large A Constraint-Theoretic Derivation of Non-Classical Logic
+\bfseries The Categorical Structure of Alignment:\ Representation, Motivation, and the Preservation of Normative Invariants
+\bfseries The Categorical Structure of Alignment\\[0.4em] \large\mdseries Representation, Motivation, and the Preservation of Normative Invariants
+\bfseries The RSVP--Polyxan Universe:\\A Unified Theory of Meaning, Curvature, and Verification
+\booktitle\\\large \booksubtitle
+\emph{al-Majik Kíngdum}: Sheaf of Flow-Obstructions & Local Cohérence
+\emph{al-Majik Kíngdum}: Sheaf of Flow-Obstructions \& Local Cohérence
+\large\scshape Constraint-First Topology:\\ \normalfont\large Foam Cobordisms, Nilpotent Transport,\\ and Immersed Singularities as Admissibility Geometry
+\large\textbf{ Trajectory Inference, Emergent Structure,\\ and the Return of Dynamical Thought:\\ Contemporary Scientific Convergences Across\\ Neuroscience, Cosmology, Machine Learning,\\ and Biological Computation }
+\large\textbf{% Constraint-First Gauge Gravity:\\ Toward a Reconstruction of the Standard Model\\ from RSVP Field Geometry}
+\large\textbf{Escape Velocity: Austerity, Field Dynamics,\\and the Endogenous Regulation of Transformation}
+\large\textbf{The Caldera Reactor:\\ Thermopneumatic Compression, Fluidic Computation,\\ and Adaptive Biomass Processing}
+\large\textbf{The Quiet Battlefield:\\ \normalsize Algorithmic Governance and the Violence of the Mundane}
+\rsvptitle:\\ Extensions, Interpretations, and New Directions
+\rsvptitle:\\ Mathematical Foundations of Lamphrodynamic Field Theory
+\rsvptitle:\\ Physical Applications: Cosmology and Gravity\\[4pt] \Large Emergent Spacetime, Entropic Gravity, and Observational Predictions
+\textbf{A History of Machine Learning}\\[0.5em] \large\emph{Bottlenecks, Representations, and the Question of Grounding}
+\textbf{A Typology of Theoretical Failure: How Mathematical Formalism Decouples from Physical Meaning}
+\textbf{A Window-Indexed Neurocausal Estimator for Terminal Catastrophe Probability,\\ with a Lagrangian Effective Assembly Index for Mind Recognition\\ and a Proof of Bounded Arbitrariness}
+\textbf{Ablation Invariance}\\[0.4em] \large What Null Ablations Reveal About Hidden Architecture
+\textbf{Abstraction as Reduction:}\\ A Proof--Theoretic and Computational Perspective
+\textbf{Abstraction as Reduction:}\\ A Unified Account of Evaluation, Structure, and Proof
+\textbf{Acoustic Occupation}\\[0.6em] \Large Salience, Recovery, and the Temporal Organization of Film Sound
+\textbf{Active Geodesic Inference}\\ Reasoning as Field Dynamics, Synchronization, and Semantic Folding
+\textbf{Address Before Operator: How the Physical Line Became a Grammar}
+\textbf{Admissibility Certificates} \\[0.3em] \large Trust as a Property of System Histories
+\textbf{Admissibility Distortion in Latent State Encoders: A Reachability-Geometric Framework for Fault-Critical Mechatronic Systems}
+\textbf{Admissibility and Renormalization}\\ \large Geometry as an Effective Interface
+\textbf{Admissible Histories and the Structure of Physical Theory}\\[0.6em] \large Geometric Foundations of Dynamics, Irreversibility, and Observation
+\textbf{Admissible Reconstruction}
+\textbf{Affine Quantum Deformation and the Geometry of Awareness:\\ A Unified Theory of Quantum Structure and Semantic Dynamics}
+\textbf{Affine Quantum Deformation and the Geometry of Awareness:\\ A Unified Variational Framework}
+\textbf{Affine Quantum Deformation and the Geometry of Awareness:\\ A Unified Variational Theory of Quantum Structure and Semantic Dynamics}
+\textbf{Affine Quantum Deformation and the Geometry of Awareness}
+\textbf{Against Eventless Ontology}\\[4pt] \large Two Failures of State-Sufficiency
+\textbf{Against Latent Fundamentalism}\\[2pt] {\normalsize\itshape Admissibility Distortion and the Missing Criterion in Representation Learning for Planning}
+\textbf{Agents and Didactic Interfaces:\\ On the Loss of Agency Under Semantic Compression}
+\textbf{Agents and Didactic Interfaces:\\ Semantic Compression, Constraint Loss, and the Conditions of Responsibility}
+\textbf{Arranged Conditions}\\[0.4em]\large Two Accounts of the Same Fear
+\textbf{Artificial Organs and Transhuman Trajectories}\\[0.6em] \Large Physiological Redesign, Engineered Skin, and the Habitat-Carrying Body
+\textbf{Astrophysics After the Uniform Object}\\[0.5em] \large Stratification, Burst Cycles, Reservoirs, and Reachability\\ from Compact Stars to the Cosmic Web
+\textbf{Axial Holonomy and Visibility-Weighted Coherence: \\ Cosmic Birefringence in the Relativistic Scalar--Vector Plenum}
+\textbf{Axial Holonomy and Visibility-Weighted Coherence:\\[4pt] Cosmic Birefringence in the Relativistic Scalar--Vector Plenum}
+\textbf{Beyond Prediction Error: Warrant, Repair, and Refusal in Predictive Architectures}
+\textbf{Bootstrapping Utopia}\\ \vspace{0.5em} \large A Constraint-First Blueprint for Civilizational Persistence
+\textbf{Borrowed Intuition}\\[0.3em] \large Compression Without Experience
+\textbf{Boundaries Are Computational Objects}\\[0.3em] \large Screening, Pursuit, and Refusal as Three Theories of What a Boundary Does
+\textbf{Bounded Violence}\\ \large An Interpretive Essay on \textit{Flower Wars}
+\textbf{Broken Tools for a Breaking World:\\ AI Fragility, the Four Races, and the Metacrisis}
+\textbf{Buffer World}\\ \large A 3D Spatial Tutorial for Real Vim Motions\\ \normalsize Concept and Technical Specification
+\textbf{Calculus as the Geometry of Relationship and Controlled Change}\\ A Structural Textbook on Differential and Integral Theory
+\textbf{Chemical Identity Is Not Causation}\\[0.4em] \large Molecules, Context, and the False Grammar of Bodily Explanation
+\textbf{Cinematic Reconstruction}\\[4pt] \large A Framework for Video Generation, Compression, and Diagnosis\\ via Persistent World State
+\textbf{City of Brutes}\\[0.4em] \large Extended Scene Inventory\\[0.2em] \normalsize All scenes, complete and planned
+\textbf{Civilizations as Hypotheses}\\ \large Simulation, Repair, and the Architecture of Admissible Futures
+\textbf{Civilizations as Reachability Systems}\\[0.4em] \large A Geometric Reading of Turchin, McKee, and the Biology of Innovation
+\textbf{Clickbait Empire: Robin Hanson and the Tension Between Intellectual Openness and Media Spectacle}
+\textbf{Collective Intelligence Under Constraint:\\ Search Efficiency, Horizon Collapse, and Anti-Cognitive Platform Design}
+\textbf{Commercial Light Cones and the Endogenous Geometry of Industrial Boundaries}\\[6pt] \large The Grabby Corporation and the Limits of Industrial Forecasting
+\textbf{Compressed Causality}\\[0.5em] \large Stability, Projection, and the Geometry of Alternative Histories
+\textbf{Compression After Expansion:\\ On Skill, Misattribution, and the Geometry of Work}
+\textbf{Compression Without Verification: Self-Distillation and the Reshaping of Continuation Geometry}
+\textbf{Constraint Before Image}\\[0.5em] \large A Text Physics Engine for Semantic Analysis\\and Multi-Modal Projection
+\textbf{Constraints of Asymptotically Safe Quantum Gravity\\ on Scalar-Tensor Theories and Cosmic Strings}
+\textbf{Containers Before Contents}\\[0.3em] \large Boundary Dynamics, Selective Permeability, and the Mathematics of Inside
+\textbf{Continuable Suitability}\\[0.4em] \large Output, Persistence, and Acquisition in the Attribution of Capacity
+\textbf{Continuation Geometry}
+\textbf{Continuations Before Objects}\\[0.6em] \large A Geometric Theory of Intelligent Persistence
+\textbf{Continuity Without Capability: \\ Recurrent State, Exact Replay, and the Limits of a Proven Path}
+\textbf{Copies Before Originals}\\[0.3em] \large Convergence, Admissibility, and the Explanatory Status of the First Instance
+\textbf{Cosmological Observables Without Expansion:\\ A Scalar--Vector--Entropy Field Theory of Redshift,\\ Luminosity Distance, and the Hubble Tension}\\[1em] {\large An RSVP and Spherepop Synthesis}
+\textbf{Counterfactual Before Classification: Vaccine Injury and the False Partition of Beneficiaries and Victims}
+\textbf{Debunking Ephemera}\\[0.5em] \large\textit{Notes as Externalized Continuations}
+\textbf{Deep Learning Solvers as Lamphrodynamic Flows\\ in RSVP Field Theory}
+\textbf{Degeneracy Before Collapse: A Falsifiable Horizonless Alternative to Black Hole Formation}
+\textbf{Deployment-Native Ternary Learning}\\[0.3em] \large Reproducible Training, Executable Model Streams,\\ and Continuously Curated Synthetic Corpora
+\textbf{Descent into Reality}\\ \large From Learning Systems to Field Dynamics
+\textbf{Diagnostic Coordinates and the Time of Repair:\\ A Correction to the Anti-Alignment Theorem}
+\textbf{Distinction Geometry:\\ Projection, Reconstruction Defect,\\ and the Interface-Native Metric}\\[0.5em] \large Mathematical Core
+\textbf{Distinction Holonomy: \\ A Gauge Theory of Persistence, Repair, and Continuation} \\[0.3em] \large with a Worked Multiscale Instantiation in Spherepop and TARTAN
+\textbf{Distributed Minds and Generative Substrates:\\ Threshold Diffusion, Causal Insulation,\\ and the Architecture of Inference at Scale}
+\textbf{Doombible}\\[0.5em]\large Inference, Admissibility, Repair, and Distributed Judgment
+\textbf{Drifting Scripts}\\[0.35em] \large Visual Substitution, Glyph Interpolation, and the Receptive Acquisition of New Orthographies
+\textbf{Earth as a Field of Admissible Futures}\\[0.3em] \large Geoengineering, Biomass, and Civic Simulation
+\textbf{Echo Chamber}\\ \large Branching, Coordination, and the Topology of Collaborative Work
+\textbf{Ecphoric Synthesis and Event-Historical Algebra}\\ \large A Formal Framework for Persistent Knowledge, Memory, and Meaning
+\textbf{Entropy, Fields, and Civilization: A Theoretical Perspective on RSVP Dynamics}
+\textbf{Entropy-Bounded Sparse Semantic Calculus (EBSSC)}\\ A Unified Framework for Geometric Semantics and Sparse Policy Control
+\textbf{Entropy-Bounded Sparse Semantic Calculus (EBSSC)}\\ A Unified Syntax and Semantics for SpherePOP and Latent Policy Selection
+\textbf{Entropy’s Edge: The RSVP Wars}\\ \large Implementation Specification and Mathematical Supplement
+\textbf{Epistemic Transport and Its Failure: Fragmentation, Migration, and the Loss of Common Epistemic Authority}
+\textbf{Everlasting Redshift}\\ \large Apparent Expansion in a Relaxing Universe
+\textbf{Evidentiary Decoupling}\\[4pt] \large Signal-Outcome Alignment in Neurodevelopmental Regulation and Capability Assessment
+\textbf{Exaptation Under Delayed Evaluation:}\\ \large Selection-Pressure Management as a Mechanism of Creative Intelligence
+\textbf{Executable Monotonic Continuation}\\ \large Runtime Data Structures, Steering Absorption, and Benchmarking Trajectory Adequacy
+\textbf{Executive Summary:\\ Affine Quantum Deformation and the Geometry of Awareness}
+\textbf{Fixed-Point Causality: Physics, Consciousness, and Computation\\ in the Relativistic Scalar–Vector Plenum}
+\textbf{Flow Computing}\\[0.4em] \large Wavefronts, Invocation, and the Logically Determined Workflow
+\textbf{Flower Wars}\\ \large Compendium and Dramatis Personae
+\textbf{Friction as Inoculation:\\ Holistic Training Under Bounded Difficulty}
+\textbf{Friction as Inoculation:\\[4pt] Null Preservation, Bounded Difficulty,\\[2pt] and the Architecture of Cognitive Resilience}
+\textbf{From Accumulation to Closure: Inference, Memory, and the Constraint-Theoretic Turn} \\[0.5em] \large Reconstruction, Composability, and the Political Economy of State
+\textbf{From Classifier to Inverse Engine:\\ \large Gesture Recognition as Latent Embodied Semantic Reconstruction}
+\textbf{From Fields to Futures}\\[0.4em] \large A Recent History of Constraint, Admissibility, and Continuation
+\textbf{From Managed Activity to Constraint Closure}\\[0.5em] \large A Selection-Theoretic Replacement for Bullshit Jobs
+\textbf{From NAND to Xanadu: Logic at the Corners of a Continuous Relational Space}
+\textbf{From Persuasion to Realization} \\[0.5em] \large Constraint Closure and the Geometry of Inference
+\textbf{From Synchrony to Structure}\\ {\large Coordination Geometry as a General Principle\\ of Adaptive Computation}
+\textbf{From Wave Dynamics to Continuation Dynamics:\\ Why Neural Oscillations May Be Realizations Rather Than Explanations}
+\textbf{Function Survives Collapse}\\[0.4em] \large Admissibility, Entropy Flow, and the Geometry\\of Persistent Computation
+\textbf{Fusion Without Recovery}\\[0.3em] \large Genome Architecture as Distinction Holonomy\\[0.3em] \normalsize An Interpretive Reading of Topological Mixing in Animal Chromosome Evolution
+\textbf{Generative Continuation Geometry}
+\textbf{Generative Continuation Geometry}\\[0.3em] \large Working Draft
+\textbf{Geodesics of Attention}\\ \large Cinema, Gesture, and the Perceptual Manifold
+\textbf{Geodesics of Attention}\\[4pt] \large Cinema, Gesture, and the Geometry of Perception
+\textbf{Gesture Before Symbol: Recovering Latent\\ Structure in Keyboard Input}
+\textbf{Go as an Instrument of Continuation}\\[0.6em] \large From Local Workflows to Concurrent Systems, Containers, and Governed Services
+\textbf{Grounding Before Collapse}\\[4pt] \large Formulation Gaps, Verifier Gates, and the Limits of Self-Contained Judgment
+\textbf{Hall of Monitors}\\ \large Coordination Without Identical Information
+\textbf{Hidden Manifolds}\\[0.5em] \large Optimal Transport, Accessibility Landscapes,\\ and the Reconstruction of Constraint
+\textbf{Histories Become Operators: Biological Notes on Retained Admissibility}
+\textbf{History Before Function}\\[4pt] \large Compression as the Origin of Operators
+\textbf{How Ideas Work}\\[6pt] \large A Book About Rules, Patterns, and Discovery
+\textbf{Hyperbionic Reading:\\ A Visual Projection of Prosodic Parameter Space}
+\textbf{Identity Collapse and the Platforming of Fraud:\\ A Formal and Empirical Critique of Trust Degradation in Facebook-Scale Systems}
+\textbf{Identity Collapse and the Platforming of Fraud:\\ Structural Trust Degradation in Facebook's Design}
+\textbf{Identity as Event History}\\[0.4em] \large Irreversibility, Commitment, and the Ontology of Irreversible Processes
+\textbf{Industrial Ecologies as Executable Arguments} \\[0.3em] \large From Headless Blender Scenes to an Integrated, Falsifiable Infrastructure Laboratory
+\textbf{Inference as Constraint Closure:\\ A Variational, Spectral, and Sheaf-Theoretic Framework for Reconstruction}
+\textbf{Intelligence as Distinction Repair}\\[0.3em] \large How Seeing, Misunderstanding, and Surviving Are the Same Problem
+\textbf{Joint Embedding Predictive Architectures as\\ Amortized Constraint Satisfaction in the\\ Relativistic Scalar--Vector Plenum}
+\textbf{Language Is Not a Lookup Table} \\[0.5em] \large On Generativity, Combinatorics, and the Poverty of Phrase-Based Authorship Detection
+\textbf{Language as Constraint Field}\\ {\large Grammar, Repair, and Admissibility\\ in Semantic Manifolds}
+\textbf{Layers of Decision} \\ \large Feasibility, Relational Validity, Establishability, and Commitment \\ in History-Dependent Decision Systems
+\textbf{Load-Bearing Words}\\[0.4em] \large Meaning, Consequence, Revision, and Deletion in Language
+\textbf{Magnetic Fluidic Computing}\\[0.3em] {\large Circulation, Admissibility, and the Architecture of Trajectory}
+\textbf{Making Thought Visible}\\[0.4em] \large Goodnow, Fan, and the Two Directions of a Drawing
+\textbf{Markedness and Capability:\\A Theory of Downward Projection}
+\textbf{Mechanical Inheritance}\\[0.4em] \large Collagen, Prenatal Movement, Maternal Matrix, and the Extracellular Record of Development and Aging\\[0.3em] \normalsize A Formal Statement of the Research Program, Its Evidentiary Standing, and the Numerous Respects in Which It Remains Unestablished
+\textbf{Mem8: Ecphoric Reconstruction\\and the Dynamics of Resonant Memory}\\[1.2ex] \large A Mathematical Monograph and Idealized System Specification
+\textbf{Mesoscale Matter as Constrained Field Dynamics}\\[4pt] {\normalsize A Unified Framework for Structure, Transport, and Function}
+\textbf{Microsecurity for Microprofessionals}\\ \large Notes Toward the Defense of Small Systems
+\textbf{Modality-Heading}\\ \large Communication, Cognitive Operators, and Dependence on Form
+\textbf{Monotonic Continuation: Intelligence Across Unequal Timescales}
+\textbf{Motor Phonology and Symbolic Reachability:\\ Keyboards, Scripts, and the Generative Minimum}
+\textbf{Neither Persons nor Patients}\\[0.4em] \large The Ontological Misclassification of Chatbots and Robots
+\textbf{Never Predict Noise}\\[2pt] \large Manifold-Aligned Prediction as Generative Inference
+\textbf{Notes as Anti-Collapse}\\[0.5em] \large\textit{A Spherepop Theory of Externalized Continuations}
+\textbf{Noun-Free Cognition:\\ Difficulty, Abstraction, and the Mobility of Computation}
+\textbf{Obstruction Cohomology and the Topology of Failure}\\ \large Constraint Closure Across Differential, Recursive, and Semantic Regimes
+\textbf{On Gaudiness}\\ \large Taste as Expressive Restraint
+\textbf{Operator Ecology: Linking RSVP, Simulated Agency, and Semantic Infrastructure}
+\textbf{Orthodromic Infrastructure Blueprint}\\[0.5em] \Large A Long-Term Architectural Specification\\ for Civil Convergence
+\textbf{Paperbot Parliament: A Multi-Agent Framework\\ for Distinction-Centered Document Analysis}\\[0.6em] \large Concept, Formal Theory, Algorithm, and First Experimental Run
+\textbf{Parenthetical Asides} \\[0.3em] \large Nested Scope in Conversation, Games, Stories, and Music
+\textbf{Parliament on a Plenum}\\[0.4em] \large Augmenting Paperbot Parliament with HYDRA Architecture
+\textbf{Persistence Before Efficiency}\\ \large A Constraint-First Theory of Civilization
+\textbf{Personal Superintelligence and the Collapse of the Feed}\\ \large Algorithmic Coherence, Attention Economies, and the Loss of Public Sensemaking
+\textbf{Phase Fraction and Filament Geometry\\in Structured Foods}\\[1em] \large A Configurable Process Architecture for Emulsions,\\Core--Shell Strands, and Consolidated Textures
+\textbf{PlenumHub / Polyxan}\\ \large Toward a Source-First Publishing Substrate
+\textbf{Polyglot Modular Computation via Sheaf Cohomology:\\A Monumental Categorical Treatise with Historical, Computational, and Epistemic Depth}
+\textbf{Precursor Is Not Supply}\\[0.4em] \large Glutathione, Sulfur, and the Narrative Closure of Supplement Chains
+\textbf{Procedural Ontology: The Metaphysics of Code Generation}\\ \large A Relativistic Scalar--Vector Plenum (RSVP) Essay
+\textbf{Projection Before Pressure: Toward Nose-Free Eyeglasses \\ and the Eventual Abolition of the Nose \\ as an Optical Support Structure}
+\textbf{Proof Abundance}\\[0.6em] \large Understanding, Attribution, and Reuse
+\textbf{Propagating Constraint Fields and Dynamic Structural Redistribution:\\ \large Toward a Field-Theoretic Interpretation of Neural\\ Heterogeneity and Collective Cell Migration}
+\textbf{Proxy Permanence Failure}\\[0.4em] \large Carbon Governance, Biodiversity, and the Collapse of Admissibility\\ Under Nonstationary Constraint Fields\\[0.6em] \normalsize A Theoretical Analysis via the RSVP--TARTAN--CLIO Framework
+\textbf{Quadratic Gravity as a Derived Interface Theory:\\ Admissibility Manifolds, Projection Geometry,\\ and the Emergence of Observable Physics}
+\textbf{RSVP Codex: The Zero Day Exploits Series}\\ \large Algebraic, Geometric, Categorical, and Sheaf-Theoretic Essays on the Plenum
+\textbf{Radiative Switch Computation}\\[4pt] \large Computation as Containment
+\textbf{Reality Is What Can Be Reached:\\ Reachability, Identification, and the Limits of Abstraction}
+\textbf{Rebuilding the Foundations of Logic:\\ Sets, Type Theory, and Reproducibility}\\[0.4em] \large Developed from Pop, Refuse, Bind, and Collapse
+\textbf{Recursive Continuation}\\ \large Autopoiesis, Sympoiesis, and the Compression of Self-Modification
+\textbf{Reflexive Field Dynamics: A Lagrangian Theory of Mind}
+\textbf{Reflexive Field Dynamics: A Lagrangian Theory of Mind}\footnote{DOI: To be assigned upon publication}
+\textbf{Remainders and Residuals}\\[4pt] \large Parser Combinators, Sparse Pursuit, and What a Result Leaves Out
+\textbf{Rendering as Admissibility Check: Headless Blender as a Diagnostic Instrument Across the Corpus}
+\textbf{Renormalization, Asymptotic Safety,\\ and the Scalar-Vector Plenum}\\[0.8em] {\large A Mathematical Introduction}
+\textbf{Repair as a Fundamental Category}\\ {\large Toward an Ontology of Restoration}
+\textbf{Representational Simplicity}\\[0.4em] \large Sufficient Projection, Obstruction-Sensitive Routing, and Repair Under Finite Attention
+\textbf{Resonance Without a Substrate}\\ \large Consistency Constraints on Endogenous Memory Compression
+\textbf{Restoration Before Explanation}\\[0.3em] \large Why Systems Can Be Repaired Before They Are Understood
+\textbf{Selective Cinema}\\[0.6em] \Large Blink-Rate Glasses and the Multiplexing of Narrative Experience
+\textbf{Semantic Stability as a Repair Equilibrium}\\ {\large Threshold, Attenuation, and Irreversible Collapse\\ in Constraint-Bounded Semantic Trees}
+\textbf{Silicon Cartography}\\ \large Constraint-First Programming for Spatial Chips
+\textbf{Sparse Recursion for Holographic Steganography}\\[0.3em] \large Distributed Secret Fields Under Adaptive Computational Depth
+\textbf{Spectacle Runtime and the Compression of Meaning:\\ Temporal Form, Social Media, and the Reformatting of Collective Belief}\\[0.5em] \large A Study in Media Ecology and Epistemic Architecture
+\textbf{Spectacle Runtime and the Compression of Meaning:\\ Temporal Form, Social Media, and the Reformatting of Collective Belief}\\[0.5em] \large A Study in Media Ecology, Epistemic Architecture, and the Formal Conditions of Semantic Depth
+\textbf{Spectacle Runtime and the Compression of Meaning\\ Temporal Form Social Media and the Reformatting of Collective Belief}\\[0.5em] \large A Study in Media Ecology and Epistemic Architecture
+\textbf{Spherepop: A Language for Geometric Computation}\\ \large Unified Specification
+\textbf{Sproll 00}\\[0.3em]\Large A Difference\\[0.5em]\normalsize\textit{a first workbook in the Sproll Curriculum}
+\textbf{States Without Histories:\\ Latent Reasoning as Admissibility-Field Traversal}
+\textbf{Strategic Refusal:\\ Intelligence After Goodhart}
+\textbf{Structural Honesty: The Preservation of Recoverable Warrant Across Transformations}
+\textbf{Structural Invariance Across Modalities}
+\textbf{Structural Thinking}\\[6pt] \large A History of Computation and the Geometry of Ideas
+\textbf{Structure Through Change}\\[4pt] \large Entropy, Distinction, Repair, and the Making of Persistent Worlds
+\textbf{Structured Irreversibility}\\ \large Discrete Rewriting and Coherence Realization
+\textbf{Sufficiency Under Compression: Exact Decoding, Admissible Projection, and Operational Coupling in Clio and Hydra}
+\textbf{Swype Hero}\\[0.6em]\Large Gesture Recognition, Motor Learning, and the Development\\of a Multimodal Typing Interface\\[0.8em]\large A Game Design, Technical Architecture, and Research Specification
+\textbf{Synthetic Testimony: Doctrine, Conditioning, and the Consciousness-Interview Genre}
+\textbf{TARTAN: Trajectory-Aware Recursive Tiling with Annotated Noise} \\[0.5em] \large A Sheaf--Variational Architecture for World-State Reconstruction and Ontological Adaptation
+\textbf{Terminal and Traversal-Dependent Texts}\\ \large A Theory of What Reading Actually Costs
+\textbf{The Abolition of Employment Without the Abolition of Work}\\[0.6em] \large Algorithmic Management, Occupational Precarity, and the Externalization of Human Maintenance
+\textbf{The Admissibility Crisis}\\[0.4em] \large\normalfont On the Collapse of Future Option Space
+\textbf{The Age of Artificial Coordination}\\ \large Optimization, Entropy, and the Collapse of Conserved Meaning
+\textbf{The Amplitwist}\\[0.35em] \large A Tempered Account
+\textbf{The Architecture of Continuity}\\[0.6em] \Large Naming, Memory, Versioning, and the Mathematical Foundations\\ of Scientific Institutions
+\textbf{The Architecture of Ideas}\\[6pt] \large Constraints, Abstraction, and the Structure of Thinking
+\textbf{The Attention Compiler and the Thin-Walled Archive: Content Routing, Bubbles, and the Triage of Novel Ideas}
+\textbf{The Attention Compiler: Prerequisite Routing, Adaptive Curricula, and the Triage of Novel Ideas}
+\textbf{The Autonomy of Refusal:\\ Abstraction, Agency, and the Limits of Scalable Intelligence}
+\textbf{The Calculus of Disposition}\\[0.6em] \large Processes, Types, and Witnessed Computation
+\textbf{The Central Theorem (Epistemic Overlap):}\\ A Consolidated Monograph of Admissible Continuation,\\ Local-to-Global Gluing, and Unenforced Visibility
+\textbf{The Central Theorem: Epistemic Overlap}\\ Admissible Continuation, Information, and Local-to-Global Consistency
+\textbf{The Collapse of Epistemic Coherence}\\[8pt] \large Language Models, Synthetic Formalism,\\ and the Industrialization of Intellectual Atmosphere
+\textbf{The Commodification of Categories}\\ \large Platform Economics and the Collapse of Epistemic Gatekeeping
+\textbf{The Compression Fallacy}\\[0.3em] \large Why Shorter Is Not the Same as Better Understood
+\textbf{The Compression of Expertise}
+\textbf{The Contraction of the Possible}\\[0.5em] \large Enshittification, Artificial Scarcity, and the Manufacture of Replaceability
+\textbf{The Coordinate-System Error:\\ Misdiagnosis in the Theories of Attention, Efficiency, and Technological Progress}
+\textbf{The Crinkle-Cut Supercube}\\[0.5em] \large Constraint-Directed Infolding, Hidden Surface Area,\\ and the Geometry of Emergent Boundaries
+\textbf{The Ecology of Constraints}\\[4pt] \large Feasibility and Diversity in Constraint Populations
+\textbf{The Economics of Irreversibility}\\[0.3em] \large From Event Cost to Historical Field: Three Scales of a Single Quantity
+\textbf{The Eight-Letter Keyboard:\\ Motor Compression, Finger Identity,\\ and Hierarchical Symbolic Access}
+\textbf{The Essay as a Pipeline}\\ \large External Memory, Asymmetric Models, and Inspectable Repair\\ in Local Language-Model Writing
+\textbf{The Expiatory Gap:\\ Civilizational Incompressibility and the Limits of Superintelligent Optimization}
+\textbf{The Expiatory Gap:\\[0.4em] Civilizational Incompressibility and the Limits\\of Superintelligent Optimization}
+\textbf{The Genius of Silence}\\ \large Ludwig Wittgenstein and the Discipline of Clarity
+\textbf{The Geometry of Boredom}\\[4pt] \large Compression Progress and the Conditions of Sustained Attention
+\textbf{The Geometry of Constraints}\\[0.6em] \large Adversarial Representations, Fibrational Semantics,\\ and the Dependency Architecture of Formal Systems
+\textbf{The Geometry of Control}\\[0.5em] \large Admissibility, Reachability, and Projection Collapse\\ in \textit{Prisoners of Power}
+\textbf{The Glass Meridian}\\[4pt]\large A Symbolic Reading of Methodological Crisis
+\textbf{The Historical Screenplay as Spherepop Program}\\ {\large Executable History, Semantic Collapse,\\ and Three Notions of Narrative Truth}
+\textbf{The Hollow Network}\\[0.5em] \large Synthetic Sociality, Metric Misalignment, and the Politics of Legibility in Algorithmically Mediated Environments
+\textbf{The Monetization of Redundancy: \\ Tokenization and the Enclosure of Computation}
+\textbf{The North Setpoint}\\ \large Why Grievance Survives the Reduction of Suffering
+\textbf{The Ontology of Self-Organizing Forms:}\\ A Unified Variational Field Theory of Structure and Identity
+\textbf{The Operational Residue}\\ \large The Noncommutativity of Preservation and Action
+\textbf{The Persistence Hierarchy}\\[6pt] \large Adjective Order as Reachability Gradient
+\textbf{The Precedence of Process}\\ \large Intelligence as Recurring Organization
+\textbf{The Price of Transcendence}\\ \large Utopia, Colonial Administration, and Species Death in\\ Arthur C. Clarke's \textit{Childhood's End}
+\textbf{The Privatization of Competence:\\ Civilizational Memory, Institutional Knowledge, and the Purpose of Technological Progress}
+\textbf{The Projection Crisis}\\[0.4em] \large Phenomenology, Political Economy, Ideology, and the Legal Form\\[0.2em] \normalsize Brutal Realism, Automated Extraction, and the Topology of Accessible Futures
+\textbf{The Relief of Explanation}\\[0.6ex] \large Nietzsche, Formal Necessity, and the Feeling of Understanding
+\textbf{The Residue of Proof}\\[0.6em] \large Sufficiency, History, and Repair in Automated Reasoning
+\textbf{The Right to Remain Unmediated}\\ \large Reversibility, Delegation, and the Contraction of the Personal
+\textbf{The Sociology of Unreachable Futures}\\[0.6em] \large Aniara, Repair, and the Problem of Continuation
+\textbf{The Sproll Curriculum}\\[0.3em]\Large Methodology, Mathematics, and the Complete Plan for a Forty-Booklet Introduction to Mathematics via the Spherepop Calculus
+\textbf{The Substance and Accident of Reasoning}\\[6pt] \large Admissibility, Repair, and the Geometry of Verbosity
+\textbf{The Suture That Will Not Hold} \vspace{0.3em} {\large Admissibility, the Real, and the Structural\\ Impossibility of the Planning Subject }
+\textbf{The Threshold of Deferral}\\[4pt] \large A Crossover Theorem for Maintenance and Repair
+\textbf{The Verification Boundary}\\[0.3em] \large Fluency, Expertise, and the Endogenous Construction of Epistemic Reliability
+\textbf{The Vocabulary of Acceleration}\\[0.35em] \large A Systems Analysis of Linguistic Displacement in the AI Era
+\textbf{The Witness Plane}\\[5pt] \large Admissibility, Verification, and Commitment in Event Systems
+\textbf{The Word Problem Before the Path Problem}\\ \large Underdetermined Meaning, Bounded Memory, and Corpus Selection for World-Model Training
+\textbf{Three Smoothing Mechanisms in Early Cosmology:\\ Inflaton, Geometric, and Lamphrodyne Relaxation}
+\textbf{Tract Script}\\[0.3em]\large Do Tech Billionaires Want the World to Burn?
+\textbf{Trajectory and Residue}\\[0.5em] \large How Work Becomes What Continues to Hold
+\textbf{Types as Refusal Structures}\\ \large Toward a Calculus of Constructions in Spherepop
+\textbf{Variable Drift}\\[0.5em] \large A General Theory of Prediction Failure
+\textbf{Verification Without Correspondence}\\[0.6ex]\large Semantic Fidelity and the Limits of Formal Proof
+\textbf{Vocabulary as Moat}\\[0.3em]\large Microsoft DOS and the Politics of Proprietary Convention
+\textbf{What Affect Permits}\\ \large A Threshold Theory of Expression
+\textbf{What Any Mind Must Preserve}\\[4pt] {\large Reachability, Representation, and the Missing Criterion\\ in World-Model Cognition}
+\textbf{When Noise Becomes Structure:\\ Microbiomes, Projection Failure, and\\ the Recovery of Ecological Organization}
+\textbf{Where Fields Meet}\\[4pt] \large Dressing, Relational Invariance, and the Disappearance of the Manifold
+\textbf{Why Distinctions Survive}\\[6pt] \large A Reachability Theory of Lexical Preservation
+\textbf{Wireheading and the Conditions of a Common World}\\[0.6em] \large Attention, Reward, and the Limits of Universal Self-Promotion
+\textbf{Zebra: Distributed Semantic Infrastructure\\and the Functorial Realization of Text\\as Collaborative Media}
+\textsc{Civilization's Undo Stack}\\ \large On Markov Boundaries, Coordination Costs, and\\ the Recurring Regression of Progress
+\textsc{Distributed Centrality}\\[0.4em] \large Symmetry Preservation in Nonequilibrium Semantic Substrates
+\textsc{Preference Fields on Semantic Manifolds}\\ \large Directional Constraints, Spectral Admissibility,\\ and Random Geometric Graph Structure
+\textsc{The Topology of Intention}\\[0.4em] {\normalsize\itshape Process-Based Identity and the Geometric Binding of the Self}
+\texttt{spmerge}: A Canonicalization Utility for Spherepop OS
+\vspace{-1.2cm}% {\large\scshape The Xylomorphic Premise}\\[0.5em] {\normalsize Waste Heat, Physical Co-Computation, and the\\ Architecture of Post-Carbon Infrastructure}
+\vspace{-1.5cm}\textsf{\bfseries The Eight-Letter Keyboard}\\[0.4em] \large Finger-Channel Invariance and the Motor Grammar of Text Entry
+\vspace{-1cm}{\Large\scshape Selection Without Design}\\[0.5em] {\normalsize\itshape Constraint, Projection, and the Geometry of the Unseen}
+\vspace{-2em}\textbf{The Monotonic Learning Series}\\[0.3em] \large Programmed Texts in Distinction, Repair, and Continuation\\[0.3em] \normalsize Full Series Plan --- Detailed Edition
+\vspace{2cm} {\Huge\bfseries Spherepop}\\[1em] {\large\itshape Histories, Continuations, and the Algebra\\ of Reachable Computation}\\[3em] {\normalsize A Complete Theory including Type Systems,\\ Error Correction, and Garbage Collection}
+\vspace{2cm} {\Huge\bfseries Spherepop}\\[1em] {\large\itshape Histories, Continuations, and the Algebra\\ of Reachable Computation}\\[3em] {\normalsize Toward a Complete Theory: History-Primary Computation,\\ Type Systems, Error Correction, and Garbage Collection}
+physiome: An Admissibility- and Repair-Driven Architecture\\ for Whole-Body Physiological Simulation
+{\Huge\bfseries Persistence Before Truth}\\[1.5em] {\Large Recoverable Distinction as the Condition of\\ Reference, Explanation, and Knowledge}
+{\LARGE\bfseries Repairing Futures}\\[0.6em] {\large Admissible Continuation, Historical Reconstruction,\\ and Diffusion-Based Physical Simulation}
+{\Large\bfseries Beyond Parentheses:\\[0.4em] A Geometric Foundation for Concurrent Computation\\ through the Spherepop Calculus} \\[0.8em] {\large Evaluation as the Construction of Irreversible Computational Histories}
+{\Large\bfseries Beyond Parentheses:\\[0.4em] A Geometric Foundation for Concurrent Computation\\ through the Spherepop Calculus} \\[1.2em] {\large Evaluation as the Construction of Irreversible Computational Histories}
+{\Large\bfseries Building a Type Calculus and the\\ Calculus of Constructions in Spherepop}\\ {\large A Historical Foundation for Dependent Type Theory}
+{\Large\bfseries Building a Type Calculus and the\\ Calculus of Constructions in Spherepop}\\[0.4em] {\large A Historical Foundation for Dependent Type Theory}
+{\Large\bfseries Noumenal Attractors}\\[0.6em] Swedenborg, Kant, and the RSVP Field:\\ A Unified Interpretation Across Cognition, Ontology,\\ Generative Systems, and the Metacrisis
+{\Large\bfseries The Ecology of Thought}\\[0.8em] {\large Environment as a Persistent Computational Structure}
+{\large\bfseries Globally Persistent Recomposable Thought}\\[4pt] {\normalsize GitHub, the Intelligence Explosion, and\\ the Admissibility Geometry of Collective Cognition}

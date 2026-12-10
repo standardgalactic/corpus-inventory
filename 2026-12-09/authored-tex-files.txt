@@ -1,0 +1,1374 @@
+/home/bonobo/hacking-tools/microsecurity-for-microprofessionals.tex
+/home/bonobo/memnet/perspectives/distinction_reorganization.tex
+/home/bonobo/alphabet/syntactitude/syntactitude.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/diatribe.tex
+/home/bonobo/calculus/experiments/draft/orthodromic-infrastructure.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/essay/behavioural-capture.tex
+/home/bonobo/antigravity/developed/volume-1-original-fourteen/torsion-fields.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/aphantasia/quantum-spherepop-draft-01.tex
+/home/bonobo/old-memories/mem8/main.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/The Narrow Path.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/outline-hypernormal-cinema.tex
+/home/bonobo/memnet/working/gesture_review.tex
+/home/bonobo/antigravity/build/depalma-spinning-ball.tex
+/home/bonobo/diatribe/needless-miles.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/standardgalactic/rsvp-jepa.tex
+/home/bonobo/antivenom/framework/fragility-metacrisis.tex
+/home/bonobo/adversaria/monograph/companions/20-adversaria-in-forty-frames.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/projects/constraint_closure-4.tex
+/home/bonobo/blind-spots/compressed-records.tex
+/home/bonobo/framework/the-spin-count.tex
+/home/bonobo/alignment/local-failure-global-forecast.tex
+/home/bonobo/kitbash/research/math/entropic-gravity.tex
+/home/bonobo/antigravity/full-series/volume-2-reactionless-thrust/nassikas-thruster.tex
+/home/bonobo/alignment/neither_persons_nor_patients.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/processing/lower-vertebrates.tex
+/home/bonobo/calculus/Calculus - main text.tex
+/home/bonobo/new-repos/portable-warrant/working/verification-without-correspondence-source/main.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/essay/admissibility_groupoids.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/resources/processing/buffer-world.tex
+/home/bonobo/diagnostic-coordinates/template.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/Gallery Before Feed - draft 01.tex
+/home/bonobo/new-repos/portable-warrant/working/answerable-domains.tex
+/home/bonobo/memnet/derivatives/suture-theory.tex
+/home/bonobo/spherepop/spherepop.tex
+/home/bonobo/stylometrics/typing-tutors-source/main.tex
+/home/bonobo/hyperbionic-reading/allocation-of-uncertainty.tex
+/home/bonobo/antigravity/full-series/volume-5-undemonstrated-personal-claims/grebennikov-cavity.tex
+/home/bonobo/old-personalinks/Computation After Storage.tex
+/home/bonobo/doomsday/self_report_underdetermination.tex
+/home/bonobo/adversaria/24-transport-and-gluing.tex
+/home/bonobo/antigravity/full-series/volume-5-undemonstrated-personal-claims/callahan-paramagnetism.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/polyxan-starspace-specification.tex
+/home/bonobo/old-personalinks/textbook/persistence-before-truth.tex
+/home/bonobo/antigravity/full-series/volume-4-exotic-energy-and-vacuum-theory/rossi-ecat.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/abraxas/projects/article.tex
+/home/bonobo/calculus/processing/restoration-before-explanation.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/plenumhub_stage3/paper/main.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle2_Renewal/essay_2_03.tex
+/home/bonobo/research-projects/unsorted/holocoordinate-systems-revised.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/physics/affine-quantum-deformation-summary.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/essay/drafts/mind_at_work.tex
+/home/bonobo/history/geometry-of-cellular-possibility.tex
+/home/bonobo/conditions-of-standing/main.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/monograph/draft-02/monograph.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/document/civic_simulator.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/ch02-perceptual-equivalence-and-the-measurement-of-difference.tex
+/home/bonobo/memnet/perspectives/dynamic_substrate.tex
+/home/bonobo/kitbash/physics/working/draft-01/RSVP_Study_Guide.tex
+/home/bonobo/blender-experiments/executable-geometry-source/executable-geometry.tex
+/home/bonobo/alignment/research/never_ending_ticker.tex
+/home/bonobo/acoustic-occupation.tex
+/home/bonobo/computation/abstraction/armillary_sphere.tex
+/home/bonobo/papers/tex/v2-10-human-in-the-loop.tex
+/home/bonobo/uses-of-the-unfinished/unfinished.tex
+/home/bonobo/kitbash/cognitive-dynamics/rain-on-the-parade.tex
+/home/bonobo/drafts/Never-Predict-Noise-draft-03.tex
+/home/bonobo/cpr-textbook/repair_pressure.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/Noun-Free Cognition.tex
+/home/bonobo/old-personalinks/History as Identity - v01.tex
+/home/bonobo/laboratory/source/crinkle-cut-supercube.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/working/constraint-first-topology.tex
+/home/bonobo/antigravity/developed/volume-2-reactionless-thrust/mach-effect-thruster.tex
+/home/bonobo/calculus/quantum-mechanics/unistochastic-qm/main.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/epistemology/agents-and-didactic-interfaces-v03.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/cosmology/diagnosis-before-inference.tex
+/home/bonobo/history/ablation_invariance.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/kitbash/essay/draft-02/paper.tex
+/home/bonobo/computation/abstraction/flyxion_atlas.tex
+/home/bonobo/computation/processing/monotonic-continuation.tex
+/home/bonobo/antigravity/build/zero-point-energy.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/admissibility-lab/continuations_before_objects.tex
+/home/bonobo/old-personalinks/Joy-of-Spherepop.tex
+/home/bonobo/antigravity/build/emdrive.tex
+/home/bonobo/memnet/corrective-navigation/semantic-geometry-spec.tex
+/home/bonobo/antigravity/build/cold-fusion-antigravity.tex
+/home/bonobo/antigravity/full-series/volume-5-undemonstrated-personal-claims/otis-carr-otcx1.tex
+/home/bonobo/antigravity/full-series/volume-6-institutional-history-and-legend/adamski-contactee.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/projects/draft-05/essay.tex
+/home/bonobo/adversaria/15-categorical-reading-of-scope-and-warrant.tex
+/home/bonobo/calculus/working/attention-essay.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/epistemology/Strategic-Refusal.tex
+/home/bonobo/drafts/Neural Commit Semantics - draft 01.tex
+/home/bonobo/new-repos/portable-warrant/working/shared-omissions.tex
+/home/bonobo/computation/radiative-switch/radiative_switch_computation.tex
+/home/bonobo/alignment/The Expiatory Gap - draft 01.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/The Myth of Dual Cognition.tex
+/home/bonobo/spherepop/textbook/beyond-parentheses.tex
+/home/bonobo/computation/processing/diagnostic-coordinates.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/epistemology/Epistemic-Tooling.tex
+/home/bonobo/research/version-control/revision-native-media.tex
+/home/bonobo/papers/tex/v4-05-last-human-job.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/epistemology/Spherepop-OS-extended.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/projects/draft-01/essay.tex
+/home/bonobo/old-personalinks/prototypes/docs/spherepop-racket-tutorial.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/physics/cosmology/admissible-geometry.tex
+/home/bonobo/new-repos/portable-warrant/unfinished-pdflatex.tex
+/home/bonobo/diatribe/disposable-ceremony.tex
+/home/bonobo/antigravity/developed/volume-1-original-fourteen/depalma-spinning-ball.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/geology/draft-01/paper.tex
+/home/bonobo/adversaria/21-programmed-text-on-argued-claims.tex
+/home/bonobo/spherepop-kernel/development-protocol/spec/spherepop_development_protocol.tex
+/home/bonobo/computation/processing/generative_continuation_geometry.tex
+/home/bonobo/cutaway-reader/trial/works/mem8-conscious-gaia/1518ea39d4.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/monograph/draft-03/monograph.tex
+/home/bonobo/old-personalinks/prototypes/Operational-Mereology.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle1_Diagnosis/essay_1_16.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/textbook/autonomy-of-refusal.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/standardgalactic.github.io/critique/Identity Collapse - draft 02.tex
+/home/bonobo/memnet/derivatives/spherepop-draft/spherepop_complete.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/human/projects/zebra-architecture.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/Against_Indiscriminate_Visibility.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/workspace/from-verification-to-commitment.tex
+/home/bonobo/antigravity/full-series/volume-4-exotic-energy-and-vacuum-theory/bearden-scalar.tex
+/home/bonobo/antivenom/essay/research-report.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/manuscripts/normalization_without_convergence_v1.tex
+/home/bonobo/physiome/docs/physiome.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/processing/SITH Theory.tex
+/home/bonobo/alignment/Hyperpleonastic Legibility.tex
+/home/bonobo/alphabet/cognition-research/unreachable-futures.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/TARTAN/accumulation-to-closure.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/Hallucination is Normal.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/paper/flash_reluctance_engine.tex
+/home/bonobo/old-personalinks/Spherepop-OS.tex
+/home/bonobo/memory/fusion-viability/fusion-viability-book-latex/main.tex
+/home/bonobo/laboratory/report/open-threads-ledger-full.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/world-models.tex
+/home/bonobo/calculus/experiments/restorability-boundaries.tex
+/home/bonobo/workshop/proofwrong.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle2_Renewal/essay_2_01.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/polyxan-semantic-hyperstructure.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/pipeline/suggestions - 01.tex
+/home/bonobo/memnet/corrective-navigation/pilot-design.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle2_Renewal/essay_2_11.tex
+/home/bonobo/research/optimization-of-the-wrong-world.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/kitbash/operations/essay-02/draft-01.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/working/constraint-propagation.tex
+/home/bonobo/kitbash/philosophy/structural-semantics.tex
+/home/bonobo/old-personalinks/Scope as Geometry.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/monograph/draft-01/monograph.tex
+/home/bonobo/echo-chamber/echo-chamber.tex
+/home/bonobo/rhetoric/variants/vocabulary-of-acceleration-Lingojam_cipher.tex
+/home/bonobo/old-personalinks/working/Structured Irreversibility - draft 01.tex
+/home/bonobo/new-repos/portable-warrant/working/arrangements-and-their-authors.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/kitbash/operations/essay-02/draft-02.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/categorical-structure-of-alignment-v1.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/RSVP-Monograph/Volume-II-Applications/main-vol2.tex
+/home/bonobo/laboratory/working/compression-without-verification.tex
+/home/bonobo/rhetoric/variants/vocabulary-of-acceleration-NovaMonoStandardGalactic.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/essay/RSVP_Monograph_Complete_Parts_I_IV (2).tex
+/home/bonobo/persistent-distinctions/books-source/book2-shape-of-possibility.tex
+/home/bonobo/geometry-of-scope/geometry_of_scope.tex
+/home/bonobo/computation/abstraction/creative-obstinacy.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/resources/comparison-draft-01/geometric-memory.tex
+/home/bonobo/linguistics/why_distinctions_survive.tex
+/home/bonobo/history/Evolutionary Development - draft 01.tex
+/home/bonobo/workshop/averaging.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/The Polemic Debt.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/Monetizing Uncertainty.tex
+/home/bonobo/research-projects/engineering/phase-fraction-filament-geometry.tex
+/home/bonobo/laboratory/source/representational-simplicity.tex
+/home/bonobo/antigravity/full-series/volume-3-magnet-and-coil-over-unity/joe-newman-machine.tex
+/home/bonobo/claimshift/processing/manifest-protocol-verification-inheritance.tex
+/home/bonobo/old-personalinks/The Calculus of Commitment.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/analysis/github_developer_lifecycles-draft.tex
+/home/bonobo/memory/building-forth.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/rhetoric/Friction as Inoculation.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/projects/constraint_closure-2.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/essay/draft-01/monograph.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle2_Renewal/essay_2_19.tex
+/home/bonobo/computation/diagnostic-coordinates.tex
+/home/bonobo/old-personalinks/working/Structured Irreversibility - draft 02.tex
+/home/bonobo/old-personalinks/Event-historical Aggregation.tex
+/home/bonobo/memnet/derivatives/admissibility-distortion.tex
+/home/bonobo/cognition-research/persistence-authorship.tex
+/home/bonobo/cognition-research/unreachable-futures.tex
+/home/bonobo/antigravity/full-series/volume-5-undemonstrated-personal-claims/coral-castle.tex
+/home/bonobo/interpretability/papers/event-nodes-and-texture-nodes/event-nodes-and-texture-nodes-draft-01.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/projects/Distributed Centrality.tex
+/home/bonobo/old-memories/authorization_and_its_remainder.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/Local Tractability and Global Dysfunction - draft 01.tex
+/home/bonobo/syntropy/processing/what-affect-permits.tex
+/home/bonobo/kitbash/research/math/draft-03/entropic-gravity.tex
+/home/bonobo/laboratory/source/emotional-differentiation.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/The Genius of Silence.tex
+/home/bonobo/kitbash/cosmology/essay/draft-01/essay.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/projects/field-ontologies.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/kitbash/operations/essay-03/draft-01/essay.tex
+/home/bonobo/antigravity/build/hutchison-effect.tex
+/home/bonobo/laboratory/legibility.tex
+/home/bonobo/fonts/specimens.tex
+/home/bonobo/adversaria/06-three-pages-and-one-name.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/document/draft/autoregression.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/physics/gauge-gravity.tex
+/home/bonobo/vim-philosophy/essays/thinking-in-vim/main.tex
+/home/bonobo/computation/processing/draft/generative_continuation_geometry.tex
+/home/bonobo/old-personalinks/The Forkability of Time.tex
+/home/bonobo/laboratory/continuation-geometry/maintenance_convergence.tex
+/home/bonobo/syntropy/processing/provenance-authorship.clean.tex
+/home/bonobo/antigravity/developed/volume-1-original-fourteen/biefeld-brown.tex
+/home/bonobo/old-personalinks/computing-with-spherepop.tex
+/home/bonobo/cutaway-reader/cutaway-reader.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/ecology/geometry_of_rewiring.tex
+/home/bonobo/kitbash/cognitive-dynamics/amplitwist-essay.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/processing/SITH Theory - draft 01.tex
+/home/bonobo/antigravity/full-series/volume-6-institutional-history-and-legend/n-rays-blondlot.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/RSVP-Monograph/Volume-III-Extensions/main-vol3.tex
+/home/bonobo/laboratory/source/sufficiency-under-compression.tex
+/home/bonobo/sandbox/swypehero/main.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/major_projects/CrystalEconomy/cinematic-reconstruction-v2.tex
+/home/bonobo/alignment/corrective-processes.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/projects/constraint_closure-3.tex
+/home/bonobo/new-project/complexity-before-control.tex
+/home/bonobo/laboratory/source/attention-compiler.tex
+/home/bonobo/laboratory/resonance_without_regulation.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle1_Diagnosis/essay_1_12.tex
+/home/bonobo/laboratory/easy-consciousness-unpaid-premises.tex
+/home/bonobo/computation/version-control/git-series-plan.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/Coherence Before Engagement.tex
+/home/bonobo/computation/sociality-of-computation.tex
+/home/bonobo/old-personalinks/Introducción a Spherepop.tex
+/home/bonobo/adversaria/03-standing-without-scores.tex
+/home/bonobo/computation/abstraction/Abstraction_as_Reduction.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/paper/semantic_entropy_formalism.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/monograph.tex
+/home/bonobo/research-projects/unsorted/epistemology-of-repair.tex
+/home/bonobo/workshop/multi_anchor_essay.tex
+/home/bonobo/workshop/ambiguity-as-a-deferred-commitment.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/video-player/resources/monograph-draft-02.tex
+/home/bonobo/drafts/Never-Predict-Noise-draft-02.tex
+/home/bonobo/workshop/backbone.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/active-inference/monograph.tex
+/home/bonobo/diatribe/purple-people-eaters.tex
+/home/bonobo/landing/degeneracy-before-collapse.tex
+/home/bonobo/interpretability/papers/causal-mediation/causal-mediation.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/physics/monograph/essay.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/Flower Wars - Compendium.tex
+/home/bonobo/ajar_door.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/ch15-exclusion-and-reference-corpora.tex
+/home/bonobo/kitbash/philosophy/continuous_microsurgery.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/research/screenplay_as_program.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle2_Renewal/essay_2_17.tex
+/home/bonobo/persistent-distinctions/books-source/book1-distinction-continuation.tex
+/home/bonobo/admissibility-lab/admissible-degradation.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/semantic-calculus/EBSSC-draft-02.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/screenplay/compression_after_expansion.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/major_projects/CrystalEconomy/cinematic-reconstruction-v5.tex
+/home/bonobo/spherepop/spherepop-book-source/main.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/epistemology/Abstraction-as-Stabilized-Replay.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/Dark Patterns.tex
+/home/bonobo/laboratory/source/operator-residue.tex
+/home/bonobo/research-projects/labs/monograph/monograph.tex
+/home/bonobo/antigravity/full-series/volume-6-institutional-history-and-legend/die-glocke.tex
+/home/bonobo/stuff/affect-before-architecture.tex
+/home/bonobo/interpretability/papers/two-channel-causal-mediation/two-channel-causal-mediation-draft-01.tex
+/home/bonobo/old-personalinks/processing/Spherepop_Specifications.tex
+/home/bonobo/kitbash/asymptotic_safety.tex
+/home/bonobo/kitbash/research/math/draft-02/entropic-gravity.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle2_Renewal/essay_2_02.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/resources/synthetic_sociality.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/example/draft/recursive-continuation.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/working/distributed_cognition.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/physics/affine-quantum-deformation-article.tex
+/home/bonobo/cpr-textbook/readability_is_freedom.tex
+/home/bonobo/fonts/galactic-lettering.tex
+/home/bonobo/alphabet/room-and-ecosystem.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle2_Renewal/essay_2_04.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/kitbash/operations/essay-03/essay-03.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/epistemology/spherepop/Replayable-Construction.tex
+/home/bonobo/library/projects/manufacturing-stability.tex
+/home/bonobo/antivenom/economics/universal-self-promotion.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/The Ergonomics of Prediction - draft 01.tex
+/home/bonobo/old-personalinks/working/Structured Irreversibility.tex
+/home/bonobo/unscannable-interfaces/criminalization_of_association.tex
+/home/bonobo/spherepop/experiments/combinators/essay/duplication-and-universality.tex
+/home/bonobo/kitbash/research/psychology/draft-02/emotions.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/essay/structural-honesty.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle1_Diagnosis/essay_1_06.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/ch11-locales-and-the-worldwide-premiere.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/cognition-research/essay/monograph.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/epistemology/Semantic-Construction.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/Spectacle Runtime.tex
+/home/bonobo/history/terminal-and-traversal.tex
+/home/bonobo/admissibility-lab/computational-asymmetry.tex
+/home/bonobo/antigravity/developed/volume-1-original-fourteen/podkletnov.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/standardgalactic/Scope Memeplexes.tex
+/home/bonobo/throwback/essays/preamble.tex
+/home/bonobo/workshop/on-mental-imagery.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/manuscripts/geodesics_of_attention_v3_nova.tex
+/home/bonobo/alignment/working/Hyperpleonastic Legibility.tex
+/home/bonobo/laboratory/source/monotonic-learning-plan.tex
+/home/bonobo/old-personalinks/working/execution history - draft 02.tex
+/home/bonobo/kitbash/cosmology/Axial Holonomy - draft 03.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/active-inference/variational-curvature.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/manuscripts/geodesics_of_attention_v3_cursive.tex
+/home/bonobo/adversaria/monograph/companions/18-dialogue-on-the-unit.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/kitbash/operations/essay-01/monograph.tex
+/home/bonobo/alignment/research/perpetual_renovation_theorem.tex
+/home/bonobo/portable-warrant/portable-warrant.tex
+/home/bonobo/framework/certified-chance.tex
+/home/bonobo/kitbash/cognitive-dynamics/safe-mode.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/pipeline/monograph.tex
+/home/bonobo/calculus/baseline/markov_boundaries.tex
+/home/bonobo/calculus/stone_piano.tex
+/home/bonobo/new-repos/portable-warrant/proof-abundance.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/kitbash/operations/essay-02/draft-03.tex
+/home/bonobo/syntropy/processing/microsecurity-for-microprofessionals.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/monograph/topology_of_intention.tex
+/home/bonobo/rhetoric/variants/vocabulary-of-acceleration-CursiveGalactic.tex
+/home/bonobo/kitbash/generative-film/main.tex
+/home/bonobo/blind-spots/question-relative-sufficiency.tex
+/home/bonobo/antigravity/full-series/volume-5-undemonstrated-personal-claims/reich-orgone.tex
+/home/bonobo/Centerfuge/essay/draft-01/monograph.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/ch13-the-lifetime-repertoire.tex
+/home/bonobo/stuff/continuity-without-capability.tex
+/home/bonobo/stuff/projection-before-pressure.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/research/topology_of_intention.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/processing/Abstraction as Reduction.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/Culture-and-structural-power.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/Constraint Before Optimization.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/screenplay/noumenal-attractors.tex
+/home/bonobo/alphabet/Never-Predict-Noise.tex
+/home/bonobo/new-project/availability-before-residency.tex
+/home/bonobo/sandbox/representational-complexity.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/astrophysics/solar-interiors.tex
+/home/bonobo/alphabet/The_Ecology_of_Neoteny.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/resources/plenumhub-polyxan.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/TARTAN/analysis/resonance-without-a-substrate.tex
+/home/bonobo/stylometrics/stylometric-proxies.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/epistemology/spherepop/Replayable-Memory.tex
+/home/bonobo/old-personalinks/spherepop/29-multi-timescale-continuation/spec.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/research/dynamics-of-learning.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/monograph/draft-04/monograph.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/categorical-structure-of-alignment.tex
+/home/bonobo/word-problem-before-path-problem.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/standardgalactic.github.io/critique/Identity Collapse - draft 01.tex
+/home/bonobo/history/following-the-evaluator.tex
+/home/bonobo/kitbash/controversial-topics/background/monograph.tex
+/home/bonobo/papers/tex/v3-01-verify-human.tex
+/home/bonobo/alignment/displaced-harm.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/Persistence Before Efficiency.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/projects/processing/draft-02.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/typing-tutor/essay/memeplexes.tex
+/home/bonobo/antigravity/build/searl-effect.tex
+/home/bonobo/Centerfuge/framework/Irreversibility as Structure.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/appB-verification-scripts.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/analysis/github_developer_lifecycles.tex
+/home/bonobo/exact-integer-inference/exact-integer-inference.tex
+/home/bonobo/industrial-ecologies/industrial-ecologies.tex
+/home/bonobo/kitbash/top-level-ontology-draft-01.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/research/repair_as_fundamental.tex
+/home/bonobo/computation/interfaces/fluency-and-feasibility.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle2_Renewal/essay_2_20.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/monograph/draft-07/monograph.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/The Stack Capture Race.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/Scalar-Extraction.tex
+/home/bonobo/blind-spots/performance-of-legitimacy.tex
+/home/bonobo/antigravity/build/lifters.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/The Commodification of Categories.tex
+/home/bonobo/antigravity/full-series/volume-2-reactionless-thrust/heins-perepiteia.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/example/history-before-function.tex
+/home/bonobo/admissibility-lab/unattempted_alternative.tex
+/home/bonobo/repair-preserves-difference/right-to-remain-unmediated.tex
+/home/bonobo/cutaway-reader/trial/works/cosmological-memory/458d5a43c2.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle2_Renewal/essay_2_18.tex
+/home/bonobo/adversaria/monograph/companions/22-the-consensus-engine.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/processing/SITH Theory - draft 02.tex
+/home/bonobo/laboratory/working/ensemble-before-selection.tex
+/home/bonobo/portable-warrant/continuable-suitability.tex
+/home/bonobo/spherepop/spherepop-commodore-tutorial-draft.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle2_Renewal/essay_2_15.tex
+/home/bonobo/laboratory/markov-blankets/closure-conditions.tex
+/home/bonobo/workshop/modulatability.tex
+/home/bonobo/research/mathematical-claims.tex
+/home/bonobo/adversaria/monograph/companions/08-no-scalar-no-problem.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/Counterfactual Explanation as Perceptual Control.tex
+/home/bonobo/diatribe/economy-of-replaced-things.tex
+/home/bonobo/voice-cloning/distinction-under-constraint.tex
+/home/bonobo/diatribe/merchants-of-lack.tex
+/home/bonobo/linguistics/monograph/main.tex
+/home/bonobo/rhetoric/variants/vocabulary-of-acceleration-dactyl.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/persistence/proxy_permanence_failure.tex
+/home/bonobo/framework/the-comparison-table.tex
+/home/bonobo/new-project/exposure-before-evidence.tex
+/home/bonobo/laboratory/source/attention-compiler-extended.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/ch16-generation-under-constraint.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/pipeline/monograph - draft 03.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle1_Diagnosis/essay_1_01.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/manuscripts/geodesics_of_attention_v3_sga.tex
+/home/bonobo/old-personalinks/prototypes/docs/spherepop-python-tutorial.tex
+/home/bonobo/antigravity/developed/volume-1-original-fourteen/emdrive.tex
+/home/bonobo/playfloor/dynamics-of-learning.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/processing/Exaptation Under Delayed Evaluation.tex
+/home/bonobo/hyperbionic-reading/hyperbionic_reading.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/Admissible Histories - Neurocomputing.tex
+/home/bonobo/kitbash/essay/draft-01/paper.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/Optimization without Restraint.tex
+/home/bonobo/active-inference/interpretation-and-its-overcoming/main.tex
+/home/bonobo/calculus/interface_ecologies.tex
+/home/bonobo/computation/abstraction/volume_zero.tex
+/home/bonobo/kitbash/research/math/draft-06/entropic-gravity.tex
+/home/bonobo/old-personalinks/Active Geodesic Inference.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/research/semantic_stability.tex
+/home/bonobo/memnet/derivatives/debunking_ephemera.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/essay/monograph.tex
+/home/bonobo/computation/operating-systems/obligations_of_an_operating_system.tex
+/home/bonobo/alignment/resources/corrigible-civilizations.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/Admissible Histories.tex
+/home/bonobo/kitbash/physics/RSVP_Study_Guide (1).tex
+/home/bonobo/old-personalinks/essay/draft-01/spherepop_calculus.tex
+/home/bonobo/papers/tex/v4-04-earth-protected-site.tex
+/home/bonobo/memnet/perspectives/intelligence-as-distinction-repair.tex
+/home/bonobo/kitbash/cognitive-dynamics/etiology-of-progress.tex
+/home/bonobo/antivenom/expyrotic-cosmology.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/fixed-point-causality.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/kitbash/thesis/draft-01/thesis.tex
+/home/bonobo/old-personalinks/Spherepop Trajectory Collapse.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/Aurora/biodiversity-as-infrastructure.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/When Engagement Stops Pointing.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/essay/draft-01/monograph.tex
+/home/bonobo/research-projects/unsorted/distinction-holonomy.tex
+/home/bonobo/admissibility-lab/persistent-learning-systems.tex
+/home/bonobo/laboratory/processing/distinction-holonomy-marine.tex
+/home/bonobo/playfloor/epistemology/projection_crisis.tex
+/home/bonobo/workshop/platform-control.tex
+/home/bonobo/kitbash/cosmology/essay/essay.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/monograph/draft-04.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/standardgalactic/epistemology/selection_without_design.tex
+/home/bonobo/kitbash/The Failure of Project Xanadu.tex
+/home/bonobo/kitbash/cognitive-dynamics/msdos_monograph_chapter1.tex
+/home/bonobo/antigravity/developed/volume-3-magnet-and-coil-over-unity/kanarev-electrolysis.tex
+/home/bonobo/correspondence/correspondence-spec.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/vault/draft-01.tex
+/home/bonobo/spherepop/textbook/dependent-type-theory.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/cosmology/monograph.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/Identity as Namespace - draft 01.tex
+/home/bonobo/laboratory/filenames-berm/filenames-berm.tex
+/home/bonobo/kitbash/philosophy/thinking-like-rust.tex
+/home/bonobo/hacking-tools/smoothness-paradox.tex
+/home/bonobo/kitbash/cosmology/Axial Holonomy - draft 02.tex
+/home/bonobo/adversaria/13-mapping-two-ontologies.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/astrophysics/time/entropic-smoothing.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/paper/admissibility-log.tex
+/home/bonobo/old-personalinks/prototypes/roadmap.tex
+/home/bonobo/cpr-textbook/monograph/main.tex
+/home/bonobo/laboratory/projects/beyond-prediction-error.tex
+/home/bonobo/calculus/geometry/geometry-of-distinction.tex
+/home/bonobo/memnet/derivatives/spherepop-draft/spherepop-algebra.tex
+/home/bonobo/alphabet/document/admissibility_crisis.tex
+/home/bonobo/kitbash/cognitive-dynamics/verification-boundary.tex
+/home/bonobo/alignment/research/reasonless-computation/main.tex
+/home/bonobo/laboratory/working/continuation-fields.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/appA-counting-and-matching.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/pipeline/monograph - draft 01.tex
+/home/bonobo/laboratory/continuation-geometry/silence-and-reorientation-paired.tex
+/home/bonobo/adversaria/monograph/companions/17-a-figure-across-three-traditions-protocol.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/soup/processing/consistency-constraints.tex
+/home/bonobo/antigravity/developed/volume-2-reactionless-thrust/tewari-generator.tex
+/home/bonobo/computation/abstraction/computation-beyond-data.tex
+/home/bonobo/kitbash/physics/constraint-accumulation.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/aphantasia-essay.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/epistemology/spherepop/Replay-and-Invariance.tex
+/home/bonobo/algebra/the-unequal-error.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/physics/cosmology/admissible-geometry-v0.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/roadmap/procedural-attention.tex
+/home/bonobo/calculus/processing/repair-not-reconstruction.tex
+/home/bonobo/old-personalinks/processing/monograph.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/text_as_substrate-v2.tex
+/home/bonobo/computation/magnificent_monotony.tex
+/home/bonobo/papers/tex/v2-08-the-model-did-it.tex
+/home/bonobo/computation/geometry-of-scope/main.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/Local Tractability and Global Dysfunction.tex
+/home/bonobo/research/privatization-of-existence.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/screenplay/visions-and-boundaries.tex
+/home/bonobo/alignment/software-degradation.tex
+/home/bonobo/kitbash/paradox-of-precaution.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/cosmology/working/admissibility-interface.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/monograph/draft-02/monograph.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/pipeline/monograph - draft 04.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/framework/SGA/unified-encodings.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/haplopraxis/under-construction/developmental-opacity.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle1_Diagnosis/essay_1_17.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/admissibility-lab/processing/containers-before-contents.tex
+/home/bonobo/new-repos/portable-warrant/sufficiency-without-standing.tex
+/home/bonobo/laboratory/source/draft/emotional-differentiation-v02.tex
+/home/bonobo/research-projects/unsorted/arranged-conditions.tex
+/home/bonobo/spelled-by-ear-v2.tex
+/home/bonobo/laboratory/photonic-gpu-cloud.tex
+/home/bonobo/calculus/kernel-memory.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/pipeline/retention_before_retrieval.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/theoretical-perspective.tex
+/home/bonobo/computation/architecture_of_continuity.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/essay/draft-01.tex
+/home/bonobo/linguistics/arabic-english/monograph/main.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/working/steam_cellulose_domes.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/monograph/draft-05/monograph.tex
+/home/bonobo/personalinks-backup/history-of-spherepop.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/rsvp-lab/trajectory_inference.tex
+/home/bonobo/laboratory/continuation-geometry/the-warrant-question.tex
+/home/bonobo/budgeted-repair/budgeted-repair.tex
+/home/bonobo/kitbash/cosmology/rsvp_cosmology_v2-1.tex
+/home/bonobo/drafts/Admissible Histories - draft 01.tex
+/home/bonobo/admissibility-lab/From_Corpus_to_Argument.tex
+/home/bonobo/papers/tex/v2-07-open-except-open-parts.tex
+/home/bonobo/papers/tex/v4-02-no-windows-space-station.tex
+/home/bonobo/memnet/automated-proofs/main.tex
+/home/bonobo/papers/tex/v3-03-something-went-wrong.tex
+/home/bonobo/kitbash/research/working/essay.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/kitbash/thesis/draft-03/thesis.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/geology/draft-02/paper.tex
+/home/bonobo/playfloor/processing/working/compressed-causality/main.tex
+/home/bonobo/memnet/perspectives/Friction_as_Inoculation.tex
+/home/bonobo/economics/commercial-light-cones.tex
+/home/bonobo/old-personalinks/working/execution history - draft 04.tex
+/home/bonobo/sandbox/regularity-without-invariance.tex
+/home/bonobo/spherepop/textbook/algebra-of-binding.tex
+/home/bonobo/antigravity/full-series/volume-6-institutional-history-and-legend/wilbert-smith-project-magnet.tex
+/home/bonobo/antigravity/full-series/volume-3-magnet-and-coil-over-unity/kanarev-electrolysis.tex
+/home/bonobo/robotics/synchrony_and_release/main.tex
+/home/bonobo/laboratory/working/grounding-before-collapse.tex
+/home/bonobo/admissibility-lab/Publication_Decision_CoC.tex
+/home/bonobo/kitbash/processing/essay/main.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/economics/essay.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/Worldline Selection Under Constraint.tex
+/home/bonobo/antivenom/rhetoric/repartitioning-convention.tex
+/home/bonobo/antivenom/rhetoric/empathic-killing-machines.tex
+/home/bonobo/laboratory/borrowed-intuition.tex
+/home/bonobo/spherepop-kernel/position-dependent-admissibility.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/manuscripts/normalization_without_convergence.tex
+/home/bonobo/antivenom/wireheading_common_world.tex
+/home/bonobo/history/histories-rewrite-possibility.tex
+/home/bonobo/interpretability/papers/from-inspection-to-intervention/from-inspection-to-intervention.tex
+/home/bonobo/calculus/baseline/computing_as_flow.tex
+/home/bonobo/alignment/infantilization.tex
+/home/bonobo/antivenom/rhetoric/unwarranted-disbelief.tex
+/home/bonobo/persistent-distinctions/books-source/proof-spine.tex
+/home/bonobo/alphabet/epistemology/collapse-of-epistemic-coherence.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/event-history-draft-01.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/syllabus/03_structural_thinking.tex
+/home/bonobo/kitbash/cognitive-dynamics/binding-before-revision.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/cosmology/accessibility-relaxation.tex
+/home/bonobo/laboratory/address-before-operator.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/cognition-research/persistence-without-reachability.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/Aspirational Exhaust.tex
+/home/bonobo/calculus/baseline/preference_fields.tex
+/home/bonobo/policy-selection/draft-03/monograph-02.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/soup/book-latex-source/main.tex
+/home/bonobo/algebra/the-waste-is-in-the-boundary.tex
+/home/bonobo/old-personalinks/identity_as_event_history.tex
+/home/bonobo/Centerfuge/essay/monograph.tex
+/home/bonobo/kitbash/research/essay/draft-03/thermal-infrastructure.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/ecological-models/urban_eco_climate.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle1_Diagnosis/essay_1_02.tex
+/home/bonobo/old-personalinks/textbook/beyond-parentheses.tex
+/home/bonobo/papers/tex/v2-06-emergency-product-launch.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/processing/distributed_industrial_cloud.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/epistemology/agents-and-didactic-interfaces.tex
+/home/bonobo/antigravity/full-series/volume-3-magnet-and-coil-over-unity/perendev-motor.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/roadmap/states_without_histories.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/research/language_as_constraint_field.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle2_Renewal/essay_2_09.tex
+/home/bonobo/kitbash/draft/geometry-as-computational-infrastructure.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/TARTAN/music/working/concrete_cracks_analysis.tex
+/home/bonobo/antigravity/developed/volume-1-original-fourteen/grasp-program.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/TARTAN/tartan.tex
+/home/bonobo/alphabet/essay/draft-02/monograph.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/physics/energy_as_contradiction.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/kitbash/thesis/draft-02/thesis.tex
+/home/bonobo/antivenom/rhetoric/manufactured-leisure.tex
+/home/bonobo/research-projects/unsorted/sparse-recursive-holographic-steganography.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/From Minerals to Minds.tex
+/home/bonobo/calculus/processing/economics-of-irreversibility.tex
+/home/bonobo/portable-warrant/verification-boundaries.tex
+/home/bonobo/research-projects/Gallery Before Feed.tex
+/home/bonobo/admissibility-lab/geometry-of-concealment.tex
+/home/bonobo/kitbash/paperbot/draft/paperbot-parliament.tex
+/home/bonobo/antivenom/rhetoric/counterfactual-before-comparison.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/arabic-flashcards/protocol-zero-draft-01.tex
+/home/bonobo/old-personalinks/the-autonomy-of-refusal.tex
+/home/bonobo/interpretability/papers/causal-mechanistic-interpretability/causal-mechanistic-interpretability-draft-01.tex
+/home/bonobo/spherepop-kernel/notes/settled-scope.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/monograph/draft-03/monograph.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle2_Renewal/essay_2_08.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/processing/The Coordination Engine - draft 01.tex
+/home/bonobo/workshop/hierarchical-synchronization.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/Aesthetic Saturation.tex
+/home/bonobo/calculus/processing/parenthetical-asides.tex
+/home/bonobo/kitbash/research/essay/draft-01/thermal-infrastructure.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/manuscripts/cognitive-action/essay.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/The Assumption of Surplus.tex
+/home/bonobo/papers/tex/v4-01-ships-computer.tex
+/home/bonobo/laboratory/processing/consensus-without-independence.tex
+/home/bonobo/percolation-screening/paper/percolation_screening.tex
+/home/bonobo/papers/tex/v2-04-benchmark-leaderboards.tex
+/home/bonobo/papers/tex/v4-03-clone-no-standing.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/projects/draft-02/essay.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/Neural Commit Semantics.tex
+/home/bonobo/calculus/Calculus - main text - draft 01.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/active-inference/unidimary-numbers.tex
+/home/bonobo/antigravity/full-series/volume-6-institutional-history-and-legend/kecksburg-incident.tex
+/home/bonobo/adversaria/monograph/companions/10-disagreement-has-four-causes.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/essay/drafts/monograph (6).tex
+/home/bonobo/memnet/corrective-navigation/implementation-plan.tex
+/home/bonobo/policy-selection/layers-of-decision.tex
+/home/bonobo/old-personalinks/Computation as Semantic Maintenance.tex
+/home/bonobo/kitbash/cognitive-dynamics/doombible.tex
+/home/bonobo/antigravity/full-series/volume-6-institutional-history-and-legend/bob-lazar-element115.tex
+/home/bonobo/paracosm/preamble.tex
+/home/bonobo/syntropy/processing/north-setpoint.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/example/compression-of-expertise.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/pipeline/continuation_operators.tex
+/home/bonobo/policy-selection/draft-03/monograph.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/projects/survival-is-insufficient.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/userspace/futurism/labor_singularity.tex
+/home/bonobo/new-project/narrative-before-mechanism.tex
+/home/bonobo/alphabet/essay/intelligence-as-structural-compression.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/Irreversible-dynamics.tex
+/home/bonobo/research/computational-dispossession.tex
+/home/bonobo/research/self-undermining-intelligence.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/Spectacle Runtime.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/text_as_substrate-v1.tex
+/home/bonobo/history/repair-categories.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/economics/Scalar-Extraction-v02.tex
+/home/bonobo/workshop/return-paths-and-residual-deposits.tex
+/home/bonobo/standardgalactic/opinion/compute-access.tex
+/home/bonobo/calculus/Calculus - diagrams.tex
+/home/bonobo/antigravity/developed/volume-1-original-fourteen/alcubierre.tex
+/home/bonobo/adversaria/16-information-on-argument-graphs.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/Embodied Constraint.tex
+/home/bonobo/rhetoric/variants/vocabulary-of-acceleration-Clypto.tex
+/home/bonobo/antivenom/framework/scoped_structural_rules.tex
+/home/bonobo/kitbash/physics/processing/constraint-accumulation.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/The Mortality of Computation.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/physics/Inflation without Expansion.tex
+/home/bonobo/admissibility-lab/Publishing_an_Untested_Design.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/epistemology/Spherepop-OS-alternate.tex
+/home/bonobo/kitbash/Metric Interface Dynamics.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/processing/The Coordination Engine - draft 02.tex
+/home/bonobo/alignment/research/reasons_are_not_permissions.tex
+/home/bonobo/computation/abstraction/distributed-agency.tex
+/home/bonobo/antigravity/build/patent-antigravity.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/monograph/unfinishable-games.tex
+/home/bonobo/standardgalactic/substitution-of-judgement.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/Abstraction as Reduction - colophon.tex
+/home/bonobo/papers/tex/v2-01-compute-as-deterrent.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/standardgalactic/research/structural_ideas.tex
+/home/bonobo/kitbash/research/psychology/draft-01/emotions.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/ch07-reports-and-adjudication.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/Against-the-Extinction-Thesis.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/major_projects/CrystalEconomy/cinematic-reconstruction-v1.tex
+/home/bonobo/new-project/accommodation-before-prediction.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/economics/scalable-alignment-02.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/epistemology/spherepop/Semantic-Stability.tex
+/home/bonobo/old-personalinks/Throwing-the-game.tex
+/home/bonobo/old-personalinks/textbook/dependent-type-theory.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/processing/Constraint Before Reference.tex
+/home/bonobo/research-scope/coordination-after-storage.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/progress-report.tex
+/home/bonobo/alphabet/cosmology/admissible-histories.tex
+/home/bonobo/laboratory/artificial-organs-textbook.tex
+/home/bonobo/alignment/Calculus - main text - old.tex
+/home/bonobo/adversaria/02-routing-is-not-adjudication.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/essay/essay.tex
+/home/bonobo/antigravity/build/podkletnov.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/essay/RSVP_Monograph_Complete_Parts_I_II.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/ch06-sound-dialogue-and-time.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/essay/draft-03/monograph.tex
+/home/bonobo/industrial-ecologies/template.tex
+/home/bonobo/algebra/when-failure-becomes-a-signal.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle1_Diagnosis/essay_1_08.tex
+/home/bonobo/memnet/working/silicon_cartography.tex
+/home/bonobo/viable-continuation/distributed_material_archives/main.tex
+/home/bonobo/papers/tex/v3-04-all-caught-up.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle2_Renewal/essay_2_06.tex
+/home/bonobo/landing/chemical-identity-is-not-causation.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/to_process/main_02.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/Indivisibility-and-entropy.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/hypernormal-cinema.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/major_projects/CrystalEconomy/cinematic-reconstruction-v4.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/projects/draft-03/essay.tex
+/home/bonobo/laboratory/sproll-curriculum-bundle/essay/beyond-prediction-error.tex
+/home/bonobo/laboratory/consciousness-constrained-continuation.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/epistemology/intelligence-as-structural-compression.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/essay/RSVP_Monograph_Complete_Parts_I_II (1).tex
+/home/bonobo/diatribe/conditioned-emptiness.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/Against Namespace Laundering.tex
+/home/bonobo/papers/tex/v3-05-value-your-feedback.tex
+/home/bonobo/golab/go-instrument/book/main.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/Constraint Before Capability.tex
+/home/bonobo/workshop/covariance.tex
+/home/bonobo/laboratory/vim-philosophy/essays/modal-editing.tex
+/home/bonobo/interpretability/papers/causal-mechanistic-interpretability/causal-mechanistic-interpretability.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/example/threshold-of-deferral.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/arabic-flashcards/monograph.tex
+/home/bonobo/continuity-spaces/continuity-spaces.tex
+/home/bonobo/antigravity/build/alcubierre.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/economics/scalable-alignment.tex
+/home/bonobo/antigravity/full-series/volume-6-institutional-history-and-legend/philadelphia-experiment.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/caldera-reactor/caldera_reactor.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/manuscripts/geometry_of_constraints_v1.tex
+/home/bonobo/kitbash/cursive/essay-sga.tex
+/home/bonobo/old-personalinks/spherepop-foundations.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/Cognition-as-Constraint-Historical-Computation.tex
+/home/bonobo/hyperbionic-reading/forgotten-specification.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/Induced Homogeneity.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle1_Diagnosis/essay_1_07.tex
+/home/bonobo/antigravity/developed/volume-1-original-fourteen/dean-drive.tex
+/home/bonobo/old-personalinks/monograph/spherepop-calculus.tex
+/home/bonobo/sandbox/execution_is_not_validation.tex
+/home/bonobo/adversaria/11-inscription-and-authority.tex
+/home/bonobo/framework/mechanical_inheritance.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/standardgalactic.github.io/critique/Identity Collapse.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/polyxan-semantic-hyperstructure-draft.tex
+/home/bonobo/antivenom/rhetoric/reversibility-gate.tex
+/home/bonobo/kitbash/essay/draft-03/paper.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/ch03-histories-folds-and-what-a-scene-commits-to.tex
+/home/bonobo/cosmology-backup/smoothness-paradox.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/economics/participation_without_guarantee.tex
+/home/bonobo/memnet/derivatives/against-latent-fundamentalism.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/Against Namespace Laundering - draft 02.tex
+/home/bonobo/kitbash/cognitive-dynamics/inference-under-constraint/main.tex
+/home/bonobo/framework/liquid_light.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/recursive-agency/lamphrodynamic-flows.tex
+/home/bonobo/kitbash/research/essay/thermal-infrastructure.tex
+/home/bonobo/kitbash/paperbot/reachability_systems.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/projects/entropic-redshift-slides.tex
+/home/bonobo/alignment/research/correction-reproduction/manuscript/correction-reproduction.tex
+/home/bonobo/antigravity/developed/volume-1-original-fourteen/cold-fusion-antigravity.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/resources/comparison-draft-02/geometric-memory.tex
+/home/bonobo/calculus/rsvp_v4.tex
+/home/bonobo/viable-continuation/stone_piano_history.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/monograph/draft-02.tex
+/home/bonobo/old-personalinks/textbook/repairing-futures.tex
+/home/bonobo/antivenom/rhetoric/epistemic-transport.tex
+/home/bonobo/portable-warrant/task-sufficient-preservation.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/admissibility-lab/processing/autobiographical-erasure.tex
+/home/bonobo/kitbash/research/working/draft-01/essay.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/ch12-ledgers-archives-and-the-release-slider.tex
+/home/bonobo/kitbash/On Gaudiness.tex
+/home/bonobo/kitbash/Everlasting Redshift.tex
+/home/bonobo/old-personalinks/working/Temporal Diversification Weekly Playbook.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle1_Diagnosis/essay_1_13.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/resources/geometric-memory.tex
+/home/bonobo/claimshift/processing/verification-inheritance-transformation.tex
+/home/bonobo/research/representation-is-not-execution.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/cosmology/three_smoothing_mechanisms.tex
+/home/bonobo/old-personalinks/attention-as-minimal-relational-interaction.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/manuscripts/geodesics_of_attention_v2.tex
+/home/bonobo/landing/dangerous-sounding-speech.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/rhetoric/Friction as Inoculation - Draft 01.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle1_Diagnosis/essay_1_14.tex
+/home/bonobo/antigravity/full-series/volume-5-undemonstrated-personal-claims/mitogenetic-radiation.tex
+/home/bonobo/rhetoric/variants/vocabulary-of-acceleration-Sga.tex
+/home/bonobo/philosophy/reality_reachability.tex
+/home/bonobo/philosophy/astrophysics_after_uniform_object.tex
+/home/bonobo/kitbash/cosmology/rsvp_cosmology_v2.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/semantic-calculus/EBSSC-draft-01.tex
+/home/bonobo/antigravity/full-series/volume-2-reactionless-thrust/tewari-generator.tex
+/home/bonobo/alignment/The Expiatory Gap - draft 02.tex
+/home/bonobo/laboratory/deferred-failure.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/Aurora/recomposable-fragmentation.tex
+/home/bonobo/calculus/processing/admissibility-certificates.tex
+/home/bonobo/workshop/bounded-exposure.tex
+/home/bonobo/experiments/essay-as-pipeline.tex
+/home/bonobo/antivenom/essay/draft-research-report/research-report.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/major_projects/CrystalEconomy/cinematic-reconstruction-v6.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/essay/processing/draft-02/essay.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/standardgalactic/research/macro-economics.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle2_Renewal/essay_2_16.tex
+/home/bonobo/research/evidentiary-authority.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/projects/essay.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/spherepop/textbook/negation-before-logic.tex
+/home/bonobo/history/wave_to_continuation_dynamics.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/physics/archive/gauge-gravity-v0.tex
+/home/bonobo/old-personalinks/essay/spherepop_calculus.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/typing-tutor/essay/global-constraints.tex
+/home/bonobo/kitbash/paperbot/parliament_hydra.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/The Geometry of Outrage.tex
+/home/bonobo/diatribe/contrast-as-control.tex
+/home/bonobo/framework/load_bearing_words.tex
+/home/bonobo/workshop/shuffled-decks.tex
+/home/bonobo/framework/the-easy-phase.tex
+/home/bonobo/old-cliodynamics/hall-of-monitors.tex
+/home/bonobo/antigravity/full-series/volume-5-undemonstrated-personal-claims/schauberger-vortex.tex
+/home/bonobo/kitbash/essay/draft-02/paper.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/event-history-draft-02.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/admissibility-lab/eight_letter_keyboard.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/axioms.tex
+/home/bonobo/cutaway-reader/tract-script.tex
+/home/bonobo/antigravity/full-series/volume-4-exotic-energy-and-vacuum-theory/chernetsky-generator.tex
+/home/bonobo/laboratory/continuation-geometry/precedence-of-process.tex
+/home/bonobo/antivenom/philosophy/power-of-paranoia.tex
+/home/bonobo/memory/processing/book1-latex-source/main.tex
+/home/bonobo/laboratory/sliding-thermal-carriers.tex
+/home/bonobo/papers/tex/v3-02-meeting-summarized.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/event-history.tex
+/home/bonobo/antigravity/full-series/volume-7-companion-pieces/lightweight-body-engineering-critique.tex
+/home/bonobo/kitbash/processing/unreadability.tex
+/home/bonobo/calculus/processing/compression-fallacy.tex
+/home/bonobo/computation/xylomorphic_computation.tex
+/home/bonobo/workshop/metric.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle2_Renewal/essay_2_12.tex
+/home/bonobo/research/synchronization-monograph.tex
+/home/bonobo/kitbash/cognitive-dynamics/proof-and-countermodel/main.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/manuscripts/operator-ecology/essay.tex
+/home/bonobo/adversaria/spelled-by-ear.tex
+/home/bonobo/antigravity/full-series/volume-6-institutional-history-and-legend/hendershot-generator.tex
+/home/bonobo/github/language-evolution/admissible-reconstruction/essay.tex
+/home/bonobo/research/provenance-and-projection.tex
+/home/bonobo/laboratory/source/why-no-one-talks-backwards.tex
+/home/bonobo/calculus/experiments/prediction-before-interpretation.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/diatribe - draft 01.tex
+/home/bonobo/rhetoric/variants/vocabulary-of-acceleration-Systada.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/system/viewpoint-diversity.tex
+/home/bonobo/library/physics/physics-monograph.tex
+/home/bonobo/antigravity/full-series/volume-6-institutional-history-and-legend/tesla-suppression.tex
+/home/bonobo/kitbash/essay/paper.tex
+/home/bonobo/antigravity/full-series/volume-5-undemonstrated-personal-claims/reich-cloudbuster.tex
+/home/bonobo/standardgalactic/Music/eight-letter-keyboard.tex
+/home/bonobo/kitbash/research/math/draft-04/entropic-gravity.tex
+/home/bonobo/antigravity/full-series/volume-4-exotic-energy-and-vacuum-theory/shipov-vacuum.tex
+/home/bonobo/antigravity/full-series/volume-3-magnet-and-coil-over-unity/steorn-orbo.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/framework/fragility-metacrisis.tex
+/home/bonobo/antigravity/full-series/volume-5-undemonstrated-personal-claims/hamel-spinning-wheel.tex
+/home/bonobo/antigravity/developed/volume-2-reactionless-thrust/nassikas-thruster.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/The Hostile Interface.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/epistemology/intelligence-as-structural-compression-draft-01.tex
+/home/bonobo/workshop/the-cost-of-being-legible.tex
+/home/bonobo/spherepop/spherepop-os.tex
+/home/bonobo/interpretability/papers/event-nodes-and-texture-nodes/event-nodes-and-texture-nodes.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/rhetoric/Friction as Inoculation - Draft 02.tex
+/home/bonobo/cutaway-reader/trial/works/mem8-conscious-gaia/9efe5ae514.tex
+/home/bonobo/kitbash/workspace/operator-ecology.tex
+/home/bonobo/standardgalactic/computation-without-extraction/main.tex
+/home/bonobo/research-scope/differential-calculus-datatypes.tex
+/home/bonobo/kitbash/geometry-as-computational-infrastructure.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/manuscripts/geodesics_of_attention_v1.tex
+/home/bonobo/kitbash/physics/working/RSVP_Study_Guide - incomplete.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/astrophysics/time/draft-02/entropic-smoothing.tex
+/home/bonobo/memory/processing/constitutional-cybernetics.tex
+/home/bonobo/research-scope/local-transitions-global-admissibility.tex
+/home/bonobo/old-personalinks/working/execution history.tex
+/home/bonobo/papers/tex/v2-05-we-take-this-seriously.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/opinion/quiet_battlefield.tex
+/home/bonobo/spherepop/averaging-and-correcting/averaging_and_correcting.tex
+/home/bonobo/antigravity/developed/volume-1-original-fourteen/searl-effect.tex
+/home/bonobo/diatribe/artificial-scarcity.tex
+/home/bonobo/paracosm/entropys-edge-specification.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/PlenumHub/draft-01/monograph.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/resources/draft-01/geometric-memory.tex
+/home/bonobo/antigravity/full-series/volume-6-institutional-history-and-legend/pais-patents.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/Interface-opacity.tex
+/home/bonobo/kitbash/cosmology/generative_memory.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/Aurora/gesture-before-symbol-draft.tex
+/home/bonobo/kitbash/research/math/draft-01/entropic-gravity.tex
+/home/bonobo/kitbash/Transformation Before Representation.tex
+/home/bonobo/viable-continuation/concealment_encryption.tex
+/home/bonobo/laboratory/latency-of-evidence.tex
+/home/bonobo/alignment/conditional-optimality.tex
+/home/bonobo/calculus/interface_ecologies_v2.tex
+/home/bonobo/spherepop/textbook/remainders-and-residuals.tex
+/home/bonobo/kitbash/cursive/essay.tex
+/home/bonobo/workshop/increments.tex
+/home/bonobo/old-personalinks/identity_as_event_history-v1.tex
+/home/bonobo/research-projects/unsorted/modality-heading.tex
+/home/bonobo/adversaria/19-readers-guide-to-a-claim-page.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/PlenumHub/monograph.tex
+/home/bonobo/antigravity/developed/volume-3-magnet-and-coil-over-unity/bedini-motor.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/monograph/blockchain-critique.tex
+/home/bonobo/syntropy/processing/monotonic-continuation.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle1_Diagnosis/essay_1_05.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/diagnostic-coordinates/monograph.tex
+/home/bonobo/industrial-ecologies/admissibility-check.tex
+/home/bonobo/relief-of-explanation/relief_of_explanation.tex
+/home/bonobo/cosmology/where-fields-meet.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle1_Diagnosis/essay_1_10.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/Admissible Histories - Computational Biology.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/monograph/processing/topology_of_intention-v2.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/astrophysics/time/draft-01/entropic-smoothing.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/monograph/draft-09/monograph.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/example/recursive-continuation.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/monograph/draft-06/monograph.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/screenplay/city_of_brutes_inventory.tex
+/home/bonobo/new-project/against-the-extinction-thesis.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/monograph/processing/constraint_regimes.tex
+/home/bonobo/antigravity/full-series/volume-5-undemonstrated-personal-claims/rife-machine.tex
+/home/bonobo/drawing/making_thought_visible.tex
+/home/bonobo/interpretability/papers/recency-as-salience/recency-as-salience.tex
+/home/bonobo/diatribe/manufactured-necessity.tex
+/home/bonobo/memnet/derivatives/spherepop-algebra.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/processing/Monetization-of-Redundancy.tex
+/home/bonobo/interpretability/papers/two-channel-causal-mediation/two-channel-causal-mediation.tex
+/home/bonobo/antigravity/full-series/volume-2-reactionless-thrust/mach-effect-thruster.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/physics/cosmology/admissible-geometry-v1.tex
+/home/bonobo/alphabet/central-theorem/theorem.tex
+/home/bonobo/calculus/experiments/trig-textbook/main.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/userspace/essay.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/active-inference/surprise-minimization.tex
+/home/bonobo/kitbash/collective-intelligence/suffiency-of-local-exchange.tex
+/home/bonobo/history/Evolutionary Development.tex
+/home/bonobo/memnet/derivatives/notes_monograph.tex
+/home/bonobo/crooked-platonism/essay/formal_failure_and_ontological_overreach.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/workspace/monograph.tex
+/home/bonobo/cutaway-reader/trial/works/mem8-conscious-gaia/ac80748d01.tex
+/home/bonobo/laboratory/report/open-threads-ledger.tex
+/home/bonobo/research-projects/unsorted/unchosen-adjacency-source/unchosen-adjacency.tex
+/home/bonobo/research/sound-mimesis.tex
+/home/bonobo/cutaway-reader/trial/works/mem8-conscious-gaia/acd628d21a.tex
+/home/bonobo/computation/processing/histories-become-operators.tex
+/home/bonobo/memnet/derivatives/geometry-of-admissibility.tex
+/home/bonobo/adversaria/working/unfinishedness-monograph-outline.tex
+/home/bonobo/adversaria/monograph/companions/02-routing-is-not-adjudication.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/example/hidden-files/procedural-ontology.tex
+/home/bonobo/antigravity/full-series/volume-5-undemonstrated-personal-claims/moray-radiant-energy.tex
+/home/bonobo/calculus/experiments/orthodromic-infrastructure.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/field-dynamics-essay.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/video-player/resources/monograph-draft-01.tex
+/home/bonobo/computation/processing/continuation_geometry_monograph.tex
+/home/bonobo/library/relegated-structure.tex
+/home/bonobo/antivenom/economics/proof_terms_and_perpetual_motion.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/essay/hyperpleonastic-legibility.tex
+/home/bonobo/memnet/research/against-the-wave-machine.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/Merit without Mercy.tex
+/home/bonobo/new-repos/portable-warrant/working/when-to-stop-looking.tex
+/home/bonobo/philosophy/ecce_flyxion.tex
+/home/bonobo/alphabet/screenplay/compression_after_expansion.tex
+/home/bonobo/antivenom/unrefusable-prompts.tex
+/home/bonobo/old-personalinks/textbook/ecology-of-thought.tex
+/home/bonobo/laboratory/continuation-geometry/disposition-boundary-formalization.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/projects/constraint_closure-1.tex
+/home/bonobo/new-repos/portable-warrant/working/the-objective-as-domain.tex
+/home/bonobo/alphabet/processing/abstraction-draft-03.tex
+/home/bonobo/kitbash/research/psychology/emotions.tex
+/home/bonobo/antigravity/full-series/volume-6-institutional-history-and-legend/ufo-reverse-engineering.tex
+/home/bonobo/rhetoric/variants/vocabulary-of-acceleration-Amiri.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/Artificial Coordination.tex
+/home/bonobo/computation/processing/collapse_retention.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/ch14-sequence-and-reinterpretation.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/pipeline/pipeline_specification.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/standardgalactic/epistemology/markedness_capability.tex
+/home/bonobo/antigravity/full-series/volume-2-reactionless-thrust/depalma-n-machine.tex
+/home/bonobo/cutaway-reader/trial/works/mem8-conscious-gaia/b2f7155234.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/spherepop/textbook/refusal-structures.tex
+/home/bonobo/kitbash/monograph/essay.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/syllabus/01_how_ideas_work.tex
+/home/bonobo/research-projects/unsorted/holocoordinate-systems.tex
+/home/bonobo/computation/counterfeit-observation.tex
+/home/bonobo/diatribe/borrowed-climate.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/Homotopy and Identity.tex
+/home/bonobo/antivenom/mind/person-behind-the-interface.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/physics/processing/univalent-photonics.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/example/ecology-of-constraints.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/Agency Is Not Computation.tex
+/home/bonobo/admissibility-lab/cost_of_future_admissibility.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/epistemology/spherepop/Semantic-Consistency.tex
+/home/bonobo/memnet/governing-dynamics/oblicosm-paper.tex
+/home/bonobo/antigravity/full-series/volume-4-exotic-energy-and-vacuum-theory/kozyrev-mirrors.tex
+/home/bonobo/alignment/Identity After Authenticity.tex
+/home/bonobo/kitbash/collective-intelligence/symbolic-swarm-specification.tex
+/home/bonobo/memnet/research/epistemic-immutability.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/pipeline/what-survives-reconstruction.tex
+/home/bonobo/sandbox/gaps-observation-cannot-close.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/example/geometry-of-boredom.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/framework/unified-encodings.tex
+/home/bonobo/hyperbionic-reading/value-of-floods.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/ch17-case-studies.tex
+/home/bonobo/syntropy/processing/provenance-authorship.tex
+/home/bonobo/alignment/Identity After Authenticity - draft 01.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/processing/Bootstrapping Utopia.tex
+/home/bonobo/adversaria/monograph/companions/23-reversibility-and-standing.tex
+/home/bonobo/new-repos/portable-warrant/working/correct-relative-to-its-inputs.tex
+/home/bonobo/linguistics/substance_and_accident.tex
+/home/bonobo/kitbash/cognitive-dynamics/msdos_monograph.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/essay/drafts/monograph (7).tex
+/home/bonobo/antigravity/developed/volume-1-original-fourteen/lifters.tex
+/home/bonobo/kitbash/Ephemeral Feeds.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/pipeline/monograph - draft 02.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/admissibility-lab/processing/copies-before-originals.tex
+/home/bonobo/alignment/The Expiatory Gap.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/ch04-slots-takes-and-the-graph-of-editions.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/document/autoregression.tex
+/home/bonobo/laboratory/continuation-geometry/silence-and-reorientation.tex
+/home/bonobo/laboratory/working/structure-through-change.tex
+/home/bonobo/kitbash/infrastructure/surveillance_after_scarcity.tex
+/home/bonobo/old-personalinks/intelligence-explosion.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/manuscripts/amplitwist-cortical-columns/essay.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/cognition-research/cosmological-memory.tex
+/home/bonobo/adversaria/04-null-results-as-claims.tex
+/home/bonobo/stylometrics/roots-of-optimism.tex
+/home/bonobo/unscannable-interfaces/adversarial-epistemic-closure.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/example/against-eventless-ontology.tex
+/home/bonobo/paracosm/workspace/proof-of-god.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/epistemology/agents-and-didactic-interfaces-v01.tex
+/home/bonobo/alignment/institutional-incentives.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle1_Diagnosis/essay_1_03.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/Identity as Namespace.tex
+/home/bonobo/research-projects/textmonod-essay/monograph.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/document/admissibility_crisis.tex
+/home/bonobo/framework/order-of-arrival-draft.tex
+/home/bonobo/adversaria/05-a-contested-effect.tex
+/home/bonobo/new/essay/qcd_vacuum_dark_energy_identifiability.tex
+/home/bonobo/antivenom/metered-memory.tex
+/home/bonobo/alignment/research/abolition-of-the-button.tex
+/home/bonobo/kitbash/projects/shape-of-search.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/to_process/main.tex
+/home/bonobo/computation/processing/against_the_kitchen_sink.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/physics/monograph/incomplete.tex
+/home/bonobo/papers/tex/v2-09-cost-of-not-building-it.tex
+/home/bonobo/framework/replottable-not-rerunnable.tex
+/home/bonobo/antigravity/full-series/volume-3-magnet-and-coil-over-unity/bedini-motor.tex
+/home/bonobo/adversaria/monograph/main.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/Physics After Spacetime.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/resources/admissible-continuation.tex
+/home/bonobo/kitbash/cosmology/rsvp_cosmology-1.tex
+/home/bonobo/new-repos/portable-warrant/working/deliberate-ignorance-and-the-law.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/projects/constraint_closure-5.tex
+/home/bonobo/laboratory/processing/distinction-and-continuation/preamble.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/robotics/processing/hierarchical_continuation.tex
+/home/bonobo/memnet/perspectives/meta_ontological_reproduction.tex
+/home/bonobo/antigravity/build/grasp-program.tex
+/home/bonobo/adversaria/25-ledger-and-recoverable-distinction.tex
+/home/bonobo/research-projects/textmonod-essay/stochastic-revision-models.tex
+/home/bonobo/kitbash/cognitive-dynamics/synthetic-testimony.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/spectral-universality/spectral-universality.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/manuscripts/hidden_manifolds.tex
+/home/bonobo/stuff/semantic-trajectory-encoding.tex
+/home/bonobo/benchmark/access-before-storage.tex
+/home/bonobo/crooked-platonism/essay/rebuilding-foundations.tex
+/home/bonobo/workshop/trials.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/aphantasia/quantum-spherepop.tex
+/home/bonobo/vim-philosophy/essays/modal-editing.tex
+/home/bonobo/workshop/self-triggerable-reward.tex
+/home/bonobo/antivenom/essay/processing/contraction-of-the-possible.tex
+/home/bonobo/antivenom/economics/abolition-of-employment.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/Against Namespace Laundering - draft 01.tex
+/home/bonobo/interpretability/papers/event-nodes/event-nodes.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/essay/RSVP_Monograph_Complete_Parts_I_IV (1).tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/framework/descent-into-reality.tex
+/home/bonobo/memnet/derivatives/against-latent-fundamentalism-cogsci.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/working/function_survives_collapse.tex
+/home/bonobo/laboratory/continuation-geometry/before-we-ban-the-gene-ban-the-lawn.tex
+/home/bonobo/memnet/semantic_state.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/robotics/processing/continuation_geometry_of_circuits.tex
+/home/bonobo/workshop/retraction-is-an-operation.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/major_projects/CrystalEconomy/cinematic-reconstruction-v7.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/physics/monograph/draft-01/essay.tex
+/home/bonobo/github/language-evolution/admissible-reconstruction/main.tex
+/home/bonobo/alignment/burdens-of-proof.tex
+/home/bonobo/admissibility-lab/Nineteen_Million_Possible_Essays.tex
+/home/bonobo/admissibility-lab/Metered_Memory.tex
+/home/bonobo/old-personalinks/Introducción a Spherepop - v01.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/Admissible Histories - Cognition.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/geology/draft-03/paper.tex
+/home/bonobo/computation/moon-not-computer.tex
+/home/bonobo/playfloor/epistemology/from_synchrony_to_structure.tex
+/home/bonobo/antigravity/developed/volume-2-reactionless-thrust/depalma-n-machine.tex
+/home/bonobo/computation/beyond-the-token-budget.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle2_Renewal/essay_2_13.tex
+/home/bonobo/kitbash/physics/RSVP_Study_Guide (2).tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/manuscripts/geometry_of_constraints.tex
+/home/bonobo/old-personalinks/processing/geometry/monograph.tex
+/home/bonobo/kitbash/top-level-ontology-draft-02.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/analysis/github_activity-2.tex
+/home/bonobo/drafts/Spectacle Runtime - draft 01.tex
+/home/bonobo/rhetoric/variants/vocabulary-of-acceleration-Logico_philosophicus.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/pipeline/suggestions - 02.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/prototypes/entropys_edge.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/essay/drafts/monograph (5).tex
+/home/bonobo/calculus/experiments/empirical-paper.tex
+/home/bonobo/games/kompress-ultra/etiology-of-progress.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/Irreversibility as Architecture.tex
+/home/bonobo/cosmology/smoothness-paradox.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/monograph/processing/constraint_regimes-v1.tex
+/home/bonobo/alphabet/document/civic_simulator.tex
+/home/bonobo/memnet/marked-sheets-essay.tex
+/home/bonobo/library/astrophysics/gravity-as-entropic-descent.tex
+/home/bonobo/unscannable-interfaces/common_decency.tex
+/home/bonobo/viable-continuation/terrestrial_oxygen_history.tex
+/home/bonobo/antigravity/build/torsion-fields.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/ch10-allocation-under-change.tex
+/home/bonobo/computation/processing/correspondents_and_residents.tex
+/home/bonobo/kitbash/physics/RSVP_Study_Guide (3).tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/epistemology/agents-and-didactic-interfaces-v02.tex
+/home/bonobo/old-personalinks/History as Identity.tex
+/home/bonobo/active-inference/amortized-deliberation.tex
+/home/bonobo/interpretability/papers/mechanistic-interpretability/mechanistic-interpretability.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/ch01-space-of-possible-films.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/epistemology/spherepop/Abstraction-before-Representation.tex
+/home/bonobo/cpr-textbook/topology-of-failure.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/physics/affine-quantum-deformation-workshop.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/monograph/essay.tex
+/home/bonobo/laboratory/processing/depth_before_derivation.tex
+/home/bonobo/framework/the-location-of-chance.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/admissibility-lab/processing/intelligence-as-perspectival-convergence.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/text_as_substrate.tex
+/home/bonobo/laboratory/source/draft/emotional-differentiation-v01.tex
+/home/bonobo/history/decadence-as-transformation.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/essay/monograph.tex
+/home/bonobo/calculus/processing/boundaries-computational-objects.tex
+/home/bonobo/history/draft/repair-categories.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/research/noise-becomes-structure.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/plenumhub_repo/paper/PlenumHub.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/projects/constraint_closure.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/pipeline/publication_as_projection.tex
+/home/bonobo/workshop/teachers.tex
+/home/bonobo/kitbash/irreversible-histories.tex
+/home/bonobo/computation/altered-records.tex
+/home/bonobo/sandbox/warranted-passage.tex
+/home/bonobo/new-repos/selective-cinema/main.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/processing/abstraction-draft-04.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/paper/typed_calculus.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/resources/processing/in_progress/draft/main.tex
+/home/bonobo/hyperbionic-reading/evidentiary-decoupling.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/monograph/draft-04/monograph.tex
+/home/bonobo/workshop/manufacture-of-participation.tex
+/home/bonobo/policy-selection/draft-01/monograph.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/processing/Collective Intelligence Under Constraint.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/delta-sigma-modulators/main.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/Authoritative History - overview.tex
+/home/bonobo/research/recognition-without-understanding.tex
+/home/bonobo/kitbash/analysis/inheritance_of_possibility.tex
+/home/bonobo/laboratory/programmable-material-organization.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/futurology/xylomorphic-premise.tex
+/home/bonobo/old-personalinks/history/The History of Spherepop.tex
+/home/bonobo/kitbash/Admissibility and Renormalization.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/recursive-agency/monograph.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/resources/processing/draft/plenumhub-polyxan.tex
+/home/bonobo/laboratory/lossless-projection.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/paper/entropic-decimation.tex
+/home/bonobo/memnet/corrective-navigation/experimental-program.tex
+/home/bonobo/adversaria/monograph/companions/11-inscription-and-authority.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle1_Diagnosis/essay_1_15.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/geology/paper.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/admissibility-lab/motor_phonology.tex
+/home/bonobo/cosmology/monograph.tex
+/home/bonobo/antivenom/ethics/moral-coherence.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/framework/Cursive Galactic/unified-encodings.tex
+/home/bonobo/physiome/docs/physiome-draft-01.tex
+/home/bonobo/research/working/Effort-as-Evidence.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/cosmology/interface-analysis.tex
+/home/bonobo/memory/beyond-optimal-foraging.tex
+/home/bonobo/computation/processing/continuation_geometry.tex
+/home/bonobo/playfloor/coordinates/waves-of-collapse.tex
+/home/bonobo/laboratory/transformational_familiarity.tex
+/home/bonobo/cutaway-reader/trial/works/arranged-conditions/d920fc30bb.tex
+/home/bonobo/doomsday/selection_without_specification.tex
+/home/bonobo/under-construction/momentum-before-position.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/physics/affine-quantum-deformation-abstract.tex
+/home/bonobo/circuit-analysis/spherepop-in-action.tex
+/home/bonobo/spherepop-llm/language-model-construction.tex
+/home/bonobo/cutaway-reader/trial/works/mem8-conscious-gaia/d9e8d617b0.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/Order and Obfuscation.tex
+/home/bonobo/laboratory/continuation-geometry/synthesis-custodian-architecture.tex
+/home/bonobo/framework/rerouted-observable.tex
+/home/bonobo/adversaria/monograph/companions/01-unit-of-knowledge.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/resources/processing/in_progress/main.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/essay/drafts/monograph (8).tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/kitbash/thesis/thesis.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/arabic-flashcards/protocol-zero.tex
+/home/bonobo/cutaway-reader/trial/works/mem8-conscious-gaia/db189d364a.tex
+/home/bonobo/alphabet/drifting-scripts.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/Thermodynamic-Reachability.tex
+/home/bonobo/adversaria/09-replay-and-anchors.tex
+/home/bonobo/kitbash/processing/Draft 2.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/monograph/draft-01/monograph.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle1_Diagnosis/essay_1_09.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/essay/draft-02/monograph.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/ch05-continuity-beyond-neighbors.tex
+/home/bonobo/papers/tex/v2-03-safety-reports-to-revenue.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/monograph/monograph.tex
+/home/bonobo/old-personalinks/textbook/refusal-structures.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/essay/processing/essay.tex
+/home/bonobo/old-personalinks/Operational-Mereology.tex
+/home/bonobo/kitbash/cosmology/constraint_geometry.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/RSVP-Theory.tex
+/home/bonobo/laboratory/compaction.tex
+/home/bonobo/memnet/derivatives/against-latent-fundamentalism-academic.tex
+/home/bonobo/research-projects/paper/consistency-without-contribution.tex
+/home/bonobo/old-personalinks/working/execution history - draft 03.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/framework/beyond_prediction_error.tex
+/home/bonobo/old-personalinks/entropy_of_austerity.tex
+/home/bonobo/kitbash/paperbot/geometry-of-control.tex
+/home/bonobo/new-repos/portable-warrant/unfinished.tex
+/home/bonobo/antivenom/rhetoric/unauthorized_futures.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle1_Diagnosis/essay_1_18.tex
+/home/bonobo/kitbash/research/math/draft-05/entropic-gravity.tex
+/home/bonobo/kitbash/cognitive-dynamics/fusion-without-recovery.tex
+/home/bonobo/old-personalinks/processing/draft/intelligence-explosion.tex
+/home/bonobo/stylometrics/pdoom.tex
+/home/bonobo/superalignment/specification_is_not_realisation.tex
+/home/bonobo/laboratory/source/relativistic-longevity.tex
+/home/bonobo/research/occupational-suffering.tex
+/home/bonobo/laboratory/sproll-curriculum-bundle/monograph/sproll-monograph.tex
+/home/bonobo/framework/order-of-arrival.tex
+/home/bonobo/antigravity/build/dean-drive.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle1_Diagnosis/essay_1_11.tex
+/home/bonobo/research-projects/Personal Superintelligence.tex
+/home/bonobo/antivenom/futurology/publication-projection.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle2_Renewal/essay_2_07.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/Intelligence Is a Trajectory.tex
+/home/bonobo/kitbash/essay/knowledge-ecosystems.tex
+/home/bonobo/calculus/quantum-mechanics/self_improving_media_quines.tex
+/home/bonobo/kitbash/sandbox/essay/essay.tex
+/home/bonobo/alphabet/document/the-witness-plane.tex
+/home/bonobo/kitbash/processing/Draft 3.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/corpus.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/Flower Wars - Bounded Violence.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/pipeline/history_preserving_erasing.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/cosmology/working/resource-geometry.tex
+/home/bonobo/library/computing/magnetic-fluidic-computing.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/economics/scalable-alignment-01.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/monograph/processing/topology_of_intention-v1.tex
+/home/bonobo/antigravity/build/biefeld-brown.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/essay/processing/draft-01/essay.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle2_Renewal/essay_2_14.tex
+/home/bonobo/antigravity/full-series/volume-3-magnet-and-coil-over-unity/yildiz-motor.tex
+/home/bonobo/laboratory/consensus-without-independence.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/aphantasia/extending-aphantasia-essay.tex
+/home/bonobo/kitbash/cosmology/washout-corrections.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/ch18-open-problems.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle2_Renewal/essay_2_05.tex
+/home/bonobo/diatribe/revenue-from-weakness.tex
+/home/bonobo/antigravity/full-series/volume-4-exotic-energy-and-vacuum-theory/stanley-meyer.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/working/drafts/constraint-propagation.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/ch08-amendments-footprints-and-correction-events.tex
+/home/bonobo/old-personalinks/textbook/language_as_generator.tex
+/home/bonobo/calculus/baseline/draft/computing_as_flow.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle1_Diagnosis/essay_1_19.tex
+/home/bonobo/old-personalinks/processing/essay.tex
+/home/bonobo/kitbash/cosmology/rsvp_cosmology.tex
+/home/bonobo/kitbash/economics/essay.tex
+/home/bonobo/cutaway-reader/trial/works/cosmological-memory/e8a91f2973.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/Negative One Indexing.tex
+/home/bonobo/alphabet/roadmap/representation-without-faithfulness.tex
+/home/bonobo/laboratory/processing/glass-meridian.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/essay/RSVP_Monograph_Complete_Parts_I_III.tex
+/home/bonobo/paracosm/template.tex
+/home/bonobo/computation/abstraction/computacao_alem_dos_dados.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/essay/RSVP_Monograph_Complete_Parts_I_IV (3).tex
+/home/bonobo/kitbash/paperbot/paperbot-parliament.tex
+/home/bonobo/old-personalinks/prototypes/docs/computing-with-spherepop.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/monograph/draft-03.tex
+/home/bonobo/Centerfuge/blender-workshop/main.tex
+/home/bonobo/memnet/corrective-navigation/delayed-correction-protocol.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/manuscript/essay.tex
+/home/bonobo/kitbash/cosmology/working/draft-05/incompleteness.tex
+/home/bonobo/kitbash/physics/working/RSVP_Study_Guide.tex
+/home/bonobo/old-personalinks/Joy-of-Spherepop-draft-01.tex
+/home/bonobo/syntropy/processing/right-to-remain-unmediated.tex
+/home/bonobo/antigravity/developed/volume-1-original-fourteen/patent-antigravity.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/workspace/essay.tex
+/home/bonobo/memnet/working/propagative_reality.tex
+/home/bonobo/papers/tex/v2-02-agi-by-year.tex
+/home/bonobo/cutaway-reader/trial/works/cosmological-memory/ec1624aa36.tex
+/home/bonobo/syntropy/processing/executable-monotonic-continuation.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/essay/counterfactual.tex
+/home/bonobo/logical-connectives/essay/geometry-of-expressibility.tex
+/home/bonobo/rhetoric/variants/vocabulary-of-acceleration-shapeform.tex
+/home/bonobo/antivenom/projects/solvency_of_appearances.tex
+/home/bonobo/kitbash/research/working/draft-02/essay.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/kitbash/essay/draft-01/paper.tex
+/home/bonobo/calculus/mesoscale_matter.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/cosmology/working/distinction-geometry-core.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/Simulation as Civic Infrastructure.tex
+/home/bonobo/laboratory/continuation-geometry/earth-admissible-futures.tex
+/home/bonobo/kitbash/cosmology/working/draft-04/incompleteness.tex
+/home/bonobo/antigravity/developed/volume-1-original-fourteen/zero-point-energy.tex
+/home/bonobo/interpretability/papers/the-limits-of-interpretability/the-limits-of-interpretability.tex
+/home/bonobo/antivenom/obligation-to-grow.tex
+/home/bonobo/cutaway-reader/trial/works/mem8-conscious-gaia/ef0d9f4573.tex
+/home/bonobo/memory/selective-continuation.tex
+/home/bonobo/sandbox/evidential-dependence-and-correction.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/syllabus/02_architecture_of_ideas.tex
+/home/bonobo/repair-preserves-difference/north-setpoint.tex
+/home/bonobo/kitbash/cosmology/Axial Holonomy - draft 01.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/major_projects/CrystalEconomy/cinematic-reconstruction-v3.tex
+/home/bonobo/alignment/retroscope/manufacture-of-significance.tex
+/home/bonobo/kitbash/Ecphoric Synthesis.tex
+/home/bonobo/antigravity/full-series/volume-7-companion-pieces/walking-through-walls.tex
+/home/bonobo/workshop/pooledcorr.tex
+/home/bonobo/laboratory/deployment_native_ternary_learning.tex
+/home/bonobo/linguistics/persistence_hierarchy.tex
+/home/bonobo/new-project/divided-we-stand.tex
+/home/bonobo/viable-continuation/main.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/roadmap/flyxion_briefing.tex
+/home/bonobo/working-draft/price-of-transcendence.tex
+/home/bonobo/antigravity/full-series/volume-4-exotic-energy-and-vacuum-theory/papp-engine.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle1_Diagnosis/essay_1_04.tex
+/home/bonobo/adversaria/14-labeling-semantics-compared.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/ch09-capacity-and-robustness.tex
+/home/bonobo/laboratory/projects/sproll-monograph.tex
+/home/bonobo/kitbash/philosophy/the_charity_trap.tex
+/home/bonobo/framework/chips-that-route-chips.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/processing/The Coordination Engine.tex
+/home/bonobo/rhetoric/vocabulary-of-acceleration.tex
+/home/bonobo/algebra/the-admissible-subspace.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/computing/magnetic-fluidic-computing.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/projects/ownership-without-understanding.tex
+/home/bonobo/antigravity/developed/volume-1-original-fourteen/hutchison-effect.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/proof-specification.tex
+/home/bonobo/old-personalinks/textbook/rotation_admissibility.tex
+/home/bonobo/old-personalinks/throwing_the_game_v2.tex
+/home/bonobo/memnet/perspectives/variable-drift.tex
+/home/bonobo/antivenom/economics/sufficient_projections.tex
+/home/bonobo/old-personalinks/prototypes/docs/spherepop-haskell-tutorial.tex
+/home/bonobo/antigravity/full-series/volume-3-magnet-and-coil-over-unity/rodin-coil.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/intelligence-under-constraint.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle1_Diagnosis/essay_1_20.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/Monetization-of-Redundancy.tex
+/home/bonobo/laboratory/network-edit-licenses.tex
+/home/bonobo/adversaria/semantic-distinction.tex
+/home/bonobo/antigravity/full-series/volume-6-institutional-history-and-legend/tesla-teleforce.tex
+/home/bonobo/old-personalinks/essay/draft-01/essay.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/RSVP-Monograph/Volume-I-Foundations/main-vol1.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/Aurora/gesture-before-symbol.tex
+/home/bonobo/kitbash/generative-film/hypernormal-cinema/appC-notation-and-relation-to-the-earlier-volume.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/The Ergonomics of Prediction.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/textbook/autonomy-of-refusal-draft.tex
+/home/bonobo/adversaria/monograph/companions/12-one-claim-five-encyclopedias.tex
+/home/bonobo/old-personalinks/prototypes/canonicalization.tex
+/home/bonobo/diagnostic-coordinates/rsvp-evolution.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/active-inference/surprise-minimization-draft-01.tex
+/home/bonobo/antivenom/economics/revenue_without_returns.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/epistemology/processing/morphology-as-computation.tex
+/home/bonobo/viable-continuation/unit_of_scrutiny.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/Cycle2_Renewal/essay_2_10.tex
+/home/bonobo/alignment/notes-left-on-a-shared-board.tex
+/home/bonobo/alignment/Human in the Loop.tex
+/home/bonobo/new-repos/portable-warrant/calculus-of-disposition.tex
+/home/bonobo/drafts/Never-Predict-Noise-draft-01.tex
+/home/bonobo/workshop/errorbars.tex
+/home/bonobo/workshop/what-to-do-with-superintelligence/book.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/pipeline/merger_coordinate_legibility.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/working/drafts/function_survives_collapse.tex
+/home/bonobo/old-personalinks/processing/adaptive-trust/Adaptive_Trust_Dynamics_Corpus/index.tex
+/home/bonobo/antigravity/full-series/volume-3-magnet-and-coil-over-unity/marinov-motor.tex
+/home/bonobo/computation/epistemology/Confidence_Is_Not_Certification.tex
+/home/bonobo/antigravity/developed/volume-2-reactionless-thrust/heins-perepiteia.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/The Logic of Redundancy.tex
+/home/bonobo/kitbash/prereq_textbook.tex
+/home/bonobo/research-projects/Aurora/concurrent_engagement.tex
+/home/bonobo/research/retrospective_collapse_of_anonymity.tex
+/home/bonobo/kitbash/processing/Draft 1.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/research-projects/Constraints-without-Commitment.tex
+/home/bonobo/old-personalinks/History as Identity - v02.tex
+/home/bonobo/workshop/issuance-against-improvement.tex
+/home/bonobo/new-repos/essay-pipeline/frameworks/source-texts/persuasion.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/library/physics/monograph/draft-02/essay.tex
+/home/bonobo/old-personalinks/textbook/negation-before-logic.tex
+/home/bonobo/rhetoric/variants/vocabulary-of-acceleration-Cheiro.tex
+/home/bonobo/adversaria/07-signed-identifications.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/essay/glossfero-essay.tex
+/home/bonobo/antigravity/full-series/volume-4-exotic-energy-and-vacuum-theory/hydrino-blacklight.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/Authoritative History.tex
+/home/bonobo/laboratory/working/plenumhub-polyxan.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/projects/processing/draft-01.tex
+/home/bonobo/research-projects/unsorted/rehearsable-abstraction.tex
+/home/bonobo/kitbash/constraint_closure.tex
+/home/bonobo/kitbash/physics/constraint-accumulation-draft-01.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/human/projects/textbot.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/antivenom/boundaries/escape_velocity.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/gamma-waves/projects/draft-04/essay.tex
+/home/bonobo/kitbash/cosmology/working/draft-03/incompleteness.tex
+/home/bonobo/flyxion-corpus/sources/standardgalactic/alphabet/research/obstruction-cohomology.tex
+/home/bonobo/framework/precursor_is_not_supply.tex
