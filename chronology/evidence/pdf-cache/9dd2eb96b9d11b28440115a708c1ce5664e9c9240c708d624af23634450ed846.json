@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9dd2eb96b9d11b28440115a708c1ce5664e9c9240c708d624af23634450ed846",
+  "size_bytes": 27793,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-05T13:54:26Z",
+  "modification_date": "2025-12-05T13:54:26Z",
+  "raw_creation_date": "D:20251205135426Z",
+  "raw_modification_date": "D:20251205135426Z",
+  "pages": "1",
+  "first_page_text": "                 Executive Summary:\n   Affine Quantum Deformation and the Geometry of\n                     Awareness\n                                            Flyxion\n\n\n    The Affine Quantum Deformation Principle (AQDP) identifies a fundamental feature of quan-\ntum spacetime: the averaged affine connection differs from the Levi\u2013Civita connection of the av-\neraged metric. This difference is encoded in the Quantum Affine Shift Tensor A, derived from\nthe covariance of the metric operator. The resulting deformed Einstein equations, geodesic flow,\nand Raychaudhuri evolution describe how quantum uncertainty reshapes the causal structure of\nspacetime.\n    The Relativistic Scalar\u2013Vector Plenum (RSVP) theory extends this geometric framework to\ncognition. Semantic content is modeled by \u03a6, cognitive flow by v, and uncertainty by S, together\ninducing a semantic metric whose geometry is deformed under uncertainty. Awareness is formulated\nas the preservation of both metric and spectral invariants under the RSVP flow. This definition is\nmathematically equivalent to Markov boundary maintenance, a key construct in generative mod-\neling and neuroscience.\n    A single variational principle produces both AQDP and RSVP dynamics, revealing a shared ori-\ngin for geometric deformation and semantic coherence. Coherence and awareness arise as invariants\nof a system navigating intrinsic uncertainty, whether physical or cognitive.\n\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-05T13:54:26Z\nModDate:         2025-12-05T13:54:26Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27793 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251205135426Z\nModDate:         D:20251205135426Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27793 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

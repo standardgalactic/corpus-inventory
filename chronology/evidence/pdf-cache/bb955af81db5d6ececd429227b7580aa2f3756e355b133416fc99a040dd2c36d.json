@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "bb955af81db5d6ececd429227b7580aa2f3756e355b133416fc99a040dd2c36d",
+  "size_bytes": 459529,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-03T14:23:34-03",
+  "modification_date": "2026-05-03T14:23:34-03",
+  "raw_creation_date": "D:20260503142334-03'00'",
+  "raw_modification_date": "D:20260503142334-03'00'",
+  "pages": "43",
+  "first_page_text": "           Mesoscale Matter as Constrained Field Dynamics\n                     A Unified Framework for Structure, Transport, and Function\n\n                                                 Flyxion\n                                          Independent Researcher\n\n                                               May 3, 2026\n\n\nAbstract\n\nWe propose a unified mathematical framework for constrained field dynamics, applicable across soft\nmatter physics, biophysics, nanotechnology, materials engineering, and cosmology. Systems are repre-\nsented through a coupled field encoding structural constraint, directed transport, and configurational\naccessibility \u2014 the latter measuring the local logarithmic volume of admissible future trajectories. At\nthe mesoscale, variational free-energy functionals and dissipative evolution equations show that self-\nassembly, phase transitions, anisotropy, and structure-dependent transport arise as natural consequences\nof this coupling. Functional systems are characterized as those whose trajectories enter and remain\nwithin low-accessibility basins, where configurational options have collapsed and dynamics become\nreproducible.\nThe trajectory-aware representation is formalized using sheaf theory. The configuration sheaf encodes\nlocal field data, C\u030cech cohomology measures gluing obstruction, and system history is presented as\na composable path in the infinity-groupoid of configurations. Accessibility collapse corresponds to\ntruncation to a 1-sheaf, and in the fully collapsed limit geometric bundle structure emerges as the terminal\ndescent object of constraint. We show that Lorentz transformations act as sheaf automorphisms, that\nsuperluminal propagation is categorically obstructed by the gluing condition, and that spatial variation\nin the constraint field induces an effective metric recovering general relativity in the appropriate limit.\nExtensions to socio-technical systems formalize modular externalization and residue reuse as constraint\nredistribution. Connections to learning theory identify recency weighting as a minimal gluing obstruction\nestimator, explaining why locality constraints enable large-scale learning. A five-dimensional Ising\nsynchronization model is proposed as a cosmological extension, generating flat galaxy rotation curves,\nfilamentary structure, and gravitational lensing from coherence dynamics rather than particulate dark\nmatter.\nThe unifying result is that persistent low configurational accessibility, reduction in admissible homotopy\nclasses, vanishing higher sheaf cohomology, and emergence of a bundle description are equivalent\nsignatures of functional lock-in across all domains treated in the paper.\n\n1. Introduction: The Illusion of Disciplinary                Despite this fragmentation, a common set of\n   Boundaries                                             phenomena recurs across all of these systems: ag-\n                                                          gregation into mesoscale structures, the forma-\n                                                          tion of diffuse interfaces, anisotropic alignment\nScientific descriptions of matter at intermediate         under external forcing, and the emergence of trans-\nscales are historically partitioned across multiple       port properties that depend sensitively on mor-\ndisciplines. Emulsions and surfactant systems are         phology. These phenomena are typically treated\nstudied within colloid science; protein aggregation       as domain-specific, yet their repeated appear-\nand membrane organization within biophysics;              ance across chemically distinct systems suggests a\npolymer networks and gels within soft matter              deeper structural unity.\nphysics; nanoparticle assemblies within nanotech-\nnology; and transport-active structures within ma-          The central claim of this work is that these sys-\nterials engineering. Each domain employs its own          tems are not fundamentally distinct, but rather\nvocabulary, models, and experimental techniques.          represent different observational regimes of a\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-03T14:23:34-03\nModDate:         2026-05-03T14:23:34-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           43\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       459529 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260503142334-03'00'\nModDate:         D:20260503142334-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           43\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       459529 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

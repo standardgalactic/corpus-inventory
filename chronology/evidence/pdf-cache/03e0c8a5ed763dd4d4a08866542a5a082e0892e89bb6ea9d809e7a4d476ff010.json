@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "03e0c8a5ed763dd4d4a08866542a5a082e0892e89bb6ea9d809e7a4d476ff010",
+  "size_bytes": 177116,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-30T00:45:53Z",
+  "modification_date": "2025-12-30T00:45:53Z",
+  "raw_creation_date": "D:20251230004553Z",
+  "raw_modification_date": "D:20251230004553Z",
+  "pages": "24",
+  "first_page_text": "      From Irreversible Constraint to Metric Interface Dynamics\n                                                Flyxion\n\n                                          December 30, 2025\n\n\n                                                Abstract\n         This work develops a constraint-first formulation of fundamental physics in which the pri-\n     mary objects are globally admissible histories rather than instantaneous states evolving in time.\n     Within this framework, irreversibility is taken as primitive, and familiar structures such as\n     locality, causality, and analytic time evolution are understood as emergent properties of coarse-\n     grained interface descriptions. We show that spacetime geometry arises as the unique covariant\n     interface capable of locally compressing admissibility information, with General Relativity ap-\n     pearing as the leading-order approximation. Enforcing ultraviolet admissibility while preserv-\n     ing locality and minimal field content uniquely forces the inclusion of curvature-squared terms,\n     yielding Quadratic Gravity as an inevitable interface theory rather than a speculative exten-\n     sion. Apparent ghost pathologies are reinterpreted as reversed-causal regulator modes required\n     by interface compression, not as physical degrees of freedom.\n\n\n1    Introduction: The Failure of State-First Foundations\nModern theoretical physics is overwhelmingly formulated in a state-first language. Classical me-\nchanics, quantum mechanics, and quantum field theory all begin with the specification of a state\non a spatial hypersurface and prescribe rules for its evolution in time. Even path-integral formula-\ntions, which sum over histories, ultimately encode transition amplitudes between states defined at\ntemporal boundaries. Within this paradigm, time evolution is fundamental, analytic continuation\nis assumed to be well-defined, and causality is encoded through microscopic prescriptions such as\ntime ordering and the +i\u000f rule.\n    Despite its empirical success, this framework encounters persistent difficulties when applied to\ngravity at short distances. Perturbative quantization of General Relativity produces nonrenor-\nmalizable divergences. Attempts to regulate these divergences through higher-derivative terms\nintroduce modes that appear to violate unitarity or stability. Efforts to preserve locality, micro-\ncausality, and spectral positivity simultaneously have repeatedly failed. These problems are often\ntreated as technical obstacles requiring new degrees of freedom, additional symmetries, or radical\nreformulations.\n    This paper advances a different diagnosis. We argue that these difficulties do not arise from\nthe specific form of the gravitational action, but from a deeper mismatch between the state-first\nontology and the structural role gravity plays in physical theory. In particular, gravity is unique in\nthat it governs the geometry of spacetime itself, which already functions as a bookkeeping structure\nfor causal and dynamical relations. Treating geometry as a state evolving in time may therefore be\nconceptually inverted.\n    We propose an ontological reversal. Rather than taking states and their evolution as primitive,\nwe take the fundamental object to be a space of histories, together with a set of admissibility\nconstraints that determine which histories are physically allowed. Dynamics, causality, and locality\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-30T00:45:53Z\nModDate:         2025-12-30T00:45:53Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       177116 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251230004553Z\nModDate:         D:20251230004553Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       177116 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

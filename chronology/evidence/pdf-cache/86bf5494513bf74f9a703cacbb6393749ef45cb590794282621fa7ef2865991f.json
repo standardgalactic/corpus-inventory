@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "86bf5494513bf74f9a703cacbb6393749ef45cb590794282621fa7ef2865991f",
+  "size_bytes": 209837,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-26T18:28:51-03",
+  "modification_date": "2026-07-26T18:28:51-03",
+  "raw_creation_date": "D:20260726182851-03'00'",
+  "raw_modification_date": "D:20260726182851-03'00'",
+  "pages": "26",
+  "first_page_text": "Structural Honesty: The Preservation of Recoverable\n          Warrant Across Transformations\n\n                                       Flyxion\n                                Independent Researcher\n\n                                      July 26, 2026\n\n\n                                         Abstract\n     Structural honesty is the requirement that the apparent epistemic strength of a claim,\n representation, abstraction, or intervention not exceed the warrant supplied by its sup-\n porting structure. It is distinct from sincerity, from ordinary factual accuracy, and from\n epistemic humility considered as a personal virtue. Sincerity concerns the relationship\n between an agent\u2019s assertions and that agent\u2019s beliefs; factual accuracy concerns the rela-\n tionship between a statement and the world; structural honesty concerns the relationship\n between the apparent strength of a representation and the strength actually licensed by\n the structure beneath it. A statement can be sincere and factually correct while neverthe-\n less implying more than its evidence supports, simply by virtue of how it is presented,\n formalized, compressed, or embodied. This essay argues that a single prohibition recurs\n across an otherwise disparate set of theoretical commitments developed in the wider re-\n search program: conjecture must not be presented as theorem, local consistency must\n not be presented as global realizability, detection must not be presented as repair war-\n rant, an endpoint must not be presented as equivalent to the trajectory that produced it,\n a compressed representation must not be presented as lossless, a synthetic artifact must\n not be presented as testifying to a history it never had, an artifact must not be presented\n as though its interpretive key were unnecessary, and executability must not be presented\n as permission. Each of these is an instance of a single logical form: a weaker relation\n must not be silently promoted into a stronger one without an independent bridge prin-\n ciple that licenses the promotion. The essay traces this prohibition from its most literal\n origin, the marking of a conjecture as a conjecture, through representation, locality, in-\n tervention, provenance, compression, material artifacts, and finally refusal, arriving at a\n definition considerably more precise than \u201cdo not lie\u201d: structural honesty is the preser-\n vation of recoverable warrant across transformations, together with a prohibition against\n fabricating warrant that never existed.\n\n\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-26T18:28:51-03\nModDate:         2026-07-26T18:28:51-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       209837 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260726182851-03'00'\nModDate:         D:20260726182851-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       209837 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

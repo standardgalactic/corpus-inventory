@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b2615e2e99e3211751d33c396b5f3f94f7109e08985f17399459535eb4fe9ecb",
+  "size_bytes": 145037,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-20T17:13:09-03",
+  "modification_date": "2026-07-20T17:13:09-03",
+  "raw_creation_date": "D:20260720171309-03'00'",
+  "raw_modification_date": "D:20260720171309-03'00'",
+  "pages": "13",
+  "first_page_text": "      Repair, Not Reconstruction: On the Structure of\n    Reinforcement-Learning Adaptation in Transformers\n\n                                            Flyxion\n                                    Independent Researcher\n\n                                           July 2026\n\n\n                                            Abstract\n      A recent empirical study shows that training a single transformer layer under re-\n      inforcement learning, while every other parameter is frozen, recovers most of the\n      improvement achieved by full-parameter training, and does so consistently for lay-\n      ers concentrated in the middle of the network\u2019s depth. This article treats that find-\n      ing as a case study of a more general distinction: a system\u2019s nominal freedom to\n      be modified is not the same as its effective freedom to be improved. After stat-\n      ing the paper\u2019s results at their actual strength and identifying what they do and\n      do not establish, a repair-set formalism is introduced that expresses this distinction\n      mathematically, independent of any account of why it holds. A three-level inter-\n      action hierarchy is proposed to test whether repairs found at different layers com-\n      pose, obstruct, or jointly reach solutions unavailable to either alone. A separate,\n      explicitly speculative section then proposes one candidate mechanism, grounded\n      in prior work on residual-stream refinement and transformer interpretability, for\n      why repair-compatible directions might concentrate at intermediate depth, together\n      with a falsifiable test computable from a pretrained checkpoint alone. The formal-\n      ism is constructed to survive independently of this mechanism, whatever the test\u2019s\n      outcome.\n\n\n1    Introduction\nA system arriving at post-training is already organized: its parameters encode a func-\ntioning, if imperfect, solution produced under constraints different from those imposed\nduring subsequent reinforcement learning. It is natural to assume that improving such\na system under reinforcement learning is a matter of adjusting this organization more\nor less uniformly \u2014 that every parameter, having contributed to the pretrained solu-\ntion, is equally available to contribute to its improvement. A recent empirical study of\nlarge language models gives strong reason to reject that assumption. Training a single\ntransformer layer under reinforcement learning, while every other parameter remains\nfrozen, recovers most of the improvement achieved by training the entire model, and in a\nnumber of cases exceeds it [1]. This is true not for an isolated model or task, but across\nseven models, two model families, three reinforcement learning algorithms, and task\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-20T17:13:09-03\nModDate:         2026-07-20T17:13:09-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       145037 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260720171309-03'00'\nModDate:         D:20260720171309-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       145037 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

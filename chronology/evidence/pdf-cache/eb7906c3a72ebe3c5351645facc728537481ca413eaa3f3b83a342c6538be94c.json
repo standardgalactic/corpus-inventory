@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "eb7906c3a72ebe3c5351645facc728537481ca413eaa3f3b83a342c6538be94c",
+  "size_bytes": 83129,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-06-03T23:19:43-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20260603231943-02'00'",
+  "raw_modification_date": null,
+  "pages": "17",
+  "first_page_text": "          Repair as a Fundamental Category\n                    Toward an Ontology of Restoration\n\n                                     Flyxion\n                             Independent Researcher\n\n                                       2026\n\n                                     Abstract\n\n    Most ontologies begin with objects. Most process philosophies begin with change.\nThis essay proposes beginning with repair: the continual correction of drift by\nwhich structured systems persist through time. The argument is that repair is not\na secondary process that preserves objects already constituted, but a primary one\nwithout which objects do not exist. A chair is a temporarily successful arrest of\ngravitational collapse. A language is a repair of communicative failure. A road\nis a repair of terrain. A civilization is a repair network operating at scale. The\nfirst thesis is that failure is the default and persistence requires continuous expla-\nnation. The second is that the interesting mathematical object in any constraint-\nmaintaining system is not the admissibility manifold itself but its boundary, where\nrepair work is concentrated. The third and most radical is that objects and pro-\ncesses are themselves emergent descriptions of stable repair equilibria: what exists\nare repair equilibria maintained against degradation gradients, and everything else\n\u2014 chairs, languages, cities, species, memories \u2014 is a particular manifestation of\nthat more general phenomenon. The Relativistic Scalar-Vector Plenum field theory\ninstantiates this picture at the cosmological scale; the Yarncrawler infrastructure\nmodel instantiates it at the urban scale; the Spherepop reduction engine formalizes\nit at the computational scale.\n\n\n\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-06-03T23:19:43-02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       83129 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20260603231943-02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       83129 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

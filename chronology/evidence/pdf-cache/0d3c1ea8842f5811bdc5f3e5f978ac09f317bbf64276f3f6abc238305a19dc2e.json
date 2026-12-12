@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0d3c1ea8842f5811bdc5f3e5f978ac09f317bbf64276f3f6abc238305a19dc2e",
+  "size_bytes": 101912,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20210609)",
+  "creation_date": "2025-09-17T18:53:44-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20250917185344-02'00'",
+  "raw_modification_date": null,
+  "pages": "9",
+  "first_page_text": "    From Gossip to Chokepoint Capitalism: Cycles of\n                 Semantic Constraint\n\n                                           Flyxion\n\n                                   September 17, 2025\n\n                                           Abstract\n\n         This essay examines the persistent cultural and economic anxieties surround-\n     ing computational technologies, tracing their evolution from the 1950s discourse on\n     \u201cautomatic computers\u201d to the contemporary reality of chokepoint capitalism. Early\n     texts, such as Ned Chapin\u2019s An Introduction to Automatic Computers [Chapin,\n     1963], emphasized the human labor behind machine outputs, countering the myth of\n     autonomous \u201cgiant brains.\u201d Films like Desk Set [des, 1957] and The Creation of the\n     Humanoids [hum, 1962] dramatized these tensions, portraying computers as tools,\n     threats, or judges of human identity. Today, platform governance\u2014exemplified\n     by opaque algorithmic bans\u2014extends this lineage, granting machines not intelli-\n     gence but authority. Economically, generative infrastructures mirror containeriza-\n     tion more than the microprocessor, consolidating value into oligopolistic bottlenecks\n     [Neumann, 2025, Giblin and Doctorow, 2022]. The essay proposes a typology of\n     semantic infrastructures\u2014gossip, religion, platforms, chokepoint capitalism\u2014each\n     emerging as an entropy-smoothing mechanism that hardens into constraint. Using\n     the Relativistic Scalar Vector Plenum (RSVP) framework [Flyxion, 2025], it in-\n     troduces semantic infrastructures that metabolize contradictions, preserving scalar\n     density (\u03a6), vector flows (\u20d7v ), and entropy (S). Through historical analysis, cultural\n     critique, and categorical formalism, the essay argues for designing systems that sta-\n     bilize meaning without collapsing into chokepoints, offering a path toward a fourth\n     stage of semantic infrastructure.\n\n\nIntroduction: From Black Boxes to Bottlenecks\nSince the 1950s, computing has been shadowed by a recurring cultural anxiety: are ma-\nchines black boxes that \u201cthink\u201d or judge? Early textbooks, such as Ned Chapin\u2019s An\nIntroduction to Automatic Computers [Chapin, 1963], debunked the myth of autonomous\n\u201cgiant brains,\u201d highlighting the extensive human labor required for data preparation and\nprogramming. Yet popular imagination, fueled by speculative essays like Alan Turing\u2019s\n[Turing, 1950] and films like Desk Set [des, 1957], framed computers as potential re-\nplacements for human expertise or arbiters of identity. Today, this anxiety is no longer\nspeculative but lived: an algorithmic Facebook ban, issued without explanation or appeal,\nexemplifies machines exercising authority without comprehension.\nEconomically, a parallel cycle unfolds. The microprocessor sparked distributed experi-\nmentation, birthing new industries [Perez, 2002], while containerization streamlined trade\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20210609)\nCreationDate:    2025-09-17T18:53:44-02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       101912 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20210609)\nCreationDate:    D:20250917185344-02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       101912 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

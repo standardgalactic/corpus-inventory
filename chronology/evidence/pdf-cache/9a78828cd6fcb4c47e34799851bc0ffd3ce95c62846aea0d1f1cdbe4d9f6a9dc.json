@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9a78828cd6fcb4c47e34799851bc0ffd3ce95c62846aea0d1f1cdbe4d9f6a9dc",
+  "size_bytes": 104988,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2026-02-09T19:05:21-04",
+  "modification_date": "2026-02-09T19:05:21-04",
+  "raw_creation_date": "D:20260209190521-04'00'",
+  "raw_modification_date": "D:20260209190521-04'00'",
+  "pages": "12",
+  "first_page_text": "                                Flower Wars\n                     Compendium and Dramatis Personae\n\n                                         Flyxion\n                                   February 9, 2026\n\n\nCharacter Compendium and Dramatis Personae\nThis document accompanies the screenplay Flower Wars and is intended as a character\nbible for writing, revision, casting, and historical grounding. It consolidates all principal\nand secondary characters appearing across the existing draft, including those implied\nby structure and theme, and situates each within a coherent psychological, social, and\npolitical backstory. It should be read as an interpretive scaffold rather than a rigid\nconstraint, allowing performance and revision to discover further depth.\n\nTlacaelel\nRole: Protagonist. Imperial strategist, reformer, architect of the Flower Wars. Age\nRange: Late 20s at introduction; late life by final scenes.\n    Tlacaelel is depicted as a systemic thinker embedded within power rather than\nopposed to it. Historically attested as a key advisor to Itzcoatl and a central figure in\nMexica state ideology, the screenplay presents him less as a visionary mystic than as\na logistical and moral accountant of violence. His defining trait is not idealism but\nrefusal of waste. He experiences war not as glory or sacrament, but as a consumptive\nprocess that threatens its own preconditions.\n    Psychologically, Tlacaelel is restrained, inward, and meticulous. He speaks rarely\nand precisely, preferring numbers, calendars, and constraints to rhetoric. His conflict\nis not with the gods as such, but with human intermediaries who mistake appetite\nfor necessity. The Flower Wars emerge from his attempt to reconcile cosmology,\ndemography, and continuity into a single operational structure.\n    His arc progresses from confident system-builder to reluctant archivist. By the\nfinal act, he no longer believes in permanence, only in the value of memory. His legacy\nis not victory but proof of possibility. This characterization aligns with the thematic\nemphasis on bounded violence and historical fragility already established in the draft\n0.\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2026-02-09T19:05:21-04\nModDate:         2026-02-09T19:05:21-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       104988 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20260209190521-04'00'\nModDate:         D:20260209190521-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       104988 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

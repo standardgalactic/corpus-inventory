@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c00d914c802a6b1bd3515db5c09de6b861aeaeecc4bb549a0473e5a8bd6721fa",
+  "size_bytes": 217231,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-03-13T16:09:12-03",
+  "modification_date": "2026-03-13T16:09:12-03",
+  "raw_creation_date": "D:20260313160912-03'00'",
+  "raw_modification_date": "D:20260313160912-03'00'",
+  "pages": "21",
+  "first_page_text": "                          Geodesics of Attention\n             Cinema, Gesture, and the Geometry of Perception\n\n                                         Flyxion\n                                     March 13, 2026\n\n\n                                           Abstract\n\n     We propose a unified geometric framework in which cinema, painting, drawing, swipe-\ngesture input, and visual perception are instances of a single underlying structure: directed\nmotion through a structured spatial or perceptual field. A film is modeled as a continuous\npath through a scenario manifold S = C \u00d7 A \u00d7 L \u00d7 E whose factors encode camera\nconfiguration, actor pose, lighting, and environment. The perceptual impact of that path is\ndetermined not by its geometry in S but by its image under a rendering-and-perception map\n\u03a0 : S \u2192 P into a perceptual manifold P whose coordinates are attentional focus, revealed\nnarrative information, occlusion structure, emotional intensity, and compositional balance.\n     Our central result\u2014the Geodesic Principle of Cinematic Naturalness\u2014 states that cine-\nmatographically natural camera movements correspond to paths that locally minimize the\nperceptual action functional on P, and that the metric governing this functional is the\nFisher-Rao metric on the statistical manifold of viewer attentional distributions. Narrative\nintent is encoded as a potential function that forces paths toward perceptually salient states,\nyielding a variational equation that unifies classical editing rules (the 180-degree rule,\nmatch cuts, continuity editing, montage) as geometric constraints in P.\n     We then demonstrate that the same variational structure governs painting strokes guided\nby image-gradient fields, children\u2019s drawing as a sequential grammar of spatial action, QW-\nERTY swipe gestures as a trajectory language over a discrete keyboard manifold, and eye\nsaccades as perceptual sampling paths. The topology of gesture classes provides additional\ninvariants that explain why swipe keyboards tolerate large motor variability. We further\nargue that artistic development constitutes a progressive shift from object-graph repre-\nsentations to field-based and finally radiance-model representations of the canvas. The\nframework connects cinematography, game-engine simulation, information geometry, embodied\ncognition, and trajectory-based generative models.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-03-13T16:09:12-03\nModDate:         2026-03-13T16:09:12-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       217231 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260313160912-03'00'\nModDate:         D:20260313160912-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       217231 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

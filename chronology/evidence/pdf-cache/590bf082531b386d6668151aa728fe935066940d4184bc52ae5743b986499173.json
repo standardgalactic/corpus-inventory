@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "590bf082531b386d6668151aa728fe935066940d4184bc52ae5743b986499173",
+  "size_bytes": 189411,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-02-08T13:10:41Z",
+  "modification_date": "2026-02-08T13:10:41Z",
+  "raw_creation_date": "D:20260208131041Z",
+  "raw_modification_date": "D:20260208131041Z",
+  "pages": "11",
+  "first_page_text": "                 The Failure of Project Xanadu\n                                        Flyxion\n                                 February 8, 2026\n\n\n                                        Abstract\n\n    Project Xanadu is commonly remembered as an overambitious and impractical\nprecursor to the World Wide Web, a system whose technical complexity and prolonged\ndevelopment rendered it obsolete before it could be widely adopted. This essay argues\nthat such characterizations are incomplete. Xanadu did not fail because its core ideas\nwere mistaken, but because they were structurally incompatible with the economic,\ninstitutional, and cultural incentives that came to dominate digital infrastructure.\n    Xanadu treated hypertext not as a convenience feature but as a moral and epistemic\ncommitment. Its insistence on persistent identity, bidirectional links, and traceable reuse\nreflected a theory of information in which provenance, accountability, and historical\ncontinuity were first-class concerns. The systems that supplanted it succeeded by\ndeferring or externalizing these concerns, privileging ease of publication, speed of\nadoption, and enclosure of value over semantic rigor.\n    The essay examines why Xanadu\u2019s intellectual clarity and visible authorship may\nhave inhibited its diffusion, how later platforms reproduced fragments of its vision\nwithout its constraints, and why many contemporary failures of digital systems stem\nnot from their original architectures but from subsequent decisions driven by ego,\nownership, and control. It concludes that Xanadu\u2019s relevance lies not in its unrealized\nimplementation, but in its diagnosis of problems that have since become unavoidable.\nRevisiting its principles offers guidance for designing systems that preserve meaning\nwithout repeating the conditions that led to its historical failure.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-02-08T13:10:41Z\nModDate:         2026-02-08T13:10:41Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       189411 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260208131041Z\nModDate:         D:20260208131041Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       189411 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

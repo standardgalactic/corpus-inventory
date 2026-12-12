@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "beeacff7c101ed2114bf9cdc7aac2328847b1456438e50d88808b6505050c6cf",
+  "size_bytes": 204667,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-18T07:46:10Z",
+  "modification_date": "2025-12-18T07:46:10Z",
+  "raw_creation_date": "D:20251218074610Z",
+  "raw_modification_date": "D:20251218074610Z",
+  "pages": "4",
+  "first_page_text": "World Models, Structural Constraints, and Deterministic Histories:\n       A Unified Critique of Autoregressive Intelligence\n                                              Flyxion\n\n                                          December 2025\n\n\n1    Introduction\nRecent debates concerning the limitations of large language models have converged on a recurring\ndiagnosis. Despite their fluency and breadth of apparent competence, such systems fail in situations\nrequiring stable reasoning across time, intervention, or counterfactual dependence. Yann LeCun has\nargued that this failure is not incidental but architectural: autoregressive language models cannot\nachieve human-level intelligence because they lack world models, understood as internal systems\ncapable of representing causal structure, predicting the consequences of actions, and supporting\nplanning under constraints.\n    In parallel, Elliot Murphy\u2019s ROSE architecture advances a mechanistic account of linguistic com-\npetence grounded not in probabilistic sequence continuation but in invariant structural operations.\nSyntax, on this view, is enforced by admissibility conditions rather than statistical preference.\n    This essay argues that these critiques are not merely compatible but formally equivalent when\nexpressed at the correct level of abstraction. Both LeCun\u2019s world models and Murphy\u2019s structural\nconstraints impose the same functional requirement: the existence of an authoritative internal\nhistory that stabilizes cognition against statistical drift. Without such a history, systems may\ngenerate plausible continuations but cannot reliably distinguish between hypothetical extension\nand irreversible commitment.\n    We make this equivalence explicit by introducing a deterministic event-log formalization, which\ngrounds intelligence not in token prediction but in invariant-preserving replay. On this account,\nautoregressive models fail not because they operate over language, but because they operate entirely\nwithin a view-only loop disconnected from any authoritative causal order.\n\n\n2    LeCun\u2019s World Model Requirement\nLeCun\u2019s critique of autoregressive models is architectural rather than empirical. He does not deny\nthat such systems can approximate many human behaviors; instead, he argues that they lack the\ninternal machinery required for reliable, sample-efficient, and grounded intelligence. In particular,\nthey lack mechanisms for representing state transitions under intervention.\n    At the core of this critique is the concept of a world model. Importantly, a world model is\nnot a pixel-level simulator of the environment. Rather, it is a predictive system operating in an\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-18T07:46:10Z\nModDate:         2025-12-18T07:46:10Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       204667 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251218074610Z\nModDate:         D:20251218074610Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       204667 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

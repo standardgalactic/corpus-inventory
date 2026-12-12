@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "01df9ce5a29cd8540f4b1f06097be557d6c09893fe3cbee9013dc1fab858c7da",
+  "size_bytes": 234416,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-16T07:48:15Z",
+  "modification_date": "2025-12-16T07:48:15Z",
+  "raw_creation_date": "D:20251216074815Z",
+  "raw_modification_date": "D:20251216074815Z",
+  "pages": "10",
+  "first_page_text": "          Time as Irreversible Constraint Accumulation:\n    An Event-Based Interpretation of Proper Time, Entropy, and\n                      Dissipative Structure\n                                              Flyxion\n\n                                        December 16, 2025\n\n\n\n1    Introduction\nThe status of time in fundamental physics remains conceptually unsettled. In relativistic theories,\ntime is treated as a coordinate within a four-dimensional spacetime manifold, locally measured by\nproper time along worldlines. In statistical mechanics and thermodynamics, by contrast, temporal\nasymmetry arises through entropy production, coarse-graining, and irreversible processes. While\nboth descriptions are empirically successful, their ontological commitments appear misaligned: mi-\ncroscopic dynamics are typically time-reversal invariant, whereas macroscopic phenomena exhibit\nrobust irreversibility.\n    Historically, this mismatch has been addressed through explanatory pluralism. Relativity gov-\nerns spacetime structure and kinematics, while thermodynamics governs macroscopic evolution\nunder coarse-grained descriptions. Yet this division leaves open a deeper question: whether time\nitself is fundamental, or whether it is an emergent quantity whose physical meaning is exhausted\nby operational and thermodynamic considerations.\n    The present work advances a conservative reinterpretation. Proper time is not treated as a prim-\nitive dimension of reality, but as an emergent scalar associated with the accumulation of irreversible\nconstraints along a worldline. This proposal does not alter any dynamical equations or empirical\npredictions. Instead, it reorganizes the conceptual hierarchy of familiar physical quantities.\n\n     Proper time measures the accumulation of irreversible constraint-imposing\n     events along a worldline, enabled and bounded by entropy production.\n\n   The guiding principle is ontological compression rather than extension. No new forces, fields, or\nlaws are introduced. Instead, irreversibility is treated as physically prior to temporal measurement,\nwhile states and time parameters are treated as summaries of event structure.\n\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-16T07:48:15Z\nModDate:         2025-12-16T07:48:15Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       234416 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251216074815Z\nModDate:         D:20251216074815Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       234416 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

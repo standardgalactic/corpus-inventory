@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "31a9b76daf14cf795e7a16695ec14555b51fcf6a154d750236387fe274f9559b",
+  "size_bytes": 654553,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2026-01-25T15:12:22-04",
+  "modification_date": "2026-01-25T15:12:22-04",
+  "raw_creation_date": "D:20260125151222-04'00'",
+  "raw_modification_date": "D:20260125151222-04'00'",
+  "pages": "174",
+  "first_page_text": "               Abstraction as Reduction:\n    A Unified Account of Evaluation, Structure, and Proof\n                                            Flyxion\n\n                                      January 25, 2026\n\n\n                                           Abstract\n\n    This monograph develops a unified account of abstraction, reduction, computation, and phys-\nical law by demonstrating that these notions are mathematically identical across logic, semantics,\ncategory theory, neural architectures, and field dynamics. We begin with the elementary obser-\nvation that abstraction eliminates degrees of freedom, and show that this is formally equivalent\nto \u03b2-reduction in the lambda calculus, state-transition in Turing machines, function composition\nin neural networks, and the merge\u2013collapse dynamics of the Spherepop Calculus. Spherepop is\nintroduced as a geometric process language whose primitives naturally encode Boolean logic,\ncompositional pipelines, lambda substitution, categorical liftings, and semantic flow; we prove\nit computationally universal and identify it with the internal structure of monoidal and fibred\ncategories.\n    We then lift Spherepop into a semantic manifold whose points represent macroscopic states\nof meaning, treating Spherepop regions as fibers in a cartesian fibration. Reduction at the\ncomputational level becomes a geometric motion on this manifold; semantic abstraction is re-\nalized as a fiberwise collapse; and predictive coding appears as the natural geodesic flow of\nbelief. Extending this construction, we embed Spherepop computations into a five-dimensional\nRSVP\u2013Ising Hamiltonian, in which the scalar, vector, and entropy fields of the RSVP plenum\ncouple to spin configurations across spatial, semantic, and temporal dimensions. We show that\nreduction\u2014whether syntactic, computational, neural, or semantic\u2014 corresponds precisely to a\ndecrease in the Hamiltonian, and that the innermost evaluation rule of elementary arithmetic\n(BEDMAS/PEMDAS) is structurally identical to Spherepop\u2019s collapse rule for evaluating nested\nregions.\n    The resulting picture is a single computational-physical principle: to abstract is to reduce;\nto reduce is to compute; to compute is to follow an energy-minimizing trajectory in the plenum\nof meaning. Computation becomes a special case of geometric relaxation; neural processing,\nlambda reduction, semantic updating, and field dynamics become different coordinatizations of\nthe same underlying descent. This work therefore proposes a unifying interpretation of logic,\nphysics, and cognition: abstraction is not merely a mental act or a formal mechanism, but a\nfundamental physical process by which the universe calculates its own coherent structure.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2026-01-25T15:12:22-04\nModDate:         2026-01-25T15:12:22-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           174\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       654553 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20260125151222-04'00'\nModDate:         D:20260125151222-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           174\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       654553 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

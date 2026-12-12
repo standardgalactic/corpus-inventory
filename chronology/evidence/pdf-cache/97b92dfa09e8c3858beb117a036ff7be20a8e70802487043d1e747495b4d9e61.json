@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "97b92dfa09e8c3858beb117a036ff7be20a8e70802487043d1e747495b4d9e61",
+  "size_bytes": 217886,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-27T19:58:32-04",
+  "modification_date": "2025-11-27T19:58:32-04",
+  "raw_creation_date": "D:20251127195832-04'00'",
+  "raw_modification_date": "D:20251127195832-04'00'",
+  "pages": "22",
+  "first_page_text": "         MAGI and the Geometry of Learning:\n A Stratified Riemannian Framework Extending SGDM\n                                            Flyxion\n                                    November 27, 2025\n\n\n                                           Abstract\n          This chapter develops a geometric theory of learning based on the Manifold-Aligned\n      Generative Inference (MAGI) framework and establishes its relationship to classi-\n      cal momentum-based optimization methods, particularly Stochastic Gradient Descent\n      with Momentum (SGDM). MAGI situates learning within a Whitney-stratified Rie-\n      mannian semantic manifold that encodes coherent representational structure. The\n      dynamics employ stratified Morse potentials, tangent-space projection, and the Rie-\n      mannian exponential map to constrain motion to semantically valid directions. SGDM\n      arises as a degenerate case of MAGI when the manifold is replaced by the ambient Eu-\n      clidean space and all geometric constraints are removed. Formal definitions, lemmas,\n      propositions, and full proofs are provided, including a theorem showing that MAGI\n      strictly suppresses normal components of the gradient while SGDM permits their accu-\n      mulation. The resulting framework reveals momentum-based optimization as a special\n      case of a deeper geometric theory in which learning corresponds to constrained infer-\n      ence on a stratified manifold.\n\n\n1    Introduction\nClassical optimization methods in machine learning treat parameter spaces as undifferen-\ntiated Euclidean domains. Gradient descent and its momentum-based variants, including\nStochastic Gradient Descent with Momentum (SGDM), assume that all directions in the am-\nbient space are semantically valid and that the geometry of meaningful representation plays\nno explicit role in the learning process. The resulting algorithms are powerful but exhibit\ncharacteristic failure modes: drift into regions with no coherent interpretation, oscillation\nin directions orthogonal to underlying data manifolds, and sensitivity to local distortions of\ncoordinate systems.\n    The Manifold-Aligned Generative Inference (MAGI) framework provides a structured\nalternative. MAGI is built upon the premise that learning does not occur in an arbitrary\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-27T19:58:32-04\nModDate:         2025-11-27T19:58:32-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       217886 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251127195832-04'00'\nModDate:         D:20251127195832-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       217886 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

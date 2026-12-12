@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6c08e51b1c7384c97e4b4202925b0f8c4d2fd63e0ba15eb40ff0b2aa02c73489",
+  "size_bytes": 135073,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-15T19:35:46-03",
+  "modification_date": "2026-08-15T19:35:46-03",
+  "raw_creation_date": "D:20260815193546-03'00'",
+  "raw_modification_date": "D:20260815193546-03'00'",
+  "pages": "14",
+  "first_page_text": "    Unfinishable Games: Real-Time Structure as a Distinct\n                  Mechanism of Extraction\n                                               Flyxion\n                                      Independent Researcher\n\n                                            August 2026\n\n\n                                               Abstract\n          Criticism of exploitative game design has concentrated almost entirely on moneti-\n      zation, and above all on loot boxes, whose probability-weighted purchases have been\n      analyzed as structurally close to gambling. This essay proposes a second, analytically\n      distinct construct, structural unfinishability, present in a recognizable class of real-time,\n      globally synchronous, alliance-based multiplayer games, and argues that it extracts\n      a different resource through a different structural route than monetization does. A\n      game is structurally unfinishable for a participant when consequential state changes\n      can occur during that participant\u2019s absence, when the timing of those changes is sub-\n      stantially controlled by other players or the server rather than by the participant, when\n      the resulting losses are difficult to reverse, and when responsibility for preventing\n      those losses is socially attributed to that participant. The essay formalizes this as an\n      exposure integral over a disengagement-cost function, distinguishes it from ordinary\n      persistent-world design, and argues that the labor this structure elicits from coordi-\n      nating players becomes part of what publishers sell as retention and engagement, an\n      economic claim requiring its own defense rather than an assumed one. Last Shelter:\n      Survival is examined as a bounded case study illustrating the architecture rather than\n      as proof that every synchronous game produces identical effects. The essay closes\n      by distinguishing several possible design remedies and their respective enforcement\n      difficulties, and by arguing that monetary and temporal extraction require different\n      interventions, one addressed by probability disclosure and purchase regulation, the\n      other addressed only by redesigning the temporal and social architecture of the game\n      itself.\n\n\n1    Two Critiques, One Vocabulary\nThe last decade of criticism directed at exploitative game design has converged almost\nentirely on a single target: monetization systems that use randomized rewards to convert\nplayer spending into a variable-ratio reinforcement schedule structurally similar to a slot\nmachine. This body of criticism is substantial. Loot box mechanics have been associated\nwith problem-gambling behavior [3], and consumer-protection bodies across multiple\ncountries have characterized their sale and presentation as exploitative, particularly where\nthe games in question are accessible to minors [4]. The international legal picture, however,\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-15T19:35:46-03\nModDate:         2026-08-15T19:35:46-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       135073 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260815193546-03'00'\nModDate:         D:20260815193546-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       135073 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

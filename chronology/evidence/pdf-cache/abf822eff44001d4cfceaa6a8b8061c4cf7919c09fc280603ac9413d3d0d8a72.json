@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "abf822eff44001d4cfceaa6a8b8061c4cf7919c09fc280603ac9413d3d0d8a72",
+  "size_bytes": 385374,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-29T22:53:58-03",
+  "modification_date": "2026-05-29T22:53:58-03",
+  "raw_creation_date": "D:20260529225358-03'00'",
+  "raw_modification_date": "D:20260529225358-03'00'",
+  "pages": "33",
+  "first_page_text": " Accessibility Relaxation and Friedmann\n                Instability\nAn RSVP Reinterpretation of Cosmological Saddle Geometry\n\n                                     Flyxion\n                            Independent Researcher\n\n                                    May 2026\n\n\n                                      Abstract\n\n      We develop a reinterpretation of cosmological dynamics within the Rel-\n   ativistic Scalar\u2013Vector Plenum (RSVP) framework, establishing a precise\n   mathematical relationship between the instability structure of Friedmann\n   spacetimes and the accessibility relaxation geometry of the RSVP lamphro-\n   dyne system. The central result of Alexander, Temple, and Vogler \u2014 that\n   the critical Friedmann spacetime is an unstable saddle rest point whose\n   infinite-order instability hierarchy is controlled by a second-order eigen-\n   value condition \u2014 is recast as a theorem about a constrained accessibility\n   bundle in RSVP trajectory space. We introduce the closure depth dclosure\n   as a new invariant of accessibility bundles and prove that the Friedmann\n   instability satisfies dclosure (\u03a6c ) = 2, making it a depth-two object in the\n   CLIO constraint-closure hierarchy. The RSVP lamphrodyne functional,\n   derived from an accessibility metric and a divergence constraint, reduces\n   to the Alexander\u2013Temple\u2013Vogler STV-PDE under five explicit conditions\n   constituting a Reduction Principle. Relaxing these conditions generates\n   three families of physical corrections. The third-order redshift\u2013luminosity\n   coefficient is predicted to satisfy CRSVP = 0.3591 + \u03b7eff + 3\u00b52 \u03b1\u03a6\n                                                                    2 /4 + \u03b2\n                                                                             curl \u00b7\n          2 , \u00b53 , \u03b2 2 ), exceeding both the Alexander\u2013Temple\u2013Vogler value\n   F + O(\u03b7eff       curl\n   of +0.3591 and the \u039bCDM value of \u22120.1804. When the curl coupling\n   \u03b2curl > 0, the same entropy\u2013vorticity source \u2207S \u00b7 \u03c9 that perturbs the red-\n   shift coefficient also sources parity-odd birefringence, predicting a nonzero\n   redshift\u2013birefringence cross-correlation C\u03b2z 6= 0 absent from both \u039bCDM\n   and the Alexander\u2013Temple\u2013Vogler system.\n\n\n                                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-29T22:53:58-03\nModDate:         2026-05-29T22:53:58-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       385374 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260529225358-03'00'\nModDate:         D:20260529225358-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       385374 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

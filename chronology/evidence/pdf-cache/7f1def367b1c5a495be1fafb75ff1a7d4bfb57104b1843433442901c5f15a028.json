@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7f1def367b1c5a495be1fafb75ff1a7d4bfb57104b1843433442901c5f15a028",
+  "size_bytes": 218057,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-28T17:54:35-03",
+  "modification_date": "2026-06-28T17:54:35-03",
+  "raw_creation_date": "D:20260628175435-03'00'",
+  "raw_modification_date": "D:20260628175435-03'00'",
+  "pages": "16",
+  "first_page_text": "       Rotation Before Number:\nAdmissibility, Geometry, and the Quotient\n   Structure of Quantum Mechanics\n                                  Flyxion\n                           Independent Researcher\n\n                                 June 2026\n\n\n                                   Abstract\n\n   A recent paper by Barrios Hita, Trushechkin, Kampermann, Epping, and\nBru\u00df establishes that quantum mechanics can be formulated entirely over the\nreal numbers while reproducing all predictions of the complex theory [2]. This\nessay argues that the construction is a deep instance of a principle running\nthrough geometry, epistemology, and the theory of admissibility. The argu-\nment proceeds in three stages. First, drawing on Tristan Needham\u2019s geomet-\nric reinterpretation of complex analysis [1], we recover the claim that complex\nnumbers are compact encodings of planar rotations, and that the real formula-\ntion is not an elimination but an explanatory recovery of the generative mecha-\nnism those encodings compressed. Second, we connect this to the admissibil-\nity program: the quotient space that the paper constructs to handle composite\nsystems is precisely an admissibility quotient, collapsing distinctions that are\nrepresentationally present but physically unreachable. Third, we identify the\nnovel contribution as establishing a three-level hierarchy\u2014coordinates, rep-\nresentations, invariant structure\u2014in which physical ontology belongs to the\ndeepest layer alone. Ambiguity is conserved throughout, migrating from state\nvectors into gauge orbits. Complex numbers are not necessary to describe\nquantum mechanics; but the geometry they were encoding was always there,\nand the quotient reveals which distinctions belong to reality and which belong\nonly to description.\n\n                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-28T17:54:35-03\nModDate:         2026-06-28T17:54:35-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       218057 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260628175435-03'00'\nModDate:         D:20260628175435-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       218057 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

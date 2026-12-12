@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "826b53d15494db8e910df3eeb27aa9bf8c5fe05be39434c4514be3fc52f8430f",
+  "size_bytes": 213260,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-02-12T13:35:01Z",
+  "modification_date": "2026-02-12T13:35:01Z",
+  "raw_creation_date": "D:20260212133501Z",
+  "raw_modification_date": "D:20260212133501Z",
+  "pages": "43",
+  "first_page_text": "         Irreversibility as Architecture:\n    Physics, Computation, and the Limits of\n                Transformation\n\n                                    Flyxion\n\n                             February 12, 2026\n\n\n                                    Abstract\n\n     This document articulates the shared conceptual structure underlying a\ndiverse collection of projects spanning cosmology, mathematical physics, compu-\ntation, artificial intelligence, epistemology, governance, and speculative design.\nAlthough these projects appear heterogeneous in domain and method, they\nare unified by a single organizing thesis: structure is generated not by uncon-\nstrained possibility, but by irreversible constraint acting through entropy-limited\ntransformations.\n     The Relativistic Scalar\u2013Vector Plenum (RSVP) theory provides the physical\ninstantiation of this idea, modeling gravitation and cosmological structure as\nsmoothing dynamics within a non-expanding thermodynamic medium. Mathe-\nmatical extensions (derived-geometric formalization, AKSZ/BV quantization,\nrecursive tiling models) investigate the admissible configuration spaces and\ntransformation laws of such systems. Computational and semantic frameworks\n(TARTAN, SpherePop, EBSSC) reinterpret these dynamics as discrete rewriting,\nirreversible events, and entropy-bounded composition. Civic and AI projects\nexplore how constraint-mediated stabilization may replace optimization-centric\nparadigms in governance and machine learning. Creative and pedagogical works\ntranslate these structures into narrative, symbolic, and educational forms.\n     Across all layers, the central object of study is not equilibrium but metasta-\nbility: the maintenance of coherent form through controlled descent of entropy\nunder constraint. The present essay establishes this common foundation before\nturning, in subsequent sections, to detailed expositions of each project.\n\n\n\n\n                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-02-12T13:35:01Z\nModDate:         2026-02-12T13:35:01Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           43\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       213260 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260212133501Z\nModDate:         D:20260212133501Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           43\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       213260 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

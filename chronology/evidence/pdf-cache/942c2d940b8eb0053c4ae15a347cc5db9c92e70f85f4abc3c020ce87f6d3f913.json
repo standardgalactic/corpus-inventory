@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "942c2d940b8eb0053c4ae15a347cc5db9c92e70f85f4abc3c020ce87f6d3f913",
+  "size_bytes": 477318,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-28T17:54:27-03",
+  "modification_date": "2026-06-28T17:54:27-03",
+  "raw_creation_date": "D:20260628175427-03'00'",
+  "raw_modification_date": "D:20260628175427-03'00'",
+  "pages": "105",
+  "first_page_text": "            Negation Before Logic:\n   Inferential Fields, Orientation Reversal,\n  and the Geometry of Admissible Inference\n                                   Flyxion\n                            Independent Researcher\n\n                                  June 2026\n\n\n                                   Abstract\n    The cognitive cost of negation has been studied for decades, yet the dom-\ninant accounts remain unsatisfying. Operator-counting models predict that\nprocessing cost should increase monotonically with the number of negative\nexpressions; they do not explain why two negations can be easier than one,\nwhy cost tracks monotonicity domains rather than operator occurrence, or why\nnegated representations retain a processing signature long after the sentence\nhas been parsed. Polarity-based accounts handle some scalar phenomena but\nconflate orientation toward zero with reversal of inferential direction, which are\ndemonstrably distinct costs.\n    This paper proposes a geometric alternative. We introduce the notion of an\ninferential field F = (X, R, \u03c9, A), where X is a space of distinctions, R is an\ninferential reachability relation, \u03c9 : X \u2192 [\u22121, +1] is a continuous orientation\nfield, and A is an admissibility structure. Within this framework, negation is\nnot fundamentally a truth-value operator. It is an orientation transformation\nN : F \u2192 F satisfying N (\u03c9) = \u2212\u03c9. Monotonicity becomes a property of\nthe orientation field rather than of individual lexical items. Upward-entailing\nenvironments correspond to regions where \u03c9 > 0 and inferential reachability\nexpands; downward-entailing environments correspond to regions where \u03c9 < 0\nand reachability contracts. Processing cost is not determined by operator count\nbut by two separable quantities: the magnitude of orientation reversal and the\ncurvature of admissibility domain boundaries.\n    This decomposition yields the Orientation-Reversal Principle: the cognitive\ncost of a semantic operator is a function of the induced distortion of inferential\norientation and the local curvature of admissibility domains, not of operator\ncount. Four bodies of experimental evidence follow as consequences: the non-\nadditivity of double negation, the domain-sensitivity of monotonicity processing\ncost, the sustained effect of negation in delayed verification, and the licensing\n\n                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-28T17:54:27-03\nModDate:         2026-06-28T17:54:27-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           105\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       477318 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260628175427-03'00'\nModDate:         D:20260628175427-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           105\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       477318 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e38dc2c6b1624b86c33f1b2b69fc207121e304c6ddb5db0daf534d4ad2fb9ac8",
+  "size_bytes": 250929,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-02-01T16:57:16Z",
+  "modification_date": "2026-02-01T16:57:16Z",
+  "raw_creation_date": "D:20260201165716Z",
+  "raw_modification_date": "D:20260201165716Z",
+  "pages": "15",
+  "first_page_text": "              The Ergonomics of Prediction:\n   Gesture, Ergodicity, and the Cost of Micro-Friction in\n                 Trace-Based Keyboards\n                                           Flyxion\n\n                                      February 1, 2026\n\n\n                                           Abstract\n\n    Gesture-based keyboards are often treated as a mature and largely solved interface problem:\nthe user traces a word-shaped path, the system predicts the intended token, and text entry\nproceeds at conversational speed. Yet sustained use reveals that the quality of a predictive\nkeyboard is not determined by raw accuracy alone. It emerges from a constellation of interaction\nproperties: how prediction behaves under ambiguity, how errors are surfaced and corrected, how\nediting operations are composed, and how often the interface introduces micro-frictions that\ninterrupt cognitive flow.\n    This essay offers a comparative analysis of trace-based keyboards through the lens of long-\nterm expert use, focusing primarily on the now-discontinued Swype keyboard and its successor\necosystem, particularly Microsoft SwiftKey. I argue that Swype embodied a more coherent\ngesture-first design philosophy, characterized by convergent prediction, transparent correction,\nand a compact gesture-based editing language. SwiftKey, by contrast, prioritizes feature accu-\nmulation and conversational priors\u2014such as aggressive auto-spacing and capitalization\u2014at the\ncost of increased correction overhead, especially in technical writing contexts involving code,\nfilenames, identifiers, and low-ergodicity strings.\n    Central to the analysis is the concept of ergodicity as an interaction analogy: some words\nand tokens can be reliably reconstructed from noisy gesture traces, while others demand lit-\neral transcription. When keyboards fail to distinguish between these regimes, they impose a\ncontinuous tax on attention through forced supervision and repetitive correction. Drawing on\nhistorical context, platform economics, and interface ergonomics, the essay situates the decline\nof Swype within a broader pattern of interface capture, in which highly fluent, customizable\ntools are marginalized in favor of standardized defaults that preserve manageable inefficiency.\n    The argument is not retrospective or aesthetic. Rather, it treats trace-based keyboards as\na revealing case study in how predictive systems succeed or fail as cognitive tools. In doing\nso, it proposes criteria for evaluating gesture interfaces that extend beyond accuracy metrics to\ninclude trust, convergence, editability, and the preservation of thought-in-motion.\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-02-01T16:57:16Z\nModDate:         2026-02-01T16:57:16Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       250929 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260201165716Z\nModDate:         D:20260201165716Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       250929 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

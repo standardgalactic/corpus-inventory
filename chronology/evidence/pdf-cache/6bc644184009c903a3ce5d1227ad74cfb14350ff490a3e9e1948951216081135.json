@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6bc644184009c903a3ce5d1227ad74cfb14350ff490a3e9e1948951216081135",
+  "size_bytes": 184804,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-04-02T11:04:20Z",
+  "modification_date": "2026-04-02T11:04:20Z",
+  "raw_creation_date": "D:20260402110420Z",
+  "raw_modification_date": "D:20260402110420Z",
+  "pages": "24",
+  "first_page_text": "     Joint Embedding Predictive\n           Architectures as\nAmortized Constraint Satisfaction in the\n  Relativistic Scalar\u2013Vector Plenum\n                                    Flyxion\n                             Independent Researcher\n\n                           Technical Note, April 2026\n\n\n\n                                    Abstract\n\n     Recent joint embedding predictive architectures (JEPA) have been proposed\n  as a foundation for representation learning based on latent predictability\n  rather than generative reconstruction. This note demonstrates that such\n  architectures arise naturally as a restricted and amortized instance of the\n  Relativistic Scalar\u2013Vector Plenum (RSVP) framework. By identifying encoder\n  mappings with sensor projections of an underlying field configuration and\n  interpreting latent prediction as a consistency condition across projections,\n  JEPA objectives are shown to correspond to variational constraint satisfaction\n  over admissible field configurations. Collapse phenomena are reinterpreted as\n  entropy-degenerate minima, and standard regularization techniques emerge as\n  finite-sample surrogates for structural entropy constraints. The connection is\n  made precise through a commutative projection diagram, a formal collapse\n  lemma, and a strengthened approximation proposition with explicit error\n  bounds. The relationship between several named self-supervised learning\n  methods and RSVP subsections is then charted, showing that JEPA, BYOL,\n  VICReg, and Barlow Twins all correspond to different parametric choices\n  within a single RSVP consistency functional. This establishes JEPA not as an\n  isolated architectural design but as a computational realization of a broader\n  field-theoretic principle, and suggests that the space of valid self-supervised\n  learning objectives is systematically organized by the structure of RSVP\n  admissibility.\n\n\n\n\n                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-04-02T11:04:20Z\nModDate:         2026-04-02T11:04:20Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       184804 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260402110420Z\nModDate:         D:20260402110420Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       184804 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

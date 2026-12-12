@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "98b6a630a1be7a971854c72989b6b6abd20d599d2891d5222d08f549d9a70d8d",
+  "size_bytes": 378984,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-31T20:38:55-03",
+  "modification_date": "2026-05-31T20:38:55-03",
+  "raw_creation_date": "D:20260531203855-03'00'",
+  "raw_modification_date": "D:20260531203855-03'00'",
+  "pages": "52",
+  "first_page_text": "                      Hidden Manifolds\n         Optimal Transport, Accessibility Landscapes,\n               and the Reconstruction of Constraint\n\n\n                                    Flyxion\n                            Independent Researcher\n\n\n\n                                     Abstract\n\nObservable flows are rarely fundamental. What we observe are movements\u2014\nof goods, people, information, or probability mass\u2014while what we seek are\nthe hidden constraint fields that make certain trajectories admissible and oth-\ners impossible. This essay develops that thesis through a detailed examina-\ntion of two papers on optimal transport (OT) and its inverse: a 2026 Nature\nCommunications study by Gaskin, Demirel, Wolfram, and Duncan applying\nneural inverse OT to global agricultural trade, and a 2019 paper by Stuart\nand Wolfram establishing the Bayesian foundations of inverse OT with ap-\nplications to migration flows. Both papers demonstrate that OT constitutes a\ngenuine substrate theory for flow phenomena, outperforming covariate-based\ngravity models by treating cost as something inferred from structure rather\nthan assumed from covariates. The gravity model tradition, we argue, exem-\nplifies a grammar approach: it parameterizes the cost landscape using observ-\nable proxies\u2014distance, tariffs, language, colonial ties\u2014and declares the cost\nderived. OT is a substrate: it recovers cost from the flows themselves. But OT\nas deployed in both papers is a static substrate. It identifies the cost matrix at a\nmoment but provides no equations governing its temporal evolution. We de-\nvelop a field-theoretic completion using the Relativistic Scalar-Vector Plenum\n(RSVP) theory, in which the cost field Cij (t) is the coarse-grained scalar con-\nstraint field \u03a6, the transport plan Tij is the discretized vector flow v, and the\nentropy regularization \u2212\u03b5H(T ) is the accessibility field S performing genuine\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-31T20:38:55-03\nModDate:         2026-05-31T20:38:55-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           52\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       378984 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260531203855-03'00'\nModDate:         D:20260531203855-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           52\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       378984 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

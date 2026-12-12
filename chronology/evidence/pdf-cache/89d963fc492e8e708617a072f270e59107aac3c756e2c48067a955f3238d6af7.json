@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "89d963fc492e8e708617a072f270e59107aac3c756e2c48067a955f3238d6af7",
+  "size_bytes": 66046,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-09-18T09:57:56-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20250918095756-02'00'",
+  "raw_modification_date": null,
+  "pages": "4",
+  "first_page_text": "     Geometric Memory as Trajectory Influence on a\n                Generative Substrate\n\n                                         Flyxion\n\n                                 September 18, 2025\n\n                                         Abstract\n\n          This essay presents a geometric model of memory as trajectories influencing\n     a generative substrate, formalized as a smooth manifold of meaning-states. Un-\n     like static storage, memory is modeled as paths that bias future dynamics via a\n     nonlocal-in-time flow, integrating past influences through a kernel-weighted paral-\n     lel transport. The substrate evolves under a Riemannian metric, with curvature and\n     torsion shaping convergence and reinterpretation. Plasticity updates the metric and\n     connection based on past trajectories, embedding habitual paths as low-resistance\n     channels. The model ties to the Relativistic Scalar Vector Plenum (RSVP) frame-\n     work, mapping scalar density (\u03a6), vector flows (\u20d7v ), and entropy (S) to memory\n     processes. Testable predictions include geodesic reuse, curvature-habit links, and\n     kernel-driven recall effects. A discrete version aligns with large language models\n     (LLMs), offering a computationally tractable implementation. The model reframes\n     memory as regenerative reconstruction, not retrieval, with implications for cogni-\n     tion, AI, and semantic infrastructures.\n\n\n1    Substrate and State\nConsider a smooth manifold M representing \u201cmeaning-states\u201d (e.g., neural activations,\nLLM embeddings, or RSVP fields). A system\u2019s state at time t is x(t) \u2208 M, with local\ncoordinates xi and a Riemannian metric gij (x) quantifying semantic distances. A gener-\native drift field F : M \u2192 T M encodes default evolution, reflecting grammar, physics, or\npolicy priors. Formally:\n\n                           x\u0307(t) = F (x(t)) + additional terms,\n\nwhere F drives the substrate\u2019s intrinsic dynamics, akin to autoregressive priors in cogni-\ntion or LLMs [Vaswani et al., 2017].\n\n\n2    Memory as Trajectory Influence\nMemory is not a static snapshot but a trajectory x(\u03c4 ), \u03c4 \u2208 [0, t], that biases future\nevolution. Recall is a nonlocal-in-time flow:\n                             \u222b t\n          x\u0307(t) = F (x(t)) +     K(t, \u03c4 ; x(t), x(\u03c4 )) U (x(\u03c4 ) \u2192 x(t)) x\u0307(\u03c4 ) d\u03c4 + \u03be(t),\n                             0\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-09-18T09:57:56-02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       66046 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250918095756-02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       66046 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5653ccc93500f95e3689f9527f3fe9548abeaec8784e4aa5cdce940858b8ff7f",
+  "size_bytes": 182194,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-15T06:00:52-03",
+  "modification_date": "2026-08-15T06:00:52-03",
+  "raw_creation_date": "D:20260815060052-03'00'",
+  "raw_modification_date": "D:20260815060052-03'00'",
+  "pages": "15",
+  "first_page_text": "                 From Verification to Commitment:\n    Histories, Repair Warrants, and Admissible Continuation in\n                         Agentic Systems\n\n                                                   Flyxion\n\n                                                    2026\n\n                                                   Abstract\n          Recent work on agentic systems has begun to move beyond evaluating isolated model outputs\n      toward reasoning about persistent operational state, temporally extended failure, and the repair\n      of representations. This transition is necessary but incomplete. A system may verify a constraint\n      without thereby possessing grounds to intervene; it may detect a failure without identifying an\n      admissible repair; and it may validate a repair without acquiring authority to commit its result.\n      This article develops a constraint-first account of agentic continuation organized around five\n      distinct objects: retained history, diagnosis, an admissible continuation set, a repair warrant, and\n      commitment. The account is developed through a critical synthesis of formal verification over\n      operational data, trajectory-based failure detection, LLM-guided constraint-model reformulation,\n      and subtractive approaches to human-judgment preservation. The resulting architecture, CLIO,\n      treats verification as a restriction on possible continuation rather than an automatic license\n      for action. It distinguishes vertical repair within a representation from horizontal repair of\n      the representation itself, and it treats null intervention as a positive outcome when diagnostic\n      evidence is insufficient to select among surviving possibilities. The central claim is that safe\n      agentic action requires explicit non-implications between detection, repair, and commitment.\n\n\n1    Introduction\nThe usual semantic unit of language-model evaluation is an output. A response is judged correct or\nincorrect, a tool call permitted or forbidden, or a final answer compared with a reference. This unit\nbecomes inadequate once an agent acts through tools on persistent data. A tool call changes the\nstate in which later calls are interpreted. Its significance is therefore neither exhausted by its textual\nform nor fixed at the moment of issue. The same call may be harmless, necessary, redundant, or\ndestructive depending on the history that precedes it and the continuations it makes reachable.\nRecent research reflects a corresponding movement from output-centered evaluation toward his-\ntories and transition systems. Mercado and Lomuscio formalize agents operating over relational\noperational data and verify requirements over the transition systems induced by their policies\nand tools [1]. Dubey detects failures from temporal execution telemetry and shows that historical\ninformation becomes increasingly useful as a failed trajectory develops [2]. Voboril and Szeider\npermit an LLM agent to reformulate a constraint model while testing proposed formulations against\nthe original problem [3]. Chen argues that assistance should sometimes remove impermissible\npossibilities without selecting a preferred outcome on a person\u2019s behalf [4]. Together, these works\nreveal a shared transition from isolated choice to constrained continuation.\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-15T06:00:52-03\nModDate:         2026-08-15T06:00:52-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       182194 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260815060052-03'00'\nModDate:         D:20260815060052-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       182194 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

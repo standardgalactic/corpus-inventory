@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "177aa8bb77cf0737b6589c4c56ed07ef8474b311c641c61ed55ca4dcf50edd9a",
+  "size_bytes": 245448,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-26T20:09:47-03",
+  "modification_date": "2026-04-26T20:09:47-03",
+  "raw_creation_date": "D:20260426200947-03'00'",
+  "raw_modification_date": "D:20260426200947-03'00'",
+  "pages": "24",
+  "first_page_text": "       Biodiversity as Infrastructure\n          Toward the Universalization of Living Roofs:\nA Thermodynamic and Ecological Argument for Architectural\n                                  Necessity\n\n\n                                   Flyxion\n\n                                     2025\n\n                                   Abstract\n\n  Roofs are not passive coverings. They are interfaces under sustained flux\u2014\n  receiving solar radiation, precipitation, and atmospheric exchange continu-\n  ously and without interruption. Any such interface must resolve its inputs\n  through physical processes; there is no third option. This essay argues\n  that conventional inert roofing constitutes a thermodynamically degenerate\n  configuration: one that suppresses the dissipation channels available to the\n  interface, forcing imposed gradients into pathological modes that destabilize\n  both the building and the city. To make this precise, we define a unified\n  interface state vector X = (\u03a6T , \u03a6W , \u03a6E , \u03a6A , \u03a6I ) encoding flux-processing\n  capacity across thermal, hydrological, ecological, atmospheric, and informa-\n  tional channels, and show that the inert roof corresponds to a rank-deficient\n  configuration of the associated dissipation operator D(X). Living roofs are\n  not an improvement on inert roofs but the minimal full-rank configuration\n  required for stable coupling between built environments and the ecological,\n  hydrological, and atmospheric systems in which they are embedded. The\n  universalization of living roofs is therefore not a policy recommendation but\n  a structural consequence of the constraints governing any interface under\n  sustained environmental flux.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-26T20:09:47-03\nModDate:         2026-04-26T20:09:47-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       245448 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260426200947-03'00'\nModDate:         D:20260426200947-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       245448 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2c5c4461baf873df1f33fbc9247b77580484369d5066d0b4134d148ebb5e951c",
+  "size_bytes": 140389,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-03-06T12:39:18Z",
+  "modification_date": "2026-03-06T12:39:18Z",
+  "raw_creation_date": "D:20260306123918Z",
+  "raw_modification_date": "D:20260306123918Z",
+  "pages": "21",
+  "first_page_text": "               History as Identity:\n       The Append-Only Algebra of Spherepop\n                                       Flyxion\n\n                                   March 6, 2026\n\n\n                                       Abstract\n\n   Spherepop is a computational framework whose defining departure from conven-\ntional models lies in its treatment of irreversibility as constitutive rather than inci-\ndental. Where standard semantic accounts collapse a computation to its observable\noutput\u2014discarding the path by which that output was reached\u2014Spherepop preserves\nthe ordered sequence of exclusions that produced the outcome and treats that sequence\nas the primary object. This essay develops the formal structure underlying this com-\nmitment alongside intuitive analogies drawn from everyday decision making, cooking,\nversion control, and human cognition. We introduce a minimal state representation\nconsisting of a residual option space and an accumulated commitment history, define\nthree primitive operators\u2014Pop, Bind, and Collapse\u2014and show that the resulting\nalgebra is essentially a free history category whose morphisms are finite sequences of\nirreversible commitments rather than equivalence classes of traces. The contrast with\ntraced monoidal categories is examined in detail: where the trace operator abstracts\nover internal computation by collapsing feedback into a fixed-point morphism, Sphere-\npop refuses that identification and elevates the internal path to first-class status. The\nidentity of a Spherepop process is therefore its causal history, not its input-output\nrelation. We argue that this makes Spherepop the natural categorical semantics for\nsystems in which provenance, auditability, and ordered commitment matter\u2014systems\nwhose mathematical structure is precisely that of event-sourced append-only logs.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-03-06T12:39:18Z\nModDate:         2026-03-06T12:39:18Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       140389 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260306123918Z\nModDate:         D:20260306123918Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       140389 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "da071bfe8ca1a7816c3fea23757a62f1356fb444a56ec5b6ba0a3066017d3500",
+  "size_bytes": 123679,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2026-02-09T19:21:24-04",
+  "modification_date": "2026-02-09T19:21:24-04",
+  "raw_creation_date": "D:20260209192124-04'00'",
+  "raw_modification_date": "D:20260209192124-04'00'",
+  "pages": "17",
+  "first_page_text": "                         Bounded Violence\n                    An Interpretive Essay on Flower Wars\n\n\n                                       Flyxion\n\n                                 February 9, 2026\n\n\n\nIntroduction\nFlower Wars is not, at its core, a historical drama about the Mexica empire. It is\nan inquiry into whether violence can be made locally tractable without becoming\nglobally catastrophic. The historical setting provides a rare and unusually explicit case\nstudy of an attempted solution: the ritualization, calendrical scheduling, and mutual\nrecognition of war as a bounded practice. This essay interprets the screenplay through\na set of theoretical commitments that recur across my broader work: constraint-before-\ncontent, local solvability versus global dysfunction, and the idea that institutions are\nnot abstractions but embodied control systems whose failure modes are structural\nrather than moral.\n\nThe Flower Wars function in the narrative as a deliberately engineered constraint\nsurface. They are not peace. They are an attempt to transform unconstrained gradient\ndescent into a controlled oscillation. Violence is not eliminated; it is phase-locked.\n\n\n\nProvenance and First Encounter\nThe origin of this project is not academic, and not clean. It begins with a book that\nwas already decaying.\n\nI was given a moldy paperback by an old man on an island off the coast of Mexico. It\nwas not offered ceremoniously. It emerged from a stack of other books\u2013sun-warped,\nsalt-stained, pages swelling slightly from years of humidity. The cover was faded, the\nglue in the spine failing. It smelled unmistakably of mildew and time. He told me,\ncasually, that it was about Tlacaelel. That was all.\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    2026-02-09T19:21:24-04\nModDate:         2026-02-09T19:21:24-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       123679 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20260209192124-04'00'\nModDate:         D:20260209192124-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       123679 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

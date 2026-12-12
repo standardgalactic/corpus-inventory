@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "35794dece60c25b7fefa69716ef27e0ad1d4803fbf20c459fbd93d7268a5e8e9",
+  "size_bytes": 98454,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-03-16T18:25:57Z",
+  "modification_date": "2026-03-16T18:25:57Z",
+  "raw_creation_date": "D:20260316182557Z",
+  "raw_modification_date": "D:20260316182557Z",
+  "pages": "10",
+  "first_page_text": "Preliminary Analysis of Developer Activity and\n            Language Ecosystems\n      in a Large GitHub Follow Network\n                                   Flyxion\n                              March 16, 2026\n\n\n                                   Abstract\n     This report presents preliminary findings from a large-scale observational\n study of developer activity within a GitHub follow network. Using the GitHub\n GraphQL API, we collect activity metadata for accounts followed by a single\n user whose follow graph exceeds one million accounts. Each account is classified\n as active or inactive based on the recency of pushes to public repositories, and\n the dominant programming language of the most recently updated repository\n is recorded.\n     Analysis of the first \u223c 150,000 accounts reveals systematic differences in\n activity levels across programming language ecosystems. The overall active\n fraction is approximately 0.589. Newer ecosystems such as Astro, Rust, and\n TypeScript exhibit activity ratios above 0.83, while older ecosystems such\n as Ruby and Java fall near 0.44\u20130.51. Unexpectedly, the developer survival\n curve is not monotonically decreasing: active fractions decline from account\n ages zero through eleven years, reaching a minimum near 0.52, and then rise\n steadily for accounts aged twelve to seventeen years, recovering to fractions\n above 0.66. This U-shaped pattern suggests that the oldest GitHub accounts\n in the dataset are disproportionately held by developers who have remained\n continuously active since the platform\u2019s earliest years. These results provide\n an empirical snapshot of the structure and generational stratification of open\n source developer communities.\n\n\n\n\n                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-03-16T18:25:57Z\nModDate:         2026-03-16T18:25:57Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       98454 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260316182557Z\nModDate:         D:20260316182557Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       98454 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

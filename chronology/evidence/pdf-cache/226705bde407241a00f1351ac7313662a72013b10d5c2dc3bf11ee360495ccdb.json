@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "226705bde407241a00f1351ac7313662a72013b10d5c2dc3bf11ee360495ccdb",
+  "size_bytes": 160047,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-03-04T02:56:55Z",
+  "modification_date": "2026-03-04T02:56:55Z",
+  "raw_creation_date": "D:20260304025655Z",
+  "raw_modification_date": "D:20260304025655Z",
+  "pages": "27",
+  "first_page_text": "             Execution, History, and Reduction:\n    Toward a Minimal Operational Kernel of Computation\n                                                  Flyxion\n\n                                             March 4, 2026\n\n\n                                                  Abstract\n\n          Modern computational theory frequently treats programs as static objects whose meaning\n       is determined by membership relations over sets of states. Yet real systems operate through\n       irreversible event histories rather than through timeless configurations. This essay proposes\n       and develops a minimal operational kernel in which event histories constitute the primary\n       structure of computation, while states and abstractions emerge as derived reductions of those\n       histories. Three primitive operations govern this kernel: extension, which appends events to\n       histories and so realizes execution; merge, which reconciles compatible histories through a\n       join-like operation; and reduction, which compresses histories into derived representations\n       through controlled information loss. From the interaction of these operations arise deterministic\n       replay, distributed convergence, log-structured computation, and constraint-driven dynamics.\n       The algebra induced by these operations is shown to correspond to a join-semilattice structure\n       over a partially ordered space of histories, admitting a monotone potential whose descent char-\n       acterizes execution. The framework thereby replaces set-theoretic membership with replayable\n       construction histories, providing a unified account of execution, composition, and abstraction\n       applicable both to contemporary computational architectures and to physical systems governed\n       by locally propagated constraints.\n\n\n\nContents\n1    The Failure of State Ontology                                                                         3\n     1.1 The Snapshot Assumption and Its Discontents . . . . . . . . . . . . . . . . . . . .               3\n     1.2 The Erasure of Causal Structure . . . . . . . . . . . . . . . . . . . . . . . . . . .             4\n     1.3 The Irreversibility of Execution . . . . . . . . . . . . . . . . . . . . . . . . . . . .          4\n     1.4 Toward an Event-Historical Ontology . . . . . . . . . . . . . . . . . . . . . . . .               5\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-03-04T02:56:55Z\nModDate:         2026-03-04T02:56:55Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       160047 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260304025655Z\nModDate:         D:20260304025655Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       160047 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

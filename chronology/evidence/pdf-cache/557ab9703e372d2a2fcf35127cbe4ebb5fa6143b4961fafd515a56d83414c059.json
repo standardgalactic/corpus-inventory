@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "557ab9703e372d2a2fcf35127cbe4ebb5fa6143b4961fafd515a56d83414c059",
+  "size_bytes": 82656,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-01-12T13:10:02Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260112131002-00'00'",
+  "raw_modification_date": null,
+  "pages": "14",
+  "first_page_text": "                When Engagement Stops Pointing:\n        Goodhart\u2019s Law and the Collapse of Social Discovery\n                                                   Flyxion\n\n                                             January 12, 2026\n\n\n                                                   Abstract\n          Goodhart\u2019s law states that when a measure becomes a target, it ceases to be a good measure.\n      This principle offers a unifying explanation for a range of failures observed in engagement-driven\n      social platforms. Metrics such as likes, follows, comments, and tags were originally introduced\n      as proxies for interest, relevance, and social connection. Once these proxies became targets for\n      optimization and monetization, their informational value degraded.\n          This essay argues that Facebook\u2019s engagement-optimized architecture has rendered the plat-\n      form increasingly ineffective for discovery-based tasks such as dating, collaboration, and interest\n      alignment. Practices including follow-for-follow networks, engagement farming, broadcast tag-\n      ging, and identity performance emerge not as abuses but as rational adaptations to metric pres-\n      sure. As a result, signals that once pointed toward shared interest or interpersonal address now\n      primarily indicate algorithmic success.\n          Drawing analogies from classroom assessment, early online forums, and contemporary plat-\n      form dynamics, the paper shows how metric capture produces defensive behavior, false address-\n      ability, and the erosion of trust. The failure is structural rather than moral: users adapt sensibly\n      to incentives that reward reaction over relevance. The essay concludes that restoring meaning-\n      ful discovery requires limiting what can be optimized and reestablishing a separation between\n      measurement, reward, and social address.\n\n\n1 Introduction\nGoodhart\u2019s law states that when a measure becomes a target, it ceases to be a good measure. Orig-\ninally formulated in the context of economic policy, the principle has proven broadly applicable to\ncomplex adaptive systems in which quantitative proxies are used to guide behavior. Social media\nplatforms represent one such system. Metrics such as likes, follows, comments, and shares were ini-\ntially introduced as rough indicators of interest, relevance, and social connection. Over time, however,\nthese indicators have been elevated from descriptive signals to optimization targets.\n     Facebook, in particular, has built an ecosystem in which engagement functions simultaneously as\na measure of success, a mechanism of distribution, and a unit of monetization. Content is promoted\nnot on the basis of shared interest or interpersonal relevance, but according to its ability to generate\nmeasurable reactions. As creators adapt to these incentives, the meaning of engagement itself changes.\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-01-12T13:10:02Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       82656 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260112131002-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       82656 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

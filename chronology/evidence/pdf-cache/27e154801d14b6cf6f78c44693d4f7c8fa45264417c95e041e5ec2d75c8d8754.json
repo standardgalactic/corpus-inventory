@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "27e154801d14b6cf6f78c44693d4f7c8fa45264417c95e041e5ec2d75c8d8754",
+  "size_bytes": 156737,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-02T17:53:35-03",
+  "modification_date": "2026-05-02T17:53:35-03",
+  "raw_creation_date": "D:20260502175335-03'00'",
+  "raw_modification_date": "D:20260502175335-03'00'",
+  "pages": "20",
+  "first_page_text": "                       The Quiet Battlefield:\n   Algorithmic Governance and the Violence of the Mundane\n\n\n                                 Flyxion\n                         Independent Researcher\n\n                              May 2, 2026\n\n\n                                 Abstract\n\nPublic anxiety about artificial intelligence and lethal violence concentrates\nalmost exclusively on the figure of the autonomous weapon: the drone that\nselects its own targets, the robotic system that pulls its own trigger. This\nanxiety is not irrational, but it is radically misdirected. The delegating of\nlife-and-death decisions to algorithmic systems is not a future danger to\nbe forestalled; it is a present condition to be reckoned with. Through the\nmanagement of food subsidies, housing eligibility, medical coverage, labor\nallocation, bail determinations, sentencing recommendations, child welfare\ninvestigations, and predictive policing, governments and institutions al-\nready delegate decisions of survival and confinement to automated systems\noperating largely beyond democratic accountability. This essay makes four\nrelated arguments. First, the concept of autonomy in the AI ethics debate\nshould be decoupled from its exclusive association with kinetic weapons\nsystems: a system is autonomous in the morally relevant sense whenever\nthe effective decision boundary lies upstream of any human who could\nmeaningfully alter it. Second, even when attention is directed at the correct\ndomain, the vocabulary used to describe its harms is analytically insuffi-\ncient: the term \u201cbias\u201d collapses coverage error, optimization asymmetry,\ndecision miscalibration, and institutional delegation into a single charge,\nmisdirecting both diagnosis and remedy. Third, the conditions under which\ncritique circulates\u2014constrained formats, presumed audiences, the premium\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-02T17:53:35-03\nModDate:         2026-05-02T17:53:35-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       156737 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260502175335-03'00'\nModDate:         D:20260502175335-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       156737 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

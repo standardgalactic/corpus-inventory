@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "59f9f5d036f76c87dfcf2ee8b6be8a3530836e0e450f2256c2914d17412e7f59",
+  "size_bytes": 230329,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-02-24T18:29:14-04",
+  "modification_date": "2026-02-24T18:29:14-04",
+  "raw_creation_date": "D:20260224182914-04'00'",
+  "raw_modification_date": "D:20260224182914-04'00'",
+  "pages": "40",
+  "first_page_text": "Spectacle Runtime and the Compression of\n                Meaning:\n Temporal Form, Social Media, and the\n    Reformatting of Collective Belief\nA Study in Media Ecology, Epistemic Architecture, and the Formal\n                        Conditions of Semantic Depth\n\n\n                                        Flyxion\n\n                                February 24, 2026\n\n                                       Abstract\n\n      This essay advances a structurally unconventional thesis: the cultural dom-\n   inance of short-form digital media and the contemporary transformation of\n   institutional meaning-making share a common temporal grammar. The central\n   problem is not reducible to ideology or technological excess in isolation, but\n   concerns runtime and form. When narrative, ritual, and communal life are reor-\n   ganized around spectacle segmentation and visual optimization, the maximum\n   depth of meaning that can be sustained contracts as a structural consequence\n   of form. Drawing on media theory\u2014including Marshall McLuhan, Guy Debord,\n   Neil Postman, and Jacques Ellul\u2014alongside cognitive science and the sociology\n   of knowledge, this paper argues that social media platforms and performance-\n   oriented institutions increasingly operate according to the same logic of visibility,\n   affect management, and compressed duration. The consequences extend beyond\n   aesthetics into cognition and epistemology, producing thinner moral complexity,\n   weakened sustained attention, and fragmentation of shared reality. The essay\n   introduces a formal model of semantic bandwidth as a function of runtime,\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-02-24T18:29:14-04\nModDate:         2026-02-24T18:29:14-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           40\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       230329 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260224182914-04'00'\nModDate:         D:20260224182914-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           40\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       230329 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

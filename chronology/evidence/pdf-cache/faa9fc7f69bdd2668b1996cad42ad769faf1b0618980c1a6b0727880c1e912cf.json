@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "faa9fc7f69bdd2668b1996cad42ad769faf1b0618980c1a6b0727880c1e912cf",
+  "size_bytes": 336566,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-17T17:45:48-03",
+  "modification_date": "2026-08-17T17:45:48-03",
+  "raw_creation_date": "D:20260817174548-03'00'",
+  "raw_modification_date": "D:20260817174548-03'00'",
+  "pages": "56",
+  "first_page_text": "                Cinematic Reconstruction\nA Framework for Video Generation, Compression, and Diagnosis\n                         via Persistent World State\n\n\n                                      Flyxion\n                              Independent Researcher\n\n\n                                        2026\n\n                                       Abstract\n\n     We develop a formal framework treating video not as a sequence of inde-\n  pendently synthesized images but as a sequence of camera observations of a\n  persistent, evolving world state. A movie is then fundamentally a family of\n  partial observations of a latent system whose full structure exceeds what any\n  single frame can reveal. This perspective reorganizes several problems that resist\n  solution in frame-local approaches: occlusion and reappearance, temporal con-\n  sistency, style transfer as realization rather than regeneration, camera movement\n  as observation-operator change, generative quality control, and compression\n  artifact localization. The framework incorporates a heterogeneous algorithm\n  repertoire in which multiple independent procedures propose and evaluate\n  candidate continuations, and a formal witness and disagreement mechanism\n  that converts model disagreement from an inconvenience into diagnostic infor-\n  mation. Glitches are defined as violations of preserved or recoverable structural\n  invariants rather than as merely unattractive pixel configurations, enabling them\n  to serve as evidence about which representation or algorithm failed and where.\n  A structure-aware rate-distortion objective distinguishes degradation by type\n  rather than treating all distortion as equivalent. An appendix treats the resid-\n  ual underdetermination of the rendering process as a selectable information\n  channel, subordinate to admissibility, permitting embedding of signals in oth-\n  erwise unconstrained scene and material choices. The framework draws on\n  established results in multi-view geometry, SLAM, Gaussian splatting, neural\n  radiance fields, video compression, rate-distortion theory, partial observability,\n  ensemble uncertainty, and steganography, while proposing a particular archi-\n  tectural organization that places persistent world state at the center of all stages\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-17T17:45:48-03\nModDate:         2026-08-17T17:45:48-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           56\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       336566 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260817174548-03'00'\nModDate:         D:20260817174548-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           56\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       336566 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

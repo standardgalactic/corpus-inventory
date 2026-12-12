@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6edbb4a7824eed6542ca3a91a1b453584d2b8724b33bdb70966c0e79908b7e94",
+  "size_bytes": 251810,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-01-29T17:04:49Z",
+  "modification_date": "2026-01-29T17:04:49Z",
+  "raw_creation_date": "D:20260129170449Z",
+  "raw_modification_date": "D:20260129170449Z",
+  "pages": "72",
+  "first_page_text": "Personal Superintelligence and the Collapse\n               of the Feed\n Algorithmic Coherence, Attention Economies, and the Loss of Public\n                           Sensemaking\n\n                                        Flyxion\n\n                                  January 29, 2026\n\n\n                                        Abstract\n\n      Recent corporate discourse surrounding \u201cpersonal superintelligence\u201d presents arti-\n  ficial intelligence as an individualized cognitive assistant capable of enhancing human\n  judgment, well-being, and agency through personalization. This paper argues that such\n  claims are incompatible with the structural dynamics of contemporary engagement-\n  optimized media platforms. Drawing on phenomenological observation, control-theoretic\n  analysis, cognitive science, political economy, and infrastructure studies, the essay ex-\n  amines how advertising-driven optimization under uncertainty produces epistemic frag-\n  mentation, moral category collapse, attentional saturation, and the erosion of shared\n  reference.\n      The analysis shows that these outcomes are not implementation failures or transi-\n  tional pathologies, but stable equilibria of systems optimized for behavioral responsive-\n  ness rather than understanding. Personalization within such environments functions\n  as contextual capture rather than cognitive support, amplifying short-horizon impulses\n  while degrading the conditions required for deliberation, learning, and institutional\n  trust. The paper further argues that integrating increasingly capable AI models into\n  these systems intensifies existing dynamics rather than resolving them, rendering the\n  promise of \u201cpersonal superintelligence\u201d structurally unattainable.\n      The conclusion reframes the problem as one of civilizational design rather than\n  platform ethics alone, contending that any viable alternative must abandon engage-\n  ment maximization as a governing objective and instead prioritize coherence, temporal\n  depth, and accountability, even at the cost of scale and revenue.\n\n\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-01-29T17:04:49Z\nModDate:         2026-01-29T17:04:49Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           72\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       251810 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260129170449Z\nModDate:         D:20260129170449Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           72\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       251810 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

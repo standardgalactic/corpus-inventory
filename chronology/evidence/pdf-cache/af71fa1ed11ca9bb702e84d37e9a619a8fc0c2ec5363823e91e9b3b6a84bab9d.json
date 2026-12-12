@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "af71fa1ed11ca9bb702e84d37e9a619a8fc0c2ec5363823e91e9b3b6a84bab9d",
+  "size_bytes": 79917,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20250410)",
+  "creation_date": "2025-10-16T14:47:46-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20251016144746-03'00'",
+  "raw_modification_date": null,
+  "pages": "10",
+  "first_page_text": "Operator Ecology: Linking RSVP, Simulated\n   Agency, and Semantic Infrastructure\n                              Flyxion Research Group\n                                           2025\n\n\n                                         Abstract\n\n       Across the Relativistic Scalar\u2013Vector Plenum (RSVP) corpus, a small family of\n   mathematical operators\u2014lamphron, lamphrodyne, amplitwist, and sheaf morphism\u2014\n   recur at every descriptive level of reality, from cosmic entropy gradients to cognitive\n   adaptation and semantic integration. This essay articulates an operator ecology that\n   unifies these motifs under a single entropic principle: coherence is maintained by rota-\n   tion, scaling, and gluing transformations that equilibrate local curvature with global\n   constraint. By tracing how these operators instantiate in the frameworks of Simu-\n   lated Agency, Yarncrawler, and Semantic Infrastructure, we arrive at a general law\n   of adaptive geometry\u2014systems persist through lawful reparameterization rather than\n   control.\n\n\nContents\n\n\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    2025-10-16T14:47:46-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       79917 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    D:20251016144746-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       79917 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

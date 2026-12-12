@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "32cd8d9b31d95806795c3cc5b97182f5c3b9c6a0e1fa30cb4edf5dbeb0926685",
+  "size_bytes": 115804,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-10T04:58:38-04",
+  "modification_date": "2025-11-10T04:58:38-04",
+  "raw_creation_date": "D:20251110045838-04'00'",
+  "raw_modification_date": "D:20251110045838-04'00'",
+  "pages": "4",
+  "first_page_text": "   PlenumHub: A Homotopy\u2013Coherent Substrate for Semantic\nVersioning, Proof-Carrying Merges, and Entropy-Laxed Knowledge\n                            Evolution\n                                                Flyxion\n\n                                         November 10, 2025\n\n\n                                               Abstract\n        We present PlenumHub, a semantic substrate for knowledge versioning in which docu-\n    ments, proofs, code, and multimodal artifacts evolve as objects in a quasicategory P, with\n    merges modeled as contractible cocartesian lifts in a history fibration. We formalize a core\n    calculus (SpherePOP) with typing, entropy effects, and modality closure, prove uniqueness of\n    canonical merges up to coherent homotopy, and develop crystal-valued lax monoidal functors\n    to price semantic coherence. We provide operational semantics, complexity bounds, and a\n    full categorical construction of semantic transports, merges, and effect tracking, replacing line-\n    based patches and conflict markers with proof-carrying, entropy-controlled transformations.\n    The design integrates ideas from higher category theory, type theory, information theory, and\n    open-ended representation learning, yielding a formal predecessor to coherence-first knowledge\n    collaboration.\n\n\nContents\n1 Foundations: Work in Quasi-Categories                                                                  2\n\n2 Semantic Objects and History Fibration                                                                 2\n\n3 The Merge Theorem (contractibility of canonical merges)                                                2\n\n4 SpherePOP Calculus (typed and entropy-effectful)                                                       3\n\n5 Entropy-Laxed Monoidal and Crystal Valuation                                                           3\n\n6 Operational Semantics                                                                                  3\n\n7 Complexity                                                                                             3\n\n8 Architecture (TikZ)                                                                                    4\n\n9 Conclusion                                                                                             4\n\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-10T04:58:38-04\nModDate:         2025-11-10T04:58:38-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       115804 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251110045838-04'00'\nModDate:         D:20251110045838-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       115804 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

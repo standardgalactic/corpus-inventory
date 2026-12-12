@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7aff1e1841a86e065934217f271b492ea29af81b30a74a638695559f1d801145",
+  "size_bytes": 149909,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-20T17:13:04-03",
+  "modification_date": "2026-07-20T17:13:04-03",
+  "raw_creation_date": "D:20260720171304-03'00'",
+  "raw_modification_date": "D:20260720171304-03'00'",
+  "pages": "16",
+  "first_page_text": "                               Parenthetical Asides\n              Nested Scope in Conversation, Games, Stories, and Music\n\n                                              Flyxion\n                                      Independent Researcher\n\n                                             July 2026\n\n\n                                              Abstract\n          Punctuation marks such as the parenthesis and the em dash are usually treated as\n      stylistic choices, a matter of register rather than substance. This essay argues that they\n      are something else: coarse, discrete notations for a continuous operation that ordinary\n      speech performs constantly and mostly without notice, the opening, holding, and closing\n      of nested informational contexts. The same operation recurs, independently and without\n      coordination, across video game level design, nested shell environments and modal text\n      editors, conversational hypnosis, musical form, and the split-audience logic of forced\n      subtitles. Tracing this recurrence across five unrelated domains motivates a distinction\n      between two independent dimensions of scope: temporal scope, in which a context\n      is opened and later closed, and recipient scope, in which information is partitioned\n      simultaneously between different audiences. Punctuation turns out to notate only the\n      temporal dimension, and only a fragment of it. The essay closes by turning the argument\n      on itself, noting that essays are themselves guided tours that open and close scopes,\n      before gesturing, in three appendices, toward the category-theoretic and sheaf-theoretic\n      language in which both dimensions of scope can be stated more precisely.\n\n\n1   Introduction: The Punctuation That Isn\u2019t a Style Choice\nCompare two ways of saying the same thing.\n    The experiment (which had already been delayed twice) finally succeeded.\n    The experiment\u2014which had already been delayed twice\u2014finally succeeded.\n    Most style guides treat the choice between a parenthesis and a dash as a matter of\nregister: parentheses for something quieter and more clinical, dashes for something looser\nand more conversational. That is true as far as it goes, but it is not the interesting fact about\nthe sentences. The interesting fact is that both are doing the same job with two different\ntools, and neither tool does it especially well.\n    Say the sentence aloud instead of writing it. The voice interrupts itself, changes, perhaps\ndrops, perhaps speeds up, and then returns to where it left off. There is a pause, and the\npause has a specific length that carries meaning: too short and it reads as a stumble, too long\nand it reads as a second thought the speaker is not sure should be shared at all. None of\nthis survives onto the page. What survives is a mark, drawn from a very short list, standing\nin for all of it at once.\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-20T17:13:04-03\nModDate:         2026-07-20T17:13:04-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       149909 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260720171304-03'00'\nModDate:         D:20260720171304-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       149909 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

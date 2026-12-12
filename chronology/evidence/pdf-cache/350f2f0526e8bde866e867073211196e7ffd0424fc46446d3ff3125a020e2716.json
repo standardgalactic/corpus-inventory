@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "350f2f0526e8bde866e867073211196e7ffd0424fc46446d3ff3125a020e2716",
+  "size_bytes": 247409,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-20T17:52:34-03",
+  "modification_date": "2026-04-20T17:52:34-03",
+  "raw_creation_date": "D:20260420175234-03'00'",
+  "raw_modification_date": "D:20260420175234-03'00'",
+  "pages": "31",
+  "first_page_text": "           On the Formation of Structural Ideas:\nConstraint Accumulation, Projection, and Convergence Across\n                         Domains\n\n                                           Flyxion\n                                   Independent Researcher\n\n\n                                       April 20, 2026\n\n\n                                          Abstract\n\n       This essay examines the conditions under which complex, cross-domain theoretical\n   structures arise. Rather than treating such work as sudden invention or external syn-\n   thesis, it is argued that these structures emerge as fixed points of long-term constraint\n   accumulation across heterogeneous domains. The analysis focuses on the role of pro-\n   jection, coarse-graining, and invariance in shaping cognition, and shows how apparently\n   novel unifications are the natural outcome of sustained interaction with compositional,\n   physical, and computational constraints. The goal is not autobiographical attribution,\n   but a structural account of how ideas of this type form, stabilize, and become express-\n   ible. The second part of the document formalizes this account in the language of field\n   theory, sheaf cohomology, and category theory, producing a unified framework whose\n   four layers\u2014substrate, projection, update operator, and induced interaction\u2014are shown\n   to share invariant structure under coarse-graining.\n\n\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-20T17:52:34-03\nModDate:         2026-04-20T17:52:34-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           31\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       247409 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260420175234-03'00'\nModDate:         D:20260420175234-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           31\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       247409 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

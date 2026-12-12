@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9cc9d2f03023c3148225f1fb443575459fda2cadc0dda0ac46d4a8145d7ec58e",
+  "size_bytes": 1070074,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-07-18T12:55:40Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260718125540-00'00'",
+  "raw_modification_date": null,
+  "pages": "16",
+  "first_page_text": "         Capacity, Dissipation, and the Onset of\n          Motility-Induced Phase Separation:\n                  An Empirical Test of RSVP Field Dynamics\n\n                                        Flyxion\n                                Independent Researcher\n\n                                       July 2026\n\n\n                                        Abstract\nA construct earns empirical standing when it can be reconstructed from data, compared\nagainst genuine alternatives, shown stable across nuisance parameters, and shown to\nimprove prediction beyond an established baseline. This paper applies that standard\nto a capacity\u2013transport\u2013dissipation decomposition inspired by the RSVP framework,\ntested against motility-induced phase separation (MIPS) in active Brownian particle\nsystems\u2014a system chosen because strong conventional baselines already exist, so a\nnew decomposition has no explanatory gap to fill by default. Three competing capac-\nity operationalizations and two dissipation estimators were reconstructed from sim-\nulated trajectories and evaluated, via regression and classification with held-out and\npermutation-based testing, for predictive value beyond conventional density observ-\nables. Across replications spanning ten runs at a primary parameter point, five at a\nhigher activity level, and twenty across three packing fractions, no capacity or dissipa-\ntion feature showed incremental predictive value beyond density that survived repli-\ncation. A separate causal analysis was then built: a counterfactual intervention frame-\nwork using common-random-numbers paired simulation with a localized activity per-\nturbation, validated and applied in an initial four-region-pair pilot testing whether pre-\nintervention capacity predicts the magnitude of a region\u2019s response to perturbation.\nThe pilot is explicitly underpowered and settles nothing either way. The paper\u2019s con-\nclusion is correspondingly narrow: this operationalization of capacity is observation-\nally redundant with density in the regimes tested, and whether it carries causal content\nbeyond density remains open, pending a statistically powered matched-region study\nwhose design is specified here.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-07-18T12:55:40Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1070074 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20260718125540-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1070074 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

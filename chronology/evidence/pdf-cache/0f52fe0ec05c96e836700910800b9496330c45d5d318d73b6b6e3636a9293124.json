@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0f52fe0ec05c96e836700910800b9496330c45d5d318d73b6b6e3636a9293124",
+  "size_bytes": 445725,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-03-14T10:06:29Z",
+  "modification_date": "2026-03-14T10:06:29Z",
+  "raw_creation_date": "D:20260314100629Z",
+  "raw_modification_date": "D:20260314100629Z",
+  "pages": "61",
+  "first_page_text": "     Normalization Without Convergence:\n\n\nLarge Language Models, Linguistic Entropy,\n\nand the Myth of Cognitive Homogenization\n\n\n                                   Flyxion\n\n                                  Abstract\n   Recent commentary in cognitive science and computational linguistics has\n\nproposed that large language models (LLMs) are driving a broad homoge-\n\nnization of human language, perspective, and reasoning.      According to this\n\nview, the widespread use of generative systems encourages convergence to-\n\nward a statistical \u0010median\u0011 embedded in the models' training distributions,\n\npotentially narrowing the diversity of linguistic expression and epistemic view-\n\npoints across communicating populations.     While this hypothesis raises im-\n\nportant questions about the long-run cultural consequences of AI-mediated\n\ncommunication, many existing formulations rest on an implicit and under-\n\nexamined assumption: that linguistic output provides a transparent window\n\ninto the underlying generative structure of human cognition.\n\n   This paper argues that such claims systematically con\u001date two distinct\n\nphenomena: surface-level normalization in the communication channel and\n\ndeep convergence in the generative processes of human cognition. Drawing on\n\nan information-theoretic framework, we demonstrate that a system capable\n\nof mapping many idiosyncratic inputs to a standardized representation nec-\n\nessarily reduces the entropy of observable outputs while leaving the entropy\n\nof the underlying source distribution unchanged or una\u001bected. Formally, this\n\nfollows from the data-processing inequality: post-processing cannot increase\n\nmutual information.   In other words, uniformity at the level of representa-\n\ntional output does not entail\u0016and cannot establish\u0016homogenization at the\n\nlevel of thought.\n\n   From this perspective, large language models function less as normative\n\nenforcement mechanisms than as translation layers between heterogeneous\n\nprivate linguistic systems and shared public registers. By reducing the com-\n\nmunicative cost of nonstandard spelling, dialect, or multilingual composition,\n\nsuch systems may in fact expand the e\u001bective expressive space available to\n\nindividual authors.   We formalize this argument through a source\u0015channel\n\n\n\n\n                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-03-14T10:06:29Z\nModDate:         2026-03-14T10:06:29Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           61\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       445725 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260314100629Z\nModDate:         D:20260314100629Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           61\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       445725 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

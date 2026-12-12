@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6ce5a496f479a79619aced34f41223d5651ead789b0575a2f2b44fea3ca197e1",
+  "size_bytes": 73611,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-01-28T22:51:09Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260128225109-00'00'",
+  "raw_modification_date": null,
+  "pages": "15",
+  "first_page_text": "     The Commodification of Categories\n Platform Economics and the Collapse of Epistemic Gatekeeping\n\n                                        Flyxion\n\n                                 January 28, 2026\n\n\n                                        Abstract\n\n   This essay argues that Audible, a paid audiobook platform operated by Amazon,\nhas systematically abandoned minimal standards of epistemic gatekeeping by monetiz-\ning fraudulent and non-book content under the category of Science and Engineering.\nMany such listings consist primarily of astrological advertisements, direct contact in-\nformation, or claims of supernatural, medical, or legal efficacy, and bear no meaningful\nrelationship to scientific inquiry. Their persistence at scale is not adequately explained\nas incidental low-quality content, but instead reflects a structural failure of catego-\nrization, verification, and user protection within a platform explicitly marketed as a\nknowledge service. The consequence is not mere inconvenience to readers, but institu-\ntional harm: the erosion of scientific categories as meaningful signals, the exploitation\nof unsuspecting customers, and the transformation of a curated library into a venue\nfor reputation-laundered advertising.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-01-28T22:51:09Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       73611 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260128225109-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       73611 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

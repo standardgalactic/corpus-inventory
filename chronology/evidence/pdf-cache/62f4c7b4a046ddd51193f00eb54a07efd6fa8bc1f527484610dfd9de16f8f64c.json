@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "62f4c7b4a046ddd51193f00eb54a07efd6fa8bc1f527484610dfd9de16f8f64c",
+  "size_bytes": 360876,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-26T18:28:34-03",
+  "modification_date": "2026-07-26T18:28:34-03",
+  "raw_creation_date": "D:20260726182834-03'00'",
+  "raw_modification_date": "D:20260726182834-03'00'",
+  "pages": "37",
+  "first_page_text": "                    Hyperpleonastic Legibility:\n         Selector Fields, Recoverable Information Density,\n                and Civilizational Incompressibility\n                                              Flyxion\n\n                                          July 26, 2026\n\n\n                                             Abstract\n    Contemporary alignment discourse focuses primarily on aligning the objectives of increasingly\ncapable optimization systems with human preferences. This paper proposes a complementary\ngeometric constraint: civilizational stability depends on preserving recoverable interpretive\nstructure within the material substrate of everyday artifacts.\n    We introduce the concepts of the tolerance manifold, selector fields, and Recoverable Infor-\nmation Density (RID) to formalize how bounded manufacturing variation can encode template-\nselection logic without degrading functionality. We show that increasing RID enlarges the\neffective dimensional control surface available to human agents, thereby improving the stability\nmargin of a Nyquist-style containment inequality under temporal and capability asymmetry.\n    We define Dimensional Poverty as the contraction of civic control surfaces due to opacity and\nexternalized generative grammars. Through case studies ranging from thermovariable textiles\nto domestic appliances, we demonstrate how hyperpleonastic design embedding interpretive\nauthority into geometry itself produces distributed damping and graceful degradation under\ninfrastructural stress.\n    Alignment, in this framework, is not solely a software safety problem. It is a material constraint\non compression: optimization must not collapse tolerance manifolds below the threshold required\nfor distributed legibility. Civilizational incompressibility is therefore a stability condition for a\nworld of accelerating optimization.\n\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-26T18:28:34-03\nModDate:         2026-07-26T18:28:34-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           37\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       360876 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260726182834-03'00'\nModDate:         D:20260726182834-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           37\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       360876 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

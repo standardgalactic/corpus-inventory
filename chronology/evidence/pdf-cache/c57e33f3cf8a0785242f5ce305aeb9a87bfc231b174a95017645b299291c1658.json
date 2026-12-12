@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c57e33f3cf8a0785242f5ce305aeb9a87bfc231b174a95017645b299291c1658",
+  "size_bytes": 419168,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-27T21:53:56-03",
+  "modification_date": "2026-06-27T21:53:56-03",
+  "raw_creation_date": "D:20260627215356-03'00'",
+  "raw_modification_date": "D:20260627215356-03'00'",
+  "pages": "34",
+  "first_page_text": " Constraint, Continuity, and Cognitive Structure:\nA Unified Framework Linking Autoregressive Minds,\n Relativistic Field Dynamics, and the Geometry of\n                     Distinction\n                                      Flyxion\n\n                                August 11, 2025\n                             revised June 27, 2026\n\n\n                                      Abstract\n       This paper develops a comprehensive mathematical framework unifying three\n  previously separate research programs: (i) discrete autoregressive systems such as\n  large language models and cellular automata; (ii) continuous field-theoretic dynam-\n  ics modeled through the Relativistic Scalar-Vector Plenum (RSVP) framework; and\n  (iii) a novel constraint-first ontology grounded in admissibility manifolds, distinc-\n  tion geometry, and repair pseudometrics. By employing derived algebraic geometry,\n  symplectic reduction, and information-theoretic entropic smoothing, we demon-\n  strate that discrete cognitive and computational processes are reflective subcate-\n  gories of continuous field-theoretic models\u2014and that both regimes admit a deeper\n  characterization in terms of the cost of making and maintaining distinctions.\n       Central to the framework is the entropic smoothing comonad S\u03c4 , which com-\n  presses structured field data while preserving semantic topology, mirroring pro-\n  cesses of abstraction and generalization in both neural and artificial cognitive sys-\n  tems. We introduce the admissibility manifold Adm(X) as the locus of field con-\n  figurations consistent with a given epistemic context, and define the repair pseu-\n  dometric drep quantifying the minimal deformation cost required to restore an in-\n  admissible state to admissibility. The resulting geometry of distinctions provides a\n  unified account of observability, erasure, witness propagation, and the conservation\n  of irreducible ambiguity.\n       Extensive proofs establish embeddings, adjunctions, and symplectic reductions;\n  numerical simulations validate trajectory alignment between discrete and continu-\n  ous models; and diagrammatic illustrations clarify categorical structure through-\n  out. The framework integrates simulated agency, semantic infrastructure, trajectory-\n  aware recursive tiling (TARTAN), chain of memory (CoM), distinction ecology,\n  and diffusion-based physical simulation (PHYSIFORMER), alongside cosmological\n  parallels and implications for AI alignment. Future directions include quantum\n  extensions, multi-modal integration, meta-cognitive modeling, and experimental\n  predictions for distinction-cost observables in biological neural circuits.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-27T21:53:56-03\nModDate:         2026-06-27T21:53:56-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       419168 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260627215356-03'00'\nModDate:         D:20260627215356-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       419168 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

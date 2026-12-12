@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ab0126c497528d49516baba062876a20d3cff849e02e01b91e5967829fc15177",
+  "size_bytes": 484243,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-24T22:08:06-03",
+  "modification_date": "2026-07-24T22:08:06-03",
+  "raw_creation_date": "D:20260724220806-03'00'",
+  "raw_modification_date": "D:20260724220806-03'00'",
+  "pages": "46",
+  "first_page_text": "Quadratic Gravity as a Derived Interface\n                 Theory:\n   Admissibility Manifolds, Projection\n                Geometry,\nand the Emergence of Observable Physics\n                                    Flyxion\n                             Independent Researcher\n\n                                July 24, 2026\n\n\n                                    Abstract\n\n     We argue that the standard rejection of higher-derivative quantum gravity\n  on grounds of ghost instability rests on an assumption stronger than exper-\n  iment requires: that the internal state space of a theory is identical to its\n  observable sector. Relaxing this identification, we develop a framework of\n  admissibility manifolds in which physical constraints are imposed on pro-\n  jected observable histories rather than on the coordinates of the ambient state\n  space. Within this framework, negative-norm sectors need not constitute\n  observational pathologies; they may instead correspond to hidden admissibility\n  directions that survive internally while canceling or decoupling under pro-\n  jection to observable quantities. We formulate the Observable Admissibility\n  Theorem and the Projection Sufficiency Principle, and show that Krein-space\n  quantum mechanics\u2014independently proposed by Turok and Bateman for\n  quadratic gravity\u2014arises as a special case of admissibility-flow dynamics. The\n  modified Born rule of Turok and Bateman, expressed via projection operators\n  and a ghost-parity symmetry, is derived from the general principle that prob-\n  abilities are computed from projected quantities on Mobs rather than from\n  inner products on Madm . We further argue that the Born rule itself admits a\n  coarse-graining derivation: following Needham\u2019s geometric reading of complex\n  multiplication as rotation-scaling transport and Barandes\u2019s reconstruction\n  of quantum theory from stochastic processes admitting a unitary lift, we\n  show that probabilities arise from projection of field-valued rotation-scaling\n\n                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-24T22:08:06-03\nModDate:         2026-07-24T22:08:06-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           46\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       484243 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260724220806-03'00'\nModDate:         D:20260724220806-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           46\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       484243 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

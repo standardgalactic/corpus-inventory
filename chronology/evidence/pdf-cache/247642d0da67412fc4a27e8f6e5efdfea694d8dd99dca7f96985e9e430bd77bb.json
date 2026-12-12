@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "247642d0da67412fc4a27e8f6e5efdfea694d8dd99dca7f96985e9e430bd77bb",
+  "size_bytes": 179524,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-20T18:16:11-03",
+  "modification_date": "2026-08-20T18:16:11-03",
+  "raw_creation_date": "D:20260820181611-03'00'",
+  "raw_modification_date": "D:20260820181611-03'00'",
+  "pages": "26",
+  "first_page_text": "          Compression After Expansion:\nOn Skill, Misattribution, and the Ethics of\n                      Visible Structure\n\n                                 Flyxion\n                         Independent Researcher\n\n                                   2026\n\n\n                                Abstract\n\n   This essay develops a qualified model of a recurring pattern in human\nskill, technical production, and social representation: apparent simplicity\nin a finished artifact\u2014a mathematical proof, a constructed object, a piece\nof software, a fluent performance\u2014is often the residue of prior exploration,\niteration, and structural accumulation that the finished form no longer dis-\nplays. We formalize a narrow version of this claim under explicit assump-\ntions about a constraint-defined configuration space, rather than asserting\nit as a universal structural law, and we distinguish the resulting proba-\nbilistic result from claims about relative difficulty, which require further\nargument. We then develop Aspect Relegation Theory, a cognitive model\nin which a substantial class of expert automatic performance is understood\nas the residue of previously deliberate procedures that became increasingly\nautonomous through practice; we present this as one well-supported route\nto automaticity among others, not as an identity claim about all fast cog-\nnition. A candidate neurophysiological correlate\u2014transient hypofrontality\nin flow states\u2014is discussed as a contested hypothesis rather than an estab-\nlished signature, alongside evidence that complicates a simple prefrontal-\nwithdrawal story. These two frameworks motivate an account of observer\nmisattribution, of the political economy of delegated constraint manage-\nment, and of the ethics of compressed representation, organized around a\nnarrower and more defensible thesis than the one with which earlier drafts\nof this argument began: that constructing a reliable representation of a do-\nmain generally requires prior exploration of that domain by someone, and\nthat observers who encounter only the compressed result routinely miscal-\nibrate the labor required to produce it.\n\n\n\n\n                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-20T18:16:11-03\nModDate:         2026-08-20T18:16:11-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       179524 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260820181611-03'00'\nModDate:         D:20260820181611-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       179524 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

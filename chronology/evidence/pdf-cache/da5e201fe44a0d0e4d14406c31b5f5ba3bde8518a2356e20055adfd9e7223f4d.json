@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "da5e201fe44a0d0e4d14406c31b5f5ba3bde8518a2356e20055adfd9e7223f4d",
+  "size_bytes": 325599,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-07T12:34:18Z",
+  "modification_date": "2025-12-07T12:34:18Z",
+  "raw_creation_date": "D:20251207123418Z",
+  "raw_modification_date": "D:20251207123418Z",
+  "pages": "28",
+  "first_page_text": "    Complexity-Weighted Surprise Minimization as a\n               Variational Field Theory:\n        Continuous, Functional-Analytic, and\n         Information-Geometric Foundations\n\n                                            Flyxion\n                                     December 7, 2025\n\n\n                                            Abstract\n\n         We develop a functional-analytic and field-theoretic formulation of surprise mini-\n     mization for predictive systems endowed with complexity-weighted beliefs. By mod-\n     eling predictive uncertainty as a scalar field and action as a vector field, we obtain a\n     coupled system of nonlinear partial differential equations whose equilibria coincide with\n     minimal-complexity steady-states. We prove existence of weak solutions in Sobolev\n     spaces, establish variational closure conditions, and characterize steady-state attrac-\n     tors as global minimizers of an information-geometric energy functional. We addi-\n     tionally show that agent-like behavior emerges only in non-equilibrium regimes and\n     collapses in the long-time limit, resolving the apparent duality between exploration\n     and stability by unifying them within a single variational principle. This framework\n     provides a research-level mathematical foundation for claims that surprise minimiza-\n     tion can generate transient agency in predictive systems and offers a continuous al-\n     ternative to discrete cellular-automaton approaches such as those explored by Michele\n     Vannucci vannucci2025blog; vannucci2025youtube; vannucci2025thesis\n\n\nKeywords: surprise minimization, variational inference, information geometry, PDE, Sobolev\nspaces, agency, complexity\n\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-07T12:34:18Z\nModDate:         2025-12-07T12:34:18Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       325599 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251207123418Z\nModDate:         D:20251207123418Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       325599 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

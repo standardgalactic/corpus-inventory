@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "69791827da09a3d715fe8f8613f9a14cc62bffa55c7bff06ffa48a176e98d652",
+  "size_bytes": 95843,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-06-03T23:19:55-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20260603231955-02'00'",
+  "raw_modification_date": null,
+  "pages": "17",
+  "first_page_text": "The Historical Screenplay as Spherepop Program\n                   Executable History, Semantic Collapse,\n\n                    and Three Notions of Narrative Truth\n\n                                       Flyxion\n                               Independent Researcher\n\n                                         2026\n\n                                       Abstract\n\n     A historical screenplay is not a representation of the past. It is an executable\n model of how one state of the world becomes another. This essay argues that the\n screenplay, understood formally, belongs to the class of Spherepop programs: di-\n rected computations through historical state space in which scenes are local com-\n putation bubbles, conflicts are degradation pressures exceeding repair rate, and\n dramatic resolution is a COLLAPSE operation that closes the bubble irreversibly\n and commits a reduced constraint structure to the inheriting context. Three his-\n torical screenplays \u2014 The Incoherence (Averroes / Ibn Rushd in Andalusia), Flower\n Wars (Tlacaelel and the xochiy\u0101oy\u014dtl), and KOMMUNIKATION (Niklas Luhmann\n and the Zettelkasten) \u2014 together constitute a progression through three ontolog-\n ical regimes of historical understanding. The Incoherence treats history as itera-\n tive semantic closure: the fundamental object is the event, but events do not per-\n sist directly; they persist through reconstruction, and the screenplay enacts this by\n making its own text fragment and decay as the argument proceeds. KOMMU-\n NIKATION moves one level deeper: the fundamental object is not the event but\n the communication process, and history is the evolution of communicative self-\n reproduction. Flower Wars pushes further still: the fundamental object is the con-\n straint system, and history is whatever configuration successfully reproduces itself\n through ritual, logistics, and memory. Across all three, the true protagonist is nei-\n ther individual nor civilization but the persistence of a closure under irreversible\n history. The essay concludes by proposing a formal glossary \u2014 characters as op-\n erators, institutions as persistence layers, archives as memory structures, rituals as\n synchronization protocols, fields as admissibility manifolds \u2014 and arguing that\n the trilogy represents not three different historical genres but three projections of\n the same underlying formal object: the civilization as constraint-preserving event\n calculus.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-06-03T23:19:55-02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       95843 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20260603231955-02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       95843 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

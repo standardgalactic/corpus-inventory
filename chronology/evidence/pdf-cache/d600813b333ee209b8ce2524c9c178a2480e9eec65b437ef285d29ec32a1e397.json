@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d600813b333ee209b8ce2524c9c178a2480e9eec65b437ef285d29ec32a1e397",
+  "size_bytes": 168673,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-10T20:00:05-04",
+  "modification_date": "2025-11-10T20:00:05-04",
+  "raw_creation_date": "D:20251110200005-04'00'",
+  "raw_modification_date": "D:20251110200005-04'00'",
+  "pages": "11",
+  "first_page_text": "    Entropy, Fields, and Civilization: A Theoretical\n           Perspective on RSVP Dynamics\n                                   Flyxion Research Group\n\n                                         November 2025\n\n\n                                             Abstract\n\n         We explore the dynamics of entropy within the framework of the Relativistic Scalar-\n     Vector Plenum (RSVP) theory. By examining scalar, vector, and entropy field interactions,\n     we construct a unified lens to study complex systems ranging from cosmological structures\n     to cognitive and sociotechnical dynamics. We integrate field-theoretic formalisms, derived\n     geometric structures, and simulation-based analyses to demonstrate how entropy drives both\n     emergent order and phase transitions. This unified framework connects energy-momentum\n     conservation, entropy production, and systemic stability across multiple domains.\n\n\n1. Introduction\n\nComplex systems\u2014from galaxies to neural networks\u2014exhibit dynamics governed by the in-\nterplay of local interactions and global constraints. RSVP theory provides a mathematical\nfoundation for describing such systems through a scalar field \u03a6(x, t) (energy or informational\ncapacity), a vector field v(x, t) (momentum or agency flux), and an entropy field S(x, t) quan-\ntifying disorder and its rate of production \u03a3\u0307.\n    Historically, this lineage connects Boltzmann\u2019s statistical mechanics, Schr\u00f6dinger\u2019s thermo-\ndynamic view of life, and Prigogine\u2019s nonequilibrium thermodynamics. RSVP generalizes these\nnotions into a field framework where entropy acts as the geometric mediator of order and decay.\n\n                        R = \u03a6 \u2212 \u03bbS,        with evolution driven by \u2207R.\n\n1.1 Historical and Philosophical Context\n\nFrom Boltzmann\u2019s molecular statistics to Schr\u00f6dinger\u2019s \u201cnegative entropy\u201d and Prigogine\u2019s dis-\nsipative structures, the understanding of entropy has evolved from a metric of disorder to a\nmeasure of informational potential. RSVP extends this tradition by positing that entropy is\nthe very fabric through which structure arises\u2014its gradients generate coherence across physical,\ncognitive, and civilizational domains.\n\n1.2 Motivation and Scope\n\nThe RSVP program seeks to unify thermodynamic, cognitive, and societal processes under a\nsingle field-theoretic framework. Its goals are threefold:\n\n  (i) formalize the entropic dynamics of scalar\u2013vector fields;\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-10T20:00:05-04\nModDate:         2025-11-10T20:00:05-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       168673 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251110200005-04'00'\nModDate:         D:20251110200005-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       168673 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

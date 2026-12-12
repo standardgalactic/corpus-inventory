@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "013645df9b9c1fd2f6d98cb56d852de1515c2b9975055fea645d07038817d29a",
+  "size_bytes": 116851,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-14T16:49:27-04",
+  "modification_date": "2025-12-14T16:49:27-04",
+  "raw_creation_date": "D:20251214164927-04'00'",
+  "raw_modification_date": "D:20251214164927-04'00'",
+  "pages": "8",
+  "first_page_text": "                      Intelligence as Compression:\n          A Theory of Mind Recognition via Effective Assembly\n                                                   Fkyxion\n\n                                             December 14, 2025\n\n\n                                                   Abstract\n\n          This paper proposes that intelligence is best understood not as problem-solving behavior,\n      rational choice, or symbolic manipulation, but as compression under constraint. While classical\n      information theory captures statistical compression, it fails to account for construction history,\n      reuse, semantic integration, and robustness. To address this gap, we introduce the Effective\n      Assembly Index for Mind Recognition (EAIMR), a structural measure that distinguishes mind-\n      like systems from merely complex ones. EAIMR quantifies irreducible assembly depth discounted\n      by reuse, parallelism, and degeneracy, and amplified by coherence. We show how this framework\n      yields a substrate-neutral, gradual, and falsifiable criterion for mind recognition across biological,\n      artificial, and hybrid systems, and we argue that intelligence corresponds to a dynamical regime\n      in which effective assembly increases through internally driven reorganization.\n\n\n1   Introduction\nWhat is intelligence? Traditional answers appeal to outward behavior, internal representations,\nrational inference, or goal-directed optimization. Each of these approaches presupposes a particular\nontology: agents, symbols, utilities, or environments. As a result, they struggle to generalize beyond\nfamiliar biological or anthropomorphic cases.\n    Yet across domains as diverse as neural development, machine learning, evolutionary biology,\nand software engineering, a recurring structural pattern appears. Systems we intuitively regard as\nintelligent are those that achieve high degrees of organization with surprisingly compact descriptions.\nThey construct rich internal structure while avoiding combinatorial explosion. They compress the\nworld, and they compress themselves.\n    This paper advances the thesis that intelligence is not a faculty or substance, but a compression\nregime. Minds are distinguished not by what they compute, but by how efficiently they assemble,\nreuse, and stabilize structure across scales. Intelligence, on this view, is compression that survives\ncontact with reality.\n    To formalize this intuition, we introduce a quantitative framework grounded in assembly theory\nand structural organization. The central contribution is the Effective Assembly Index for Mind\nRecognition (EAIMR), which provides a principled, non-behavioral criterion for identifying mind-\nlike systems.\n\n\n                                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-14T16:49:27-04\nModDate:         2025-12-14T16:49:27-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       116851 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251214164927-04'00'\nModDate:         D:20251214164927-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       116851 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "bb59d8617aa830db230f7d687b0fdca2ce8dc6db6cf0de53b405e3718c65b9b3",
+  "size_bytes": 489062,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-01T13:45:08-03",
+  "modification_date": "2025-11-01T13:45:08-03",
+  "raw_creation_date": "D:20251101134508-03'00'",
+  "raw_modification_date": "D:20251101134508-03'00'",
+  "pages": "63",
+  "first_page_text": "    Extending \u201cWordless Imageless Thought\u201d:\n  Modal Cognition in the Relativistic Scalar\u2013Vector\n                      Plenum\n\n                                Flyxion Research Group\n\n                                    November 1, 2025\n\n                                            Abstract\n\n           This essay extends the foundational monograph Wordless Imageless Thought into a\n      formal treatise on modal cognition within the Relativistic Scalar\u2013Vector Plenum (RSVP)\n      framework. By integrating phenomenology, differential geometry, and cognitive neuro-\n      science, it develops a mathematically rigorous model of how semantic structure, vector\n      flow, and entropic modulation co-produce cognition in the absence of imagery or in-\n      ner speech. Aphantasia and anendophasia are analyzed as stable dynamical regimes\n      in the scalar\u2013vector field, with precise derivations linking phenomenological reports\n      to field equations. Section 1 establishes the theoretical background, defines the man-\n      ifold structure of cognitive space, and derives the first-order constraints governing\n      non-phenomenological cognition.\n\n\n1. Introduction: From Phenomenology to Field Geometry\n\nConsciousness research traditionally presumes that cognition requires an accompanying\nphenomenological substrate: a visual or auditory image, a verbal narrative, or a kinesthetic\necho. Yet empirical evidence from aphantasia and anendophasia reveals that reasoning,\nplanning, and creativity can persist even when such imagery is absent. This tension defines\nwhat Levine called the explanatory gap between functional description and phenomenal\nexperience [0]. The present work formalizes a response within the Relativistic Scalar\u2013Vector\nPlenum (RSVP), wherein phenomenology emerges not as a prerequisite for cognition but as a\nsurface projection of a deeper geometric computation.\n\n1.1. Access and Phenomenal Consciousness\n\nFollowing Block\u2019s distinction, access consciousness (CA ) concerns information availability\nfor reasoning and control, whereas phenomenal consciousness (CP ) concerns the qualitative\nfeel of experience. Standard models tacitly assume CP \u21d2 CA . Aphantasia and anendophasia\nempirically falsify this implication: they preserve CA while suppressing CP in visual and\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-01T13:45:08-03\nModDate:         2025-11-01T13:45:08-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           63\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       489062 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251101134508-03'00'\nModDate:         D:20251101134508-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           63\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       489062 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

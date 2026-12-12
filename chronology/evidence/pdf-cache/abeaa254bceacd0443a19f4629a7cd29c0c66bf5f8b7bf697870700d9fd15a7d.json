@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "abeaa254bceacd0443a19f4629a7cd29c0c66bf5f8b7bf697870700d9fd15a7d",
+  "size_bytes": 166607,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-03-29T11:41:31Z",
+  "modification_date": "2026-03-29T11:41:31Z",
+  "raw_creation_date": "D:20260329114131Z",
+  "raw_modification_date": "D:20260329114131Z",
+  "pages": "20",
+  "first_page_text": "Developer Lifecycles and Language Ecosystem\n           Dynamics on GitHub:\n A Large-Scale Analysis of a Follow Network\n                                   Flyxion\n                              March 29, 2026\n\n\n                                   Abstract\n     We present a large-scale empirical analysis of developer activity on GitHub\n using a dataset constructed from a follow network exceeding one million\n accounts. Unlike prior work focused on repositories, this study adopts a\n developer-centered perspective, tracking activity lifecycles at the level of in-\n dividual users. Using metadata collected via the GitHub GraphQL API in\n a multi-day batched crawl, we classify accounts as active or inactive based\n on recent commit activity and associate each developer with a primary pro-\n gramming language inferred from their most recently updated repository.\n The present dataset covers approximately 370,000 accounts\u2014roughly 37%\n of the full follow graph\u2014with collection ongoing under API rate constraints.\n Analysis of this sample reveals a characteristic developer activity half-life\n of approximately ten years, strong variation in activity across programming\n language ecosystems, and evidence of generational turnover in software de-\n velopment communities. Cross-scale comparisons across pilot, intermediate,\n and full dataset batches confirm that the relative stratification of language\n ecosystems is stable, while the global activity rate converges downward as\n coverage extends further from the high-visibility core of the network. These\n findings provide a quantitative framework for understanding the temporal\n structure of developer participation in open source systems.\n\n\n\n\n                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-03-29T11:41:31Z\nModDate:         2026-03-29T11:41:31Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       166607 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260329114131Z\nModDate:         D:20260329114131Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       166607 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

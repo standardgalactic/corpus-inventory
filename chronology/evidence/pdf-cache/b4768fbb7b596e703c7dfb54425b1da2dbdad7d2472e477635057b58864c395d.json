@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b4768fbb7b596e703c7dfb54425b1da2dbdad7d2472e477635057b58864c395d",
+  "size_bytes": 236887,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-03-10T23:48:00Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260310234800-00'00'",
+  "raw_modification_date": null,
+  "pages": "51",
+  "first_page_text": "                               Interface Ecologies:\n     Motor Language, Process Invocation, and Computational Universality\n\n                                           Flyxion\n\n                                      March 10, 2026\n\n\n                                           Abstract\n\n    Technical communities frequently engage in prolonged ideological conflicts over program-\nming languages, editors, keyboard layouts, and development environments. These disputes are\ncommonly framed as debates about engineering correctness or computational capability. This\nessay argues that such conflicts are better understood as ecological phenomena emerging from\nwhat may be called interface ecologies: the interaction between human motor habits, cognitive\nmetaphors, and the symbolic grammars embedded within software tools.\n    Drawing on concepts from computability theory, particularly the equivalence of the Turing\nmachine and the lambda calculus [1, 2], the paper observes that most modern programming\nparadigms are computationally equivalent in expressive power. Functional, imperative, object-\noriented, and declarative systems therefore differ primarily in their cognitive ergonomics rather\nthan in their theoretical capabilities [10]. Differences between toolchains are best interpreted\nas alternative coordinate systems for navigating the same computational space.\n    The analysis further examines how command-line environments, modal editors, and com-\npositional pipelines form a practical grammar of process invocation that resembles algebraic\nfunction composition [4, 6]. These interaction systems cultivate what may be described as a\nmotor language, in which programming actions become embodied sequences of symbolic trans-\nformations [12].\n    Within networked communities, however, such environments often generate identity-forming\ncultural dynamics referred to here as the scope memeplex, wherein tools evolve from practical\ninstruments into ideological commitments. The resulting editor wars, keyboard wars, and\nparadigm debates are interpreted not as technical necessities but as sociotechnical phenomena\nproduced by the alignment between human cognition and particular interface grammars [7].\n    Recognizing the computational universality underlying these systems suggests a modest\nconclusion: programming paradigms and toolchains are best understood as dialects within a\nshared language of computation. Their differences lie primarily in ergonomics, habit formation,\nand cultural practice rather than in fundamental expressive power [3].\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-03-10T23:48:00Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           51\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       236887 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20260310234800-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           51\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       236887 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

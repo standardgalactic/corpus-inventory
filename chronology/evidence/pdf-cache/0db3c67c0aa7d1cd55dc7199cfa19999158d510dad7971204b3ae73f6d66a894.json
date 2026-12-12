@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0db3c67c0aa7d1cd55dc7199cfa19999158d510dad7971204b3ae73f6d66a894",
+  "size_bytes": 88071,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-05T20:56:53-03",
+  "modification_date": "2026-07-05T20:56:53-03",
+  "raw_creation_date": "D:20260705205653-03'00'",
+  "raw_modification_date": "D:20260705205653-03'00'",
+  "pages": "5",
+  "first_page_text": "                            Against Eventless Ontology\n                                 Two Failures of State-Sufficiency\n\n                                                 Flyxion\n\n                                                   2026\n\n\n                                                 Abstract\n         Much of the constraint-first, admissibility-theoretic work developed across this corpus as-\n     sumes, without ever directly defending, that histories are ontologically prior to states. This\n     essay makes that assumption explicit and argues for it directly, rather than leaving it as a back-\n     ground posture inherited case by case. The argument is not a general polemic against state-based\n     description as a matter of taste or convenience; it is an audit. Two results already established\n     elsewhere in this corpus are shown to violate state-sufficiency \u2014 the claim that every quantity\n     a theory needs can be written as a function of the current state alone \u2014 in a precise, formal\n     sense: repair, and repair entropy, are both provably not functions of state alone. From these\n     two failures, together with the independent observation that the state-like objects of this corpus\n     (compressed operators) are themselves shown elsewhere to be residues of history rather than\n     primitives, the essay develops a positive proposal: states should be understood as equivalence\n     classes of compressed trajectories, not as the ground floor on which trajectories are built. The\n     essay closes by distinguishing this domain-local argument from the much larger and unsettled\n     debate over process versus state ontology in fundamental physics, which it does not attempt to\n     resolve.\n\n\n1   Naming the Default\nDefinition 1.1 (State-Sufficiency). A theory T is state-sufficient (equivalently, eventless) if every\nquantity Q that T needs to express can be written as Q = q(xt ) for some function q of the instantaneous\nstate xt alone, with no further dependence on how xt was reached.\n\n    State-sufficiency is the default assumption of a great deal of formal work, often held implicitly\nrather than argued for. Classical mechanics specifies a system\u2019s future entirely by its present position\nand momentum. Standard Markov decision processes assume the transition and reward structure\ndepends only on the current state and action, not on the trajectory that produced it. Much of model\ntheory treats a structure as a static configuration, with time, if present at all, indexing a family of\nsuch configurations rather than entering the configurations themselves. In each case, the state is\ntreated as the primitive unit of description, and history, where it appears, is treated as a derived\nrecord of a sequence of such units \u2014 informative, perhaps, but not itself part of what the theory is\nfundamentally about.\n    This essay does not dispute that state-sufficient formulations are often useful, tractable, and in\nmany domains entirely adequate. The claim is narrower and, within its domain, stronger: for the\nspecific theories this corpus has already developed and proved results about, state-sufficiency does\nnot hold, and it does not hold in a way that can be checked rather than merely asserted.\n\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-05T20:56:53-03\nModDate:         2026-07-05T20:56:53-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       88071 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260705205653-03'00'\nModDate:         D:20260705205653-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       88071 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

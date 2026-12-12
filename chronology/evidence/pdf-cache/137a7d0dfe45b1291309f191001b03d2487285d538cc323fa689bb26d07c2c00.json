@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "137a7d0dfe45b1291309f191001b03d2487285d538cc323fa689bb26d07c2c00",
+  "size_bytes": 163501,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-05T20:57:30-03",
+  "modification_date": "2026-07-05T20:57:30-03",
+  "raw_creation_date": "D:20260705205730-03'00'",
+  "raw_modification_date": "D:20260705205730-03'00'",
+  "pages": "7",
+  "first_page_text": "                                History Before Function\n                              Compression as the Origin of Operators\n\n                                                  Flyxion\n\n                                                    2026\n\n\n                                                  Abstract\n          This essay argues that function is not a primitive executable form but the compressed residue\n      of a history: what looks like a rule, a skill, a procedure, or a theorem is, in every case examined\n      here, the output of a compression operator C applied to an underlying trajectory H of successful\n      and unsuccessful attempts. The claim is given a formal spine rather than left as an interpretive\n      frame. Existence and non-uniqueness of generating histories, and the uncomputability of the\n      minimal generator, follow from standard results in algorithmic information theory. What those\n      results do not supply is any reason to prefer the minimal generator, and this essay\u2019s central\n      new result \u2014 the Anti-Alignment Theorem \u2014 shows that the minimal generating history is,\n      generically, the worst available choice for a distinct and independently important property:\n      repairability, formalized using the repair-entropy apparatus of Recursive Continuation. Minimality\n      and repairability are shown to be weakly anti-aligned by construction and strictly anti-aligned\n      whenever discarded history carries diagnostic information. The essay also identifies a structural\n      asymmetry between two things an operator can do once it exists \u2014 be enacted, and be represented\n      symbolically \u2014 arguing that enactment is (near-)total while representation is partial, in the\n      sense of Polanyi\u2019s tacit knowledge. This essay is intended to sit beneath Recursive Continuation\n      rather than beside it: the history H compressed here is the same object as that essay\u2019s Ht , and\n      the compression map C is one answer to a question that essay\u2019s Open Problem 1 left standing.\n\n\n1   The Reversal\nMost formal treatments of procedure, skill, and computation take the function, rule, or operator\nas the primitive object and treat any history of its use as secondary \u2014 a log, a trace, something\nthat happens to the function rather than something the function is made of. This essay inverts that\npriority. The claim is not merely that operators have histories, in the way an artifact has a provenance\nthat could in principle be told as a story. The claim is that an operator is a compressed history:\na trajectory of attempts, corrections, and successes that has had its internal structure discarded,\nleaving behind an object that executes without narrating how it came to be executable.\nDefinition 1.1 (Compression). Let H denote a history: an ordered trajectory of states, attempts, corrections,\nand outcomes, in the sense of Recursive Continuation, \u00a78, where Ht is introduced as the recoverable record a\nsystem retains of its own prior states. Let C be a compression map taking a history to an operator, C(H) = F ,\nwhere F is characterized independently of C by its behavior: F is the map from inputs to outputs that a user\nor system actually observes when F is invoked, irrespective of how F came to exist.\nRemark. The independence clause is not a formality. If \u201coperator\u201d were defined as \u201cwhatever C produces,\u201d\nthe claim that operators are compressed histories would be true by construction and would say nothing. F\nmust be picked out by its extensional behavior \u2014 what it does when run \u2014 before the question of whether\nsome history compresses to it becomes a real question with a real answer.\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-05T20:57:30-03\nModDate:         2026-07-05T20:57:30-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       163501 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260705205730-03'00'\nModDate:         D:20260705205730-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       163501 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

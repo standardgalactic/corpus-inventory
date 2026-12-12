@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b8a5ae82cd50a7da110862326e1c394d2946538b1b8599963b19206c24df064b",
+  "size_bytes": 399897,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-08T18:35:43Z",
+  "modification_date": "2025-12-08T18:35:43Z",
+  "raw_creation_date": "D:20251208183543Z",
+  "raw_modification_date": "D:20251208183543Z",
+  "pages": "50",
+  "first_page_text": "        A Unified Outline of RSVP Research Projects\n                                           Flyxion\n\n                                    December 8, 2025\n\n\n                                           Abstract\n\n         This document presents a structured outline of the major ongoing research direc-\n     tions associated with the Relativistic Scalar\u2013Vector Plenum (RSVP), together with\n     closely aligned mathematical and philosophical projects that extend its scope. Each\n     subsection focuses on a single initiative, emphasizing its motivation, conceptual foun-\n     dations, mathematical structures, anticipated deliverables, and long-term research po-\n     tential.\n\n\n\n1    Introduction\nThe Relativistic Scalar\u2013Vector Plenum (RSVP) is a field\u2013theoretic framework that seeks to\nunify cosmological dynamics, cognition, semantic emergence, and physical law under a single\nlamphrodynamic ontology. Over the past several years, a network of related subprojects has\nemerged to formalize RSVP using derived algebraic geometry, shifted symplectic structures,\ncategorical rewriting systems, and entropic field operators. The purpose of this essay is to\nprovide a high\u2013level but mathematically informed overview of these projects, clarifying their\ninterrelations and outlining the conceptual map that connects them into a unified research\nprogram.\n    While many of these projects remain in active development, others have already reached\nintermediate states of formal articulation, including manuscripts, simulation infrastructures,\nand partial proofs. The following sections adopt a modular structure: each project is intro-\nduced by motivation and status, followed by a conceptual outline, mathematical formulation,\nand plans for near\u2013term and long\u2013term development.\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-08T18:35:43Z\nModDate:         2025-12-08T18:35:43Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           50\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       399897 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251208183543Z\nModDate:         D:20251208183543Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           50\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       399897 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

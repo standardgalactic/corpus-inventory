@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3c6e6db6456d97370eb09946229dae723ed299957ae66694ca90c03b661f5ef5",
+  "size_bytes": 355279,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-18T12:50:05Z",
+  "modification_date": "2025-12-18T12:50:05Z",
+  "raw_creation_date": "D:20251218125005Z",
+  "raw_modification_date": "D:20251218125005Z",
+  "pages": "26",
+  "first_page_text": "          The Deliberate Collapse of Cognitive Multiplicity:\n    Event-History, Architectural Constraint, and the Economics of\n                               Memory\n                                               Flyxion\n\n                                          December 2025\n\n\n\n1    Introduction\nContemporary discussions of intelligence, cognition, and computation are dominated by a narrow\nset of metaphors: information as static representation, memory as passive storage, and systems as\ncollections of interchangeable modules optimized locally for performance. These metaphors persist\nnot because they are theoretically adequate, but because they align with existing institutional,\neconomic, and engineering practices.\n    This paper argues that such metaphors systematically obscure the true locus of intelligence: not\nin states, representations, or outputs, but in event history. What a system has become\u00e2\u0102\u0164how\nit was constructed, constrained, branched, and revised\u00e2\u0102\u0164matters more than any instantaneous\nconfiguration it may occupy. When this perspective is taken seriously, familiar distinctions between\ncognition, infrastructure, and economics begin to collapse. Memory is revealed as an active process,\narchitecture as a constraint on lawful composition, and pricing models as implicit theories of what\nkinds of history are permitted to exist.\n    The core thesis is threefold. First, cognition is fundamentally event-driven rather than state-\ndriven. Second, architectures that respect this fact necessarily privilege compositional histories over\nmonolithic optimization. Third, contemporary platform economics actively suppress event-history\npreservation through artificial scarcity, despite the existence of mature technologies that make such\nscarcity unnecessary.\n    To make this argument concrete, the paper proceeds in three stages. The first establishes\nan event-historical account of cognition and architecture. The second examines how large-scale\nplatforms, particularly cloud storage systems, violate this account through economic design choices.\nThe third introduces PlenumHub as a counter-example: a cooperative, content-addressable storage\narchitecture whose economic model aligns with the informational structure of event histories rather\nthan exploiting user ignorance of it.\n    Throughout, the analysis draws on control theory, computer systems, information theory, and\nthe emerging Spherepop calculus, which provides a formal language for reasoning about commits,\ncollapses, and compositional history.\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-18T12:50:05Z\nModDate:         2025-12-18T12:50:05Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       355279 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251218125005Z\nModDate:         D:20251218125005Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       355279 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

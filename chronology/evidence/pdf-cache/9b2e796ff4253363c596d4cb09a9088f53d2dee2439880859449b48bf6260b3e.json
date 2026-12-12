@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9b2e796ff4253363c596d4cb09a9088f53d2dee2439880859449b48bf6260b3e",
+  "size_bytes": 203540,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-03-11T12:00:51Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260311120051-00'00'",
+  "raw_modification_date": null,
+  "pages": "48",
+  "first_page_text": "       The Stone Piano Hypothesis:\n Neanderthal Lithophones and the Acoustic\n               Interpretation\n     of the Bruniquel Cave Structures\n                                      Flyxion\n\n                                 March 11, 2026\n\n\n                                       Abstract\n   The circular stalagmite structures discovered deep within Bruniquel Cave (Tarn-et-\nGaronne, southwestern France) represent among the most enigmatic architectural con-\nstructions attributed to early Homo neanderthalensis. Uranium\u2013thorium dating places\nthe construction of these features at approximately 176,500\u00b12,100 years before present\n(Jaubert et al., 2016), predating the arrival of anatomically modern humans in west-\nern Europe by more than one hundred thousand years and rendering Bruniquel the\nearliest known instance of deliberate subterranean construction in the hominin record.\nThe assemblage comprises hundreds of intentionally fractured and repositioned sta-\nlagmites arranged in circular and semicircular formations approximately 336 m from\nthe cave entrance, entirely beyond the penetration of natural light. Controlled fires\nwere maintained within the chamber, and no habitation debris has been identified.\n   Existing interpretations have primarily framed the structures as architectural fea-\ntures of ritual or organizational significance without specifying a mechanism by which\nthey would have functioned. The present paper proposes an alternative interpretive\nframework, designated the Stone Piano Hypothesis, according to which the Bruniquel\nstalagmite assemblages functioned as lithophones: percussion instruments fabricated\nfrom resonant calcite speleothems capable of producing discrete tonal outputs when\nstruck. On this reading, the Neanderthal builders intentionally selected, fractured,\nand arranged stalagmites so as to exploit the acoustic properties of calcite, transform-\ning the deep-cave chamber into a resonant performative environment.\n   The hypothesis is motivated by converging lines of evidence: the mechanical and\nacoustic properties of calcite speleothems, the extensive ethnographic and archaeo-\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-03-11T12:00:51Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           48\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       203540 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20260311120051-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           48\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       203540 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "96ae205d32e1a2009bf0e2e2a5a21afe31a8dd46624d6e4adbed1be5c9d6bb31",
+  "size_bytes": 361019,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-25T22:48:42-04",
+  "modification_date": "2025-11-25T22:48:42-04",
+  "raw_creation_date": "D:20251125224842-04'00'",
+  "raw_modification_date": "D:20251125224842-04'00'",
+  "pages": "51",
+  "first_page_text": "           Spectral Universality in Complex Systems:\n    Random Matrices, Cortical Resonance, and RSVP Dynamics\n\n                                               Flyxion\n\n                                        November 25, 2025\n\n\n                                               Abstract\n\n         This article develops a unified theory of complex systems grounded in the phenomenon\n     of spectral universality. We show that nuclear Hamiltonians, the zeros of the Riemann zeta\n     function, and the oscillatory dynamics of the mammalian cortex all exhibit universal spectral\n     statistics that are insensitive to microscopic detail. Random Matrix Theory (RMT) provides the\n     mathematical bridge linking these systems: Wigner\u2013Dyson statistics describe both the energy\n     levels of excited nuclei and the spacings of zeta zeros.\n         Recent advances in systems neuroscience demonstrate that the cortex functions as a struc-\n     tured resonance chamber whose standing and traveling waves organize cognition and conscious-\n     ness. Building on the work of Earl K. Miller and ultrafast fMRI evidence from Cabral, Shemesh,\n     and collaborators, we argue that cortical computation is fundamentally wave-based and analog.\n         We integrate these domains within the Relativistic Scalar\u2013Vector\u2013Plenum (RSVP) frame-\n     work. A linearized RSVP operator contains nuclear, arithmetical, and cortical operators as\n     symmetry-reduced subcases, providing a field-theoretic unification of random matrices, brain\n     waves, and number theory. Appendices present mathematical foundations, operator derivations,\n     symmetry reductions, numerical methods, and empirical evidence.\n\n\n1   Introduction\nHeavy atomic nuclei, the prime numbers, and the mammalian cortex appear to have little in\ncommon. Yet all three systems exhibit an astonishing and still poorly understood property: despite\nenormous microscopic complexity, each produces simple, universal spectral patterns.\n   In nuclear physics, Wigner\u2019s bold proposal to model heavy nuclei by random symmetric matrices\nsucceeded spectacularly: the Wigner\u2013Dyson spacing laws predicted the empirical distributions of\nnuclear energy levels with striking accuracy (Wigner 1957; Dyson 1962). In analytic number theory,\nMontgomery and Odlyzko discovered that the pair-correlation statistics of the nontrivial zeros of\nthe Riemann zeta function match those of the Gaussian Unitary Ensemble (GUE), suggesting a\ndeep connection between primes and quantum chaos (Montgomery 1973; Odlyzko 1987; Berry 1986;\nFirk and Miller 2009).\n   At the same time, neuroscience has undergone a paradigm shift. Traditional connectionist\nmodels resemble digital machine-learning architectures: synaptic weights encode information, and\nnetworks compute by discrete spiking. Earl K. Miller and others have overturned this view. The\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-25T22:48:42-04\nModDate:         2025-11-25T22:48:42-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           51\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       361019 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251125224842-04'00'\nModDate:         D:20251125224842-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           51\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       361019 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

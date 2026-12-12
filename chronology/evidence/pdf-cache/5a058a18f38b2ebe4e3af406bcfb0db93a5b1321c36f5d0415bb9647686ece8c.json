@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5a058a18f38b2ebe4e3af406bcfb0db93a5b1321c36f5d0415bb9647686ece8c",
+  "size_bytes": 84982,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-01-15T01:35:43Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260115013543-00'00'",
+  "raw_modification_date": null,
+  "pages": "16",
+  "first_page_text": "           Scope as Geometry in Time-Bound Systems\n    A History-First Foundation for Computation and Meaning\n                                                  Flyxion\n\n                                             January 15, 2026\n\n\n                                                  Abstract\n\n          This essay introduces Spherepop as a historical and geometric foundation for computation,\n      meaning, and identity. Rather than beginning from timeless axioms, static states, or global sets,\n      Spherepop takes irreversible events as primary. Scope is treated not as a syntactic convenience\n      but as a real structural boundary whose creation and collapse alters what is subsequently possible.\n      Evaluation is therefore inseparable from history. By making the order, nesting, and destruction\n      of scopes explicit, Spherepop provides a framework in which meaning emerges from action, iden-\n      tity is constituted by provenance, and computation becomes a traceable process rather than an\n      abstract mapping. The aim of this essay is not to present a full formal calculus, but to motivate\n      Spherepop as a necessary response to long-standing mismatches between how real systems be-\n      have and how they are typically modeled.\n\n\n1 Introduction\nModern formal systems are remarkably successful at describing static relationships and reversible\ntransformations. Mathematics, logic, and computer science have all benefited from abstractions that\nsuppress time, discard history, and treat evaluation as an instantaneous relation between inputs and\noutputs. Yet the systems we increasingly rely upon\u2014social platforms, collaborative software, dis-\ntributed computation, and even personal digital archives\u2014are not well described by such abstractions.\nThey are historical systems. Their behavior depends not merely on what is present, but on how it\ncame to be present, in what order, and through which irreversible commitments.\n     Spherepop begins from the observation that history is not metadata. It is not an optional annota-\ntion that can be erased without consequence. In real systems, actions commit futures by eliminating\nalternatives. Once a message is sent, a contract signed, a name taken, or a scope closed, the space of\npossible continuations is permanently altered. Traditional formalisms typically model this by layer-\ning logs, timestamps, or version control atop an otherwise ahistorical core. Spherepop instead treats\nirreversibility as foundational.\n     At the heart of Spherepop is a simple but radical shift in perspective. Scope is not merely a syntac-\ntic region that can be entered and exited without consequence. Opening a scope creates possibilities\n\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-01-15T01:35:43Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       84982 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260115013543-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       84982 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

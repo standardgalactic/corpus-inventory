@@ -1,0 +1,32 @@
+{
+  "counts": {
+    "input_documents": 3880,
+    "unresolved": 2363,
+    "include": 1508,
+    "primary_documents": 1450,
+    "additional_documents": 58,
+    "exclude": 9
+  },
+  "additional_documents_by_attribution": {
+    "": 41,
+    "Thinking Like Rust": 4,
+    "Flyxion Independent Researcher": 3,
+    "Toru-9": 2,
+    "Anonymous": 1,
+    "the constellation": 1,
+    "Archivist–Interpreter Toru-9147th Syntactic Cohort of the Intervolsorial Pediments": 1,
+    "Alyssa Pierce": 1,
+    "Archivist–Interpreter Toru-9 147th Syntactic Cohort of the Intervolsorial Pediments": 1,
+    "Audit note prepared for Flyxion": 1,
+    "Independent Researcher": 1,
+    "CLIO Research Programme": 1
+  },
+  "unresolved_documents_by_attribution": {
+    "[Missing author]": 2356,
+    "A. Researcher$^{1,*}$ B. Collaborator$^{2}$ $^1$Center for Morphogenetic Computation, Virtual Institute of Artificial Life $^2$Department of Thermodynamic AI, xAI Research $^*$Correspondence:": 3,
+    "Implementation note for the CAMB flat Bessel routine": 1,
+    "Implementation note for CAMB non-flat Bessel calculations": 1,
+    "Auto-generated": 1,
+    "Transcribed for Comparative Rhythm": 1
+  }
+}

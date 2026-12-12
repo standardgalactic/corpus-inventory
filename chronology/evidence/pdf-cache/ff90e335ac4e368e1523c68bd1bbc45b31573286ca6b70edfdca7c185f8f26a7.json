@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ff90e335ac4e368e1523c68bd1bbc45b31573286ca6b70edfdca7c185f8f26a7",
+  "size_bytes": 348521,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-08T08:11:21Z",
+  "modification_date": "2025-12-08T08:11:21Z",
+  "raw_creation_date": "D:20251208081121Z",
+  "raw_modification_date": "D:20251208081121Z",
+  "pages": "29",
+  "first_page_text": "  Spherepop Calculus and Amplitwistor Computation:\n   A Geometric\u2013Thermodynamic Foundation for AI\n                                           Flyxion\n                                     December 8, 2025\n\n                                            Abstract\n         We introduce Spherepop Calculus (SPC), a foundational computational formalism\n     in which the primitives of computation are geometric collapse, merge, and the dynamics\n     of a background plenum endowed with scalar, vector, and entropy fields. Computation\n     is interpreted as geometric evolution, not symbolic rewriting. We show that classical\n     paradigms including lambda calculus, functional programming, logical inference, neu-\n     ral architectures, and tensor contraction formalisms arise as coordinate projections or\n     degenerations of SPC, rather than independent foundations.\n         We then develop a complex\u2013analytic representation of SPC via amplitwistors, in\n     which collapse corresponds to holomorphic scattering, merge to contour gluing, and\n     global computation to amplitwistor integration constrained by thermodynamic flow.\n     The result is a unified computational substrate that is geometric, thermodynamic, holo-\n     morphic, and inherently nonlocal. SPC thus provides a principled foundation for AI\n     that subsumes and geometrically explains neural, logical, and tensor\u2013based reasoning\n     systems.\n\n\nIntroduction\nFoundations of computation have historically relied on symbolic formalisms such as lambda\ncalculus and Turing machines, later complemented by vector\u2013based and tensor\u2013based meth-\nods in machine learning. These approaches introduce computational primitives (terms,\nweights, embeddings) that are external to the dynamics they describe. In each case, com-\nputation is implemented by syntactic or algebraic manipulation, rather than derived from\ngeometric or physical principles.\n    This work begins instead from geometry. We propose Spherepop Calculus (SPC), where\nthe fundamental operations are collapse (\u201cpop\u201d) and merge of geometric regions (\u201cspheres\u201d)\nin a dynamical plenum. Semantics is intrinsic: a term denotes a geometric configuration,\nand computation corresponds to geometric evolution driven by thermodynamic constraints.\n    Our first objective is to show that classical computational paradigms arise as restricted\nviewpoints on SPC. Neural and tensor\u2013based systems are obtained by local linearization\nand flattening of boundary curvature. Logical deduction appears as thresholded collapse.\nLambda calculus and functional programming are recovered when geometric semantics de-\ngenerate to purely syntactic abstraction and application.\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-08T08:11:21Z\nModDate:         2025-12-08T08:11:21Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       348521 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251208081121Z\nModDate:         D:20251208081121Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       348521 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

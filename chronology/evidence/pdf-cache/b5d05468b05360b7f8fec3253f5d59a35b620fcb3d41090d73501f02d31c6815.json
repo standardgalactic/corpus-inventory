@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b5d05468b05360b7f8fec3253f5d59a35b620fcb3d41090d73501f02d31c6815",
+  "size_bytes": 196196,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.22",
+  "creation_date": "2025-08-18T20:32:14-03",
+  "modification_date": "2025-08-18T20:32:14-03",
+  "raw_creation_date": "D:20250818203214-03'00'",
+  "raw_modification_date": "D:20250818203214-03'00'",
+  "pages": "4",
+  "first_page_text": "From Catharsis to Geometric Bayesianism: RSVP and the Demise\n                    of the Hydraulic Model\n                                               Flyxion\n\n                                          August 18, 2025\n\n\n                                               Abstract\n         We critique the catharsis model of emotion\u2014derived from Freudian hydraulics and still\n     culturally pervasive\u2014as theoretically incoherent. Rather than \u201creleasing\u201d pressure, indulging\n     sadness or anger re-excites the same dynamical attractors, prolonging emotional dwell time. We\n     propose a replacement grounded in Relativistic Scalar Vector Plenum (RSVP) field dynamics\n     and Geometric Bayesianism with Sparse Heuristics (GBSH). Emotions are attractor basins in\n     constrained inference geometry, shaped by metabolic sparsity and comparative reference frames.\n     This framework explains why catharsis amplifies affect, why reframing alters valence without\n     arousal escalation, and why personality \u201ctraits\u201d are environmental averages rather than fixed\n     quantities.\n\n\n1    Introduction\nThe notion of catharsis, rooted in Freudian psychology, posits that expressing or \u201dventing\u201d emotions\nserves as a release mechanism for pent-up psychic energy, akin to a hydraulic valve discharging\npressure. This model persists in popular culture and some therapeutic practices, encapsulated in\nadvice to \u201dlet it out\u201d to alleviate sadness or anger. However, empirical evidence suggests that\nsuch indulgence often exacerbates negative affect rather than resolving it [Douglas, 1966]. This\ntension highlights the need for a dynamic, biologically grounded alternative that eschews hydraulic\nmetaphors in favor of field-theoretic and Bayesian principles.\n    In this paper, we advance the Relativistic Scalar Vector Plenum (RSVP) model integrated with\nGeometric Bayesianism with Sparse Heuristics (GBSH) as a rigorous framework for emotion. We\ndemonstrate the incoherence of catharsis through mathematical analysis of feedback loops and\npropose testable predictions. Later sections extend this to linguistic gender evolution and the\nemergence of Boolean logic, illustrating broader applications of the framework.\n\n\n2    Critique of Catharsis\nThe hydraulic metaphor conceptualizes emotions as fluids accumulating pressure within a closed\nsystem, necessitating release to restore equilibrium. Originating in Freud\u2019s \u201dpsychic hydraulics,\u201d\nthis view internalized culturally as a mechanism where expressing affect dissipates it. However, in\na dynamic systems perspective, emotions are not static quantities but emergent attractors in a field\nlandscape.\n    Under RSVP, \u201dventing\u201d does not drain a reservoir but injects energy into the system, deepening\nattractor basins and extending dwell times. This positive feedback entrainment mislabels a control\nloop as a valve, rendering catharsis not merely ineffective but potentially harmful. Comparative\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.22\nCreationDate:    2025-08-18T20:32:14-03\nModDate:         2025-08-18T20:32:14-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       196196 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.22\nCreationDate:    D:20250818203214-03'00'\nModDate:         D:20250818203214-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       196196 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "673ce32f0dcbc78fcab86d55b5ac6f473c6e3161534c61b14ef901ccde7c83b7",
+  "size_bytes": 250681,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-05T21:54:17-03",
+  "modification_date": "2026-06-05T21:54:17-03",
+  "raw_creation_date": "D:20260605215417-03'00'",
+  "raw_modification_date": "D:20260605215417-03'00'",
+  "pages": "36",
+  "first_page_text": "Three Smoothing Mechanisms in Early\n             Cosmology:\nInflaton, Geometric, and Lamphrodyne\n              Relaxation\n                                 Flyxion\n                         Independent Researcher\n\n                               June 2026\n\n\n                                 Abstract\n\n   We propose a classification of early-universe smoothing mechanisms\ninto three structurally distinct classes: inflaton smoothing, in which an\nauxiliary scalar field with tuned potential drives metric expansion; geo-\nmetric smoothing, in which quantum-corrected gravitational dynamics\ngenerate an expansion phase without a separate inflaton; and lamphrodyne\nrelaxation, in which cosmological homogenization arises from admissibility-\nreducing dynamics in a scalar-vector-entropy plenum, without global met-\nric expansion. The recent result of Liu, Quintin, and Afshordi\u2014 quantum\nquadratic gravity (QQG) inflation published in Physical Review Letters 136,\n111501 (2026)\u2014establishes geometric smoothing as a theoretically coherent\nalternative to the inflaton paradigm. We treat QQG as a rigorous bench-\nmark and ask the next question: if smoothing can emerge from quantum\ngravity alone, can it emerge from relaxation dynamics alone? We formalize\nthe Relativistic Scalar-Vector Plenum (RSVP) framework as a candidate\nClass 3 mechanism, define the lamphrodyne background state, introduce\nthe field-space admissibility metric, and derive the lamphrodyne relaxation\nparameter \u03b7lamph from admissibility geometry. We construct the effective\nanisotropic stress tensor of the relaxing plenum and define the formal struc-\nture of the tensor power spectrum Ph (k ) and tensor-to-scalar ratio rRSVP ;\ntheir explicit evaluation requires the plenum field correlators, which the\nprototype action makes calculable in principle but which are not derived\n\n                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-05T21:54:17-03\nModDate:         2026-06-05T21:54:17-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           36\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       250681 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260605215417-03'00'\nModDate:         D:20260605215417-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           36\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       250681 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3a41706b081ca09841f2546a40741aadcd27c8f9bc62e7998715cd40d8588f9b",
+  "size_bytes": 208120,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2026-01-26T13:00:48-04",
+  "modification_date": "2026-01-26T13:00:48-04",
+  "raw_creation_date": "D:20260126130048-04'00'",
+  "raw_modification_date": "D:20260126130048-04'00'",
+  "pages": "26",
+  "first_page_text": "Collective Intelligence Under Constraint:\nSearch Efficiency, Horizon Collapse, and\n    Anti-Cognitive Platform Design\n                                      Flyxion\n                                January 26, 2026\n\n\n                                      Abstract\n\n    Contemporary social media platforms are often criticized for amplifying misinfor-\nmation, scams, outrage, and incoherent public discourse. These failures are typically\nframed as problems of moderation, user morality, or cultural polarization. This essay\nadvances a different diagnosis. Drawing on recent work in basal cognition and scale-free\nintelligence, particularly the search-efficiency framework developed by Chis-Ciure and\nLevin, it argues that major social media platforms systematically degrade collective\nintelligence by enforcing low-horizon, externally evaluated search policies over human\nattention and expression.\n    Rather than merely failing to prevent scams and manipulative behaviors, platforms\nsuch as Facebook structurally converge with them. They embed the same incentive gra-\ndients, penny-scale rewards, opaque eligibility criteria, and engagement-driven evalua-\ntion functions that characterize affiliate fraud and gambling promotion networks, while\npossessing extensive empirical knowledge of these harms. The result is an anti-cognitive\nsubstrate that converts human agency into randomized propagation, normalizes algo-\nrithmic surveillance under the guise of feedback, and progressively devalues embodied\nhuman participation in favor of automated content production. This is not a failure\nof individual users but a predictable outcome of platform architectures optimized for\nthroughput rather than search efficiency.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2026-01-26T13:00:48-04\nModDate:         2026-01-26T13:00:48-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       208120 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20260126130048-04'00'\nModDate:         D:20260126130048-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       208120 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

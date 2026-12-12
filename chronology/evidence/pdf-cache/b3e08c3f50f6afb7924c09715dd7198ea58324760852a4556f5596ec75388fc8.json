@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b3e08c3f50f6afb7924c09715dd7198ea58324760852a4556f5596ec75388fc8",
+  "size_bytes": 372690,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-13T12:33:28-04",
+  "modification_date": "2026-11-13T12:33:28-04",
+  "raw_creation_date": "D:20261113123328-04'00'",
+  "raw_modification_date": "D:20261113123328-04'00'",
+  "pages": "24",
+  "first_page_text": "                                Never Predict Noise\n                    Manifold-Aligned Prediction as Generative Inference\n\n                                                Flyxion\n\n                                           November 2026\n\n\n                                                Abstract\n         Generative models succeed when their dynamics respect the low-dimensional structure\n     that organizes empirical data, and they fail when they spend capacity on directions that\n     carry no such structure. This paper develops manifold-aligned generative inference (MAGI)\n     and separates, as carefully as it can, what is proved from what is conjectured and what is\n     offered as interpretation. The proved core is short. A flow keeps a submanifold invariant\n     exactly when its velocity is tangent; isotropic noise in Rn places a fraction 1 \u2212 d/n of its\n     squared norm in the normal space; and, as the noise scale vanishes, the scaled Jacobians of\n     the optimal clean-data and noise predictors converge to the tangent and normal projectors\n     respectively, so that for direct-output models the two prediction targets differ in effective\n     rank by the gap between d and n \u2212 d. A second thread concerns the word \u201cnoise\u201d itself.\n     Whether a residual is noise is a relative question: it depends on the claim being tested and\n     on the model class in which the residual is described. A verified counterexample refutes\n     a universal claim deductively, whereas a statistical exception rejects a noise model only\n     at a stated level, and either may expose a missing hypothesis or a family of cases that\n     the original formulation concealed. Tangency governs admissible motion under a specified\n     model, and residual evidence governs whether that model should be kept. We state a code-\n     length criterion relative to an admissible class of extensions and a calibrated test for residual\n     structure. The remaining sections extend the geometry to inference, contextual coherence,\n     Morse dynamics, proxy optimization, and several social and cognitive settings, each labelled\n     according to its evidential status. The experimental section is a protocol with stated null\n     hypotheses and a calibration baseline, not a report of results.\n\n\n1   Introduction\nModern generative systems operate in spaces of very high dimension. Images occupy RH\u00d7W \u00d73 ,\ntext occupies a large discrete vocabulary at every position, and sensorimotor streams are con-\ntinuous and multimodal. Empirical data occupy a small, structured subset of these spaces. The\nmanifold hypothesis states this precisely: natural data lie on or near a smooth, or piecewise\nsmooth, submanifold M \u2282 Rn of dimension d \u001c n [14]. The surrounding ambient space has\nno comparable structure. The central proposal of this paper is that a predictive system should\nallocate its predictive capacity along the tangent directions of M and none along the normal\ndirections, which is the content of the title.\n    The slogan is easy to misread, and most of the work below consists of making it precise. It\ndoes not prohibit stochasticity, since variation along tangent directions is how a model explores\nthe admissible space. It does not identify rarity with noise, since a sparse region of M is part of\nM . And it does not make \u201cnoise\u201d an intrinsic property of an observation. Whether a residual\nis noise depends on the claim under test and on the model class used to describe it (Section 4).\nThe thesis therefore has two parts that must be kept apart. Tangency governs admissible motion\nunder a specified model: given M , an update should not draw on normal directions. Residual\nevidence governs whether to retain that model: a normal residual that proves to be structured\nacross observations is information about the adequacy of M . The Gaussian perturbation of\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-13T12:33:28-04\nModDate:         2026-11-13T12:33:28-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       372690 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261113123328-04'00'\nModDate:         D:20261113123328-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       372690 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

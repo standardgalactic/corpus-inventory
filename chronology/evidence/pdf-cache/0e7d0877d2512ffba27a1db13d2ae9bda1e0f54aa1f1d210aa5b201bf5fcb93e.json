@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0e7d0877d2512ffba27a1db13d2ae9bda1e0f54aa1f1d210aa5b201bf5fcb93e",
+  "size_bytes": 91330,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-01-14T07:35:53Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260114073553-00'00'",
+  "raw_modification_date": null,
+  "pages": "18",
+  "first_page_text": "                     Against Namespace Laundering\n                                             Flyxion\n\n                                        January 14, 2026\n\n\n                                             Abstract\n\n    This essay argues that the accelerating collapse of trust and accountability on contemporary\ndigital platforms arises from a structural failure in identity architecture, described here as names-\npace laundering. When names and reputational markers are allowed to circulate independently\nof persistent histories, attribution collapses, metrics decouple from substance, and optimization\npressure selects for imitation rather than contribution. These dynamics extend Goodhart\u2019s Law\nbeyond behavior to architecture, locating metric failure in the loss of identity coherence rather\nthan user irrationality.\n    Drawing on information theory, the essay frames identity ambiguity as an irreversible loss of\nmutual information between agents and actions (Shannon 1948; Landauer 1961). Because this loss\noccurs at the moment of observation, it cannot be repaired through moderation or artificial intelli-\ngence. The analysis further shows that advertising-driven platforms are structurally incentivized\nto forget rather than accumulate behavioral history, rendering recidivism formally invisible.\n    As an alternative, the essay outlines constraint-first identity designs\u2014including cryptographic\nbinding, Sybil resistance, and privacy-preserving credentials\u2014that restore historical continuity\nwithout requiring surveillance or real-name enforcement. It concludes by advancing a general\nprinciple: meaning cannot be optimized into existence; it must be conserved by design.\n\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-01-14T07:35:53Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       91330 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260114073553-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       91330 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

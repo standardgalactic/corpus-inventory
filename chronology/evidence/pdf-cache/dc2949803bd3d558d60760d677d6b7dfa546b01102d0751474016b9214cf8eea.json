@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "dc2949803bd3d558d60760d677d6b7dfa546b01102d0751474016b9214cf8eea",
+  "size_bytes": 81390,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-10T19:57:43-04",
+  "modification_date": "2025-11-10T19:57:43-04",
+  "raw_creation_date": "D:20251110195743-04'00'",
+  "raw_modification_date": "D:20251110195743-04'00'",
+  "pages": "11",
+  "first_page_text": "   Fixed-Point Causality: Physics, Consciousness,\n                  and Computation\n      in the Relativistic Scalar\u2013Vector Plenum\n\n                                             Flyxion\n\n                                       November 2025\n\n                                             Abstract\n\n          Modern theories of physics, cognition, and computation face a common impasse:\n      evaluation appears to require an external frame. The Relativistic Scalar\u2013Vector Plenum\n      (RSVP) treats energy, information, and meaning as co-evolving fields whose stabil-\n      ity\u2014rather than motion through a background\u2014constitutes reality. Within this setting,\n      causality is not a chain of prior events but a condition of equilibrium: an event occurs\n      when further evaluation no longer alters its outcome. We formalize this as Fixed\u2013Point\n      Causality (FPC): processes persist insofar as they are invariant under their own trans-\n      formation. FPC links (i) a physical layer, where scalar potential \u03a6, vector flow v, and\n      entropy \ud835\udc46 mutually relax; (ii) a cognitive layer (CLIO), where predictive inference halts\n      when expected and observed information coincide; and (iii) a computational\u2013semantic\n      layer (TARTAN), where lazy continuation and categorical tiling converge on idempotent\n      meanings. Meaning is identified with the stable coincidence of observation and existence,\n      summarized by the invariant: \ud835\udc39[\u03a8] = \u03a8 \u21d4 \ud835\udc46 \u0307 = 0.\u03011\u02d8\n\n\nKeywords: RSVP \u00b7 Fixed-Point Causality \u00b7 CLIO \u00b7 TARTAN \u00b7 Semantic Infrastructure \u00b7\nEnvironmental Recursion \u00b7 Lazy Evaluation \u00b7 Cognitive Closure\n\n\nPreface / Motivation\nRSVP arose from dissatisfaction with expansion cosmologies and recursive theories of mind,\nboth of which rely on ungrounded externalities. RSVP replaces these with a single plenum\nwhose scalar potential \u03a6, vector flux v, and entropy \ud835\udc46 seek fixed points of mutual consistency.\nThe guiding thesis is that stability\u2014not kinematics\u2014grounds existence, and that evaluative\nclosure is the universal halting principle across physics, cognition, and computation.\u03012\u02d8\n\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-10T19:57:43-04\nModDate:         2025-11-10T19:57:43-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       81390 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251110195743-04'00'\nModDate:         D:20251110195743-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       81390 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

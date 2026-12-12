@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2ee99e5ea3cea187c8a82b20817a2a273767b4f493bdfec4089bf4238537cefa",
+  "size_bytes": 78798,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20250410)",
+  "creation_date": "2025-09-28T21:19:30-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20250928211930-03'00'",
+  "raw_modification_date": null,
+  "pages": "4",
+  "first_page_text": "    Spherepop Calculus: Internalizing Probability,\n            Concurrency, and Geometry\n                                      Flyxion\n                               September 28, 2025\n\n                                      Abstract\n         Spherepop Calculus (SPC) is a novel computational formalism extend-\n      ing lambda calculus with geometric scope (Sphere and Pop), concurrent\n      composition (Merge), probabilistic branching (Choice), and structural\n      symmetries (Rotate). This paper explores SPC\u2019s design, emphasizing\n      the doomCoin p construct as a canonical example of its probabilistic and\n      tensorial semantics. We compare SPC with traditional and probabilistic\n      lambda calculi, highlighting its ability to internalize probability, concur-\n      rency, and geometric structure. Implementations in Haskell and a Racket\n      evaluator skeleton demonstrate practical realizations of SPC\u2019s concepts.\n\n\n1     Introduction\nSpherepop Calculus (SPC) reimagines lambda calculus by introducing geomet-\nric scoping through Sphere and Pop, parallel composition via Merge, proba-\nbilistic branching with Choice, and structural operations like Rotate. Unlike\ntraditional lambda calculus, SPC natively supports concurrent and probabilis-\ntic computations within a type discipline extending the Calculus of Construc-\ntions, with semantics in a presheaf topos enriched with the distribution monad.\nThis paper elucidates SPC\u2019s design, focusing on doomCoin p as a pedagogical\narchetype, and provides practical implementations in Haskell and Racket.\n\n\n2     Core Constructs of Spherepop Calculus\nSPC extends lambda calculus with these primitives:\n    \u2022 Sphere/Pop: geometric scoping of abstraction/application, where Sphere(x:A. t)\n      denotes a function and Pop(f, u) applies it.\n    \u2022 Merge: parallel/nondeterministic composition, interpreted as a tensor\n      product.\n    \u2022 Choice: probabilistic branching, returning either A (internal) or Dist(A).\n    \u2022 Rotate: cyclic rotation over homogeneous Boolean tensors.\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    2025-09-28T21:19:30-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       78798 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    D:20250928211930-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       78798 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

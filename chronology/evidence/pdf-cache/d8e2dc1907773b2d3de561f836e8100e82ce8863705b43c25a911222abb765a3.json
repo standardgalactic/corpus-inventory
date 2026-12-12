@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d8e2dc1907773b2d3de561f836e8100e82ce8863705b43c25a911222abb765a3",
+  "size_bytes": 150864,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-21T21:32:58-03",
+  "modification_date": "2026-04-21T21:32:58-03",
+  "raw_creation_date": "D:20260421213258-03'00'",
+  "raw_modification_date": "D:20260421213258-03'00'",
+  "pages": "21",
+  "first_page_text": "                                        Flash\u2013Reluctance Engine\n\n\n\n\n                         A Multimodal Flash\u2013Reluctance Engine:\n                 Thermodynamic, Electromagnetic, and Mechanical Coupling\n                       in a Regulated Rotational Energy Transducer\n\n                                                    Flyxion\n                                           Independent Researcher\n\n\n\n                                                      Abstract\n      We present a design and simulation framework for a coupled thermodynamic and electromagnetic\n      rotational system in which flash-steam expansion and switched reluctance actuation operate si-\n      multaneously on a shared flywheel rotor. The architecture is formulated as a multimodal power\n      transducer rather than as a conventional engine or motor: thermal energy provides primary excita-\n      tion through a radial array of hot-walled expansion chambers, while an electromagnetic stator layer\n      enforces torque shaping and speed regulation under load. A dynamic model is developed incorpo-\n      rating per-chamber thermal state evolution, competition for heat from a shared central reservoir,\n      slope-based electromagnetic torque allocation, and a proportional-derivative speed-governed feed-\n      back controller. A load torque model converts the free-spinning flywheel into a working machine\n      capable of sustained power delivery. Simulation over an eight-second horizon demonstrates stable\n      convergence to a regulated angular velocity, adaptive redistribution of electromagnetic assist under\n      thermal depletion, and a Pareto frontier between control effort and tracking accuracy that serves\n      as the principal design instrument. We characterize four emergent operating regimes\u2014steady\n      state, oscillatory, stall, and thermal collapse\u2014and derive analytical conditions for their boundaries.\n      The paper concludes with a discussion of architectural extensions including multi-stage coupling,\n      dynamic injection scheduling, and experimental validation pathways.\n\n\nContents\n\n\n1   Introduction                                                                                               2\n\n2   System Architecture                                                                                        3\n    2.1 Rotor and Chamber Geometry . . . . . . . . . . . . . . . . . . . . . . . . . . . .                     3\n    2.2 Thermal Layer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                3\n    2.3 Electromagnetic Layer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                3\n    2.4 Principal Design Variables . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .               4\n\n3   Dynamic Thermal Model                                                                                      4\n    3.1 Per-Chamber Wall Temperature . . . . . . . . . . . . . . . . . . . . . . . . . . . .                   4\n    3.2 Shared Thermal Core . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                  5\n    3.3 Conditional Injection . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                5\n\n4   Mechanical Dynamics and Load Model                                                                         5\n\n                                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-21T21:32:58-03\nModDate:         2026-04-21T21:32:58-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       150864 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260421213258-03'00'\nModDate:         D:20260421213258-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       150864 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

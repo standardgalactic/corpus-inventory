@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4345933eb6cdbcc703672002b7ea04436293cbdb6143523ba2c64da0b7d423ed",
+  "size_bytes": 97395,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-01T16:45:35-03",
+  "modification_date": "2026-08-01T16:45:35-03",
+  "raw_creation_date": "D:20260801164535-03'00'",
+  "raw_modification_date": "D:20260801164535-03'00'",
+  "pages": "5",
+  "first_page_text": "       Executable Diagnostic Coordinates: A Reference\n       Implementation of the Repair-Warrant Objective\n\n                                         Flyxion\n                                  Independent Researcher\n\n                                          August 2026\n\n\n                                             Abstract\n         Diagnostic Coordinates and the Time of Repair specifies a repair-warrant objective,\n     J(a | h) = E(a | h) + \u03bbR(a | h) + \u00b5\u2206dep (a | h, R(h)) \u2212 \u03bdM (a | h), together with\n     a three-way refusal and escalation taxonomy governing when an intervention is war-\n     ranted, when no intervention beats refusal, when the governing constraint structure\n     supplies no admissible comparison class at all, and when it cannot yet be determined\n     which of those two failures has occurred. This note describes a small Rust reference im-\n     plementation of that apparatus and argues that the exercise of implementing it, rather\n     than merely restating it, surfaces two things the prose specification leaves underdeter-\n     mined: a degenerate case in the structural-distance term when the reference class is\n     empty, and a sensitivity of the taxonomy\u2019s outcome to the relative weighting of the ob-\n     jective\u2019s terms that is easy to state abstractly but easy to get backward in practice. The\n     implementation is offered as a scaffold for testing specific instantiations of E, R, and M\n     against the theory, not as a claim that any particular instantiation is correct.\n\n\n1   Motivation\nA formal specification can be checked for internal consistency by inspection: does the\nRepair-Warrant Criterion follow from the definitions, do the three taxonomy branches par-\ntition the space of outcomes, is the null intervention handled correctly. What inspection\ncannot check is whether the specification, once instantiated with concrete scoring functions\nand run against concrete cases, behaves the way its prose suggests it will. The gap between\na specification that is internally consistent and an instantiation that behaves as intended is\nexactly the gap an executable reference implementation is suited to closing, because it forces\nevery term in the objective to be given a computable meaning and then forces that meaning\nto be run against cases designed to exercise each branch of the taxonomy separately.\n     This note documents such an implementation, written in Rust and organized as a small\nlibrary crate of five modules together with a worked example and an accompanying test\nsuite. The implementation is deliberately thin. It does not take a position on what evidence,\nregularization cost, or marginal value mean for any particular theory being repaired; those\nthree terms are left as a trait the caller must implement. What is fixed is the algebraic shape\nof the objective, the three-way branch structure at the point where the reference class is\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-01T16:45:35-03\nModDate:         2026-08-01T16:45:35-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       97395 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260801164535-03'00'\nModDate:         D:20260801164535-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       97395 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

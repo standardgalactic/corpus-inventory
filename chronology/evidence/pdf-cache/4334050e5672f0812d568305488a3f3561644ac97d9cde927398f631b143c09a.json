@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4334050e5672f0812d568305488a3f3561644ac97d9cde927398f631b143c09a",
+  "size_bytes": 196852,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-04-26T19:40:19Z",
+  "modification_date": "2026-04-26T19:40:19Z",
+  "raw_creation_date": "D:20260426194019Z",
+  "raw_modification_date": "D:20260426194019Z",
+  "pages": "28",
+  "first_page_text": "    Obstruction Cohomology and the\n          Topology of Failure\nConstraint Closure Across Differential, Recursive, and Semantic\n                           Regimes\n\n                                     Flyxion\n                                April 26, 2026\n\n\n                                     Abstract\n     We propose a unifying principle\u2014Katz-Admissibility\u2014which identifies a\n single obstruction class underlying differential propagation, recursive closure,\n and semantic consistency. Building on the non-abelian Katz formula established\n by Barz, we show that local (Higgs-type) and recursive (p-curvature-type) defects\n are not independent failure modes but equivalent projections of a common\n cohomological obstruction, related by a canonical comparison map \u03c6. The non-\n abelian connection is reinterpreted as a lifting problem rather than a differential\n operator: admissibility becomes the condition that a certain Cartesian square\n commutes, and failure is the obstruction to completing that square. This\n geometric reformulation is then interpreted across three structurally aligned\n domains: field-theoretic dynamics in the Relativistic Scalar\u2013Vector Plenum\n (RSVP) framework, event-driven computation in Spherepop, and semantic\n merging in the TARTAN infrastructure. In each domain the same identity\u2014\n recursive obstruction equals the pullback of differential obstruction\u2014governs\n stability, yielding a general theory of admissibility as topological agreement. We\n further introduce the notion of the Admissibility Log as a second active filtration\n of a system\u2019s state-space, prove that the event log is not merely a record but\n a constraint structure in its own right, and establish that singularities across\n physics, computation, and knowledge systems are uniformly characterizable as\n regions of comparison-map divergence.\n\n\n\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-04-26T19:40:19Z\nModDate:         2026-04-26T19:40:19Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       196852 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260426194019Z\nModDate:         D:20260426194019Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       196852 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

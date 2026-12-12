@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6d00f455a7d7919127a448129b0839faded0db740f1b681eddae441dafde76c7",
+  "size_bytes": 252511,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-07T17:22:55Z",
+  "modification_date": "2025-12-07T17:22:55Z",
+  "raw_creation_date": "D:20251207172255Z",
+  "raw_modification_date": "D:20251207172255Z",
+  "pages": "15",
+  "first_page_text": "    Variational Curvature, Predictive Geometry, and the\n                  Maintenance of Agency\n                                             Flyxion\n                                       December 7, 2025\n\n\n                                             Abstract\n          This essay explores geometry underlying predictive inference, motivated by the\n      observation that strictly dissipative surprise minimization leads to degenerate equilibria\n      (the dark-room paradox). We argue that agency corresponds to the active maintenance\n      of epistemic curvature against a natural tendency toward geometric flattening. Using\n      information geometry and variational flow, we show that the Expected Free Energy\n      (EFE) functional plays the role of a geometric operator that regularizes curvature and\n      prevents collapse. The resulting framework interprets predictive agency as sustained\n      non-equilibrium geometry.\n\n\n1     Predictive Inference as Geometry\nPredictive processing treats perception, cognition, and action as processes that minimize\nprobabilistic prediction error over time. While this framework has become central within\ncomputational neuroscience and machine learning, the geometric structure underlying these\nminimization principles is less widely recognized. In fact, each internal generative model\ndefines a point on a statistical manifold whose intrinsic curvature determines how beliefs\nchange under evidence, and how actions influence future observations.\n    In this geometric perspective, inference is not merely numerical optimization over a pa-\nrameter space but motion through a curved informational geometry. This motion is gov-\nerned by a variational principle whose differential structure specifies how the agent bends\nor straightens informational pathways. Consequently, predictive inference is most naturally\ninterpreted as geometric flow rather than simple error correction.\n\n\n1.1    Curvature and informational sensitivity\nCurvature quantifies the rate at which predictive states change as beliefs shift infinitesimally.\nHigh curvature corresponds to epistemically sensitive regions where small parameter changes\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-07T17:22:55Z\nModDate:         2025-12-07T17:22:55Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       252511 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251207172255Z\nModDate:         D:20251207172255Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       252511 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

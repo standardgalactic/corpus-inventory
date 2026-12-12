@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "cf5a0d036df7a036585cdc62fdb3828071f71b42126f8973a7583d2b453be21e",
+  "size_bytes": 213310,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-13T20:01:24-03",
+  "modification_date": "2026-06-13T20:01:24-03",
+  "raw_creation_date": "D:20260613200124-03'00'",
+  "raw_modification_date": "D:20260613200124-03'00'",
+  "pages": "24",
+  "first_page_text": "                Constraints Without Commitment:\n    On the Limits of Algebraic Unification in Contemporary Deep\n                              Learning\n                                             Flyxion\n\n                                         December 2025\n\n\n\n1   Introduction\nRecent work in Categorical Deep Learning (CDL) proposes a unifying mathematical language for\nneural network design, capable of bridging the long-standing divide between top-down constraints\nand bottom-up implementation. By appealing to category theory\u2014specifically to universal algebra\nin a 2-category of parametric maps\u2014this framework offers a principled account of architectural\ninvariance, recursion, and weight tying.\n    The ambition of this project is substantial and, in many respects, successful. Practices that\npreviously appeared as engineering heuristics are reinterpreted as algebraic necessities. Entire\nclasses of models\u2014geometric, recurrent, and message-passing\u2014are shown to instantiate a shared\ncompositional structure.\n    This essay does not contest these achievements. Instead, it argues that the very success\nof categorical unification reveals a boundary. While CDL excels at formalizing constraints on\ncomputation, it does not formalize commitment in the sense required for agency, history, and\naccountability. The distinction is not cosmetic. It marks the limit of what can be expressed in\npurely algebraic terms.\n    The argument proceeds by strengthening the technical foundation of this claim, deepening its\nphilosophical implications, and engaging constructively with the framework\u2019s genuine contributions.\n\n\n2   Accountable Lawfulness\nThe preceding analysis suggests a precise characterization of the systems described by categorical\ndeep learning. They are maximally lawful and minimally accountable. They perfectly respect\nalgebraic priors, internalize structure, and generalize efficiently. At the same time, they lack the\ninternal resources to record refusal, bear loss, or bind themselves to history.\n    Non-invertible computation allows such systems to destroy information, but not to incur\nobligation. Actions change representations, but they do not settle futures. The result is a form of\nintelligence that participates in computation but not in history.\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-13T20:01:24-03\nModDate:         2026-06-13T20:01:24-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       213310 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260613200124-03'00'\nModDate:         D:20260613200124-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       213310 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

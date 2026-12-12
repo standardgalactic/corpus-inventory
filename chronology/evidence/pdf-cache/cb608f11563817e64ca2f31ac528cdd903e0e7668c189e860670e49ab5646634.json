@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "cb608f11563817e64ca2f31ac528cdd903e0e7668c189e860670e49ab5646634",
+  "size_bytes": 312955,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-14T19:13:40-03",
+  "modification_date": "2026-05-14T19:13:40-03",
+  "raw_creation_date": "D:20260514191340-03'00'",
+  "raw_modification_date": "D:20260514191340-03'00'",
+  "pages": "37",
+  "first_page_text": "          Globally Persistent Recomposable Thought\n                    GitHub, the Intelligence Explosion, and\n\n             the Admissibility Geometry of Collective Cognition\n\n\n                                     Flyxion\n\n                                  May 14, 2026\n\n\n                                      Abstract\n\n   The conventional narrative attributes the current acceleration in technological\ncapability to the emergence of generative artificial intelligence. This essay argues\nthat this attribution is substantially mislocated. The more fundamental cause is a\nstructural transformation in the organization of human technical cognition that pre-\nceded large language models by nearly two decades: the creation, through GitHub\nand adjacent open-source infrastructure, of a globally persistent, recursively recom-\nposable substrate for executable thought. Generative AI functions as a compression\ninterface and navigational accelerant over that substrate, not as its source. We\ndevelop this argument in five stages: first, as a historical and infrastructural claim\nabout the bottlenecks that GitHub dissolved; second, as an epistemic economy argu-\nment about the incentive structures GitHub created across academia, industry, and\nindependent research; third, through a concrete worked example in which Sphere-\npop semantics are implemented over the probabilistic substrate language /\u00e6mbi\u02d0\u025bf/,\ndemonstrating the three-tier taxonomy of admissible, boundary, and inert repository\ncontributions; fourth, as a connection to the Quantum SpherePop field-theoretic\nframework, in which developmental geometry is interpreted as a semantic quan-\ntization sequence and repository replay is formalized as coarse-grained semantic\nreconstruction; and fifth, as a connection to the RSVP admissibility framework, in\nwhich the GitHub substrate is understood as a planetary-scale coherence field whose\ndynamics are governed by the same lamphron\u2013lamphrodyne duality that governs\nphysical structure formation. Mathematical appendices formalize the stochastic\n\n\n                                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-14T19:13:40-03\nModDate:         2026-05-14T19:13:40-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           37\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       312955 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260514191340-03'00'\nModDate:         D:20260514191340-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           37\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       312955 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

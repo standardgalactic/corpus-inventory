@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c0fae7de6ed184db7c5adc4a3b158db29eb207e8529bed0a115dd304cb924335",
+  "size_bytes": 187316,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-04-22T16:50:54Z",
+  "modification_date": "2026-04-22T16:50:54Z",
+  "raw_creation_date": "D:20260422165054Z",
+  "raw_modification_date": "D:20260422165054Z",
+  "pages": "26",
+  "first_page_text": "                          Descent into Reality\n                  From Learning Systems to Field Dynamics\n\n\n                                       Flyxion\n                                Independent Researcher\n\n\n                                    April 22, 2026\n\n\n                                        Abstract\n\n    We develop a unified account of realization across domains by reframing the central\nproblem of intelligence, physics, and economics as one of selection within an admissible\nspace. Modern learning systems reveal that, in regimes of excess capacity, many exact\nsolutions coexist; correctness alone no longer determines outcome. Instead, systems\nrequire a secondary principle that selects among admissible configurations.\n    We formalize this principle through a bias functional that measures residual tension.\nThis functional admits multiple coordinate representations: as curvature in geometric\nsystems, as entropy gradients in thermodynamic systems, and as future work burden in\neconomic systems. These are not independent quantities, but equivalent orderings over\nadmissible configurations.\n    We show that realization emerges through the interaction of four components: ad-\nmissibility constraints, decimation of incoherent modes, minimization of residual ten-\nsion, and monotonic reduction of uncertainty. Continuous dynamics are expressed as\ngradient flow on the functional, while discrete reasoning systems provide an operational\nrealization through recursive exploration, pruning, and selection.\n    The resulting framework unifies learning theory, recursive reasoning, and field dy-\nnamics under a single principle: among all admissible configurations, those that mini-\nmize residual tension and reduce future reconstruction cost are realized. Reality is thus\nnot constructed through accumulation, but through the elimination of incompatible con-\nfigurations until only coherent structure remains.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-04-22T16:50:54Z\nModDate:         2026-04-22T16:50:54Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       187316 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260422165054Z\nModDate:         D:20260422165054Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       187316 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "18972686a2889f2ef4fbbcce7c42cd99cc83fdb0c2064b8825ba5fed678e6c2c",
+  "size_bytes": 218953,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-14T19:54:08-03",
+  "modification_date": "2026-08-14T19:54:08-03",
+  "raw_creation_date": "D:20260814195408-03'00'",
+  "raw_modification_date": "D:20260814195408-03'00'",
+  "pages": "15",
+  "first_page_text": "        Selective Continuation in Three Small Programs:\n           Proposal, Record, Admission, and History\u2217\n                                               Flyxion\n\n                                                2026\n\n\n\n                                              Abstract\n            Software does not merely determine what happens; it determines which\n        proposed happenings are permitted to become operative state. This article de-\n        velops that proposition through three deliberately small command-line programs.\n        hello-tool, written in Go, governs admissible execution through subtractive secu-\n        rity and a release procedure that halts before remote publication. reality-permit,\n        written in Perl, governs institutional judgment while demonstrating that repro-\n        ducibility does not imply legitimacy. counterfactual-git, written in Rust, governs\n        historical continuation: every proposal is recorded, but only an admissible\n        proposal advances the operative head. Together the artifacts instantiate a\n        progression from execution, through judgment, to selective history. Their shared\n        architecture distinguishes proposal, record, admission, and continuation, allowing\n        history to remain append-only while operative reality remains selective.\n\n\n1       Introduction\nSmall programs are often described as exercises, demonstrations, or scaffolds await-\ning \u201creal\u201d functionality. This description misses their theoretical density. A compact\nprogram can expose its assumptions more clearly than a large application because\nthe relation among state, transition, policy, memory, and output remains inspectable.\nThe three programs considered here exploit that property. Each is runnable as a ter-\nminal artifact, each minimizes external dependencies, and each organizes a different\nrelation between a proposed action and an authorized result.\n   The sequence begins conventionally. hello-tool is a secure starter for a Go\ncommand-line application. It greets a named user, reports its version, rejects mal-\nformed invocation, and supplies a management script for building, testing, checking,\nand tagging releases. The second program, reality-permit, replaces ordinary utility\nwith comic administration. Written in Perl, it computes whether a procedurally gen-\nerated universe is approved or denied by a fictional Ministry of Possible Affairs. The\nthird, counterfactual-git, is a Rust program that treats impossible historical events\nas commits to an in-memory universe. It distinguishes between events preserved in\nthe audit record and events admitted to the current timeline.\n    \u2217\n   The programs discussed are hello-tool (Go), reality-permit (Perl), and counterfactual-git (Rust), all\nwritten in 2026.\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-14T19:54:08-03\nModDate:         2026-08-14T19:54:08-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       218953 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260814195408-03'00'\nModDate:         D:20260814195408-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       218953 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

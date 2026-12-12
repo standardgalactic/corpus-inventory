@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "34e3a763f789be170d82c3c3779c557d67277cf3a8459c6d0a045bfc34ae07d7",
+  "size_bytes": 332060,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-30T08:44:52Z",
+  "modification_date": "2025-12-30T08:44:52Z",
+  "raw_creation_date": "D:20251230084452Z",
+  "raw_modification_date": "D:20251230084452Z",
+  "pages": "25",
+  "first_page_text": "                     Admissibility and Renormalization\n                                 Geometry as an Effective Interface\n\n                                                  Flyxion\n\n                                           December 30, 2025\n\n\n                                                 Abstract\n          The persistent claim that general relativity and quantum mechanics are fundamentally in-\n      compatible rests on an implicit state-first ontology in which time evolution and microscopic\n      reversibility are taken as primitive. In this work, we propose an alternative admissibility-first\n      framework in which physical law is defined by global consistency constraints on histories, with\n      irreversibility treated as fundamental rather than emergent.\n          Within this ontology, locality, causality, and geometric dynamics arise as interface proper-\n      ties induced by coarse-graining and finite observational resolution. We show that the spacetime\n      metric functions as a lossy compression channel, encoding admissibility constraints in a local,\n      covariant form. Wilsonian renormalization group flow is reinterpreted as an irreversible fil-\n      tering process in admissibility space, explaining the structural success of effective field theory\n      approaches to gravity.\n          General Relativity emerges as the leading-order geometric interface, while curvature-squared\n      terms are forced by ultraviolet admissibility rather than introduced ad hoc. The resulting\n      quadratic gravity theory exhibits modified spectral and causal structure, including reversed-\n      causal regulator modes. These features are shown to be interface artifacts rather than physical\n      instabilities, preserving unitarity of observable processes while signaling the breakdown of geo-\n      metric compression at high resolution.\n          This framework provides an ontological grounding for effective quantum gravity without\n      introducing new degrees of freedom or abandoning locality at observable scales. Quantum\n      gravity is thereby reframed not as a failure of quantization, but as a limitation on the domain\n      of validity of geometric description itself.\n\n\n1    Introduction: The Persistence of the Incompatibility Myth\nIt is frequently asserted, both in popular accounts and in parts of the technical literature, that\ngeneral relativity and quantum mechanics are fundamentally incompatible. This claim is often\nframed as a deep structural contradiction between background-independent geometry and proba-\nbilistic state evolution, leading to the belief that gravity resists quantization in a way that other\ninteractions do not. However, this narrative obscures a well-established technical fact: gravity has\nbeen successfully quantized as an effective field theory for several decades, yielding consistent and\npredictive results at accessible energy scales.\n    The persistence of the incompatibility myth reflects not a failure of quantization, but a failure\nof interpretation. In particular, it rests on an implicit state-first ontology in which physical law is\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-30T08:44:52Z\nModDate:         2025-12-30T08:44:52Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       332060 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251230084452Z\nModDate:         D:20251230084452Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       332060 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

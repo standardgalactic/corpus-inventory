@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "64d1ca452235e738d73def1ad71368455b4b8c7ebf6678fa3466533cba4551c8",
+  "size_bytes": 136037,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-04-19T11:43:38Z",
+  "modification_date": "2026-04-19T11:43:38Z",
+  "raw_creation_date": "D:20260419114338Z",
+  "raw_modification_date": "D:20260419114338Z",
+  "pages": "14",
+  "first_page_text": "             Participation Without Guarantee:\n           A Field-Theoretic Critique of Upwork\n               as a Probabilistic Marketplace\n\n                                        Flyxion\n                                Independent Researcher\n\n\n\n                                        Abstract\n\n    We model the freelance platform Upwork as a non-equilibrium system within the\nRelativistic Scalar\u2013Vector Plenum (RSVP) framework and analyze its epistemic structure\nusing TARTAN (Trajectory-Aware Recursive Tiling with Annotated Noise). We demon-\nstrate that the platform monetizes participation independently of successful realization,\ninducing a persistent entropy floor in the matching process. Trust signals are shown to\nconstitute a presheaf with non-trivial first cohomology, implying global inconsistency\ndespite local coherence. We prove that under mild assumptions the system admits a\nstable regime in which expected freelancer value is negative while platform revenue\nremains strictly positive. A Labor Singularity Theorem establishes conditions under\nwhich the coupling between productive potential and realized compensation collapses\nto zero. The CLIO recursive correction operator is shown to fail to converge under en-\ntropy injection, preventing stable belief formation. A discrete lattice model captures\nthese dynamics in a computable form. We further prove a Selection Theorem showing\nthat extractive platforms are competitively favored over fair ones under weak market\nassumptions, and introduce a thermodynamic stability parameter classifying platform\nregimes by their ratio of returned to consumed user effort. Identity leasing is formalized\nas a control and observability problem in which risk is transferred to the visible account\nholder while productive control remains hidden. Scams and identity arbitrage arise as\nequilibrium strategies within this regime rather than as anomalies.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-04-19T11:43:38Z\nModDate:         2026-04-19T11:43:38Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       136037 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260419114338Z\nModDate:         D:20260419114338Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       136037 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

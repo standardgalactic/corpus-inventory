@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "01ad27f6735867b6e7e271eb7e5333e80fc43168e8b5322c9b2f8f6ab41f61e6",
+  "size_bytes": 39818,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-09T17:20:38-03",
+  "modification_date": "2026-08-09T17:20:38-03",
+  "raw_creation_date": "D:20260809172038-03'00'",
+  "raw_modification_date": "D:20260809172038-03'00'",
+  "pages": "2",
+  "first_page_text": "                     Interface Analysis: Stars! Planet Screen\n                                               Flyxion\n\n                                            August 2026\n\n\n\n1    Introduction\nThis document analyzes a single Stars! interface screenshot showing the Humanoids faction in year\n2400, centered on planet Kulu. The goal is to describe how the screen supports turn-based strategic\ndecisions.\n\n\n2    Observed Screen Structure\nFigure 1 combines three key information areas:\n\n    \u2022 Economy panel: minerals, mines, factories, population, and resources.\n\n    \u2022 Operations panel: fleets in orbit, cargo transfer, and production queue.\n\n    \u2022 Local awareness panel: map, scanner range, and compact summary indicators.\n\n\n3    Analysis\nThe interface emphasizes speed and control density. Economic state and action controls are colo-\ncated, so the player can immediately shift from diagnosis (resource position) to command issuance\n(production and fleet actions). This minimizes navigation overhead during a turn.\n   The map and scanner block provides nearby spatial context without forcing a screen change.\nAlthough visually dense, the layout is efficient for experienced players who need rapid, repeated\ndecisions across multiple colonies.\n\n\n4    Conclusion\nThis screenshot illustrates a classic 4X UI pattern: high information density, low interaction friction,\nand strong support for iterative strategic command. The design remains a useful reference for\nefficiency-focused strategy interfaces.\n\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-09T17:20:38-03\nModDate:         2026-08-09T17:20:38-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       39818 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260809172038-03'00'\nModDate:         D:20260809172038-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       39818 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

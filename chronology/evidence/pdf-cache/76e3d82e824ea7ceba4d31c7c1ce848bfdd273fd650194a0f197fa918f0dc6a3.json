@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "76e3d82e824ea7ceba4d31c7c1ce848bfdd273fd650194a0f197fa918f0dc6a3",
+  "size_bytes": 232173,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.22",
+  "creation_date": "2025-09-04T21:00:34-03",
+  "modification_date": "2025-09-04T21:00:34-03",
+  "raw_creation_date": "D:20250904210034-03'00'",
+  "raw_modification_date": "D:20250904210034-03'00'",
+  "pages": "6",
+  "first_page_text": "      Entropic Paradoxes in Big Tech Critique: A Formal Analysis\n                    Through the RSVP Framework\n                                                       Flyxion\n                                                September 4, 2025\n\n                                                       Abstract\n           Critiquing big tech and chokepoint capitalism is inherently paradoxical, as critics rely on the platforms\n      they oppose. This essay introduces the Relativistic Scalar-Vector Plenum (RSVP) framework to formalize\n      these contradictions as entropic trade-offs between local coherence and global dispersion. Drawing on\n      category theory and empirical case studies, including LinkedIn\u2019s extractive model and Cory Doctorow\u2019s\n      critique of tech exceptionalism, we model how local efforts are absorbed by global systems. The framework\n      is rigorously defined, tested against real-world examples, and compared to existing approaches to highlight\n      its unique contributions. By focusing on a single, clear argument, we demonstrate how paradoxes are\n      systemic invariants and propose strategies for effective critique.\n\n\n1     Introduction\nThe dominance of big tech companies\u2014such as Google, Amazon, Meta, and Apple\u2014has created \u201cchokepoint\ncapitalism,\u201d where a few corporations control critical economic and informational junctures [1]. Critics high-\nlight their monopolistic practices, exploitation of creators, and privacy violations, yet face a paradox: they\nmust use these centralized infrastructures to reach audiences. For example, campaigns against Amazon\u2019s\nlabor practices rely on X or AWS-hosted websites, reinforcing the systems they critique [2]. Similarly, plat-\nforms like LinkedIn promote illusory success, akin to vanity presses, extracting value from users\u2019 aspirations\n[16, 19]. Cory Doctorow argues that tech exceptionalism\u2014the belief that technology is exempt from normal\nrules\u2014drives this consolidation, enabled by lax antitrust enforcement [2].\n    This essay addresses a specific problem: why are contradictions in big tech critique inevitable, and how\ncan they be formally understood? Existing frameworks, such as network theory or complexity science, model\ninformation flows or economic dynamics but fail to capture the entropic interplay between local resistance and\nglobal systemic reinforcement [3]. We introduce the Relativistic Scalar-Vector Plenum (RSVP) framework,\nwhich models critique as a balance of local coherence (negentropy) and global dispersion (entropy). RSVP\nuses scalar, vector, and entropic fields to describe how critical efforts propagate and interact with systemic\nconstraints, offering predictive insights not readily available in existing models.\n    Our thesis is that these paradoxes, including the illusory success promoted by big tech, are systemic\ninvariants, arising from entropic trade-offs formalized by RSVP. We ground the framework in empirical case\nstudies, such as the 2025 Google antitrust case, X-based activism, and LinkedIn\u2019s extractive model, and\nuse category theory to provide mathematical rigor. The essay is structured linearly: Section 2 outlines the\nparadoxes, Section 3 defines RSVP and applies it, Section 4 provides a category-theoretic interpretation,\nand Section 6 synthesizes findings with practical implications.\n\n\n2     Criticisms of Big Tech and Chokepoint Capitalism\nCritiques of big tech highlight six key paradoxes, each illustrating the tension between local intent and global\nsystemic effects:\n\n    1. Centralization vs. Decentralization: Advocates for decentralized systems, like Mastodon, rely on\n       centralized platforms (e.g., GitHub) [7].\n\n\n                                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.22\nCreationDate:    2025-09-04T21:00:34-03\nModDate:         2025-09-04T21:00:34-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       232173 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.22\nCreationDate:    D:20250904210034-03'00'\nModDate:         D:20250904210034-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       232173 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

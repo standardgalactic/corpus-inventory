@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9b801a15bace1ea4dc8b5109ee70bf894257bb511342e32885ae43f570bca969",
+  "size_bytes": 238834,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Survival Is Insufficient",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-24T22:57:39-03",
+  "modification_date": "2026-04-24T22:57:39-03",
+  "raw_creation_date": "D:20260424225739-03'00'",
+  "raw_modification_date": "D:20260424225739-03'00'",
+  "pages": "39",
+  "first_page_text": "                 Survival Is Insufficient\n          Constraint, Memory, and the Reconstitution\n\n                 of the Social Field in Station Eleven\n\n                                   Flyxion\n                            Independent Researcher\n\n                               April 24, 2026\n\n\n                                    Abstract\n\n   This essay applies six interlocking theoretical frameworks\u2014the Relativis-\ntic Scalar-Vector Plenum (RSVP), Yarncrawler world-state reconstruction, the\nConstraint\u2013Closure\u2013Trajectory program (CCT), the Spherepop irreversible\nevent calculus, the CLIO recursive repair model, and xylomorphic computation\u2014\nto the 2021 HBO miniseries Station Eleven, directed by Hiro Murai and Patrick\nSomerville. We argue that the series is, beneath its surface as post-apocalyptic\ndrama, a sustained formal study of trajectory persistence under catastrophic\nentropy injection. The Georgia Flu pandemic functions as a global decimation\noperator acting on the manifold of human trajectories: not merely killing people\nbut destroying the coherence propagators that sustained shared interpretation\nacross the social plenum.\n   Three interlocking arguments are developed. First, the pandemic is a phase\ntransition in the RSVP scalar field, fragmenting global constraint closure into\nisolated local attractors whose character depends critically on initial conditions\nat the moment of disconnection. The contrast between the Traveling Symphony\nand the Prophet\u2019s regime is not moral but topological: the Symphony oper-\nates as a low-curvature, integrable narrative system capable of gluing across\nheterogeneous contexts, while the Prophet\u2019s doctrine accumulates holonomy\nunder transport and fails to extend to a global section. Second, the series\u2019 non-\nlinear narrative architecture enacts Yarncrawler sheaf reconstruction, with the\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Survival Is Insufficient\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-24T22:57:39-03\nModDate:         2026-04-24T22:57:39-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       238834 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Survival Is Insufficient\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260424225739-03'00'\nModDate:         D:20260424225739-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       238834 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "282113efcc1b7aff81afae873ec7b012ea6f9688716dd9ad0d494239af511d36",
+  "size_bytes": 457559,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2026-02-08T12:26:36-04",
+  "modification_date": "2026-02-08T12:26:36-04",
+  "raw_creation_date": "D:20260208122636-04'00'",
+  "raw_modification_date": "D:20260208122636-04'00'",
+  "pages": "85",
+  "first_page_text": "                  Local Tractability and Global Dysfunction\nInstitutional Mediation, Epistemic Efficiency, and the Rationality of\n                                        Non-Intervention\n                                                  Flyxion\n\n\n                                                 Abstract\n\n         A recurring feature of contemporary societies is the characterization of core human domains\u2014\n    including education, manufacturing, nutrition, language acquisition, aesthetic production, and\n    technological repair\u2014as intrinsically complex, slow to master, and accessible only through pro-\n    longed institutional mediation. Yet across these same domains, direct engagement under condi-\n    tions of feedback, necessity, and constraint routinely yields orders-of-magnitude improvements\n    in learning speed, competence acquisition, and practical understanding. This paper argues that\n    the apparent difficulty of these systems is not primarily a function of technical or cognitive limits,\n    but of institutional structures that introduce extrinsic complexity through ritualized procedures,\n    incentive misalignment, and proxy-based evaluation.\n         Drawing on scholarship in systems theory, institutional economics, learning science, media\n    theory, and coordination games, the paper develops a unified framework distinguishing intrinsic\n    tractability from extrinsic institutional complexity. It introduces formal measures of epistemic\n    efficiency, coordination thresholds, absorptive capacity, and clarity penalties, and shows how\n    their interaction produces stable equilibria in which clarity is locally punished despite being\n    globally beneficial. Through historical analysis, empirical case studies, and mathematical for-\n    malization, the paper demonstrates that social retaliation against clarity is not a psychological\n    anomaly but an equilibrium property of misaligned systems.\n         The analysis further reframes doctrines of non-intervention, often treated as moral resig-\n    nation, as rational strategies under conditions of coordination failure and limited institutional\n    receptivity. By synthesizing empirical evidence with formal models, the paper advances three\n    central contributions: a theory of institutionally induced complexity, a game-theoretic account\n    of epistemic suppression, and a principled framework for timing and modality of intervention.\n    The result is a reorientation of debates about progress, expertise, and reform toward the design\n    of institutions capable of preserving epistemic efficiency rather than eroding it.\n\n\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2026-02-08T12:26:36-04\nModDate:         2026-02-08T12:26:36-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           85\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       457559 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20260208122636-04'00'\nModDate:         D:20260208122636-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           85\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       457559 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

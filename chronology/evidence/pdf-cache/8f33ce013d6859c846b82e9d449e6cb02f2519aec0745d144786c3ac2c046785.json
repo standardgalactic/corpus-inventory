@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8f33ce013d6859c846b82e9d449e6cb02f2519aec0745d144786c3ac2c046785",
+  "size_bytes": 301376,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-03-02T02:21:53Z",
+  "modification_date": "2026-03-02T02:21:53Z",
+  "raw_creation_date": "D:20260302022153Z",
+  "raw_modification_date": "D:20260302022153Z",
+  "pages": "38",
+  "first_page_text": "Axial Holonomy and Visibility-Weighted\n             Coherence:\nCosmic Birefringence in the Relativistic\n        Scalar\u2013Vector Plenum\n                                       Flyxion\n\n                                   March 2, 2026\n\n                                       Abstract\n    Cosmic birefringence, the rotation of CMB polarization by an angle \u03b2 \u223c 0.3\u25e6 de-\ntected at high significance in recent data [5\u20137], is typically attributed to a Chern\u2013\nSimons coupling between photons and axion-like particles (ALPs) [2, 3]. Here we rein-\nterpret this phenomenon within the Relativistic Scalar\u2013Vector Plenum (RSVP) as a\nvisibility-weighted axial holonomy of a parity-odd sector of the plenum connection.\nThe polarization rotation angle is the integral of an effective axial connection \u03baA along\nnull geodesics; the washout suppression of polarization amplitude arises from phase-\nvariance of \u03baA across the finite recombination visibility kernel W (\u03b7) [9, 10]. We derive\na transport formalism in which mean rotation and depolarization are governed respec-\ntively by the first and second spectral moments of the axial connection. The two-field\nALP mechanism of Shao\u2013Obata\u2013Zhang [1] emerges as a special case of a multi-modal\naxial sector whose independent phase components factorize under visibility averaging,\n                       \u221a\nyielding the familiar N relaxation of washout constraints through variance addi-\ntivity. A continuous synchronization model for the parity-odd phase field leads to a\ncoherence theorem: the CMB polarization amplitude imposes a lower bound on the\naxial correlation length at z \u2248 1100. This reframing replaces particle-specific exclusion\nstatements with a geometric coherence inequality, reveals structural equivalence be-\ntween cosmological birefringence and phase-stable photonic computation [42, 43], and\npredicts discriminants absent in minimal axion models, including correlations between\nbirefringence anisotropies and entropy gradients, vorticity statistics, and multipole-\ndependent depolarization. Cosmic birefringence is thus recast as a probe of axial\nsynchronization in the universe\u2019s parity-odd sector rather than solely as evidence for a\npropagating pseudoscalar field.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-03-02T02:21:53Z\nModDate:         2026-03-02T02:21:53Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       301376 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260302022153Z\nModDate:         D:20260302022153Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       301376 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c0855c4ef454db76ccad34390ee2d75baf5bfce5560182aabc881a121c5b354a",
+  "size_bytes": 176634,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-05-14T00:29:54Z",
+  "modification_date": "2026-05-14T00:29:54Z",
+  "raw_creation_date": "D:20260514002954Z",
+  "raw_modification_date": "D:20260514002954Z",
+  "pages": "25",
+  "first_page_text": "                   C ONSTRAINT-F IRST T OPOLOGY:\n            Foam Cobordisms, Nilpotent Transport,\n  and Immersed Singularities as Admissibility Geometry\n\n                                   Flyxion\n                           Independent Researcher\n\n                                 May 14, 2026\n\n\n                                   Abstract\n   Three recent papers in low-dimensional topology and homological alge-\nbra \u2014 the foam cobordism theory of Im and Khovanov, the nilpotent pair\ncounting of Chen, Im, Khovanov, Lillja, and Rugo, and the immersed surface\nfunctoriality of Carter, Cooper, Khovanov, and Krushkal \u2014 independently\nrediscover a recurring invariant architecture that we term constraint-first pro-\ncess geometry. In each domain, meaningful structure does not reside in static\nobjects but emerges as equivalence classes of admissible local transformations\nunder globally consistent constraint systems. Weighted foam cobordisms en-\ncode conserved interval rearrangements whose invariant lives in the exterior\nalgebra R \u2227Q R; nilpotent operator pairs classify constrained bidirectional\ntransport by depth-symmetric propagation modes whose extinction behavior\nmirrors finite-time entropy collapse; and immersed surface cobordisms with\ntransverse double points extend categorical functoriality by admitting con-\ntrolled singularities as structured morphisms rather than pathological failures\nof embedding.\n   We interpret all three constructions through the lens of the Relativistic\nScalar-Vector Plenum (RSVP) framework and the Constraint-Leveraged In-\nference Operator (CLIO), arguing that these mathematical systems indepen-\ndently formalize three operational faces of a single underlying architecture:\nprocess-primacy, obstruction-sensitivity, and admissibility-governed invari-\nant extraction. CLIO is introduced informally through its operational role\nin each domain before being crystallized as a formal operator in the synthe-\nsis. Our central claim is that constraint-first systems do not derive coherence\nfrom objects; rather, objects emerge as stable equivalence classes of admissible\ntransformations.\n\n\n\n\n                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-05-14T00:29:54Z\nModDate:         2026-05-14T00:29:54Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       176634 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260514002954Z\nModDate:         D:20260514002954Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       176634 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c92cbaacfb4d42238cea37107653e214b609371ac412d439fb1abab3f0df1fad",
+  "size_bytes": 37273,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-11T12:51:23Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251211125123-00'00'",
+  "raw_modification_date": null,
+  "pages": "4",
+  "first_page_text": "                    Abstraction as Reduction:\n            A Proof\u2013Theoretic and Computational Perspective\n                                                Flyxion\n\n                                         December 11, 2025\n\n\n                                               Abstract\n\n         Abstraction is often treated as a conceptual distancing from the substrate of a system\u2014a\n     movement upward in a hierarchy of descriptions\u2014yet it is equally accurate to regard abstraction\n     as a disciplined form of evaluation, a reduction step that preserves structure while eliminating\n     the inessential. This essay develops the view that abstraction is not a retreat from implementa-\n     tion but a mode of operational focus, closely analogous to the reduction strategy of the lambda\n     calculus, the type-signature discipline of functional programming, the boxed modules of cate-\n     gory theory, and even the incomplete yet resolvable signals of asynchronous dual-rail circuits.\n     When understood through the Curry\u2013Howard correspondence, abstraction becomes isomorphic\n     to proof evaluation: to abstract is to execute, to hide is to compute, and to move upward is to\n     eliminate detail by validating the logical transformation that licenses that elimination.\n\n\n1   Introduction\nIt is common to speak of abstraction as though it were a gesture of concealment: one hides the\nmechanism and exposes only an interface, a boundary surface, a promise of how some internal\nprocess will behave without explaining the manner of its internal unfolding. Yet a richer and more\nprecise account emerges when we observe that abstraction is not merely concealment, but a mode\nof reduction: a procedure by which one identifies, evaluates, and then compresses a segment of a\nstructure in order to make the whole more intelligible, portable, and composable.\n    This sense of abstraction\u2014as an evaluative step in a theory of computation\u2014is not metaphor-\nical. It is deeply aligned with the operational semantics of the lambda calculus, where the difficult\nwork of meaning occurs in the innermost scope, and the remainder of the structure clarifies itself\nprogressively as those nested parts reduce to normal forms. Abstraction thus parallels computation:\nto hide the details of an evaluated term is simply to acknowledge that one has already reduced\nthat term sufficiently that its internal workings no longer impose obligations on the surrounding\ncontext.\n    The purpose of this essay is to show that abstraction, so understood, is structurally identical to\nnotions of evaluation, execution, normalization, composition, and proof reduction across multiple\nmathematical and computational frameworks.\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-11T12:51:23Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       37273 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251211125123-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       37273 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

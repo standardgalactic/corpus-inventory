@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d0163597968136904013b652fcdf89ab9f426fcb83b207c8e19da88630d01023",
+  "size_bytes": 596174,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-26T08:15:52-03",
+  "modification_date": "2026-06-26T08:15:52-03",
+  "raw_creation_date": "D:20260626081552-03'00'",
+  "raw_modification_date": "D:20260626081552-03'00'",
+  "pages": "145",
+  "first_page_text": "                   The Ecology of Thought\n\n  Environment as a Persistent Computational Structure\n\n                                  Flyxion\n\n                                 June 2026\n\n\n                                   Abstract\n   Modern theories of cognition frequently treat the physical environment\nas a passive repository of information while locating computation almost\nentirely within the nervous system. External objects are therefore interpreted\nas storage devices, mnemonic aids, or merely convenient references whose\nprincipal function is to reduce the burden placed upon biological memory.\nThis essay develops an alternative perspective. Rather than functioning as\npassive storage, sufficiently stable environments may become persistent com-\nputational structures that actively participate in attention, retrieval, problem\nsolving, and the long-term organization of intellectual activity.\n   The central claim is developed not from laboratory experiments but from\nthe reconstruction of a naturally evolved cognitive habitat accumulated over\ndecades. Bookshelves, tools, paintings, handwritten formulae, musical in-\nstruments, unfinished projects, appliances, and architectural features are\nexamined not as independent objects but as components of an external se-\nmantic ecology whose topology continually shapes future thought. Spatial\nstability, productive incompletion, historical continuity, and physical adja-\ncency together create a distributed computational system whose operation\ncannot be adequately described by traditional models of isolated internal\ncognition.\n   The resulting framework proposes that cognition extends beyond symbolic\nrepresentation within the brain toward an enduring relationship between an\nagent and an environment whose history has been allowed to accumulate.\nIntelligence consequently appears not simply as a property of neural tissue,\nbut as an emergent property of historically organized interactions among\nmemory, movement, material culture, and persistent physical space.\n\n                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-26T08:15:52-03\nModDate:         2026-06-26T08:15:52-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           145\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       596174 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260626081552-03'00'\nModDate:         D:20260626081552-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           145\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       596174 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

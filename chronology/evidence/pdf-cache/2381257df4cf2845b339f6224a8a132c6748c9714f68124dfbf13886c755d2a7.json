@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2381257df4cf2845b339f6224a8a132c6748c9714f68124dfbf13886c755d2a7",
+  "size_bytes": 91870,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-01-19T17:22:59Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260119172259-00'00'",
+  "raw_modification_date": null,
+  "pages": "17",
+  "first_page_text": "                             The Forkability of Time\n                                            Flyxion\n\n                                      January 19, 2026\n\n\n                                           Abstract\n\n    This paper proposes a constitutional rearchitecture of digital reality grounded in the concept\nof forkable time. We argue that the dominant form of power exercised by contemporary digital\nplatforms is not control over content, markets, or code, but monopoly over sequence: the exclu-\nsive authority to define the order, persistence, and interpretation of events. This monopolization\nof causality explains the structural failure of antitrust remedies and open-source interventions\nto arrest the progressive degradation of digital systems.\n    We introduce Spherepop as a history-first computational substrate in which semantic state\nis a deterministic derivative of event history. By making histories portable, verifiable, and\nmechanically replayable, Spherepop transforms causality itself into a public object. We formalize\nthis transformation through a constitutional design consisting of a negative-rights Arbiter\u2013Client\nContract, a mandatory Exit Protocol, and a canonical Portable History Format. Together these\nmechanisms ensure that no institution may monopolize temporal authority, rendering causal\ngovernance replaceable rather than sovereign.\n    This architecture inverts the political economy of the platform era. Deception becomes\nstructurally expensive, exit ceases to imply social death, and digital reality is no longer pri-\nvately owned by infrastructure providers. Instead, causal continuity becomes a common good\ngoverned by mathematical invariants rather than corporate policy. We argue that forkable time\nconstitutes a new civilizational primitive, enabling a post-platform order in which digital worlds\nare not rented from institutions but carried intact by their participants.\n\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-01-19T17:22:59Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       91870 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260119172259-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       91870 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

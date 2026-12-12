@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d02dcf6d28047f9df7404740384a604bd7801d435d4d2dbd73859ebb7e6ff4cc",
+  "size_bytes": 168237,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-12T22:00:33-03",
+  "modification_date": "2026-07-12T22:00:33-03",
+  "raw_creation_date": "D:20260712220033-03'00'",
+  "raw_modification_date": "D:20260712220033-03'00'",
+  "pages": "11",
+  "first_page_text": "Continuation Operators: A Formal Model of Prompt\n                     Chains\n                                         Flyxion\n                                 Independent Researcher\n\n                                        July 2026\n\n\n                                         Abstract\n     A conversation with a language model can be described formally as a sequence of\n operators acting on a space of admissible continuations, narrowing or otherwise trans-\n forming that space one instruction at a time. This essay develops that description di-\n rectly, without appeal to cultural examples the reader must have independently en-\n countered. The central object is a continuation space S0 together with a sequence of\n operators C1 , . . . , Cn applied in order to produce a final admissible space Sn . The es-\n say first shows that if every operator acts by intersecting the current space with a fixed\n admissible region, determined independently of that space, the order in which the op-\n erators are applied has no effect on the final result: composition reduces to intersec-\n tion, which commutes. This result is stronger than it first appears, since it shows that a\n large and natural class of narrowing operators cannot, by itself, account for the order-\n dependence conversations routinely exhibit. Two further sources of order-dependence\n are then identified and each is shown, by explicit construction, to be sufficient on its\n own: override operators, which discard rather than narrow the space they receive, and\n state-dependent narrowing operators, whose admissible region is computed from the\n current space rather than fixed in advance. A third distinction, between sequential\n operators that act once and persistent operators that continue to constrain every sub-\n sequent step, is used to give a formal account of why system-level instructions resist\n being discarded by later user instructions. The essay closes by relating this classifica-\n tion to the difference between a state description, in which a result is recoverable from\n the set of constraints alone, and a historical construction, in which the specific sequence\n of their application is indispensable to the result.\n\n\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-12T22:00:33-03\nModDate:         2026-07-12T22:00:33-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       168237 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260712220033-03'00'\nModDate:         D:20260712220033-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       168237 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

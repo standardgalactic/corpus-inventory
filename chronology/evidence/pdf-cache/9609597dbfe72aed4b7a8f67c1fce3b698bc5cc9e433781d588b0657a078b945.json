@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9609597dbfe72aed4b7a8f67c1fce3b698bc5cc9e433781d588b0657a078b945",
+  "size_bytes": 247601,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.22",
+  "creation_date": "2025-08-15T21:27:25-03",
+  "modification_date": "2025-08-15T21:27:25-03",
+  "raw_creation_date": "D:20250815212725-03'00'",
+  "raw_modification_date": "D:20250815212725-03'00'",
+  "pages": "9",
+  "first_page_text": "    A Categorical and Bioeconomic Framework for Useful\n       Computation as Heat, Semantic Merging, and\n                 Polycomputational Agency\n                                            Flyxion\n                                       August 15, 2025\n\n\n                                            Abstract\n          This academic essay articulates a unified framework integrating semantic infras-\n      tructure theory, polycomputation, and bioeconomic thermoregulation to reconceptu-\n      alize computation as a foundational infrastructure. Computation is posited as an\n      entropic process, with thermal byproducts repurposed for environmental regulation,\n      while semantic infrastructure, formalized through fibered symmetric monoidal cate-\n      gories, enables coherent allocation and validation of useful computational work across\n      domains. Drawing on Relativistic Scalar Vector Plenum (RSVP) field theory, the Cog-\n      nitive Loop via In-Situ Optimization (CLIO) module, and thermodynamic principles,\n      we critique inefficient entropy generation practices, such as speculative cryptocurrency\n      mining, and propose sustainable alternatives, including GPU-based heating systems\n      and cymatic yogurt computers. Policy prescriptions advocate for bans on non-useful\n      proof-of-work systems and mandates for Public Research Objects (PROs) to ensure\n      epistemic value. The framework extends to post-terrestrial contexts, such as lunar\n      habitats, where computational and survival imperatives converge. A comprehensive\n      mathematical appendix provides categorical and physical formalisms, with expanded\n      proofs and visualizations via string diagrams. Case studies and simulations validate\n      the framework\u2019s feasibility, demonstrating its potential to transform computational\n      paradigms into sustainable, knowledge-enhancing infrastructures.\n\n\n1     Introduction\nInfrastructure transcends physical constructs such as transportation networks, energy grids,\nor architectural frameworks, encompassing the orchestration of fundamental flows\u2014energy,\nmatter, information, and entropy\u2014that underpin societal and ecological resilience [7]. Twentieth-\ncentury infrastructures assumed informational scarcity, energetic abundance, and climatic\nstability, assumptions now invalidated by contemporary realities.\n    The computational sector, once an intangible overlay, is now a dominant thermodynamic\nentity. Data centers rival heavy industries in energy consumption, artificial intelligence\nmodels demand megawatt-scale resources, and cryptocurrency mining surpasses traditional\nmanufacturing in energy intensity in certain regions [13, 8]. Yet, these operations often\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.22\nCreationDate:    2025-08-15T21:27:25-03\nModDate:         2025-08-15T21:27:25-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       247601 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.22\nCreationDate:    D:20250815212725-03'00'\nModDate:         D:20250815212725-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       247601 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

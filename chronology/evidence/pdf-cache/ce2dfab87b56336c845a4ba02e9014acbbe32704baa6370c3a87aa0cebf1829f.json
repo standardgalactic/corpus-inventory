@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ce2dfab87b56336c845a4ba02e9014acbbe32704baa6370c3a87aa0cebf1829f",
+  "size_bytes": 221878,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-03-13T21:55:33-03",
+  "modification_date": "2026-03-13T21:55:33-03",
+  "raw_creation_date": "D:20260313215533-03'00'",
+  "raw_modification_date": "D:20260313215533-03'00'",
+  "pages": "23",
+  "first_page_text": "     The Geometry of Constraints\n    Adversarial Representations, Fibrational Semantics,\n   and the Dependency Architecture of Formal Systems\n\n                                 Flyxion\n\n\n                                Abstract\n\n   This essay traces a structural continuity running from the empirical\nphenomenon of adversarial vulnerability in machine learning through the\ndifferential geometry of neural representation spaces, and ultimately to\nthe categorical foundations of dependent type theory. Beginning with the\nobservation that adversarial perturbations are not isolated anomalies but\ngeometric features of learned representation manifolds, the essay develops a\nunified conceptual framework in which adversarial subspaces, Grothendieck\nfibrations, comprehension categories, and the \u03bb-cube all emerge as mani-\nfestations of the same underlying architecture: a geometry of constraints\ngoverning how structures vary across contexts and interact across levels of\nabstraction. The Cox\u2013Bunzel representational similarity framework and\nCentered Kernel Alignment are interpreted geometrically as instruments\nfor probing the foliation structure of high-dimensional semantic manifolds.\nThe \u03bb-cube is reinterpreted not as a syntactic taxonomy but as the minimal\ncoordinate system for a stratified dependency lattice, one whose axes corre-\nspond to adjunctions between levels of a formal hierarchy. Comprehension\ncategories are shown to generate the cube\u2019s structure automatically from\nthe minimal data of a fibration equipped with context extension. The essay\nconcludes by proposing that type theory, categorical semantics, information\ngeometry, and adversarial machine learning are all partial descriptions of\na single geometry: the geometry of constraint fields defined over spaces of\ncontexts.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-03-13T21:55:33-03\nModDate:         2026-03-13T21:55:33-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       221878 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260313215533-03'00'\nModDate:         D:20260313215533-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       221878 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "cd96052bbec4491dfa7348d7c4b0a1d21ae1ac62bb4a3b21a70830505155591c",
+  "size_bytes": 72800,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-06-07T12:48:24Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260607124824-00'00'",
+  "raw_modification_date": null,
+  "pages": "17",
+  "first_page_text": "                  Too Coherent to Be Real\n      Szukalski, Creative Obstinacy, Documentary Unreality,\n           and the Problem of the Frictionless Subject\n\n                                    Flyxion\n\n\n                                    Abstract\n\n     This essay begins with an unusual perceptual experience: watching a doc-\numentary about the Polish sculptor Stanis\u0142aw Szukalski and being left uncer-\ntain whether he actually existed. The film is so well-made, its subject so per-\nfectly illustrative of everything a documentary about outsider genius, national-\nist tragedy, and late redemption would want him to be, that the viewer\u2019s reality-\ntesting mechanism fires not on any implausible detail but on the overall gestalt.\nSzukalski is too coherent. His contradictions resolve too cleanly. The care with\nwhich he has been preserved produces, paradoxically, a figure who feels con-\nstructed rather than encountered. The essay uses this experience as an entry\npoint into three interconnected arguments. First, that Szukalski\u2019s creative obsti-\nnacy \u2014 his systematic refusal of outside influence \u2014 was not mere eccentricity\nbut a survival strategy, a form of procedural memory maintenance under con-\nditions of institutional destruction. Second, drawing on Catherine Liu\u2019s anal-\nysis of infantilization, affect, and the professional managerial class, that total\nmediation produces unreality: a subject with no friction, no resistance to the\nnarrative containing him, becomes indistinguishable from a fabrication regard-\nless of whether he was real. Third, that these two observations are connected\nby a deeper structural claim: the conditions that make creative work durable \u2014\nobstinacy, refusal of absorption, maintenance of idiosyncratic form \u2014 are also\nthe conditions that make a person difficult to document without flattening. The\nessay concludes by reading Szukalski\u2019s Zermatism \u2014 his theory of a single ori-\ngin language and a debased lineage of humanity \u2014 as an armillary proposal\ngone pathological: a coordinate transformation that kept rotating past the point\nwhere it could encounter resistance from reality, and thereby became unfalsifi-\nable in the same way the egg-avatar politics Liu diagnoses becomes unfalsifiable:\nsealed against the friction that would have made it real.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-06-07T12:48:24Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       72800 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260607124824-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       72800 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

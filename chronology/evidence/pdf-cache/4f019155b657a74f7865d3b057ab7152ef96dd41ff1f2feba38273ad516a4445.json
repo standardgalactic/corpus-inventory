@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4f019155b657a74f7865d3b057ab7152ef96dd41ff1f2feba38273ad516a4445",
+  "size_bytes": 248778,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2026-03-24T10:24:08-03",
+  "modification_date": "2026-03-24T10:24:08-03",
+  "raw_creation_date": "D:20260324102408-03'00'",
+  "raw_modification_date": "D:20260324102408-03'00'",
+  "pages": "41",
+  "first_page_text": "       The Coordinate-System Error:\nMisdiagnosis in the Theories of Attention,\n Efficiency, and Technological Progress\n\n                                    Flyxion\n\n                               March 24, 2026\n\n\n                                    Abstract\n\n  Two registers of contemporary discourse share a common structural defect.\n  The first, exemplified by accounts of continuous partial attention such as that\n  advanced by Tom Scryleus, diagnoses modern cognitive life as a condition of\n  perpetual fragmentation. The second, exemplified by industry advocates of\n  artificial intelligence, diagnoses the same technological transformation as a\n  condition of expanding efficiency and democratized access. Both diagnoses\n  are rendered in a coordinate system that is inadequate to the phenomena it\n  purports to describe. In each case, a scalar, single-dimensional framework\n  is applied to processes that are irreducibly multi-layered, field-like, and\n  trajectory-dependent. The result is a consistent pattern of misinterpretation:\n  behaviors that are coherent within a higher-dimensional representation\n  appear as pathology or as progress in the impoverished one, depending only\n  on whether the projection discards the costs or the capabilities.\n     This essay argues that the correct object of analysis is neither the\n  instantaneous state of attention nor the internal efficiency metrics of a\n  technological system, but the trajectory of irreversible events within a\n  persistent, verifiable historical field. Drawing on personal practice across\n  construction, language acquisition, and sustained multi-source learning, and\n  on a structural analysis of the economic and epistemic consequences of\n  current AI deployment, the essay shows that both the fragmentation thesis\n  and the efficiency thesis commit the same error at different scales: they\n\n\n                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2026-03-24T10:24:08-03\nModDate:         2026-03-24T10:24:08-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           41\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       248778 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20260324102408-03'00'\nModDate:         D:20260324102408-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           41\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       248778 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

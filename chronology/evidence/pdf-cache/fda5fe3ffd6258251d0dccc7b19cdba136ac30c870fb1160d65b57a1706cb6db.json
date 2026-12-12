@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fda5fe3ffd6258251d0dccc7b19cdba136ac30c870fb1160d65b57a1706cb6db",
+  "size_bytes": 296109,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-06-07T15:04:49Z",
+  "modification_date": "2026-06-07T15:04:49Z",
+  "raw_creation_date": "D:20260607150449Z",
+  "raw_modification_date": "D:20260607150449Z",
+  "pages": "28",
+  "first_page_text": "              The Flyxion Dependency Atlas\n             Definitions, Theorems, Machinery, Applications,\n             and Equivalence Candidates Across the Corpus\n\n                                       Flyxion\n\n    June 2026 \u2014 Internal Working Document. Not for distribution.\n\n\n                                       Abstract\n\n   This atlas inventories the theoretical corpus at four levels: primitive definitions,\nmajor theorems and results, mathematical machinery, and applications. Its primary\npurpose is to identify equivalences \u2014 objects that appear under different names\nin different frameworks but are mathematically identical or related by a natural\ntransformation. Every confirmed equivalence eliminates redundant content from\nthe projected fifteen-volume curriculum and potentially collapses several apparent\nvolumes into one. The atlas is a living document updated as new identifications are\nmade.\n\nCentral thesis: All Flyxion frameworks are constrained gradient flows on admissibil-\nity spaces. The fifteen volumes are fifteen instantiations of one variational principle,\nnot fifteen independent theories.\n\nStrongest unification candidate (\u00a75.3): There exists a functor T from frameworks\nto energy landscapes such that T(RSVP) = V , T(Agency) = F , T(Repair) = d2 , etc.\nIf this functor exists, Volume XV becomes a theorem about equivalence classes of\nenergy functionals rather than a narrative integration.\n\nMissing primitive (\u00a71.5): An admissible trajectory object \u03b3 : [0, T ] \u2192 A is absent\nfrom the current primitive list despite being implicitly required by memory, repair,\nagency, ecphory, Yarncrawler, and TARTAN. Adding it resolves multiple apparent\nequivalences as instances of one path-theoretic structure.\n\nRepair Theory elevation: Repair appears across cognitive, semantic, institutional,\nand physical domains. It is more foundational than its current placement in the\nApplication tier suggests and should be elevated to the Core tier.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-06-07T15:04:49Z\nModDate:         2026-06-07T15:04:49Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       296109 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260607150449Z\nModDate:         D:20260607150449Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       296109 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

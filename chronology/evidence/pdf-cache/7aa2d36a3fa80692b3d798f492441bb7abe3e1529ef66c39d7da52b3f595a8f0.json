@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7aa2d36a3fa80692b3d798f492441bb7abe3e1529ef66c39d7da52b3f595a8f0",
+  "size_bytes": 290417,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-19T17:03:28-03",
+  "modification_date": "2026-07-19T17:03:28-03",
+  "raw_creation_date": "D:20260719170328-03'00'",
+  "raw_modification_date": "D:20260719170328-03'00'",
+  "pages": "58",
+  "first_page_text": "                          Flow Computing\nWavefronts, Invocation, and the Logically Determined Workflow\n\n\n                                       Flyxion\n\n                                     June 2026\n\n\n       Symbols move from function to function, instantiating in the proper order\n       as their input symbols are available. Wavefronts flow from expression to\n       expression and instantiate in the proper order when their inputs are\n       complete. This coordination behavior is explicit in the logic itself. The\n       expressivity of the absent mathematician has been fully restored in the\n       expressivity of the logic.\n\n                              Karl M. Fant, Logically Determined Design, 2005\n\n\n                                       Abstract\n\n   Karl Fant\u2019s two books\u2014Logically Determined Design (2005) and Computer Sci-\n   ence Reconsidered (2007)\u2014attack a single problem from two directions, one\n   practical and one theoretical. The first begins in hardware: a Boolean logic\n   expression, Fant shows, is expressionally incomplete without the coordinat-\n   ing mathematician who interprets it. He proposes Null Convention Logic,\n   in which completeness relationships encoded in the logic itself restore the\n   missing coordination so that wavefronts flow spontaneously from expres-\n   sion to expression without any external scheduler. The second provides the\n   theoretical derivation that justifies this solution, and in doing so generalizes\n   it: computer science, Fant argues, has inherited the wrong foundational\n   concept (the algorithm) from mathematics and needs instead a theory of\n   process expression\u2014a theory of how processes can be expressed so as to\n   coordinate their own realization. Together, these books define what this\n   essay calls flow computing: a paradigm in which computation is organized\n   not as state transitions managed by external controllers but as the propa-\n   gation of process invocations through networks governed by completion\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-19T17:03:28-03\nModDate:         2026-07-19T17:03:28-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           58\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       290417 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260719170328-03'00'\nModDate:         D:20260719170328-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           58\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       290417 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

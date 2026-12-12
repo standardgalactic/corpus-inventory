@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "394bd99456ff7a0ea5fa27efb900938b392ff6c8b6761eb82ce8a885c5738d7e",
+  "size_bytes": 117539,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-24T20:59:44-03",
+  "modification_date": "2026-04-24T20:59:44-03",
+  "raw_creation_date": "D:20260424205944-03'00'",
+  "raw_modification_date": "D:20260424205944-03'00'",
+  "pages": "8",
+  "first_page_text": "    From Managed Activity to Constraint\n                Closure\n           A Selection-Theoretic Replacement for Bullshit Jobs\n\n\n                                         Flyxion\n\n\n                                          Abstract\n      Modern institutions optimize for the management of signals rather than the\n      closure of constraints. This produces a stable class of roles\u2014identified by David\n      Graeber as \u201cbullshit jobs\u201d\u2014whose function is not to resolve real-world pressures\n      but to mediate, translate, and amplify representations of work. This document\n      formalizes that diagnosis as a selection problem and proposes an alternative\n      infrastructure in which work is evaluated, routed, and compensated according to\n      persistent constraint closure. The core shift replaces activity-based metrics with\n      trajectory-based residue: evidence that a system resisted, was repaired, and\n      remained stable over time. Three adversarial refinements\u2014causal dependency,\n      distributed attribution, and stress-weighted persistence\u2014are incorporated to\n      ensure the residue function cannot be gamed without genuine interaction with\n      real constraints. The result is a framework for reorganizing labor markets\n      around verifiable interaction with reality rather than credentialed coordination.\n\n\n1. The Existing Selection Function\nLet a system of work allocation be defined by a selection function S that maps observed\nsignals \u03c3 to resource allocation decisions R:\n\n                                        S:\u03c3\u2192R\n\nIn current institutional environments, \u03c3 consists primarily of:\n  \u2022 activity counts (tickets, commits, meetings);\n  \u2022 credentials (degrees, titles, affiliations);\n  \u2022 narrative coherence (reports, presentations, alignment language).\nThese signals are not required to correspond to constraint closure. Instead, they\nare optimized for legibility to management structures. The resulting equilibrium\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-24T20:59:44-03\nModDate:         2026-04-24T20:59:44-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       117539 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260424205944-03'00'\nModDate:         D:20260424205944-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       117539 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

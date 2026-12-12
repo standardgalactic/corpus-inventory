@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d66218075160f8fc37658be69d2c67a3009679bc103f18c66ad51cb60a325d45",
+  "size_bytes": 72487,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-21T21:33:13-03",
+  "modification_date": "2026-04-21T21:33:13-03",
+  "raw_creation_date": "D:20260421213313-03'00'",
+  "raw_modification_date": "D:20260421213313-03'00'",
+  "pages": "1",
+  "first_page_text": "                           Semantic Entropy Formalism\n                                           Flyxion\n\n                                        April 21, 2026\n\n\n1    Semantic entropy\nWe treat semantic entropy E(\u03c3) as a nonnegative scalar that captures representational under-\nspecification, ambiguity, and contradiction within a sphere. It admits the following properties:\n\n    1. Nonnegativity: E(\u03c3) \u2265 0.\n\n    2. Monotonicity under naive merge: without constraints, naive merges may increase entropy.\n\n    3. Controlled growth: permitted operations declare an entropy budget limiting increase.\n\n\n2    Entropy accounting\nEach transformation r advertises \u000fr \u2265 0. For mediated merges we require the existence of\nreconciliation chains Ra , Rb such that the merged sphere respects the merge budget.\n\n\n3    Metrics\nDefine modality divergence \u03b4(M1 (k), M2 (k)) for each modality (e.g., normalized edit distance\nfor text, embedding distance for vectors). The full metric:\n                                                       X\n                     d(\u03c31 , \u03c32 ) = |E(\u03c31 ) \u2212 E(\u03c32 )| +   \u03b4(M1 (k), M2 (k)).\n                                                     k\u2208K\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-21T21:33:13-03\nModDate:         2026-04-21T21:33:13-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       72487 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260421213313-03'00'\nModDate:         D:20260421213313-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       72487 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

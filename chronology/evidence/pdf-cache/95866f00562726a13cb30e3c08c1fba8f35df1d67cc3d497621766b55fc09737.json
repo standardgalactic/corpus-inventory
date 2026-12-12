@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "95866f00562726a13cb30e3c08c1fba8f35df1d67cc3d497621766b55fc09737",
+  "size_bytes": 272265,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-02-25T23:24:18Z",
+  "modification_date": "2026-02-25T23:24:18Z",
+  "raw_creation_date": "D:20260225232418Z",
+  "raw_modification_date": "D:20260225232418Z",
+  "pages": "61",
+  "first_page_text": "                     Friction as Inoculation:\n      Null Preservation, Bounded Difficulty,\nand the Architecture of Cognitive Resilience\n\n                                        Flyxion\n\n                                 February 25, 2026\n\n                                       Abstract\n\n    Contemporary cognitive and institutional systems are optimized for smoothness:\ninterfaces minimize delay, ambiguity, and friction to maximize engagement, efficiency,\nand throughput. This essay argues that such optimization produces brittle competence\nby removing the incompleteness signals required for robust evaluation. The central\nclaim is that bounded friction functions as epistemic inoculation, structured exposure\nto null states that strengthens a systems capacity to resolve incomplete inputs without\ncollapsing into incoherence.\n    The framework integrates four components. Null Convention Logic formalizes in-\ncompleteness as a correctness condition rather than an error, showing that premature\nevaluation against unresolved inputs yields structural incoherence. Thermodynamic\nfree energy provides a stability criterion in which null preservation maintains entropy\nabove a threshold that prevents premature belief concentration. Geometric Bayesianism\ninterprets sparsity as geodesic efficiency under anisotropic energetic cost, with bounded\nnull exposure expanding viable low-action trajectories. Metastability theory identifies\nthe target regime as sustained operation near criticality, where reorganization remains\npossible without global decoherence.\n    Together these perspectives yield the Null Inoculation Principle: for any delay-\ninsensitive system whose robustness increases when previously null inputs are successfully\nresolved, there exists a critical exposure parameter \u000f\u2217 such that bounded null injection\nbelow this threshold increases expected long-run robustness, while exposure beyond it\ninduces collapse. The argument moves from pedagogical practice, including language\nimmersion and delayed automation, through computation, thermodynamics, and geome-\ntry, to institutional design, where the central problem is preserving null semantics under\nadversarial pressure toward premature evaluation.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-02-25T23:24:18Z\nModDate:         2026-02-25T23:24:18Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           61\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       272265 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260225232418Z\nModDate:         D:20260225232418Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           61\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       272265 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

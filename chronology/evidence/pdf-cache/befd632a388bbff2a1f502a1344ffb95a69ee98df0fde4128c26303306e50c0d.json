@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "befd632a388bbff2a1f502a1344ffb95a69ee98df0fde4128c26303306e50c0d",
+  "size_bytes": 170704,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-02-25T22:50:30Z",
+  "modification_date": "2026-02-25T22:50:30Z",
+  "raw_creation_date": "D:20260225225030Z",
+  "raw_modification_date": "D:20260225225030Z",
+  "pages": "39",
+  "first_page_text": "        Friction as Inoculation:\n   Holistic Training Under Bounded\n               Difficulty\n\n                                    Flyxion\n\n                             February 25, 2026\n\n                                    Abstract\n\n   Modern cognitive and institutional systems are optimized for smoothness. In-\nterfaces minimize delay, ambiguity, and friction in order to maximize engagement,\nefficiency, and throughput. Yet such optimization may produce brittle forms\nof competence that fail under perturbation. This essay argues that bounded\ndifficulty structured exposure to incomplete or ambiguous states functions\nas epistemic inoculation. Drawing on Null Convention Logic, delay-insensitive\ncomputation, thermodynamic free energy, geometric Bayesianism, and metasta-\nbility, I formalize friction as controlled null exposure within coherence-preserving\nbounds. At the individual level, deliberate immersion and resistance to prema-\nture clarification increase robustness by preventing early collapse of uncertainty.\nAt the institutional level, resilience requires preserving null states under adver-\nsarial pressure rather than eliminating them for the sake of speed. Friction,\nproperly bounded, is not inefficiency. It is a correctness condition.\n\n\n\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-02-25T22:50:30Z\nModDate:         2026-02-25T22:50:30Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       170704 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260225225030Z\nModDate:         D:20260225225030Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       170704 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

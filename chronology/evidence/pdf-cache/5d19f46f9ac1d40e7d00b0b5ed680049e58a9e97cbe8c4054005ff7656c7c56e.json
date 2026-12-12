@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5d19f46f9ac1d40e7d00b0b5ed680049e58a9e97cbe8c4054005ff7656c7c56e",
+  "size_bytes": 238127,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.22",
+  "creation_date": "2025-08-18T20:45:04-03",
+  "modification_date": "2025-08-18T20:45:04-03",
+  "raw_creation_date": "D:20250818204504-03'00'",
+  "raw_modification_date": "D:20250818204504-03'00'",
+  "pages": "8",
+  "first_page_text": "From Catharsis to Geometric Bayesianism: RSVP and the Demise\n              of the Hydraulic Model of Emotion\n                                                Flyxion\n\n                                           August 18, 2025\n\n\n                                                Abstract\n         This paper critiques the catharsis model of emotion, a Freudian-derived hydraulic metaphor\n     that posits emotional expression as a release of pent-up psychic pressure. We argue this model is\n     theoretically incoherent, as indulging emotions like sadness or anger amplifies their persistence\n     through feedback loops, not dissipation. We propose a field-theoretic alternative: the Relativis-\n     tic Scalar Vector Plenum (RSVP) model, integrated with Geometric Bayesianism with Sparse\n     Heuristics (GBSH). Emotions emerge as attractor basins in a constrained inference geometry,\n     shaped by metabolic sparsity and comparative reference frames. This framework elucidates\n     why catharsis fails, why reframing alters valence without escalating arousal, and why person-\n     ality \u201ctraits\u201d are dynamic environmental averages rather than fixed essences. We extend the\n     model to linguistic gender evolution and the emergence of Boolean logic, demonstrating broader\n     applicability. A comprehensive mathematical appendix and testable predictions ground the\n     synthesis in empirical rigor.\n\n\n1    Introduction\nThe concept of catharsis, originating in ancient Greek drama and formalized in Freudian psycho-\nanalysis, remains a pervasive cultural and psychological narrative. It likens emotions to hydraulic\npressures that build within the psyche, requiring expression\u2014through verbal outpouring, physical\nexertion, or creative acts\u2014to prevent pathological accumulation [Douglas, 1966]. This metaphor\nunderpins modern practices, from \u201crage rooms\u201d to expressive therapies, where individuals are urged\nto \u201cvent\u201d anger or \u201crelease\u201d sadness to restore equilibrium. Yet, empirical evidence increasingly\nchallenges this view. Studies on anger expression, for instance, show that venting often height-\nens aggression and prolongs arousal, suggesting a reinforcement mechanism rather than discharge\n[Brown, 1988]. Similarly, ruminative focus on sadness can entrench negative affect through atten-\ntional bias, contradicting the notion of cathartic relief.\n    These discrepancies highlight a critical need for a dynamic, biologically grounded model of\nemotion that transcends static metaphors. The Relativistic Scalar Vector Plenum (RSVP) model,\ncoupled with Geometric Bayesianism with Sparse Heuristics (GBSH), offers such an alternative.\nRSVP conceptualizes cognition as interactions among scalar (capacity), vector (flow), and entropy\nfields, drawing inspiration from physics and systems theory. GBSH extends this by embedding\ninference in a geometric manifold, where sparsity arises from metabolic constraints, aligning with\nBayesian predictive coding but tailored to biological realities. Together, they reframe emotions as\nemergent attractors, not reservoirs, and reveal catharsis as a feedback-driven amplification process.\n    To engage with this framework, readers should be familiar with partial differential equations\n(PDEs) for modeling spatiotemporal dynamics, Lyapunov stability for dissipative systems, and\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.22\nCreationDate:    2025-08-18T20:45:04-03\nModDate:         2025-08-18T20:45:04-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       238127 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.22\nCreationDate:    D:20250818204504-03'00'\nModDate:         D:20250818204504-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       238127 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

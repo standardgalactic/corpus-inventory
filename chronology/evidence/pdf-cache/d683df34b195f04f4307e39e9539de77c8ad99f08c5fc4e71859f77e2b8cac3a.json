@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d683df34b195f04f4307e39e9539de77c8ad99f08c5fc4e71859f77e2b8cac3a",
+  "size_bytes": 97897,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-06-07T14:01:29Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260607140129-00'00'",
+  "raw_modification_date": null,
+  "pages": "21",
+  "first_page_text": "             Computa\u00e7\u00e3o Al\u00e9m dos Dados\n             Restri\u00e7\u00f5es, Acessibilidade e Mem\u00f3ria como\n               Fundamentos de Sistemas Complexos\n\n                                    Flyxion\n\n\n                                    Abstract\n\n    Grande parte da Ci\u00eancia da Computa\u00e7\u00e3o moderna \u00e9 constru\u00edda sobre uma\nsuposi\u00e7\u00e3o aparentemente \u00f3bvia: primeiro existem os dados, depois os algorit-\nmos operam sobre eles. Este ensaio prop\u00f5e uma invers\u00e3o parcial dessa perspec-\ntiva. Em vez de tratar objetos, dados ou estados como elementos fundamentais,\no foco passa para as restri\u00e7\u00f5es, trajet\u00f3rias poss\u00edveis e espa\u00e7os de acessibilidade\nque tornam certos estados alcan\u00e7\u00e1veis e outros imposs\u00edveis. Essa mudan\u00e7a de\n\u00eanfase n\u00e3o \u00e9 apenas filos\u00f3fica. Ela tem consequ\u00eancias diretas para a forma como\nprojetamos sistemas de IA, modelamos mem\u00f3ria computacional, entendemos\narquiteturas distribu\u00eddas e concebemos a cogni\u00e7\u00e3o. O ensaio apresenta cinco\nframeworks interconectados \u2014 CLIO, RSVP, MEM|8, HYDRA e TARTAN \u2014\ncomo inst\u00e2ncias de um programa te\u00f3rico unificado: a ideia de que restri\u00e7\u00e3o pre-\ncede conte\u00fado, que acessibilidade \u00e9 mais fundamental que dist\u00e2ncia, e que a\npergunta mais produtiva sobre qualquer sistema complexo n\u00e3o \u00e9 o que existe?\nmas o que ainda \u00e9 poss\u00edvel?\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-06-07T14:01:29Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       97897 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260607140129-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       97897 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

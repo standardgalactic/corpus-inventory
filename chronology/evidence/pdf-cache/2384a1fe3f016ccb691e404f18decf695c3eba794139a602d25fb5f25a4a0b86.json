@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2384a1fe3f016ccb691e404f18decf695c3eba794139a602d25fb5f25a4a0b86",
+  "size_bytes": 244506,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-26T19:51:12-03",
+  "modification_date": "2026-05-26T19:51:12-03",
+  "raw_creation_date": "D:20260526195112-03'00'",
+  "raw_modification_date": "D:20260526195112-03'00'",
+  "pages": "37",
+  "first_page_text": "  Broken Tools for a Breaking World:\n  AI Fragility, the Four Races, and the\n                Metacrisis\n                Flyxion, Independent Researcher\n\n                                May 2026\n\n\n                                  Abstract\n\n   Artificial intelligence is currently being deployed as the primary pro-\nposed solution to a set of civilizational crises that are among the most\nstructurally complex problems humanity has ever faced. These crises \u2014\nthe collapse of attention and intersubjectivity, institutional failure across\neducation, law, and labor, the incommensurability of competing value sys-\ntems, and the accelerating dynamics of addiction, surveillance, and political\nviolence \u2014 are not the kind of problems that compress neatly into sym-\nbolic form. They are, almost by definition, pre-symbolic: their ontologies\nare unstable, their evaluation criteria are contested, their causal chains are\ndisputed, and no canonical formal apparatus exists for representing them.\nThis is precisely the regime in which large language models are structurally\nfragile. The same essay makes a second argument: the competitive dynam-\nics currently organizing AI development \u2014 the race for attention, the race\nfor attachment, the race for automation, and the race to superintelligence\n\u2014 are not incidentally harmful side effects of an otherwise well-directed\nenterprise. They are actively generating the conditions that constitute the\nmetacrisis. We are building broken tools to solve problems that our broken\ntools are helping to cause.\n\n\n\n\n                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-26T19:51:12-03\nModDate:         2026-05-26T19:51:12-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           37\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       244506 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260526195112-03'00'\nModDate:         D:20260526195112-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           37\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       244506 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

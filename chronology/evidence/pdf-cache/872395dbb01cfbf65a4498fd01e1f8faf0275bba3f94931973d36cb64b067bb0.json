@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "872395dbb01cfbf65a4498fd01e1f8faf0275bba3f94931973d36cb64b067bb0",
+  "size_bytes": 533007,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-26T20:10:06-03",
+  "modification_date": "2026-04-26T20:10:06-03",
+  "raw_creation_date": "D:20260426201006-03'00'",
+  "raw_modification_date": "D:20260426201006-03'00'",
+  "pages": "41",
+  "first_page_text": "Gesture Before Symbol: Recovering Latent\n             Structure in Keyboard Input\n\n                                      Flyxion\n                              Independent Researcher\n                          github.com/standardgalactic\n\n\n                                  April 26, 2026\n\n                                      Abstract\nKeyboard input is conventionally modelled as a discrete symbolic stream: keystrokes\nare recorded, ordered, and emitted as a linear sequence of characters that serve as\nthe primitive units of computation and communication. This model is practically\nsuccessful but structurally lossy. A skilled typist does not produce a sequence;\nthey produce a coordinated, overlapping, temporally extended gesture distributed\nacross both hands. Standard input systems discard most of this signal, reducing a\nhigh-bandwidth relational object to an ordered list of keydown events. This paper\nformalises the latent structure that is lost. We introduce a hierarchical gesture space\nin which individual finger states, intra-hand coordination, and inter-hand geometry\nconstitute three distinct levels of representation. A canonicalisation operator maps\nraw event streams onto equivalence classes that preserve topological features\u2014overlap,\npivot, and segmentation\u2014while discarding incidental timing variation. Outputs\nsuch as text and music are then defined as projection functors from this canonical\ngesture space, not as defining representations. We further introduce an admissibility\nfunctional that constrains which gesture\u2013projection pairs are coherent, yielding\na two-stage structure of representation and validation. The central claim is that\ngesture is the primary object, symbolic output is a projection of it, and admissibility\nis the constraint layer that governs which projections can be stably realised. The\ninstrument required to read this signal does not demand a new form factor; it\ndemands that existing hardware be read at higher temporal and relational resolution\nthan current pipelines permit.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-26T20:10:06-03\nModDate:         2026-04-26T20:10:06-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           41\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       533007 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260426201006-03'00'\nModDate:         D:20260426201006-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           41\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       533007 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

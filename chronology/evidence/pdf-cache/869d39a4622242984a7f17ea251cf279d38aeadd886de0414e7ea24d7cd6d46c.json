@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "869d39a4622242984a7f17ea251cf279d38aeadd886de0414e7ea24d7cd6d46c",
+  "size_bytes": 453455,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-23T14:50:12-04",
+  "modification_date": "2025-11-23T14:50:12-04",
+  "raw_creation_date": "D:20251123145012-04'00'",
+  "raw_modification_date": "D:20251123145012-04'00'",
+  "pages": "31",
+  "first_page_text": "          Simulated Agency as Active Control:\n     A Unified Framework Integrating Choice Theory,\n  Perceptual Control Theory, the Free Energy Principle,\nSparse Semantic Projection, and Sheaf-Theoretic Coherence\n\n                                          Flyxion\n\n                                      November 2025\n\n                                          Abstract\n\n     This monograph develops a comprehensive theoretical synthesis unifying William Glassers\n internal control psychology, William Powers Perceptual Control Theory (PCT), Karl Fristons\n Free Energy Principle (FEP), and contemporary sparse-representation and sheaf-theoretic\n approaches to cognition. Although these traditions emerged independently, they converge\n on a single deep principle: agents maintain their integrity by minimising a discrepancy func-\n tional between an internal normative model and the sensory world. This can be achieved\n only through two operations: acting on the environment or updating the internal model. The\n dual-gradient structure of adaptive behaviour is shown to be mathematically inevitable given\n thermodynamic, energetic, and structural constraints. We formalise these correspondences\n through variational calculus, Riemannian geometry, sparse dictionary learning, and sheaf\n cohomology, demonstrating that PCT is a special case of active inference under linearGaus-\n sian assumptions, that Glassers reorganisation corresponds to hyperprior updating, and\n that biological sparsity is a thermodynamically inevitable constraint induced by metabolic\n cost. The resulting framework provides a unified architecture for psychology, theoretical\n neuroscience, and the design of interpretable artificial agents.\n\n\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-23T14:50:12-04\nModDate:         2025-11-23T14:50:12-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           31\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       453455 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251123145012-04'00'\nModDate:         D:20251123145012-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           31\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       453455 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

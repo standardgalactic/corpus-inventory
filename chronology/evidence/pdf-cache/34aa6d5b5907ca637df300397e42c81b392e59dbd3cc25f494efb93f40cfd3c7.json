@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "34aa6d5b5907ca637df300397e42c81b392e59dbd3cc25f494efb93f40cfd3c7",
+  "size_bytes": 266949,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Univalent Photonics",
+  "author": "Flyxion",
+  "subject": "Homotopy Type Theory and Photonic Systems",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-12T20:48:50-03",
+  "modification_date": "2026-05-12T20:48:50-03",
+  "raw_creation_date": "D:20260512204850-03'00'",
+  "raw_modification_date": "D:20260512204850-03'00'",
+  "pages": "81",
+  "first_page_text": "       Univalent Photonics\nCoherence, Transport, and Admissibility Geometry\n\n\n\n                     Flyxion\n\n\n                  May 12, 2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Univalent Photonics\nSubject:         Homotopy Type Theory and Photonic Systems\nKeywords:        HoTT, photonics, univalence, topology, optics, RSVP\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-12T20:48:50-03\nModDate:         2026-05-12T20:48:50-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           81\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       266949 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Univalent Photonics\nSubject:         Homotopy Type Theory and Photonic Systems\nKeywords:        HoTT, photonics, univalence, topology, optics, RSVP\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260512204850-03'00'\nModDate:         D:20260512204850-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           81\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       266949 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

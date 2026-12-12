@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d4687d70d0c62ccaf4aec6022b42c55ea365a83f8734a732ba065aa842be0a02",
+  "size_bytes": 363885,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-24T17:27:55-03",
+  "modification_date": "2026-05-24T17:27:55-03",
+  "raw_creation_date": "D:20260524172755-03'00'",
+  "raw_modification_date": "D:20260524172755-03'00'",
+  "pages": "60",
+  "first_page_text": "           Function Survives Collapse\n       Admissibility, Entropy Flow, and the Geometry\n                     of Persistent Computation\n\n                                  Flyxion\n                           Independent Researcher\n\n                                 May 2026\n\n\n                                   Abstract\n\n   Three results from distinct scientific domains converge on a single struc-\ntural principle. In cryptography, the theory of additive randomized encod-\nings demonstrates that arbitrary secure computation is achievable through\nanonymous additive aggregation: local provenance is irreversibly destroyed\nwhile computable functional invariants persist. In molecular biology, a study\nof transcription\u2013translation coupling in Escherichia coli and related organisms\ndemonstrates that gene expression is not a linear pipeline but a geometry-\nconstrained coordination of partially decoupled flows, where mRNA fate\ndepends critically on spatial accessibility rather than informational sequence\nalone. In plant developmental biology, a single-nucleus transcriptional atlas\nof early Arabidopsis seed development reveals that the embryo, endosperm,\nand seed coat coordinate their developmental programs not through full\ninformational transparency but through low-dimensional signalling projec-\ntions across symplastically isolated tissue interfaces. This essay argues that\nall three results are instances of a single deeper principle, formalized through\nthe notion of admissible projection: a map \u03c0 : X \u2192 M from a micro-\nscopic trajectory space X onto an admissible invariant manifold M , which\npreserves computable functionals while sacrificing microscopic recoverabil-\nity under constrained entropy flow. The Relativistic Scalar-Vector Plenum\nframework supplies the overarching field-theoretic interpretation, with a vari-\national Lagrangian formulation deriving the admissible projection as the at-\ntractor of constrained Euler\u2013Lagrange flow. The framework is further ex-\ntended through a categorical treatment of morphisms between admissible\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-24T17:27:55-03\nModDate:         2026-05-24T17:27:55-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           60\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       363885 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260524172755-03'00'\nModDate:         D:20260524172755-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           60\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       363885 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "80f58af157b28041bc5c715e6546a917dedec036b4b4661007e53c056caba4bc",
+  "size_bytes": 390411,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-06T16:49:31-03",
+  "modification_date": "2026-07-06T16:49:31-03",
+  "raw_creation_date": "D:20260706164931-03'00'",
+  "raw_modification_date": "D:20260706164931-03'00'",
+  "pages": "61",
+  "first_page_text": " Procedural Ontology: The Metaphysics of Code\n                  Generation\n               A Relativistic Scalar\u2013Vector Plenum (RSVP) Essay\n\n\n                                          Flyxion\n\n                                           2026\n\n\nSection Synopses\nSection 1. Text is not inert symbol but anticipatory matter, encoding potential energy as\nsyntactic curvature within a measurable linguistic manifold.\n\nSection 2. Historical Primacy: histories are ontologically primary and states are derived \u2014\na compressed summary of a trajectory, not the trajectory itself. Establishes History \u001f State\nas the essay\u2019s central ontological commitment ahead of its case study.\n\nSection 3. Dependency Fields and Latent Potentials: the syntactic potential \u03a6 is not exe-\ncutable by text alone but by text paired with its dependency set; a missing dependency does\nnot destroy the law, it blocks realization, in a pattern shared by genome/cellular machinery,\nscript/runtime, and history/repair machinery.\n\nSection 4. Execution transforms frozen law into kinetic flow via stochastic differential equa-\ntions on the linguistic manifold, linking gradient descent to Hamiltonian mechanics.\n\nSection 5. Rendering is entropic expansion: the diffusion of compressed potential into\nobservable diversity, quantified by Shannon entropy over output distributions.\n\nSection 6. Meaning is entropic compression; Kolmogorov depth and Assembly Index quantify\nsemantic density through bounds on causal complexity.\n\nSection 7. Authorship is delegated across human intention, interpreter dynamics, and envi-\nronmental variance\u2014law realism with instance nominalism.\n\nSection 8. Each execution is a distinct cosmogenic instance under invariant law\u2014repetition\nwith stochastic variance, not creation ex nihilo.\n\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-06T16:49:31-03\nModDate:         2026-07-06T16:49:31-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           61\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       390411 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260706164931-03'00'\nModDate:         D:20260706164931-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           61\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       390411 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

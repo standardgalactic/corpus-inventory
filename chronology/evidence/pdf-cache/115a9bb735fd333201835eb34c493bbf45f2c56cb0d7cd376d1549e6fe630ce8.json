@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "115a9bb735fd333201835eb34c493bbf45f2c56cb0d7cd376d1549e6fe630ce8",
+  "size_bytes": 126991,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-28T02:18:36Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251228021836-00'00'",
+  "raw_modification_date": null,
+  "pages": "23",
+  "first_page_text": "                     Computation After Storage:\n         Toward an Entropic Theory of Semantic Infrastructure\n                                                 Flyxion\n\n                                          December 28, 2025\n\n\n                                                 Abstract\n\n         This essay argues that storage-centric models of computation\u2014organized around files, snap-\n     shots, and persistent state\u2014are artifacts of reversible abstraction rather than reflections of\n     computational reality. As computation has become distributed, collaborative, and semantically\n     heterogeneous, these models no longer adequately describe how meaning is produced, main-\n     tained, or reconciled.\n         We propose an alternative perspective in which computation is understood as an irreversible,\n     constraint-preserving semantic process operating over local contexts. From this standpoint,\n     merge is not a lossless operation but an entropy-increasing physical event; infrastructure is not\n     a repository but a field of constraints; and state is not primary but derived from event-historical\n     processes. The resulting framework reframes computation as ongoing maintenance of coherence\n     rather than execution over stored artifacts.\n\n\n1   Introduction: The End of Storage as a Primitive\nFor much of the history of computing, storage has occupied a privileged conceptual position. Files,\nrecords, memory locations, and persistent objects have been treated not merely as implementation\ndetails, but as the fundamental units of computational meaning. Programs were understood as\noperating over stored state; correctness was defined relative to the contents of memory; coordination\nbetween agents was mediated through shared artifacts whose persistence was taken for granted.\n    This orientation was historically justified. Early computational systems were physically local-\nized, temporally discrete, and materially constrained. Storage devices were scarce, expensive, and\nslow, and the act of persisting information was itself a dominant computational cost. Under these\nconditions, it was natural to treat stored state as the primary carrier of meaning and to regard\ncomputation as a sequence of transformations applied to that state.\n    However, the material and social conditions under which computation now occurs have changed\ndecisively. Contemporary computation is distributed across networks, replicated across admin-\nistrative domains, and entangled with human interpretation at every scale. The same nominal\nartifact may be read, modified, interpreted, and recombined by agents operating under divergent\nassumptions, incentives, and constraint regimes. In such environments, persistence alone no longer\nguarantees identity, and access to a stored representation no longer guarantees shared meaning.\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-28T02:18:36Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       126991 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251228021836-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       126991 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

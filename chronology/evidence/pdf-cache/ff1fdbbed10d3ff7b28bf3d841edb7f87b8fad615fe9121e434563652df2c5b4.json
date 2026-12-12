@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ff1fdbbed10d3ff7b28bf3d841edb7f87b8fad615fe9121e434563652df2c5b4",
+  "size_bytes": 211147,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-02-01T16:56:50Z",
+  "modification_date": "2026-02-01T16:56:50Z",
+  "raw_creation_date": "D:20260201165650Z",
+  "raw_modification_date": "D:20260201165650Z",
+  "pages": "9",
+  "first_page_text": "The Ergonomics of Prediction: Gesture, Ergodicity, and the Cost\n         of Micro-Friction in Trace-based Keyboards\n                                                Flyxion\n\n                                          February 1, 2026\n\n\n                                               Abstract\n\n       Gesture typing is often treated as a solved convenience feature: draw a word-shape, accept\n   the top prediction, continue. Yet the lived quality of a keyboard is not determined by raw\n   accuracy alone. It emerges from how prediction behaves under ambiguity, how error correction\n   is exposed, how easily a user can remain in flow while editing, and how often the interface creates\n   micro-friction that forces context switching. This essay contrasts the older Swype keyboard with\n   Microsoft SwiftKey by focusing on three interacting dimensions: predictive algorithm behavior\n   under short and low-ergodicity strings, edit gestures that compress common operations into\n   single motions, and feedback surfaces such as visible dictionary lists that preserve user trust.\n   The argument is not that one system is universally superior, but that Swype embodied a more\n   fluent \u201cgesture-first\u201d model of interaction, while SwiftKey trades some of that fluency for features\n   like a rich clipboard and heavier menu-mediated editing, with measurable costs when writing\n   code, filenames, or repeated technical prose.\n\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-02-01T16:56:50Z\nModDate:         2026-02-01T16:56:50Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       211147 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260201165650Z\nModDate:         D:20260201165650Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       211147 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

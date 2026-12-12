@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "440d712dcf1f0f843d8c0b03d441b7e2efb0a59623a5211695b7ea470aa34da9",
+  "size_bytes": 263224,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-10T17:01:44-04",
+  "modification_date": "2025-11-10T17:01:44-04",
+  "raw_creation_date": "D:20251110170144-04'00'",
+  "raw_modification_date": "D:20251110170144-04'00'",
+  "pages": "13",
+  "first_page_text": "Entropy-Bounded Sparse Semantic Calculus (EBSSC)\nA Unified Framework for Geometric Semantics and Sparse Policy\n                          Control\n                                              Flyxion\n                        A Relativistic Scalar\u2013Vector Plenum (RSVP) Project\n\n                                       November 10, 2025\n\n\n                                             Abstract\n         The Entropy-Bounded Sparse Semantic Calculus (EBSSC) provides a unified formalism\n     integrating geometric semantics with probabilistic control. EBSSC treats inference and\n     concept formation as policy-driven evolutions on semantic fields constrained by entropy and\n     sparsity budgets. We define formal syntax, typing, and operational semantics; prove entropy\n     soundness and stability; present a sparse free-energy objective; and establish an explicit\n     isomorphism with unistochastic transition operators. The result is a compositional calculus\n     where semantic coherence, cognitive economy, and physical information constraints coincide\n     under a single variational principle.\n\n\nContents\n1 Introduction                                                                                     2\n  1.1 Motivation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     2\n  1.2 Key Contributions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      2\n  1.3 Notational Conventions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       2\n\n2 Background and Foundations                                                                       2\n  2.1 Geometric Foundations: Manifolds and Fields . . . . . . . . . . . . . . . . . . . .          2\n  2.2 Information-Theoretic Foundations . . . . . . . . . . . . . . . . . . . . . . . . . .        3\n  2.3 Sparse Coding and Phase Transitions . . . . . . . . . . . . . . . . . . . . . . . . .        3\n\n3 Core Formalism                                                                                   3\n  3.1 Sphere Structure and Syntax . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        3\n  3.2 Policy Grammar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       4\n  3.3 SpherePOP Operators . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        4\n\n4 Operational Semantics                                                                            5\n  4.1 Small-Step Semantics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     5\n  4.2 Type Safety . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    5\n\n5 Variational Objective and Optimization                                                           5\n  5.1 Sparse Free-Energy Objective . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       5\n  5.2 Phase Transition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     5\n\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-10T17:01:44-04\nModDate:         2025-11-10T17:01:44-04\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       263224 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251110170144-04'00'\nModDate:         D:20251110170144-04'00'\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       263224 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

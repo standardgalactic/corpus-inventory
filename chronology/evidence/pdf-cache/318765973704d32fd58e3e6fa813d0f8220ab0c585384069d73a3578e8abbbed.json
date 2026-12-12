@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "318765973704d32fd58e3e6fa813d0f8220ab0c585384069d73a3578e8abbbed",
+  "size_bytes": 250066,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-27T21:04:08-03",
+  "modification_date": "2026-06-27T21:04:08-03",
+  "raw_creation_date": "D:20260627210408-03'00'",
+  "raw_modification_date": "D:20260627210408-03'00'",
+  "pages": "17",
+  "first_page_text": "AI Minds Decoded: The Math Linking Brains and\n                  Machines\n                                      Flyxion\n                                August 11, 2025\n\n\n                                      Abstract\n     This paper presents a transformative mathematical framework that unifies dis-\n crete autoregressive systems, such as large language models and cellular automata,\n with continuous dynamical systems modeled through symplectic geometry and field\n evolutions. By employing category theory and entropic smoothing, it demonstrates\n that discrete cognitive and computational processes are reflective subcategories of\n continuous field-theoretic models. The entropic smoothing comonad compresses\n complex data, mirroring semantic processing in neural and artificial systems. Ex-\n tensive proofs establish embeddings, adjunctions, and reductions, complemented by\n numerical simulations and diagrammatic illustrations. The framework integrates\n concepts of simulated agency, semantic infrastructure, trajectory-aware recursive\n tiling (TARTAN), and chain of memory (CoM), alongside cosmological parallels,\n offering profound insights into consciousness, artificial intelligence alignment, and\n universal dynamics. Future directions include quantum extensions, multi-modal\n integrations, and explorations of meta-cognition.\n\n\n\n\n                                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-27T21:04:08-03\nModDate:         2026-06-27T21:04:08-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       250066 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260627210408-03'00'\nModDate:         D:20260627210408-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       250066 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1e8da738784ae1220f1421e37d2c6840b79709dad05014d180bd99fcffd98e2f",
+  "size_bytes": 120938,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-01-11T18:48:01-04",
+  "modification_date": "2026-01-11T18:48:01-04",
+  "raw_creation_date": "D:20260111184801-04'00'",
+  "raw_modification_date": "D:20260111184801-04'00'",
+  "pages": "24",
+  "first_page_text": "                     The History of Spherepop:\n           From Language Games to Universal Computation\n                                                   Flyxion\n\n                                             January 11, 2026\n\n\n                                                  Abstract\n\n          This essay traces the conceptual lineage of Spherepop from its philosophical origins in Wittgen-\n      stein\u2019s theory of language games through its mathematical equivalence to classical foundations of\n      computation. We argue that Spherepop emerges naturally once meaning is treated as an activity\n      constrained by scope, order, and irreversibility rather than as a static mapping between symbols\n      and referents. By examining the role of parentheses in arithmetic precedence, abstraction in lambda\n      calculus, and control in Turing machines, we show that Spherepop is not an alternative to these\n      systems but a re-expression of their common core under an explicitly historical and event-based\n      ontology.\n\n\n1. Language Games and the Primacy of Use\nThe conceptual origin of Spherepop lies not in computation but in philosophy of language, specifically\nin Ludwig Wittgenstein\u2019s later work on language games (Wittgenstein 1953). Wittgenstein rejected\nthe idea that meaning is grounded in reference to abstract objects or mental representations. Instead,\nhe argued that meaning arises from use within rule-governed practices. To understand a word is\nto understand how it functions within an activity, not to grasp an invisible semantic object that\naccompanies it.\n    This shift has a crucial structural consequence. If meaning is use, then meaning is inherently\ntemporal. Utterances occur in sequences, follow rules, and alter what may coherently follow them.\nLanguage games are therefore not static systems but unfolding histories of permissible moves. Once\na move is made, the space of future moves is constrained. This is the first and most important step\ntoward Spherepop: meaning is not a state but an event.\n    Wittgenstein\u2019s language games already imply scope. A word or expression has meaning only\nwithin a particular practice, and that practice defines what counts as a valid continuation. This notion\nof contextual enclosure is the philosophical ancestor of Spherepop\u2019s nested bubbles. Each bubble\ncorresponds to a local game, and evaluation consists in resolving that game according to its internal\nrules before re-entering a broader context.\n\n\n\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-01-11T18:48:01-04\nModDate:         2026-01-11T18:48:01-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       120938 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260111184801-04'00'\nModDate:         D:20260111184801-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       120938 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

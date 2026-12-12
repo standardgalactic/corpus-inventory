@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fb4b73a59885f22a85a7c3b8bd5894fdd13ebb6e6fc5b9eaa521727007cefac3",
+  "size_bytes": 560490,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2026-03-03T15:19:50-04",
+  "modification_date": "2026-03-03T15:19:50-04",
+  "raw_creation_date": "D:20260303151950-04'00'",
+  "raw_modification_date": "D:20260303151950-04'00'",
+  "pages": "54",
+  "first_page_text": "          Structured Irreversibility\n       Discrete Rewriting and Coherence Realization\n\n                                 Flyxion\n\n                            March 3, 2026\n\n\n                                 Abstract\n\n   We develop Spherepop as a free symmetric monoidal entropy-decreasing\nrewriting category SP, prove its initiality in a category EDSMC of entropy-\ndecreasing symmetric monoidal categories, and construct a symmetric\nmonoidal functor F : SP \u2192 RSVP into a smooth realization category\nwhose morphisms carry entropy-slack witnesses ensuring closure.\n   The first part builds the discrete algebra: option-spaces with admissi-\nbility families, a derived causal preorder, and four irreversible generators\u2014\nPop, Refuse, Bind, and Collapse\u2014each defined set-theoretically. We\nseparate sequential composition from the symmetric monoidal product\nand prove the universal property of Collapse as a coequalizer, the strict\nsymmetric monoidal structure of SP, and its initiality in EDSMC.\n   The second part formalizes worldhood via sheaf theory. A presheaf of\nlocal event proposals over an admissible cover satisfies the sheaf condition\nexactly when global coherence holds. The meld operator is shown to be\npolicy-induced sheafification, with decomposition Meld\u03c0 = glue \u25e6 Col\u03c0\nexpressing its universal property.\n   The third part constructs the realization functor. Objects of RSVP\nare smooth manifolds equipped with coherence potential \u03a6, velocity field\nv, and entropy density S, and morphisms (\u03d5, \u03b7) satisfy \u03d5\u2217 S 0 = S + \u03b7. We\ndefine F on objects via probability simplices and on generators via localized\nsmooth perturbations, prove functoriality, and establish the structural\nasymmetry: SP accumulates constraint (combinatorial, log-bound) while\nRSVP redistributes coherence (differential, field-bound).\n   We conclude with a worked example, a discrete variational formula-\ntion of commitment, information-theoretic interpretations, normalization\nresults, and open problems on faithfulness and compact-closed extensions.\n\n\n\n                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2026-03-03T15:19:50-04\nModDate:         2026-03-03T15:19:50-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           54\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       560490 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20260303151950-04'00'\nModDate:         D:20260303151950-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           54\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       560490 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

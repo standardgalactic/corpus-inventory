@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9e14f93f9ed87098f38aba8b4f547ff2afc20aafc090905f6e369b2b388623fd",
+  "size_bytes": 271792,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-16T22:42:16-03",
+  "modification_date": "2026-08-16T22:42:16-03",
+  "raw_creation_date": "D:20260816224216-03'00'",
+  "raw_modification_date": "D:20260816224216-03'00'",
+  "pages": "24",
+  "first_page_text": "                      The Compression Fallacy\n             Why Shorter Is Not the Same as Better Understood\n\n                                         Flyxion\n\n                                      August 2026\n\n\n                                         Abstract\nA widely held assumption, rarely stated but frequently acted on, treats the shortest\ndescription of a pattern as the correct measure of how well that pattern is understood: a\ngood model is a compressed model, and compression is the currency of understanding.\nThis paper argues that the assumption outruns what has actually been established\nabout the relationship between description length and understanding, and proves a\nnon-identification result stating exactly how far: for a fixed object, its description length\nunder one ontology and its distinguishing capacity are independently realizable to any\ntarget values, and no ordering of description lengths across two ontologies constrains\nthe ordering of their distinguishing capacities. Description length, in other words,\ndoes not identify distinguishing capacity, without further assumptions supplied from\noutside the comparison. A previously proposed result, the Deficit Proxy Theorem, is\nexamined as a candidate additional-assumption case: it claims that under a faithful-\nencoding condition, perfect compression guarantees perfect distinguishing capacity,\nwhich would pin down one point on the otherwise unidentified surface\u2014but closer\ninspection shows that even this special case is not fully secured by the argument given\nfor it, since it treats generating an object cheaply and distinguishing that object within\na specified domain as though they were the same achievement, and closing the gap\nbetween them would need a further bridge condition the source result does not supply.\nThe Forth programming language supplies a worked case in which description length\nand distinguishing capacity come apart cleanly: Forth code is short not because it\napproaches the Kolmogorov-optimal description of the task it solves, but because it is\nreachable, at low cost, from an already-accumulated library of admissible operations\u2014a\ndistinct and prior achievement the brevity of the resulting code does not, by itself,\nreport, and the paper\u2019s separation of a representation\u2019s stored magnitude from the\nmachinery it presupposes generalizes this observation past Forth to trained models\nand to structure-preserving cryptographic constructions alike. The paper closes by\nproposing that a representation\u2019s distinguishing capacity, tested directly and, where\npossible, under deliberate intervention on the domain, is the quantity that should be\nmeasured wherever it and description length can be pulled apart.\n\n\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-16T22:42:16-03\nModDate:         2026-08-16T22:42:16-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       271792 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260816224216-03'00'\nModDate:         D:20260816224216-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       271792 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

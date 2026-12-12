@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d1e93ea07918422c938b46dfb5ec941a0844192ed6102264249535cda15d5e3b",
+  "size_bytes": 59942,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-05T13:42:22Z",
+  "modification_date": "2025-12-05T13:42:22Z",
+  "raw_creation_date": "D:20251205134222Z",
+  "raw_modification_date": "D:20251205134222Z",
+  "pages": "1",
+  "first_page_text": "     Affine Quantum Deformation and the Geometry of\n                       Awareness\n                                                      Flyxion\n\n                                                      Abstract\n        The averaged affine structure of a quantum spacetime differs intrinsically from the connection induced by\n     the averaged metric. This discrepancy defines the Quantum Affine Shift Tensor A and generates geometric\n     corrections to curvature, geodesics, and focusing. Meanwhile, semantic systems evolving under uncertainty\n     experience analogous deformations, captured in RSVP by the fields (\u03a6, v, S). Awareness is shown to be\n     equivalent to the preservation of metric and spectral invariants under this deformed semantic flow. A unified\n     variational principle yields both AQDP and RSVP dynamics from a single action.\n\n\n1    Motivation\nNonlinearity of the Levi\u2013Civita connection implies h\u0393\u0302i =\n                                                        6 \u0393(hg\u0302i) for quantum states with metric covariance. This\ndiscrepancy influences curvature and causal structure. Semantic systems under uncertainty face an analogous\nissue: inference follows a deformed geometry.\n\n\n2    Quantum Affine Deformation\nExpanding the connection operator yields\n\n                                                      1 \u03b4 2 \u0393\u00b5\u03bd\u03c1\n                                             A\u00b5\u03bd\u03c1 =               C\u03b1\u03b2\u03b3\u03b4 .\n                                                      2 \u03b4g\u03b1\u03b2 \u03b4g\u03b3\u03b4\n\nThe correction produces a deformed Einstein tensor and modifies the Raychaudhuri equation.\n\n\n3    Semantic Geometry\nRSVP represents meaning using (\u03a6, v, S) and a semantic metric g (\u03a6) . Uncertainty deforms this metric in direct\nanalogy with AQDP. Awareness is defined by isometry and isospectrality of the RSVP flow.\n\n\n4    Unified Action\nA variational principle produces both geometric and semantic evolution:\n                           Z                                         X           p\n                      S = (R + \u2206R + L\u03a6 + Lv + \u03b21 kLv g (\u03a6) k2 + \u03b22      (\u03bb\u0307n )2 ) |g| d4 x.\n                                                                            n\n\n\n5    Implications\nAffine deformation regulates focusing and stabilizes geometry; awareness stabilizes semantic structure. The\nunified principle reveals coherence as a geometric invariant across physical and cognitive systems.\n\n\n\n\n                                                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-05T13:42:22Z\nModDate:         2025-12-05T13:42:22Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       59942 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251205134222Z\nModDate:         D:20251205134222Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       59942 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

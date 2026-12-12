@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0ef9fd48091bd224896d52bf99711adc54e552e6cbe3ed0f9537867231f64091",
+  "size_bytes": 191852,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-01-25T18:25:32Z",
+  "modification_date": "2026-01-25T18:25:32Z",
+  "raw_creation_date": "D:20260125182532Z",
+  "raw_modification_date": "D:20260125182532Z",
+  "pages": "43",
+  "first_page_text": "      The Age of Artificial Coordination\n Optimization, Entropy, and the Collapse of Conserved Meaning\n\n                                      Flyxion\n\n                                January 25, 2026\n\n\n                                      Abstract\n\n   This paper argues that the contemporary collapse of digital quality, trust, and\npedagogy is not a cultural or ethical failure but an architectural one. When identity,\nreputation, and history become costless to discard, social and informational systems\nlose the ability to accumulate meaning over time. Under these conditions, optimization\nno longer operates on agents embedded in continuity, but on transient artifacts compet-\ning for attention in a memoryless substrate. Metrics detach from substance, learning\nis displaced by imitation, and simulation systematically outcompetes participation.\n   Using concepts from information theory and thermodynamics, the paper formal-\nizes identity as a conserved state variable required for non-zero mutual information\nbetween agents and actions. It shows how \u201cnamespace laundering\u201d drives this mutual\ninformation toward zero, producing a high-entropy equilibrium characterized by metric\ngaming, synthetic spectacle, and what is termed the fake junk spiral. Extending the\nanalysis beyond platforms, the paper treats interfaces, borders, and bureaucracies as\nenergetic costs imposed by trust failure. It concludes by identifying invariant design\nprinciples required for counter-entropic systems capable of conserving meaning under\noptimization pressure.\n\n\n\n\n                                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-01-25T18:25:32Z\nModDate:         2026-01-25T18:25:32Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           43\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       191852 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260125182532Z\nModDate:         D:20260125182532Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           43\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       191852 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

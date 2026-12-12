@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "93cef962e9ebe95f7128c70c15a3347e8c11100a69aa67fefa7852f6d62b0af1",
+  "size_bytes": 827265,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-12-02T09:43:14-04",
+  "modification_date": null,
+  "raw_creation_date": "D:20261202094314-04'00'",
+  "raw_modification_date": null,
+  "pages": "214",
+  "first_page_text": "                          Beyond Parentheses:\nA Geometric Foundation for Concurrent Computation\n                through the Spherepop Calculus\n\n   Evaluation as the Construction of Irreversible Computational\n\n                                        Histories\n\n                                        Flyxion\n\n                                 December 2026\n                                         Abstract\n        Programming languages and proof assistants inherit a conception of com-\n     putation in which scope is carried by nested delimiters and evaluation re-\n     places the innermost reducible expression by its value, discarding the in-\n     termediate record. This monograph develops the Spherepop Calculus, in\n     which scope is a bounded geometric region called a Sphere, evaluation is\n     the dissolution of a ready Sphere by the Pop operation, and execution builds\n     an irreversible history that remains a first-class object. Replay reconstructs\n     admissible continuation, Refusal declines an inadmissible extension before\n     commitment, while Bind and Collapse record names and terminal outcomes.\n        The first two parts derive these primitives from arithmetic, where every\n     Pop removes one region and every order of evaluation agrees. The third part\n     admits the combinators S and K as an application circle, which reintroduces\n     duplication and with it nontermination, dependence on strategy, and a sharp\n     distinction between what a rule makes available and what a scope admits. It\n     reports the confluence, normalization, abstraction, and universality results\n     with their status, and develops scoped structural permission.\n        Each principal statement is proved, restricted to a stated fragment, re-\n     futed, or posed as a conjecture.\n\nKeywords: Spherepop calculus; computational history; scope; combinatory re-\nduction; admissibility; confluence; structural rules.\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-12-02T09:43:14-04\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           214\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       827265 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20261202094314-04'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           214\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       827265 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

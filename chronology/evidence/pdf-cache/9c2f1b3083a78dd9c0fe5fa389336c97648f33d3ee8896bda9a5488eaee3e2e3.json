@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9c2f1b3083a78dd9c0fe5fa389336c97648f33d3ee8896bda9a5488eaee3e2e3",
+  "size_bytes": 340183,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2026-01-27T07:50:44-04",
+  "modification_date": "2026-01-27T07:50:44-04",
+  "raw_creation_date": "D:20260127075044-04'00'",
+  "raw_modification_date": "D:20260127075044-04'00'",
+  "pages": "30",
+  "first_page_text": "          Exaptation Under Delayed Evaluation:\n     Selection-Pressure Management as a Mechanism of Creative Intelligence\n\n                                            Flyxion\n\n                                      January 27, 2026\n\n\n                                           Abstract\n\n    This essay develops a mechanism-level account of creative intelligence grounded in two\ncoupled ideas: exaptation as the generative operator that repurposes existing elements for\nnovel functions, and delayed evaluation as the enabling buffer that preserves function-neutrality\nlong enough for exaptation to occur. The central claim is that exaptation is not primarily\nlimited by the availability of parts, ideas, or skills, but by selection pressure that prematurely\nassigns function and imposes evaluative collapse. We formalize creative intelligence as a process\nthat maintains reservoirs of function-neutral elements, actively protects those reservoirs from\npremature assessment, continuously scans for repurposing opportunities, and tests candidate\nrepurposings against real constraints. The essay provides a mathematical framework in which\nevaluation timing appears as a control parameter that governs the measure of reachable functions\nand the expected yield of viable repurposings. We prove that, under broad conditions, earlier and\nharsher evaluation reduces expected creative yield by shrinking the set of admissible repurposing\ntrajectories and by inducing path-dependent lock-in. We then interpret educational assessment\nregimes, platform engagement metrics, and institutional optimization mandates as selection\nmechanisms that systematically destroy the exaptation window, producing environments rich in\nmaterials yet poor in generativity. The result is a unified explanation of why repair, craft, and\ndeep learning frequently require slack, dormancy, and apparent inefficiency, and why systems\noptimized for throughput and immediate legibility tend to suppress innovation.\n\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2026-01-27T07:50:44-04\nModDate:         2026-01-27T07:50:44-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           30\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       340183 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20260127075044-04'00'\nModDate:         D:20260127075044-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           30\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       340183 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

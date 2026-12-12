@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9d17533dfadac113337cf52e13af602e0b4a23fea2bc38ca04feca446c8ff5f5",
+  "size_bytes": 170270,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-02-17T20:01:39Z",
+  "modification_date": "2026-02-17T20:01:39Z",
+  "raw_creation_date": "D:20260217200139Z",
+  "raw_modification_date": "D:20260217200139Z",
+  "pages": "35",
+  "first_page_text": "                    Homotopy and Identity\n      A Dynamical Foundation for Upper-Level Ontology\n\n\n                                    Flyxion\n\n                             February 17, 2026\n\n\n                                    Abstract\n\n    Upper-level ontology plays a central role in stabilizing meaning across hetero-\ngeneous scientific and institutional systems. By imposing disciplined distinctions\namong continuants, occurrents, and dependence relations, realist frameworks\nhave provided durable foundations for large-scale interoperability. Yet most\nsuch frameworks remain fundamentally entity-centric. Objects are treated as\nontologically primary, while history, irreversibility, informational structure, and\nconstraint propagation are rendered derivative.\n    This paper argues that persistent difficulties in ontology engineeringirre-\nversibility, mapping fragility, semantic drift, and the ontological status of in-\nformationreflect a deeper structural limitation in entity-first metaphysics. In\nresponse, a history-first alternative is developed in which admissible trajectories,\nentropy bounds, and stabilization conditions are taken as primitive. Within this\nframework, entities are reconceived as low-entropy invariants emerging from\nconstrained historical structure rather than as foundational atoms of description.\n    The argument proceeds in four stages. First, the necessity of upper-level\nontology is clarified and a detailed exposition of entity-centric formal ontology\nis provided. Second, structural limitations arising from entity primacy are\nanalyzed. Third, a field-theoretic reconstruction grounded in admissible histories\nand entropy constraints is introduced. Finally, it is shown how traditional\nupper ontologies may be embedded within this broader dynamical architecture,\npreserving realist discipline while extending ontological analysis to domains\ncharacterized by irreversibility and adaptive complexity.\n\n\n\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-02-17T20:01:39Z\nModDate:         2026-02-17T20:01:39Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           35\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       170270 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260217200139Z\nModDate:         D:20260217200139Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           35\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       170270 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

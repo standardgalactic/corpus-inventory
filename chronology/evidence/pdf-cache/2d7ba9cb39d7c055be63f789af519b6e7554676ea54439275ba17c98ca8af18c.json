@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2d7ba9cb39d7c055be63f789af519b6e7554676ea54439275ba17c98ca8af18c",
+  "size_bytes": 465942,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-17T22:12:08Z",
+  "modification_date": "2025-12-17T22:12:08Z",
+  "raw_creation_date": "D:20251217221208Z",
+  "raw_modification_date": "D:20251217221208Z",
+  "pages": "56",
+  "first_page_text": "             Counterfactual Explanation as Perceptual Control\n                                                  Flyxion\n\n                                             December 2025\n\n\n                                                 Abstract\n\n         Contemporary theories of language and cognition increasingly appeal to abstract structural\n     principles\u2014hierarchical composition, recursion, and type-sensitive operations\u2014to constrain neu-\n     roscientific explanation. At the same time, explanatory practice in cognitive neuroscience re-\n     mains dominated by state-based models and correlational criteria. This paper proposes a recon-\n     ciliation: abstract linguistic structure is best understood not as a static representational object,\n     but as an invariant of temporally extended event histories. On this view, explanation proceeds\n     by specifying the counterfactual constraints governing admissible histories and their observable\n     projections, rather than by identifying stored states or localized encodings. We develop a formal\n     event-based framework for counterfactual explanation, show how hierarchical structure emerges\n     as an equivalence class over histories, and reinterpret multi-scale neural models as perceptual\n     control systems that stabilize invariant structure across heterogeneous measurements.\n\n\n1    Introduction\nExplanations of cognition face a persistent tension. On the one hand, linguistic theory posits ab-\nstract, mathematically characterizable structure: hierarchical composition, recursive generativity,\nand discrete operations that sharply constrain the space of possible systems. On the other hand,\nneuroscience offers measurements that are dynamic, noisy, distributed, and continuous. Bridging\nthese domains has proven difficult, and the gap is often filled with correlational arguments that\nalign model outputs with neural data without specifying a shared generative mechanism.\n    This paper argues that the difficulty arises from an implicit commitment to state-based expla-\nnation. In state-based frameworks, cognition is explained by identifying internal configurations\u2014\nrepresentations, encodings, or activation patterns\u2014that correspond to cognitive contents or oper-\nations. However, such configurations are neither necessary nor sufficient to ground the abstract\ninvariants posited by linguistic theory.\n    We propose instead that explanation should be grounded in event structure. Cognitive systems\nare characterized not by the states they occupy, but by the space of histories they can generate\nand the counterfactual constraints governing those histories. Abstract structure, on this view, is\nan invariant over classes of event histories rather than an object stored or localized in the system.\n    This shift allows abstract linguistic principles to constrain neuroscience without reifying sym-\nbolic representations, while preserving the demand for mechanistic, multi-scale explanation.\n\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-17T22:12:08Z\nModDate:         2025-12-17T22:12:08Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           56\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       465942 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251217221208Z\nModDate:         D:20251217221208Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           56\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       465942 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

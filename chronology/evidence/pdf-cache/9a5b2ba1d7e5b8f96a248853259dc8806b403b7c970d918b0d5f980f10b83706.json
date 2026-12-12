@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9a5b2ba1d7e5b8f96a248853259dc8806b403b7c970d918b0d5f980f10b83706",
+  "size_bytes": 446903,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-12T20:07:55-03",
+  "modification_date": "2026-05-12T20:07:55-03",
+  "raw_creation_date": "D:20260512200755-03'00'",
+  "raw_modification_date": "D:20260512200755-03'00'",
+  "pages": "42",
+  "first_page_text": "                                 Never Predict Noise:\n                       Manifold-Aligned Prediction as Generative Inference\n\n                                                Flyxion\n\n                                November 2025 \u2013 Revised May 2026\n\n\nAbstract\nGenerative models succeed when they restrict their dynamics to the low-dimensional manifold that\ncaptures lawful structure in empirical data. They fail when they attempt to model high-dimensional,\nstructureless noise. This paper develops a unified account of manifold-aligned generative inference,\nintegrating differential geometry, the free-energy principle, sparse semantic coding, Morse-theoretic\ndynamics, sheaf-theoretic contextual coherence, and the CLIO architecture for cognitive loops.\nWe provide a rigorous mathematical foundation: formal manifold definitions, tangent/normal decom-\nposition theorems, Morse functions on Whitney-stratified spaces, categorical formulations of cognitive\nupdate, and variational derivations of geodesic active inference. We then show that recent empiri-\ncal findings\u2014especially the JiT results of Li and He [22]\u2014provide strong evidence that successful\ngenerative models implicitly implement tangent-constrained flows. The result is a single geometric\narchitecture, MAGI (Manifold-Aligned Generative Inference), unifying semantic geometry, cognitive\ndynamics, and generative modelling. We prove that aligned models must satisfy a No-Noise Predic-\ntion Criterion: generative updates must have zero component in normal directions to the semantic\nmanifold. Tangent alignment is not optional but necessary for semantic coherence, stability, and\nepistemic reliability.\nWe conclude with computational methods, empirical predictions, extended theorems, failure modes,\nand a PyTorch implementation.\n\n1   Introduction                                           ing differential and Riemannian geometry, varia-\n                                                           tional and active inference, sparse semantic cod-\nModern generative and cognitive systems operate            ing, Morse flows and Lyapunov potentials, sheaf-\nin extremely high-dimensional spaces. Images ex-           theoretic contextual constraints, and category-\nist in RH\u00d7W \u00d73 , text in vast vocabularies, senso-         theoretic formulations of cognitive update. We\nrimotor states in continuous multimodal streams.           then connect this theory to empirical results\u2014\nYet empirical reality occupies a tiny, structured,         most critically the recent \u201cBack to Basics\u201d JiT\nlow-dimensional subset of these enormous ambi-             work of Li and He [22]\u2014showing that predicting\nent spaces.                                                clean data rather than noise is both empirically\n   This is the manifold hypothesis: natural data lie       superior and geometrically necessary.\non or near a smooth (or piecewise-smooth) sub-\nmanifold\n                                                           1.1   Contributions\n         M \u2282 Rn ,       dim M = d \u001c n.\n                                                           The paper makes six principal contributions.\nNoise occupies the surrounding ambient space and           First, it introduces MAGI, a rigorous framework\nhas no coherent structure. A model that attempts           for manifold-aligned generative inference. Sec-\nto predict noise\u2014to generate structure in nor-             ond, it provides formal proofs of tangent/normal\nmal directions Nx M \u2014necessarily hallucinates. A           decomposition, stability, and alignment criteria.\nmodel that keeps its predictive dynamics tangent           Third, it proves that generative misalignment is\nto M becomes stable, coherent, and semantically            precisely equivalent to normal-component predic-\naligned.                                                   tion. Fourth, it offers a geometric reinterpretation\n   This paper develops a comprehensive theory of           of JiT, whose empirical success arises from im-\nmanifold-constrained generative modelling, unify-          plicit tangent-constrained flows. Fifth, it presents\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-12T20:07:55-03\nModDate:         2026-05-12T20:07:55-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           42\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       446903 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260512200755-03'00'\nModDate:         D:20260512200755-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           42\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       446903 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

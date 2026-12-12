@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "427c16025dfb13b7354e493d0d7c8cfa41d3c03d04b81ee4e83fe44a5a9ad5d8",
+  "size_bytes": 132409,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-28T17:54:23-03",
+  "modification_date": "2026-06-28T17:54:23-03",
+  "raw_creation_date": "D:20260628175423-03'00'",
+  "raw_modification_date": "D:20260628175423-03'00'",
+  "pages": "19",
+  "first_page_text": "       Language Is Not a Lookup Table\nOn Generativity, Combinatorics, and the Poverty of Phrase-Based\n                             Authorship Detection\n\n                                        Flyxion\n\n                                       June 2026\n\n                      \u201cThe number of sentences in any human language is not large; it is\n                      infinite.\u201d\n                                   \u2014Noam Chomsky, Aspects of the Theory of Syntax, 1965\n\n\n                                        Abstract\n\n  A recurring claim in popular discourse holds that artificial intelligence can be\n  reliably detected through the presence of certain stock phrases. This essay argues\n  that such phrase-list detection schemes rest on a fundamental misunderstanding of\n  how language works\u2014both human and machine language. Drawing on generative\n  grammar, information theory, combinatorics, and the history of linguistic clich\u00e9,\n  I show that the ability to produce recurring surface patterns is not a signature of\n  artificial authorship but a constitutive feature of any structured linguistic system.\n  Language is not an archive of retrievable phrases; it is a compact generative\n  mechanism capable of producing an effectively unbounded output space from\n  a finite rule inventory. The claim that AI can be identified by its outputs, in\n  isolation from the underlying process, commits a category error analogous to\n  identifying a mathematician by the notation they use rather than the reasoning\n  they perform. I further argue that phrase-based detection systems are self-\n  defeating under Goodhart dynamics, and that the structural properties that\n  genuinely characterize weak language\u2014low information density, absent concrete\n  referents, excessive symmetry, weak causal grounding\u2014are irreducibly holistic\n  and cannot be reduced to lexical surface features.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-28T17:54:23-03\nModDate:         2026-06-28T17:54:23-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       132409 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260628175423-03'00'\nModDate:         D:20260628175423-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       132409 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

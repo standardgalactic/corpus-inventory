@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "83dfd7b36e5450007409c6ea2e91809092993760d51a569e3e62e0a8722325d0",
+  "size_bytes": 221530,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-25T01:31:38-03",
+  "modification_date": "2026-07-25T01:31:38-03",
+  "raw_creation_date": "D:20260725013138-03'00'",
+  "raw_modification_date": "D:20260725013138-03'00'",
+  "pages": "28",
+  "first_page_text": "       The Power to Choose the Counterfactual:\nEffective Demand, Intersubjectivity Collapse, and the\n          Architecture of Global Deprivation\n\n                                       Flyxion\n                                Independent Researcher\n\n                                           2026\n\n\n                                         Abstract\n This essay argues that the coexistence of extravagant private consumption and severe\n national deprivation is not primarily a moral failing of individuals but the output of an\n epistemic architecture with a single underlying structure: counterfactual sovereignty,\n the unequal authority to determine both the feasible set of alternatives against which\n an action is judged and which member of that set serves as the comparator. Markets\n allocate resources according to effective demand rather than human need, and treat\n the former as sufficient authorization regardless of the latter. This same substitution\n reappears, in a different guise, whenever an intervention is judged successful merely\n because it produced something good rather than because it outperformed the reasonably\n available alternatives it displaced. Meritocratic self-narratives, philanthropic giving,\n infrastructure evaluation, and chokepoint capitalism all commit a version of this error,\n treating survivors, beneficiaries, or successfully cleared transactions as the whole of the\n relevant evidence while the excluded population, those who tried and failed, those who\n were not funded, those priced out of a chokepoint, disappears from view. Left unexam-\n ined for long enough, that excluded population disappears not only from institutional\n measurement but from moral perception itself: this is intersubjectivity collapse, a psy-\n chological endpoint reached only after an earlier and more fundamental measurement\n invisibility, in which unmet need first fails to register as effective demand at all. Using\n The Gambia and Cuba as empirically grounded cases whose divergent mechanisms,\n distributed debt-market risk management in one, deliberate geopolitical coercion entan-\n gled with domestic policy in the other, converge on a similar lived deprivation, the essay\n traces the recursive loop by which material separation produces institutional abstraction,\n institutional abstraction produces collapsed recognition, collapsed recognition produces\n normalized apathy, and normalized apathy reproduces the material separation that\n started the cycle. It closes by confronting, rather than resolving, the question of what\n personal obligation follows once deprivation is understood not merely as known but as\n occurring within institutions in which the observer is already a participant.\n\n\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-25T01:31:38-03\nModDate:         2026-07-25T01:31:38-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       221530 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260725013138-03'00'\nModDate:         D:20260725013138-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       221530 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fb8eea0be0a3e122b797bebba6e59702eca27964113bcd10d78133a4e12f24fd",
+  "size_bytes": 266835,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-16T17:25:05-04",
+  "modification_date": "2025-12-16T17:25:05-04",
+  "raw_creation_date": "D:20251216172505-04'00'",
+  "raw_modification_date": "D:20251216172505-04'00'",
+  "pages": "38",
+  "first_page_text": "            Time as Irreversible Constraint Accumulation:\n      An Event-Based Interpretation of Proper Time, Entropy, and\n                        Dissipative Structure\n                                                  Flyxion\n\n                                           December 16, 2025\n\n\n                                                 Abstract\n\n          We present a conservative reinterpretation of proper time in which temporal accumulation\n      emerges from irreversible constraint-imposing events rather than being treated as a primitive\n      dimension. Building exclusively on established results in statistical mechanics, thermodynam-\n      ics, and relativistic physics, we argue that proper time measures the integrated accumulation of\n      irreversible transitions along a worldline, enabled and bounded by entropy production. Entropy\n      increase is interpreted not as disorder, but as a progressive release of microscopic constraints\n      leading to macroscopic smoothness. Temporal irreversibility, by contrast, arises from the per-\n      manent loss of recoverable distinctions. This framework introduces no new dynamical laws or\n      entities, preserves all empirical predictions of general relativity and statistical mechanics, and\n      reorganizes their conceptual hierarchy. In this view, time is not fundamental but emerges as a\n      bookkeeping quantity tracking the irreversible exhaustion of distinguishable structure.\n\n\n1     Introduction\n1.1    The Problem of Time\nTime occupies a peculiar position in modern physics. In relativistic theories, it appears as a\ncoordinate within a four-dimensional spacetime manifold, locally measured by proper time along\ntimelike worldlines (Misner, Thorne, and Wheeler 1973); (Wald 1984). In thermodynamics and\nstatistical mechanics, by contrast, time is not fundamental but directional: macroscopic evolution\nexhibits an unmistakable arrow associated with entropy production and irreversibility (Boltzmann\n1877); (Lebowitz 1993); (Penrose 1979). These two roles are individually successful yet conceptually\nmisaligned.\n    At the microscopic level, the fundamental equations governing classical and quantum dynamics\nare, with rare exceptions, time-reversal invariant. Hamiltonian mechanics, unitary quantum evolu-\ntion, and relativistic field equations admit solutions evolving equally well forward or backward in\ntime. Yet at macroscopic scales, irreversible phenomena dominate: gases mix, heat flows from hot\nto cold, structures decay, memories accumulate, and records persist. This disparity gives rise to a\nfamily of foundational puzzles, including Loschmidt\u2019s reversibility paradox (Loschmidt 1876), the\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-16T17:25:05-04\nModDate:         2025-12-16T17:25:05-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       266835 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251216172505-04'00'\nModDate:         D:20251216172505-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       266835 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

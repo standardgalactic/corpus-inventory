@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "45223bcb3c5393f9804c1ed847b4a096b8a0ad71d529ccfdfa21f0b6624f8b4e",
+  "size_bytes": 216527,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-01-10T01:55:48Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260110015548-00'00'",
+  "raw_modification_date": null,
+  "pages": "61",
+  "first_page_text": "    The Narrow Path Between Domination and Chaos:\nConsent, Coordination, and Structural Control in the Age of\n                Accelerating Intelligence\n                                              Flyxion\n\n                                        January 10, 2026\n\n\n                                              Abstract\n\n     This paper develops a structural theory of AI governance aimed at eliminating two catas-\n trophic failure modes that arise under accelerating intelligence: domination, in which unilat-\n eral power escapes contestation, and chaos, in which multipolar competition erodes coordination\n through unmanaged externalities. Rather than treating these outcomes as contingent on agent\n values, incentives, or trust, the paper derives them as structural attractors of systems that permit\n action without enforceable constraints.\n     To address this, the paper introduces and formalizes a unified architectural stack\u2014Spherepop\n OS, Polyxan, and PlenumHub\u2014that reconstitutes governance as an event-sourced, proof-carrying,\n and externally bounded process. Actions are admitted only through explicit admissibility judg-\n ments pairing them with verifiable proofs of compliance against declared specifications, consent\n boundaries, and externality budgets. Using categorical and sheaf-theoretic semantics, the paper\n shows that admissibility is compositional, revocation is causal, and coordination is enforced ex\n ante rather than negotiated ex post. Negative externalities are formalized as failures of global\n gluing, and are thereby excluded structurally rather than mitigated after the fact.\n     The core theoretical result is that domination and chaos correspond to objects or trajectories\n that are not definable within the resulting admissibility space. Domination requires uncertified\n or non-contestable actions, which cannot exist in a proof-carrying pullback category. Chaos re-\n quires locally admissible but globally incoherent action families, which are excluded by sheaf\n conditions enforced by PlenumHub. These results are supported by rigorous appendices, includ-\n ing a formal grammar, categorical constructions, sheaf-theoretic interpretation, and mechanically\n checked Lean proofs demonstrating invariant preservation under trajectory extension.\n     The paper reframes AI alignment as an environmental property of admissibility fields rather\n than an internal property of agents. It argues that stability under intelligence acceleration is\n achievable when governance is treated as a conserved structural invariant, and that the so-called\n \u201cnarrow path\u201d between domination and chaos is not a delicate balance but a region made stable\n by design.\n\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-01-10T01:55:48Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           61\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       216527 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260110015548-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           61\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       216527 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

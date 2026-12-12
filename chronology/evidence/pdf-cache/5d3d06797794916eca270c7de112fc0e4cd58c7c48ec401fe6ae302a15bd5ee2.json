@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5d3d06797794916eca270c7de112fc0e4cd58c7c48ec401fe6ae302a15bd5ee2",
+  "size_bytes": 204628,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-02-17T01:15:18Z",
+  "modification_date": "2026-02-17T01:15:18Z",
+  "raw_creation_date": "D:20260217011518Z",
+  "raw_modification_date": "D:20260217011518Z",
+  "pages": "52",
+  "first_page_text": "                           The Polemic Debt\n  Critical Momentum and the Cognitive Economics of Refutation\n\n                                       Flyxion\n\n                                February 17, 2026\n\n\n                                       Abstract\n\n   This essay develops a meta-critical analysis of what may be termed polemic over-\nproduction: the condition in which sustained high-frequency critique diminishes its\nown epistemic effectiveness. While polemic remains an essential diagnostic instrument\nfor signaling structural misalignment within sociotechnical systems, its indiscriminate\nproliferation risks producing signal decay, rhetorical enclosure, and cognitive overload.\nDrawing on rhetorical theory, cognitive science, critical infrastructure studies, and\nsocial epistemology, the paper argues that continuous refusal can generate a form of\nepistemic discontinuity in which arguments become persona-bound and difficult to\nextract, operationalize, or integrate into cumulative knowledge production. The analy-\nsis further identifies an infrastructural exception in the context of platform-mediated\nknowledge systems, where polemic may function as necessary boundary maintenance\nagainst asymmetrical value capture. The essay concludes by proposing a framework\nof disciplined refusal, distinguishing polemic as a clearing operation from polemic as a\ndefault mode, and outlining practices that preserve cognitive economy while maintaining\ndiagnostic clarity.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-02-17T01:15:18Z\nModDate:         2026-02-17T01:15:18Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           52\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       204628 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260217011518Z\nModDate:         D:20260217011518Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           52\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       204628 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

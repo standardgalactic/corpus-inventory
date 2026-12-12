@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "67fe6c3d49387be9662e90b53b523497a1eba6b07e04381326c9419b4a7e0de0",
+  "size_bytes": 125065,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-08T18:26:16-04",
+  "modification_date": "2025-12-08T18:26:16-04",
+  "raw_creation_date": "D:20251208182616-04'00'",
+  "raw_modification_date": "D:20251208182616-04'00'",
+  "pages": "1",
+  "first_page_text": "                                  Spherepop in Racket:\n                                    A Short Tutorial\n                                             Flyxion\n\n                                        December 8, 2025\n\n\n\n1    Getting Started\nAssuming the collection is available on your Racket path, you can require it as follows:\n\n#lang racket\n(require spherepop-lib)\n\n   This gives you access to the core region type, merge and collapse, and the tiny sp surface\nsyntax.\n\n\n2    First Examples\n(define s default-collapse-strategy)\n(define a (make-region \"a\" \u2019(1)))\n(define b (make-region \"b\" \u2019(2)))\n(define t (sp (a b)))\n(define r (eval-term s t))\n\n\n3    Further Work\n[Extend this document with more examples, invariants, and exercises.]\n\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-08T18:26:16-04\nModDate:         2025-12-08T18:26:16-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       125065 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251208182616-04'00'\nModDate:         D:20251208182616-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       125065 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "45d947b99db73c228bd73e791863ff22cbe9b8ed05c3f76f334c3b1e7b8eaf5a",
+  "size_bytes": 155542,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-03-04T19:36:02Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260304193602-00'00'",
+  "raw_modification_date": null,
+  "pages": "41",
+  "first_page_text": "                        Spherepop Trajectory Collapse:\nA First-Person Game for Visualizing Semantic Uncertainty\n                                              Flyxion\n\n                                          March 4, 2026\n\n\n                                              Abstract\n\nSpherepop Trajectory Collapse proposes a first\u2013person tunnel\u2013descent game that renders probabilis-\ntic semantic uncertainty as an explorable field of interactive hypotheses. Along a trajectory identi-\nfied with the motion of a vehicle or drone through an environment, ambiguous classifications appear\nas translucent bubbles carrying textual labels. The internal corruption of each label encodes confi-\ndence: high\u2013confidence hypotheses exhibit near-correct spellings with minimal perturbations, while\nlow\u2013confidence hypotheses degrade toward high\u2013entropy strings approaching character noise. Bubble\npopping is framed as an explicit collapse operation that commits the system to a specific hypothesis\nand earns points proportional to a quantitative proxy for entropy reduction.\n    A second interaction mode refines uncertainty into structured error channels. Colored flares repre-\nsent competing noise models, including visual character confusions, keyboard-topology substitutions\nunder QWERTY or Dvorak adjacency, whole-word confusions induced by swipe-gesture traces, and\nphonetic substitutions characteristic of speech transcription. Correctly matching a flare to an error\nchannel implements a diagnostic selection on the hypothesis space and yields multiplicative reward,\nthereby coupling uncertainty magnitude with error-type inference.\n    The same mechanics generalize from pedagogy to distributed perception. In didactic settings,\nSpherepop supports typing and spelling training by externalizing error structures as interactive tar-\ngets. In operational settings, ambiguous object recognitions from traffic drones can be routed to pas-\nsengers\u2019 local touchscreens and AR overlays, stripped of identifying metadata and spatial precision,\nand converted into Spellpop tasks whose resolutions feed back into the ensemble. The framework\nis given three formal readings: an RSVP interpretation in which bubbles correspond to localized en-\ntropy pockets along a scalar\u2013vector\u2013entropy trajectory; a category-theoretic interpretation in which\ndescent corresponds to a compositional chain of morphisms with bubble collapse selecting branches;\nand a sheaf-theoretic interpretation in which bubbles mark gluing failures among local observational\nsections over a trajectory cover, resolved through participatory reconciliation.\n\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-03-04T19:36:02Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           41\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       155542 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260304193602-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           41\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       155542 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

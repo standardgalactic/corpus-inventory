@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c873a6e1a1fd73026c99e576ee9f61094812e6cf674601b1d06c34db967c8d2a",
+  "size_bytes": 370985,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-08T12:24:47Z",
+  "modification_date": "2025-12-08T12:24:47Z",
+  "raw_creation_date": "D:20251208122447Z",
+  "raw_modification_date": "D:20251208122447Z",
+  "pages": "59",
+  "first_page_text": "             Computing with Spherepop:\nFoundations of Geometric Merge\u2013Collapse Computation\n                                           Flyxion\n                                    December 8, 2025\n\n                                             Abstract\n         Spherepop is a model of computation in which computational values are repre-\n     sented by geometric regions and in which the evolution of a program is governed by\n     two primitive operations: merge and collapse. The merge operation combines regions\n     through spatial union, while collapse abstracts internal detail by projecting regions\n     into canonical forms. This formulation yields a geometric computational calculus in\n     which spatial interaction, abstraction, and composition replace symbolic manipulation.\n     The purpose of this monograph is to develop Spherepop as a formal computational\n     framework, to demonstrate its theoretical completeness, and to establish foundational\n     connections between geometric computation, neural computation, tensor logic, and\n     differential learning. Particular attention is given to the formal semantics of merge\n     and collapse, the expressive power of merge\u2013collapse calculi, the complexity theory of\n     geometric evaluation, and the categorical structure underlying Spherepop programs.\n     This monograph also investigates differentiable variants, formal relations with logical\n     calculi and spatial computing models, and empirical applications to machine learn-\n     ing. Throughout, emphasis is placed on rigorous mathematical treatment, theoretical\n     generality, and formal foundations of geometric computation.\n\n\nContents\n1 Introduction                                                                                 1\n\n2 Mathematical Preliminaries                                                                   3\n  2.1 Ambient Space . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        3\n  2.2 Regions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      3\n  2.3 Topological and Measure-Theoretic Assumptions . . . . . . . . . . . . . . . .            3\n  2.4 Equivalence of Regions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       4\n  2.5 Measurable Union and Regularization . . . . . . . . . . . . . . . . . . . . . .          4\n  2.6 Summary of Structural Assumptions . . . . . . . . . . . . . . . . . . . . . .            4\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-08T12:24:47Z\nModDate:         2025-12-08T12:24:47Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           59\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       370985 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251208122447Z\nModDate:         D:20251208122447Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           59\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       370985 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a80f5fd85dce5fd5667ab6c588c9c67239116c8f4bb201cbb7be5006a315396e",
+  "size_bytes": 279721,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-03-28T21:06:20Z",
+  "modification_date": "2026-03-28T21:06:20Z",
+  "raw_creation_date": "D:20260328210620Z",
+  "raw_modification_date": "D:20260328210620Z",
+  "pages": "49",
+  "first_page_text": "              Thermodynamic Reachability\nGeometric Bayesianism with Sparse Heuristics in Dynamically\n                           Constrained Systems\n\n                                   Flyxion\n\n                              March 28, 2026\n\n\n                                   Abstract\n\n   Standard models of inference assume that a system evaluates hypotheses\ndrawn from a fixed and globally accessible space under an explicitly encoded\nprior. This work rejects that assumption and develops an alternative framework\ngrounded in physical constraint. It is shown that thermodynamic limitations\ninduce a time-dependent, reachability-limited hypothesis class, in which only\nfunctions constructible via energetically admissible, rate-bounded trajectories\nin state space are realizable. Apparent sparsity in representation emerges as a\nprojection of this deeper constraint on trajectory complexity. This leads to a\nreformulation of Bayesian inference as constrained geometric flow on a dynamically\nevolving manifold, and to a corresponding epistemic principle in which trust is\nnot primitive but a functional of exposed construction history. Together, these\nresults unify thermodynamic, inferential, and epistemic constraints under a single\ntrajectory-based ontology in which physical embedding, representational structure,\nand knowledge itself are consequences of constrained construction.\n\n\n\n\n                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-03-28T21:06:20Z\nModDate:         2026-03-28T21:06:20Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           49\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       279721 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260328210620Z\nModDate:         D:20260328210620Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           49\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       279721 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

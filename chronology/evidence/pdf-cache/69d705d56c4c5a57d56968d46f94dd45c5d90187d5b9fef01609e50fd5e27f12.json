@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "69d705d56c4c5a57d56968d46f94dd45c5d90187d5b9fef01609e50fd5e27f12",
+  "size_bytes": 510973,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-09T19:25:33-03",
+  "modification_date": "2026-05-09T19:25:33-03",
+  "raw_creation_date": "D:20260509192533-03'00'",
+  "raw_modification_date": "D:20260509192533-03'00'",
+  "pages": "218",
+  "first_page_text": "                 The Dynamics of Learning:\n              Excess Capacity, Interpolation,\n                   and Cognitive Structure\n\n                                   Flyxion\n                           Independent Researcher\n\n\n                                May 9, 2026\n\n\n                                    Abstract\n\n   For more than a century, cognitive science and statistical learning theory\nhave largely operated under a shared assumption: successful learning re-\nquires compression. From Ernst Mach\u2019s \u201ceconomy of thought\u201d to the classical\nbias\u2013variance tradeoff, the dominant paradigm has treated memorization and\ngeneralization as fundamentally antagonistic processes. Under this frame-\nwork, intelligence emerges by discarding the noisy particularities of experi-\nence in order to extract simplified and reusable abstractions. However, recent\ndevelopments in overparameterized machine learning systems, including\ndouble descent, benign overfitting, grokking, and neural collapse, challenge\nthe universality of this assumption. Increasing evidence suggests that systems\nwith excess representational capacity can simultaneously memorize detailed\nexperiences while maintaining robust generalization performance.\n   This essay develops a computational-theoretical framework for under-\nstanding cognition and learning under conditions of representational abun-\ndance. Central to the framework is the distinction between expressivity and\nrepresentational capacity. Expressivity refers to the total representational flex-\nibility available to a system, while capacity is defined relationally as the ratio\nbetween representational flexibility and experiential complexity. The result-\ning quantity determines the operational regime of the learner. Constrained\nregimes emerge when experiential variability exceeds available representa-\ntional flexibility, forcing compression and restriction biases. Sufficient regimes\narise near the interpolation threshold, where systems become maximally brit-\ntle and highly sensitive to noise. Excess regimes occur when representational\n\n                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-09T19:25:33-03\nModDate:         2026-05-09T19:25:33-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           218\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       510973 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260509192533-03'00'\nModDate:         D:20260509192533-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           218\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       510973 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

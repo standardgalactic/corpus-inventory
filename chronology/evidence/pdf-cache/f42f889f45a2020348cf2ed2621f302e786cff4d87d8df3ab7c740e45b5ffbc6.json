@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f42f889f45a2020348cf2ed2621f302e786cff4d87d8df3ab7c740e45b5ffbc6",
+  "size_bytes": 96697,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-06-07T14:10:00Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260607141000-00'00'",
+  "raw_modification_date": null,
+  "pages": "21",
+  "first_page_text": "                Computation Beyond Data\n                Constraints, Reachability, and Memory\n                 as Foundations of Complex Systems\n\n                                    Flyxion\n\n\n                                    Abstract\n\n    Much of modern computer science rests on an assumption so pervasive it is\nrarely examined: data comes first, and algorithms operate upon it. This essay\nproposes a partial inversion of that perspective. Rather than treating objects,\ndata, or states as the fundamental primitives, the focus shifts to the constraints,\nadmissible trajectories, and reachability spaces that make certain states accessi-\nble and others impossible. This shift is not merely philosophical. It has direct\nconsequences for how we design AI systems, model computational memory, un-\nderstand distributed architectures, and theorize cognition. The essay presents\nfive interconnected frameworks \u2014 CLIO, RSVP, MEM|8, HYDRA, and TAR-\nTAN \u2014 as instances of a unified theoretical program: the claim that constraint\nprecedes content, that reachability is more fundamental than distance, and that\nthe most productive question about any complex system is not what exists? but\nwhat remains possible?\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-06-07T14:10:00Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       96697 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260607141000-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       96697 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

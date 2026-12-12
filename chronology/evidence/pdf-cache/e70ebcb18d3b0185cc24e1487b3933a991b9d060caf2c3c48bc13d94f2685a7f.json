@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e70ebcb18d3b0185cc24e1487b3933a991b9d060caf2c3c48bc13d94f2685a7f",
+  "size_bytes": 508217,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-18T12:49:25Z",
+  "modification_date": "2025-12-18T12:49:25Z",
+  "raw_creation_date": "D:20251218124925Z",
+  "raw_modification_date": "D:20251218124925Z",
+  "pages": "87",
+  "first_page_text": "           The Deliberate Collapse of Cognitive Multiplicity:\n    Event-Driven Intelligence, Spherepop, and the Reckless Design of\n                           Big Tech Interfaces\n                                              Flyxion\n\n                                         December 2025\n\n\n\n1     Introduction\nThe general-purpose computer was not conceived as a content delivery channel, nor as a behavioral\nconduit optimized for engagement. It was designed as a universal symbolic workspace: a system\ncapable of hosting multiple concurrent processes, representations, and transformations under user\ncontrol. Early computing environments embodied this commitment explicitly through windows,\neditable text, inspectable structure, and unrestricted recomposition.\n    These affordances were not incidental. They instantiated a theory of cognition according to which\nintelligence is inherently plural, interruptible, and historical. Thought does not occur as a single\nstream, but as a structured accumulation of events whose ordering, branching, and recombination\ndetermine meaning.\n    This essay argues that contemporary Big Tech platforms have systematically violated this\nprinciple. By collapsing multifunctional computing into single-threaded attention systems, modern\ninterfaces erase event-history structure and replace cognitive agency with behavioral containment.\nGrounded in event-driven cognition and formalized through the Spherepop calculus, this critique\nframes such design practices as reckless interventions into humanity\u00e2\u0102\u0179s shared cognitive infras-\ntructure.\n\n\n2     Event-Driven Cognition and the Primacy of History\nDefinition 1 (Event). An event E is an irreversible transformation that contributes to the con-\nstruction history of a cognitive system.\n\nDefinition 2 (Event History). A history H is a partially ordered sequence of events whose structure\ndetermines semantic and functional identity.\n\n    Event-driven cognition holds that meaning, competence, and understanding are not functions of\ninstantaneous system state, but of the trajectory by which that state was reached. Two systems\nwith identical present configurations may differ cognitively if their event histories differ.\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-18T12:49:25Z\nModDate:         2025-12-18T12:49:25Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           87\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       508217 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251218124925Z\nModDate:         D:20251218124925Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           87\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       508217 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

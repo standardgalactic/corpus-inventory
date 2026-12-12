@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3ff8da5ecec6f2f055994275498d40cba6468807f17bc575b323d26b07d361d0",
+  "size_bytes": 172545,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-08T18:25:31-04",
+  "modification_date": "2025-12-08T18:25:31-04",
+  "raw_creation_date": "D:20251208182531-04'00'",
+  "raw_modification_date": "D:20251208182531-04'00'",
+  "pages": "1",
+  "first_page_text": "                   Computing with Spherepop:\n               A Geometric Merge\u2013Collapse Calculus\n                                            Flyxion\n                                     December 8, 2025\n\n\n                                            Abstract\n\n         Spherepop is a geometric model of computation in which values are represented as\n      spatial regions and computation proceeds through two primitive operations: merge,\n      which unites regions, and collapse, which abstracts internal detail. Unlike symbolic\n      models that manipulate syntactic expressions, Spherepop implements computation as\n      spatial interaction and simplification. This article develops a formal core calculus,\n      operational semantics, and reference implementations in Racket, Python, and Haskell.\n      We analyse basic algebraic properties, sketch expressiveness results, and describe con-\n      nections to neural computation.\n\n\n1     Introduction\n[Shortened version for the bundle. You can paste the longer monograph we developed into\nthis file if you prefer.]\n\n\n2     Core Definitions\nDefinition 1 (Region). Fix a base space P , typically Rn . A region is a connected, bounded\nsubset A \u2286 P together with a label and an optional payload.\n\nDefinition 2 (Collapse). A collapse operator is a function pop : R \u2192 R on the class of\nregions such that pop is idempotent and extensive on labels.\n\nDefinition 3 (Merge). Given regions A, B, the merge operation is\n\n                                    A \u0005 B := pop(A \u222a B).\n\n    [...trimmed: expand with the full text you already have...]\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-08T18:25:31-04\nModDate:         2025-12-08T18:25:31-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       172545 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251208182531-04'00'\nModDate:         D:20251208182531-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       172545 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

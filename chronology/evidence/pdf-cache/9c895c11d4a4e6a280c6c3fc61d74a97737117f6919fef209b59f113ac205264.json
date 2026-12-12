@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9c895c11d4a4e6a280c6c3fc61d74a97737117f6919fef209b59f113ac205264",
+  "size_bytes": 256380,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20210609)",
+  "creation_date": "2025-09-21T12:25:51-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20250921122551-02'00'",
+  "raw_modification_date": null,
+  "pages": "41",
+  "first_page_text": "Extrapolated Riemannian Curvature of Semantic\n                 Manifolds\n                                    Flyxion\n                             September 21, 2025\n\n                                    Abstract\n         This essay develops a formal framework for understanding seman-\n     tic manifolds through extrapolated Riemannian curvature, integrating\n     differential geometry, active inference, and second-person neuroscience.\n     We explore how curvature distortions in high-dimensional representa-\n     tional spaces underpin information loss in multimodal models and neural\n     synchrony in social interactions. The manifold hypothesis serves as a\n     foundational principle, positing that real-world data concentrate on low-\n     dimensional submanifolds, enabling interpolation and generalization. We\n     map empirical findings from embedding connectors to an RSVP field the-\n     ory, where scalar capacity, vector flows, and entropy govern semantic\n     fidelity. Applications to therapy emphasize affective inference as a reg-\n     ulatory mechanism for rupture and repair, with curvature entropy as a\n     sociomarker for interpersonalized psychiatry. Extensions consider humor\n     as frame-shift resolution of mismatched manifolds, complex emotions as\n     higher-order inoculations, geometric hyperscanning as interbrain curva-\n     ture dynamics, and the ontogenetic parade as developmental curvature\n     trajectories. Future directions include simulations of dyadic agents and\n     ethical considerations for real-time relational tracking. By synthesizing\n     these elements, we advance a unified geometry of meaning across compu-\n     tation, cognition, and interaction.\n\n\nContents\n1 Introduction                                                                   4\n\n2 Semantic Manifolds and the Manifold Hypothesis                                 5\n  2.1 Core Definitions . . . . . . . . . . . . . . . . . . . . . . . . . . .     5\n  2.2 Examples of Semantic Manifolds . . . . . . . . . . . . . . . . . .         6\n\n3 Extrapolated Riemannian Curvature                                              6\n  3.1 Formalization . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    6\n  3.2 Mathematical Expansion . . . . . . . . . . . . . . . . . . . . . . .       6\n\n\n\n                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20210609)\nCreationDate:    2025-09-21T12:25:51-02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           41\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       256380 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20210609)\nCreationDate:    D:20250921122551-02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           41\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       256380 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

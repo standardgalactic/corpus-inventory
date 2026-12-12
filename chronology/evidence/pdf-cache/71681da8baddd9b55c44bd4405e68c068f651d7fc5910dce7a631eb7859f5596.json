@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "71681da8baddd9b55c44bd4405e68c068f651d7fc5910dce7a631eb7859f5596",
+  "size_bytes": 439540,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-24T19:22:24-04",
+  "modification_date": "2025-12-24T19:22:24-04",
+  "raw_creation_date": "D:20251224192224-04'00'",
+  "raw_modification_date": "D:20251224192224-04'00'",
+  "pages": "47",
+  "first_page_text": "                     Constraint Before Reference:\n         Operator Semantics, Reification, and Symbolic Conflict\n                                                   Flyxion\n\n                                            December 24, 2025\n\n\n                                                  Abstract\n\n         Persistent symbolic and ideological conflicts are often attributed to deep metaphysical or\n     factual disagreement. This paper argues that many such conflicts are more accurately diagnosed\n     as semantic failures arising from a misordering of priority between constraint and reference. In a\n     wide class of linguistic, institutional, and computational systems, meaning functions primarily by\n     constraining admissible futures rather than by denoting objects. When symbols that operate as\n     constraints are reclassified as referential absolutes, negotiable procedural disagreements collapse\n     into non-negotiable existential claims.\n         The paper develops a constraint-first framework grounded in philosophy of language, opera-\n     tional semantics, and category theory. It formalizes linguistic operators as functions on event\n     histories that irreversibly restrict future possibilities, provides a small-step operational semantics\n     with soundness and completeness results, and lifts this account to a functorial semantics in\n     which symbols correspond to endofunctors on spaces of admissible futures. Reification is shown\n     to constitute a semantic type error with predictable structural consequences, including loss of\n     negotiability and escalation of conflict.\n         The framework explains the role of semantic compression and drift in long-lived symbolic\n     systems, characterizes narrative as a constraint-preserving encoding, and offers precise diagnostics\n     for distinguishing factual disagreement from operator misclassification. Applications are developed\n     across legal systems, organizational governance, computational architectures, and multi-agent\n     coordination, demonstrating how operator-level reframing can expand resolution space without\n     requiring consensus on beliefs or interpretations.\n         By restoring category discipline between constraint and reference, the paper provides a\n     neutral, formally explicit account of meaning that clarifies why many disputes persist despite\n     shared normative commitments and identifies structural conditions under which disagreement\n     can remain negotiable rather than absolute.\n\n\n1    Introduction\nPersistent conflicts across legal, political, organizational, and computational domains are frequently\ndescribed as deep, principled, or metaphysical in nature. They are often attributed to incompatible\nworldviews, irreconcilable values, or fundamental disagreements about reality itself. Yet in many\nsuch cases, closer inspection reveals substantial agreement on practical norms governing action,\n\n\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-24T19:22:24-04\nModDate:         2025-12-24T19:22:24-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           47\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       439540 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251224192224-04'00'\nModDate:         D:20251224192224-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           47\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       439540 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d5d33870b25a5bb4928de7f61c196ea7c971ea265491cbbdf9cad3c33ec950ee",
+  "size_bytes": 168972,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-04T17:18:07-03",
+  "modification_date": "2026-08-04T17:18:07-03",
+  "raw_creation_date": "D:20260804171807-03'00'",
+  "raw_modification_date": "D:20260804171807-03'00'",
+  "pages": "13",
+  "first_page_text": " Beyond Optimal Foraging: Representation Repair and\nthe Structural Consequences of AI-Augmented Research\n\n                                         Flyxion\n                                  Independent Researcher\n\n                                        August 2026\n\n\n                                           Abstract\n   Large language models are often evaluated in terms of their reliability, accuracy, or\n   tendency to fabricate information. Duede, Gross, Crockett, and Bergstrom instead\n   ask a narrower and more fundamental question: assuming LLMs are perfectly reli-\n   able, how does reducing different forms of research labor alter the allocation of scien-\n   tific effort? Using an optimal-foraging model, they show that reducing discovery costs\n   makes researchers more selective, reducing publication costs makes them less selective,\n   and increasing the productivity of substantive development leads to deeper individual\n   projects. This essay argues that these comparative statics are correct under the model\u2019s\n   central ontological assumption that scientific value is a fixed scalar revealed at the con-\n   clusion of discovery. It then relaxes that assumption by replacing static project value\n   with a representation-dependent value function, vt (p | Mt ), whose assessment evolves\n   with the scientific community\u2019s representational apparatus. This single substitution\n   transforms the optimal-stopping problem into a diagnosis-and-repair problem while\n   leaving the optimization machinery itself unchanged. Rerunning the original compar-\n   ative statics under the generalized ontology shows that one result survives unchanged,\n   AI that directly accelerates substantive representation repair increases project depth,\n   whereas the remaining results require reinterpretation because they operate on cur-\n   rently representable rather than intrinsic value. The paper further argues that publica-\n   tion is more appropriately understood as insertion into a persistent knowledge ledger\n   than as the terminal stage of an individual research pipeline, shifting the limiting re-\n   source from production to integration and repair. The resulting framework recovers\n   the original model as the special case in which representational repair is absent and\n   scientific value is fully determined at the conclusion of discovery, while providing a\n   broader account of how AI alters the long-term viability of scientific inquiry.\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-04T17:18:07-03\nModDate:         2026-08-04T17:18:07-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       168972 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260804171807-03'00'\nModDate:         D:20260804171807-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       168972 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

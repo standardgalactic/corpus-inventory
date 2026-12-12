@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0d40acb659467e35f6e516315fee47a631e1f912e035d0fe6e5cb5ab1d85b0de",
+  "size_bytes": 68760,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-14T16:49:17-04",
+  "modification_date": "2025-12-14T16:49:17-04",
+  "raw_creation_date": "D:20251214164917-04'00'",
+  "raw_modification_date": "D:20251214164917-04'00'",
+  "pages": "4",
+  "first_page_text": "                   Intelligence as Compression:\n    Toward a Theory of Mind Recognition via Effective Assembly\n                                                Fkyxion\n\n                                          December 14, 2025\n\n\n                                                Abstract\n\n         This essay proposes that intelligence is best understood not as problem-solving capacity,\n     symbolic manipulation, or behavioral adaptability per se, but as compression under constraint.\n     Building on assembly-based measures of complexity and integrating recent work on semantic\n     infrastructure, operational mereology, and field-based theories of cognition, I introduce the Ef-\n     fective Assembly Index for Mind Recognition (EAIMR). The EAIMR formalizes mind-likeness as\n     a ratio between irreducible constructive depth and the structural affordances that permit reuse,\n     parallelism, degeneracy, and coherence. The resulting framework offers a principled criterion\n     for recognizing minds across biological, artificial, and hybrid substrates without appealing to\n     anthropocentric or behavioral tests.\n\n\n1   Introduction\nThe question \u201cWhat is intelligence?\u201d has traditionally been answered by appeal to outward be-\nhavior, internal representations, or normative rationality. Each of these approaches presupposes\na privileged ontology: agents, symbols, goals, or environments. Yet across biology, computation,\nand physics, intelligence appears wherever systems compress structure while remaining dynamically\nresponsive.\n    This essay advances the thesis that intelligence is not a substance or faculty but a compression\nregime. Minds are not defined by what they know or what they do, but by how efficiently they\nassemble, reuse, and stabilize structure across scales. Intelligence, on this view, is a thermodynam-\nically and semantically constrained process of structural condensation.\n    To make this precise, I introduce a quantitative proposal for mind recognition grounded in\nassembly theory and semantic coherence: the Effective Assembly Index for Mind Recognition\n(EAIMR).\n\n\n2   Compression Beyond Information Theory\nShannon information theory formalizes compression as entropy reduction relative to a code. How-\never, Shannon entropy is indifferent to meaning, construction history, and reuse. Two strings\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-14T16:49:17-04\nModDate:         2025-12-14T16:49:17-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       68760 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251214164917-04'00'\nModDate:         D:20251214164917-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       68760 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

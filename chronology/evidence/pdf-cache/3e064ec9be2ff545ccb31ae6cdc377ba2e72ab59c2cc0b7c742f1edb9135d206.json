@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3e064ec9be2ff545ccb31ae6cdc377ba2e72ab59c2cc0b7c742f1edb9135d206",
+  "size_bytes": 85381,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20250410)",
+  "creation_date": "2025-10-25T16:07:21-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20251025160721-03'00'",
+  "raw_modification_date": null,
+  "pages": "16",
+  "first_page_text": "Adaptive Trust Dynamics: Complete\n              Corpus\n   First Cycle (Essays 1\u201320) \u00b7 Renewal Sequence (Essays 1\u201320)\n\n                                          Flyxion\n\n                                    October 25, 2025\n\n\nContents\n1 Introduction                                                                             2\n\n2 First Cycle: Diagnosis of Entropy-Bounded Recursion                                      2\n  2.1 Essay 1.1: Entropy Budgets in Cognitive Architectures: Preventing Over-\n       Recursion in Human\u2013AI Symbiosis . . . . . . . . . . . . . . . . . . . . .           2\n  2.2 Essay 1.2: The Semantic Singularity: When Recursive Interpretation Ex-\n       ceeds Dissipative Capacity . . . . . . . . . . . . . . . . . . . . . . . . . .      3\n  2.3 Essay 1.3: Curvature Contraction in Ethical Futarchies: A Field-Theoretic\n       Approach to Moral Decision-Making . . . . . . . . . . . . . . . . . . . .           3\n  2.4 Essay 1.4: Attentional Cladistics Revisited: Evolutionary Thresholds in\n       Multi-Agent Learning Environments . . . . . . . . . . . . . . . . . . . .           3\n  2.5 Essay 1.5: Sheaf-Theoretic Coherence in Distributed Cognition: Bridging\n       RSVP and Operator Ecology . . . . . . . . . . . . . . . . . . . . . . . . .         3\n  2.6 Essay 1.6: The Paradox of Permeability: Trust Hysteresis in Geozotic\n       Power Systems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       4\n  2.7 Essay 1.7: Bounded Immersion in Mythic Computation: Entropy Limits\n       on Narrative Recursion . . . . . . . . . . . . . . . . . . . . . . . . . . . .      4\n  2.8 Essay 1.8: Punitive Signals in Socio-Symbolic Fields: A RSVP Interven-\n       tion for Governance Reform . . . . . . . . . . . . . . . . . . . . . . . . .        4\n  2.9 Essay 1.9: Amplitwist Operators in Neurogeometric Design: From Trust\n       to Perceptual Stability . . . . . . . . . . . . . . . . . . . . . . . . . . . .     4\n  2.10 Essay 1.10: The Termite\u2013Neuron\u2013Forest Triad: Marginalized Intelligences\n       in Ecological Agency . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      5\n  2.11 Essay 1.11: Recursive Ampli\ufb01cation in Semantic Infrastructure: Throt-\n       tling for Sustainable Scaling . . . . . . . . . . . . . . . . . . . . . . . . .     5\n  2.12 Essay 1.12: Field-Theoretic Patriarchy: Colonial Roots and Radical RSVP\n       Solutions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   5\n  2.13 Essay 1.13: Operator Ecology in Generative Cinema: Coherence Beyond\n       Chokepoints . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     5\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    2025-10-25T16:07:21-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       85381 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    D:20251025160721-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       85381 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

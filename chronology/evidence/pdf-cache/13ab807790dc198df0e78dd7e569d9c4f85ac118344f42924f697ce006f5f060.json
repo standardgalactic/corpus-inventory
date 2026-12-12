@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "13ab807790dc198df0e78dd7e569d9c4f85ac118344f42924f697ce006f5f060",
+  "size_bytes": 330110,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-04T18:26:43-03",
+  "modification_date": "2026-07-04T18:26:43-03",
+  "raw_creation_date": "D:20260704182643-03'00'",
+  "raw_modification_date": "D:20260704182643-03'00'",
+  "pages": "38",
+  "first_page_text": "                         PlenumHub / Polyxan\n                   Toward a Source-First Publishing Substrate\n\n\n                                         Flyxion\n                                 Independent Researcher\n\n\n                                        July 2026\n\n                                          Abstract\nThis essay outlines a proposed publishing architecture within the PlenumHub/Polyxan/\nSpherepop lineage, one that treats structured source material rather than any rendered ar-\ntifact as canonical. Video, audio, prose at varying depths, comics, and interactive render-\nings are all generated views of an underlying, addressable, branchable state history. The\nessay argues that most of the epistemic and practical failures of contemporary video-based\npublishing \u2014 oversimplification, unaccountable pronouncement, uncorrectable error, loss\nof provenance \u2014 are consequences of a specific and correctable design decision: conflating\nsource and rendering into a single frozen artifact. It situates this claim within the broader\nstack, in which Spherepop supplies event histories and provenance, Polyxan supplies ad-\ndressable semantic and hypermedia structure, and PlenumHub supplies coordination and\ngovernance \u2014 and argues that source-first publishing is not a new addition to that stack\nbut a straightforward instance of its existing commitments.\n    To make this claim precise rather than merely evocative, the essay develops a typed\ncalculus of semantic objects, transformation rules, closure, entropy-bounded merge, and\nsheaf-style coherence, and proves that well-typedness is preserved under revision, that era-\nsure is eliminated by construction, and that no rendering pipeline can ever be fully faithful\nto an unboundedly long history \u2014 a limit the architecture cannot remove but can make re-\nversible rather than permanent through retained provenance and progressive disclosure.\nIt then turns the same scrutiny on itself, showing where the calculus\u2019s guarantees are un-\nconditional and where they depend on assumptions \u2014 computable entropy, deterministic\nrenderers, retained history, an independently checkable rule set \u2014 that a real deployment\nmust supply rather than inherit for free, and naming three questions the substrate does not\nand cannot answer on its own: which branch a reader sees by default, whether an infer-\nence attached to a citation was ever recorded, and whether a rendering pipeline invents\ncontent it cannot actually produce. Along the way it formalizes what a reader is entitled\nto demand of such a system, why addressable identity is a precondition for citation and\ndiscourse rather than a bookkeeping convenience, and why retaining history rather than\na mere current snapshot is what makes forgetting reversible instead of final. It closes by\nproposing a public, competitive practice \u2014 a form of pipeline golf \u2014 in which participants\ncompete to produce the most interesting, entertaining, or explanatorily faithful transforma-\ntions of a fixed text into image, animation, or sound.\n\n\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-04T18:26:43-03\nModDate:         2026-07-04T18:26:43-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       330110 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260704182643-03'00'\nModDate:         D:20260704182643-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       330110 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

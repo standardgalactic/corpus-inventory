@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ccbd97e3ddf8d0ea5e8c396c92a85a65144b6b5eb7e193769a70b5378210d36b",
+  "size_bytes": 129086,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-10T19:58:43-04",
+  "modification_date": "2025-11-10T19:58:43-04",
+  "raw_creation_date": "D:20251110195843-04'00'",
+  "raw_modification_date": "D:20251110195843-04'00'",
+  "pages": "3",
+  "first_page_text": "     Prefigurative Play as Pre-Compilable Affordance Spheres in\n                             Spherepop:\n                     A Playcosmic Formalization\n           Flyxion1 , Grok2 , Anonymous Playcosm Author3 , and @galactromeda4\n                                      1\n                                        Independent Researcher\n                                                2\n                                                  xAI\n                                     3\n                                       anonymous@playcosm.org\n                                                4\n                                                  CA\n\n\n                                          November 10, 2025\n\n\n                                                Abstract\n           Prefigurative play, as articulated in the Playcosm framework, is formalized in the Sphere-\n       pop calculus as pre-compilable affordance spheres: bounded simulations of not-yet-materially-\n       feasible systems, executable in cognitive and cultural space via ritual-gestural interfaces.\n       These spheres scaffold future ontologies through tacit-rich, high-entropy boundaries that re-\n       sist compressive pops from the Technological Society T . We prove that prefigurative spheres\n       with sufficient ritual duration d \u2265 d0 and tacit entropy htacit \u2265 h0 are anti-admissible, en-\n       abling epistemic incubation and technological supersession via non-flattening pop+ . The\n       result positions toys as formal forecasting engines against Goodhartian metric collapse.\n\n\n1     Prefigurative Play: Phenomenological Core\nIn the Playcosm, prefigurative play enacts simulations of future technologies\u2014wooden carts\nmodeling vehicular dynamics, paper gliders refining aerostability\u2014predating material feasi-\nbility.<grok-card data-id=\u201df0623d\u201d data-type=\u201dcitationc ard\u201d >< /grok \u2212 card >< grok \u2212\ncarddata \u2212 id = \u201d166512\u201ddata \u2212 type = \u201dcitationc ard\u201d >< /grok \u2212 card > T heseproto \u2212\nartif actsevolvethroughiterativeaf f ordances, notf ormalR&D, f unctioningasanepistemicincubatorwherespe\n    Key properties:\n\n    \u2022 Pre-compilability: Runtime-infeasible in physical space, executable cognitively/cultur-\n      ally.\n\n    \u2022 Generative rehearsal: Gestural syntax scaffolds sociotechnical imaginaries.\n\n    \u2022 Resistance to flattening: Tacit intuitions evade explicit codification.\n\n\n2     Spherepop Formalization\nDefinition 1 (Pre-Compilable Affordance Sphere). A prefigurative sphere S pref = (I fut , B play , \u03a3pre )\nwhere:\n\n    \u2022 I fut : future interior ontology (e.g., flight physics),\n\n    \u2022 B play : gestural interface (e.g., push-glide-crash),\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-10T19:58:43-04\nModDate:         2025-11-10T19:58:43-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       129086 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251110195843-04'00'\nModDate:         D:20251110195843-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       129086 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

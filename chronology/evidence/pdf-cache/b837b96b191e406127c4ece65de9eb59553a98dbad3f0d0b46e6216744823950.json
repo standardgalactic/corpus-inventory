@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b837b96b191e406127c4ece65de9eb59553a98dbad3f0d0b46e6216744823950",
+  "size_bytes": 93580,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-01-11T16:57:20-04",
+  "modification_date": "2026-01-11T16:57:20-04",
+  "raw_creation_date": "D:20260111165720-04'00'",
+  "raw_modification_date": "D:20260111165720-04'00'",
+  "pages": "17",
+  "first_page_text": "        Substrate Independent Thinking Hypothesis (SITH):\n    Life, Meaning, and the Autocatalytic Closure of Information\n                                                   Flyxion\n\n                                              January 11, 2026\n\n\n                                                   Abstract\n\n          Recent work in theoretical biology and complex systems has advanced a substrate-independent\n      conception of life, grounded not in Earth-specific chemistry but in universal principles of optimiza-\n      tion, physical constraint, and information propagation. In particular, research by Chris Kempes at\n      the Santa Fe Institute has articulated a hierarchical framework in which life is characterized by\n      abstract optimization dynamics constrained by physics and instantiated in contingent material\n      substrates.\n          This paper extends that framework beyond biology by proposing the Substrate Independent\n      Thinking Hypothesis (SITH): the claim that any sufficiently closed, recursively self-maintaining\n      bundle of information constitutes a living system, regardless of whether it is instantiated biologi-\n      cally, cognitively, culturally, or technologically. Under SITH, collections of documents, symbols,\n      procedures, and built environments may qualify as living entities insofar as they maintain identity,\n      suppress entropy, regulate admissible transformations, and propagate themselves across time.\n          The paper integrates SITH with the Relativistic Scalar\u2013Vector\u2013Entropy Plenum (RSVP) frame-\n      work, mapping semantic coherence, propagation, and entropy to continuous fields (\u03a6, \ud835\udc63\u20d7, \ud835\udc46). It\n      further formalizes furniture, architecture, and infrastructure as operators that externalize agency\n      and enforce semantic persistence. A detailed cultural case study\u2014\u201cthe room where it happened\u201d\u2014is\n      analyzed as a bounded semantic environment whose architectural constraints generate durable\n      political outcomes. Formal category-theoretic and information-geometric models are presented,\n      followed by dynamical equations, invariants, and proofs of viability conditions.\n          The resulting framework reframes culture, bureaucracy, and infrastructure as living semantic\n      organisms, with implications for ethics, governance, platform design, and the preservation or\n      destruction of meaning-bearing systems.\n\n\n1    From Universal Life to Universal Thinking\nThe search for a universal definition of life has long been constrained by its historical entanglement\nwith terrestrial biology. Classical definitions privilege metabolism, cellular structure, reproduction, or\nspecific biochemical pathways, rendering them unsuitable for reasoning about life beyond Earth or\nbeyond carbon-based substrates. Recent work in theoretical biology, however, has begun to sever this\ndependency by reframing life as a dynamical process rather than a material category. In particular, Chris\n\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-01-11T16:57:20-04\nModDate:         2026-01-11T16:57:20-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       93580 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260111165720-04'00'\nModDate:         D:20260111165720-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       93580 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

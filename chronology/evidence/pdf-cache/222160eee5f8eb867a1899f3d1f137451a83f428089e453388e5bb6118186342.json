@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "222160eee5f8eb867a1899f3d1f137451a83f428089e453388e5bb6118186342",
+  "size_bytes": 423517,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-03-28T08:31:06Z",
+  "modification_date": "2026-03-28T08:31:06Z",
+  "raw_creation_date": "D:20260328083106Z",
+  "raw_modification_date": "D:20260328083106Z",
+  "pages": "35",
+  "first_page_text": "  Cosmological Observables Without Expansion:\nA Scalar\u0015Vector\u0015Entropy Field Theory of Redshift,\n  Luminosity Distance, and the Hubble Tension\n\n                   An RSVP and Spherepop Synthesis\n\n                                     Flyxion\n            Chief Curriculum Architect of Computational Philosophy\n\n                                       2026\n\n\n                                     Abstract\n\n      We develop a formal cosmological framework, the Relativistic Scalar\u0015\n   Vector\u0015Plenum (RSVP) theory, in which the standard observables of modern\n   cosmology\u0016redshift, luminosity distance, baryon acoustic oscillations, angular\n   diameter distance, and gravitational lensing\u0016arise from propagation through\n   a structured scalar\u0015vector\u0015entropy \u001celd rather than from the expansion of a\n   metric. The framework replaces the Friedmann scale factor as the primary\n   dynamical variable with three coupled \u001celds: a scalar constraint-density \u001celd\n   \u03a6, a vector transport \u001celd v, and an entropy \u001celd S . The standard hierar-\n   chy of dark-energy cosmologies\u0016\u039bCDM, wCDM, w0 wa CDM, \u03c6CDM, and\n   interacting dark-energy models\u0016is shown to constitute a nested sequence of\n   truncations of the full RSVP dynamics. We de\u001cne a relaxation functional\n   R, derived from the RSVP \u001celd equations, that generates both redshift and\n   e\u001bective distance without presupposing an expanding geometry. A degener-\n   acy theorem establishes that RSVP is observationally indistinguishable from\n   Friedmann cosmology when R is homogeneous and slowly varying, while a\n   companion corollary identi\u001ces \u001cve distinct observational signatures that break\n   the degeneracy when R varies across lines of sight or environments. We then\n   ground the entire framework in the Spherepop irreversible event calculus, show-\n   ing that cosmological redshift is a direct measure of accumulated irreversible\n   interaction history along photon trajectories, and that the cosmological arrow\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-03-28T08:31:06Z\nModDate:         2026-03-28T08:31:06Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           35\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       423517 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260328083106Z\nModDate:         D:20260328083106Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           35\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       423517 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

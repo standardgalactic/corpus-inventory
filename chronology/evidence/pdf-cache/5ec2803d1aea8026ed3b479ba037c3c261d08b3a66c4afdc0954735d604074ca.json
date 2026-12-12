@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5ec2803d1aea8026ed3b479ba037c3c261d08b3a66c4afdc0954735d604074ca",
+  "size_bytes": 104037,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-12T22:00:40-03",
+  "modification_date": "2026-07-12T22:00:40-03",
+  "raw_creation_date": "D:20260712220040-03'00'",
+  "raw_modification_date": "D:20260712220040-03'00'",
+  "pages": "5",
+  "first_page_text": "History-Preserving and History-Erasing Operators:\nA Theory of Information Retention in Continuation\n                    Processes\n                                        Flyxion\n                                Independent Researcher\n\n                                       July 2026\n\n\n                                        Abstract\n     A companion analysis of continuation operators established when a chain of trans-\nformations applied to a space of admissible continuations depends on the order in\nwhich its operators are applied, and when it does not. That result answers a binary\nquestion: does history matter. This essay asks a finer question about the same objects:\nwhen history does matter, which parts of it survive, and which are destroyed. The\ncentral notion is recoverability rather than mere set inclusion: an operator preserves\nan aspect of its input if that aspect can be reconstructed from the operator\u2019s output to-\ngether with a description of the operator itself. Under this definition, a static narrowing\noperator is shown to preserve membership information exactly on its fixed target region\nand to destroy it completely outside that region, which identifies static narrowing as a\nspecial case of a more general projection operation rather than a distinct mechanism.\nA state-dependent narrowing operator is shown to behave, once its output is observed,\nexactly like some static narrowing operator, but which one is determined only by the\ninput and cannot be known from the operator\u2019s description in advance; this retroactive\ndetermination is identified as the precise source of the non-commutativity established\nelsewhere. An override operator is shown to destroy recoverability of every aspect of\nits input without exception, and persistence is shown to be a different kind of mech-\nanism entirely, one that repeatedly reinjects a fixed piece of information into a chain\nrather than either preserving or erasing information already present. Composition re-\nsults are proved for each case, including an exact description of how loss accumulates\nunder repeated static narrowing and a proof that a single override anywhere in a chain\nannihilates recoverability of everything that preceded it.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-12T22:00:40-03\nModDate:         2026-07-12T22:00:40-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       104037 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260712220040-03'00'\nModDate:         D:20260712220040-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       104037 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

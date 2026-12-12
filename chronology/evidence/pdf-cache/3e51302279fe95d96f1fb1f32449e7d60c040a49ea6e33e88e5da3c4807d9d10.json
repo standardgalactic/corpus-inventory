@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3e51302279fe95d96f1fb1f32449e7d60c040a49ea6e33e88e5da3c4807d9d10",
+  "size_bytes": 115268,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-05T20:57:09-03",
+  "modification_date": "2026-07-05T20:57:09-03",
+  "raw_creation_date": "D:20260705205709-03'00'",
+  "raw_modification_date": "D:20260705205709-03'00'",
+  "pages": "5",
+  "first_page_text": "                              The Ecology of Constraints\n                       Feasibility and Diversity in Constraint Populations\n\n                                                   Flyxion\n\n                                                    2026\n\n\n                                                   Abstract\n          Prior work in this corpus treats constraints as generative at the level of a single system: a\n      single admissible region, a single viability manifold, a single boundary within which structure\n      becomes possible. This essay moves to populations of constraints, asking not what one constraint\n      does but how many constraints, jointly governing overlapping territory, compete, cooperate,\n      propagate violation, and repair one another. The central formal move is to recognize that a\n      constraint population is a sympoietic system in the precise sense already established in Recur-\n      sive Continuation, with individual constraints playing the role that agents play in that essay\u2019s\n      Definition 5.1. This licenses importing that essay\u2019s diversity apparatus directly: a population of\n      constraints can fail in two independent ways, by being jointly infeasible (no state satisfies all of\n      them) or by being redundant (nominally many constraints that in fact catch the same failures,\n      and so provide little more protection than one). The essay establishes that these two pathologies\n      are not simply independent: for a population of exactly two constraints, infeasibility structurally\n      forces the pair to register as maximally diverse rather than redundant, but this protection fails\n      once three or more constraints are present, where a genuinely redundant block can be entangled\n      with a conflicting constraint such that positive and negative correlation cancel in the population\n      average, reporting maximal diversity for a population that is three-quarters a single constraint\n      wearing multiple names.\n\n\n1   From Single Constraint to Constraint Population\nExisting treatments of admissibility in this corpus fix a single viability manifold A \u2286 X and ask\nwhether a trajectory remains inside it. This essay considers instead a population of constraints\n\u03c71 , . . . , \u03c7n , each \u03c7i specifying its own admissible region Ai \u2286 X, with the population\u2019s joint\nadmissible region given by\n                                                     n\n                                                     \\\n                                               A =      Ai .\n                                                       i=1\n\nNothing about this setup is new on its own; intersection of constraints is the ordinary way multiple\nrequirements combine. What is new is treating the \u03c7i themselves as objects with their own histories\nand their own dynamics, rather than as fixed, given sets \u2014 a building code that is amended, a type\nsystem that is extended, a norm that shifts. Each \u03c7i is, in the sense of History Before Function, itself a\ncompressed operator \u03c7i = C(Hi ) arising from some history of prior cases, disputes, and revisions,\nand each is, in the sense of Recursive Continuation, subject to its own Level-3 recursive modification,\n\u03c7i (t + 1) = Gi (\u03c7i (t), . . . ). The question this essay asks is what happens once the . . . in that update\nrule is allowed to depend on the state of the other constraints in the population, not only on \u03c7i \u2019s\nown trajectory.\n\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-05T20:57:09-03\nModDate:         2026-07-05T20:57:09-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       115268 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260705205709-03'00'\nModDate:         D:20260705205709-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       115268 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

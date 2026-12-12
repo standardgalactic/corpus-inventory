@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fce55dd3d92b09d4913b2c8412545232abf435ca0660fba0d63e41783c11cbe6",
+  "size_bytes": 122388,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-02-14T16:02:17Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260214160217-00'00'",
+  "raw_modification_date": null,
+  "pages": "33",
+  "first_page_text": "   Embodied Constraint and Minimal Assembly:\nArticulation, Markedness, and the Economy of Stroke in the Arabic Script\n\n\n                                       Flyxion\n\n                                 February 14, 2026\n\n\n                                       Abstract\n\n    Writing systems are often described as arbitrary conventions imposed upon speech.\nThis essay advances a different claim. Scripts stabilize as constrained symbolic equilib-\nria under motor, perceptual, articulatory, and cognitive limits. The Arabic script pro-\nvides a particularly lucid case of a layered encoding architecture in which consonantal\nskeletons are refined by minimal diacritic augmentation. The historical introduction of\ndotting to the early undifferentiated rasm represents an informational refinement that\nincreases phonemic resolution while minimizing additional graphic cost. In several\nletter pairs, dotted forms correlate with phonological distinction and, in certain cases,\narticulatory enrichment, illustrating a structural pattern of incremental augmentation.\n    Beyond orthography, the study examines assimilation phenomena, joinability con-\nstraints, syllabic marking through fat\u1e25a, kasra, \u1e0damma, suk\u016bn, tanw\u012bn, and shaddah, and\nthe generative root-and-pattern morphology that organizes lexical production. These\ndomains reveal a consistent architectural principle: stable substrates support low-cost\nmodifications that expand expressive capacity without structural overhaul. A compar-\native discussion of Hebrew and Arabic stabilization strategies, together with reference\nto midrashic alphabetic symbolism, situates the script within both material and inter-\npretive traditions.\n    The argument does not posit teleological design nor reduce paleographic history to\nphysics. Rather, it proposes that durable orthographic systems reflect recurrent pres-\nsures toward informational distinctness under bounded energy, motor precision, and\npedagogical transmission. The Arabic script exemplifies how embodied constraint and\nsymbolic investment converge in the formation of a resilient writing system.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-02-14T16:02:17Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       122388 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260214160217-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       122388 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

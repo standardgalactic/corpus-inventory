@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "dfb8afd4ce9d3432b083087071e794a64f5d47920bc1b1033fa7253cb911896f",
+  "size_bytes": 197451,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-08T18:44:51-03",
+  "modification_date": "2026-08-08T18:44:51-03",
+  "raw_creation_date": "D:20260808184451-03'00'",
+  "raw_modification_date": "D:20260808184451-03'00'",
+  "pages": "15",
+  "first_page_text": "        Primordial Distinctions and Cosmological Memory:\n        Galactic Spin as Persistence Under Transformation\n\n                                                Flyxion\n                                         Independent Researcher\n\n                                               August 2026\n\n\n                                                  Abstract\n      A recent high-significance observational result reports that present-day galactic angular momenta\n      retain a statistically recoverable relationship with the primordial tidal field acting on their\n      protohalo progenitors. This paper treats that result not as a confirmation to be paraphrased but as\n      a case study for a more general proposition: physical persistence across cosmic time is frequently\n      persistence of a recoverable distinction rather than persistence of a material configuration, an\n      object, or a microscopic state. Using the tidal-torque theory (TTT) reconstruction of Sheng et\n      al. as an empirical anchor, we distinguish the physical primordial relation between protohalo\n      inertia and the surrounding tidal field from the operationally reconstructible proxy actually\n      measured, and from the present-day observable inferred from it. We develop a hierarchy\n      running from primordial distinction through cross-scale constraint, admissible evolution, partial\n      erasure, persistent correlation, reconstructible proxy, to present observation, and we introduce\n      the persistence cone, a scale- and threshold-relative construction that separates physical from\n      observable erasure of a distinction. The empirical asymmetry between gas and stellar spin tracers\n      in Sheng et al.\u2019s sample is used to derive a falsifiable ordering prediction rather than treated as\n      decorative confirmation. The paper closes by arguing that cosmology, understood this way, is\n      the discipline of asking which observables, at which scales, under which transformations, retain\n      inferential access to distinctions established before the observed object existed.\n\n\n1   Introduction: What Does a Galaxy Retain?\nA galaxy observed today is not in the material configuration from which its formation began. Its gas\nhas been shocked, cooled, and converted into stars; its structure has been reorganized by mergers,\naccretion, and feedback; its dark matter halo has virialized and very likely absorbed other halos\nalong the way. Almost nothing about its microscopic configuration can be traced continuously back\nto the density field that seeded it. And yet Sheng et al. report a statistically significant, direction-\nsensitive correlation between the angular momentum of present-day central galaxies, measured\nthrough integral field spectroscopy, and the angular momentum predicted from a reconstruction of\nthe primordial tidal field acting on their protohalo progenitors, at a significance reaching 7.0\u03c3 in\ntheir fiducial analysis. Something about the galaxy\u2019s present rotation carries information about a\nprimordial gravitational environment that is no longer directly observable in any present-day form.\n    This paper takes that result as an occasion to ask a narrower and more disciplined question\nthan \u201ddoes the early universe leave traces.\u201d It asks what kind of thing must survive for such a\ncorrelation to be possible, given that almost nothing about the object\u2019s material identity survives.\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-08T18:44:51-03\nModDate:         2026-08-08T18:44:51-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       197451 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260808184451-03'00'\nModDate:         D:20260808184451-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       197451 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

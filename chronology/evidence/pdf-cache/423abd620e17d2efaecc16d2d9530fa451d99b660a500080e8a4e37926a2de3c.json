@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "423abd620e17d2efaecc16d2d9530fa451d99b660a500080e8a4e37926a2de3c",
+  "size_bytes": 134454,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-01-09T14:49:51Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260109144951-00'00'",
+  "raw_modification_date": null,
+  "pages": "31",
+  "first_page_text": "                                   Induced Homogeneity\n         Aspirational Pages and the Collapse of Meaning Under Engagement Optimization\n\n                                                   Flyxion\n\n                                              January 9, 2026\n\n\n                                                   Abstract\n           Contemporary social platforms exhibit a pervasive proliferation of minimally active Pages\n      bearing aspirational identities yet lacking sustained practice. This phenomenon is often misat-\n      tributed to coordinated content farms or malicious automation. This paper advances an alterna-\n      tive account: that such Pages emerge from tutorialized onboarding architectures that lower the\n      barrier to identity declaration while failing to enforce capability acquisition. When platforms\n      invite users to name, brand, or position themselves prior to demonstrating practice, aspiration be-\n      comes uncoupled from action, producing large populations of ontologically incomplete entities.\n           To formalize this failure mode, the paper distinguishes axiomatically between aspiration, iden-\n      tity, and practice, and proves that identity stabilization requires persistence of namespace bind-\n      ing, append-only provenance, and bounded semantic drift. Using the Relativistic Scalar\u2013Vector\u2013\n      Entropy Plenum (RSVP) framework, the dynamics of stalled Pages are modeled as regions of\n      elevated semantic potential without corresponding vector realization, leading to entropy accumu-\n      lation. A decay law is derived for unsupported identity claims, and it is shown that downstream\n      moderation cannot compensate for misordered onboarding.\n           Counterexamples drawn from successful instructional systems, including capability-scaffolded\n      software tutorials and embodied demonstrations of practice, show that tutorials can enforce ac-\n      tion before recognition and thereby conserve meaning. The paper concludes by translating these\n      insights into platform design constraints, arguing that identity must emerge as a downstream\n      effect of demonstrated practice rather than as an entry condition. Meaning, it is argued, can-\n      not be optimized into existence through engagement incentives, but must be conserved through\n      architectural coupling between action, history, and identity.\n\n\n1 Introduction\nThe contemporary proliferation of minimally active Facebook Pages bearing aspirational titles is often\nmischaracterized as the product of coordinated content farms or malicious automation. While such\nactors exist, this explanation fails to account for the far larger and more revealing pattern: the conver-\ngence of thousands of independent individuals on nearly identical semantic forms. These Pages are\nnot primarily produced by centralized organizations, but by ordinary users responding to a platform\nthat has aggressively lowered the barrier to entry for Page creation while simultaneously withholding\nthe structural conditions required for meaningful participation.\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-01-09T14:49:51Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           31\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       134454 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260109144951-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           31\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       134454 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

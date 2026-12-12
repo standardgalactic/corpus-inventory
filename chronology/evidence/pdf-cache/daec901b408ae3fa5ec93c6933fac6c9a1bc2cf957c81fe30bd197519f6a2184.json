@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "daec901b408ae3fa5ec93c6933fac6c9a1bc2cf957c81fe30bd197519f6a2184",
+  "size_bytes": 98044,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-01-16T12:47:29Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260116124729-00'00'",
+  "raw_modification_date": null,
+  "pages": "19",
+  "first_page_text": "                      Dark Patterns:\n     Generative Music Platforms as Predatory Cultural\n                      Infrastructure\n                                             Flyxion\n\n                                       January 16, 2026\n\n\n                                             Abstract\n\n    This essay advances a normative and architectural critique of contemporary generative mu-\nsic platforms, using Suno as a representative case. Against prevailing narratives that frame such\nsystems as democratizing creativity, the analysis argues that their dominant design choices sys-\ntematically undermine musical agency, embodied skill, and pedagogical continuity. Drawing on\nphilosophy of technology, institutional theory, and music pedagogy, the essay shows how features\nsuch as autoplay, version proliferation, conditional authorship, and the withholding of musical\nstructure function as dark patterns that convert creative aspiration into platform dependency.\n    The argument departs from familiar concerns about bias or intellectual property and instead\nsituates generative music systems within a longer tradition of critiques of technological efficiency,\nparticularly Jacques Ellul\u2019s account of technique as an autonomous system that subordinates hu-\nman practice to optimization. The essay formalizes an alternative design criterion\u2014monotonically\nimproving training environments\u2014in which incremental gains in embodied control yield non-\ndecreasing aesthetic reward. Such environments would integrate generative capacity with in-\nstruction, diegetic bodily interaction, and transparent musical structure, ensuring that practice\nremains instrumentally meaningful rather than bypassed.\n    By contrasting this unrealized promise with the extractive logics currently embedded in gen-\nerative music platforms, the essay concludes that the central ethical question is not whether these\nsystems are impressive, but whether they deserve to exist in their present form. Until they place\npedagogy, embodiment, and user sovereignty at their core, generative music platforms risk hol-\nlowing out the cultural conditions that sustain music as a human practice.\n\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-01-16T12:47:29Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       98044 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260116124729-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       98044 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

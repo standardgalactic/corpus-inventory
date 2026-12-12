@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c1fbef4683e5883a432123816f39cc3a72eb77f10c198c0ffb70030a89f61523",
+  "size_bytes": 157690,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-26T18:28:25-03",
+  "modification_date": "2026-07-26T18:28:25-03",
+  "raw_creation_date": "D:20260726182825-03'00'",
+  "raw_modification_date": "D:20260726182825-03'00'",
+  "pages": "19",
+  "first_page_text": "Admissibility and the Structure of Physical\n Symmetry: From Groups to Groupoids\n\n                              Flyxion\n                       Independent Researcher\n\n                                  2026\n\n\n                                Abstract\n     This essay does not attempt to derive the gauge group of the Stan-\n dard Model, SU (3)\u00d7SU (2)\u00d7U (1), from any more primitive structure,\n nor to claim that RSVP or any prior theory of admissibility predicts it.\n Its aim is narrower: to ask what a symmetry group is doing when it\n identifies physical states, and what additional structure becomes visi-\n ble once the assumptions that make a single global group description\n sufficient are relaxed. Reading the quotient X/G as the removal of dis-\n tinctions a symmetry structure declares physically inadmissible, we\n examine three independent ways in which this simple picture proves\n insufficient: locality, where a varying transformation parameter forces\n a connection and makes curvature a record of path-dependent trans-\n port; topology, where locally consistent transition functions can define\n a nontrivial cocycle class, so that local admissibility and global triv-\n ializability come apart; and vacuum selection, where a dynamically\n chosen state\u2019s stabilizer H ( G refines admissible equivalence with-\n out destroying the underlying symmetry, and where the same broken\n directions appear as Goldstone modes or are absorbed into the gauge\n connection depending on whether the symmetry is global or gauged.\n Each mechanism is shown, via the action groupoid G n X \u21d2 X, to re-\n tain information a bare group suppresses: source and target, transport\n and path, and state-relative isotropy. The resulting claim is not that\n groupoids replace groups but that physical symmetry admits com-\n pression to a group description exactly to the extent that this informa-\n tion can be suppressed without losing physically relevant distinctions,\n which yields a single closing question applicable beyond this essay:\n which distinctions may be quotiented away without changing what a\n system can physically distinguish.\n\n\n\n                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-26T18:28:25-03\nModDate:         2026-07-26T18:28:25-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       157690 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260726182825-03'00'\nModDate:         D:20260726182825-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       157690 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

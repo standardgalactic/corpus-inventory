@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "54ec8ee58dbf0d8d0674d051081aaca78aea3fb12c24102bd0f4ea97ee6462ea",
+  "size_bytes": 215945,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-01-21T06:04:40Z",
+  "modification_date": "2026-01-21T06:04:40Z",
+  "raw_creation_date": "D:20260121060440Z",
+  "raw_modification_date": "D:20260121060440Z",
+  "pages": "43",
+  "first_page_text": "                              The Genius of Silence\n                      Ludwig Wittgenstein and the Discipline of Clarity\n\n                                             Flyxion\n\n                                        January 21, 2026\n\n\n\nAuthor\u2019s Note\nThis article is not a comprehensive scholarly biography, nor a technical introduction to analytic\nphilosophy. It is an attempt to follow a life oriented toward clarity\u2014intellectual, ethical, and\naesthetic\u2014and to show how that orientation shaped one of the most unusual philosophical careers\nof the twentieth century.\n    Wittgenstein did not regard philosophy as a body of doctrines. He regarded it as an activity\nthat demands discipline, honesty, and restraint. His work cannot be separated from the way he\nlived, nor can his life be understood apart from the seriousness with which he treated thought.\n    The aim here is not to explain Wittgenstein away, nor to moralize his choices, but to place his\nideas in sequence: to show how problems emerged, intensified, broke, and were re-approached under\ndifferent conditions.\n    Throughout, emphasis is placed on clarity rather than cleverness, on attention rather than\nargument, and on silence not as absence, but as achievement.\n\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-01-21T06:04:40Z\nModDate:         2026-01-21T06:04:40Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           43\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       215945 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260121060440Z\nModDate:         D:20260121060440Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           43\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       215945 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

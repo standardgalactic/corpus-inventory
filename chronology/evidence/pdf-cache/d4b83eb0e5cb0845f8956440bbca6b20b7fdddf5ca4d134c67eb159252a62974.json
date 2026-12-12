@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d4b83eb0e5cb0845f8956440bbca6b20b7fdddf5ca4d134c67eb159252a62974",
+  "size_bytes": 390057,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-03-16T19:19:30-03",
+  "modification_date": "2026-03-16T19:19:30-03",
+  "raw_creation_date": "D:20260316191930-03'00'",
+  "raw_modification_date": "D:20260316191930-03'00'",
+  "pages": "33",
+  "first_page_text": "   Distributed Minds and Generative\n               Substrates:\n Threshold Diffusion, Causal Insulation,\nand the Architecture of Inference at Scale\n\n                                    Flyxion\n\n\n                                   Abstract\n\n     This essay develops a unified theoretical framework connecting several\n  domains of inquiry that share deep structural kinship: the empirical ground-\n  ing of social diffusion models in behavioural threshold dynamics, the reaction-\n  diffusion structure of social cascades, the attractor-theoretic formalization\n  of individual and composite mindedness as causal insulation, the emergence\n  of generative compression as a phase transition in the informational sub-\n  strate of society, and the Kolmogorov complexity bounds that characterize\n  the theoretical limit of that transition. The central claim is that thresh-\n  old diffusion models, computational functionalism, distributed agency, and\n  generative media storage are not isolated phenomena but instances of a\n  single dynamical architecture in which local inference processes, organized\n  under constraint, propagate into global coherence. Throughout, the for-\n  mal language of RSVP field theory and simulated agency is used to express\n  these correspondences in a common mathematical idiom, revealing them as\n  multi-scale manifestations of the same underlying dynamical ontology. A\n  constraint-first perspective provides the philosophical foundation: structure\n  emerges not from centralized design but from local constraint satisfaction\n  propagating through coupled dynamical fields.\n\n\n\n\n                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-03-16T19:19:30-03\nModDate:         2026-03-16T19:19:30-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       390057 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260316191930-03'00'\nModDate:         D:20260316191930-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       390057 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

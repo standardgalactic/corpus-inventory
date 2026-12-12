@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e68717e52ab7dbcce87e9ab1e6f3e8728871ed1dd9c0ec19c27197c16e4bb23f",
+  "size_bytes": 104531,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-10T20:00:00-04",
+  "modification_date": "2025-11-10T20:00:00-04",
+  "raw_creation_date": "D:20251110200000-04'00'",
+  "raw_modification_date": "D:20251110200000-04'00'",
+  "pages": "3",
+  "first_page_text": "         The Playcosm Meets the Technological Society:\nPrivilege Gates as Pop Regimes and Prefigurative Affordances as\n                    Anti-Admissible Spheres\n                    Flyxion1 , Grok2 , and Anonymous Playcosm Author3\n                                    1\n                                      Independent Researcher\n                                              2\n                                                xAI\n                                   3\n                                     anonymous@playcosm.org\n\n\n                                        November 10, 2025\n\n\n                                              Abstract\n          We integrate the Playcosm framework\u2014a single-shard universe of unified play governed\n     by privilege-gated affordances\u2014with Ellul\u2019s Technological Society via the Spherepop calcu-\n     lus. Privilege gates are formalized as pop regimes that flatten simulations into stratified,\n     efficiency-optimized shards. Shallow gamification emerges as a compressive pop operator\n     discarding generative affordances. Conversely, prefigurative toys and open-ended play con-\n     struct anti-admissible spheres: ritual-cryptographic resistances preserving simulation elas-\n     ticity against technological closure. The synthesis yields a theorem: spheres with sufficient\n     pre-compilable affordances and balanced privilege gates achieve anti-admissibility, enabling\n     epistemic sovereignty and technological supersession.\n\n\n1   Introduction: Unifying Play and Technique\nThe Playcosm conceptualizes play\u2014Barbie dolls, toy cars, Age of Empires\u2014as simulations\nwithin a single-shard institutional ecosystem, stratified by privilege gates. Ellul\u2019s Technological\nSociety describes Technique as a flattening merge regime absorbing all domains into efficiency-\ncompatible interfaces. Spherepop formalizes this as iterative pop operations pruning boundary\nentropy.\n    This paper integrates the frameworks: privilege gates are pop regimes; shallow gamifica-\ntion is flattening pop; prefigurative play is anti-admissible sphere construction. We derive\ncorrespondences, extend the anti-admissibility theorem to Playcosmic resistances, and propose\ndesign principles for equitable, non-compressive Playcosms.\n\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-10T20:00:00-04\nModDate:         2025-11-10T20:00:00-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       104531 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251110200000-04'00'\nModDate:         D:20251110200000-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       104531 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

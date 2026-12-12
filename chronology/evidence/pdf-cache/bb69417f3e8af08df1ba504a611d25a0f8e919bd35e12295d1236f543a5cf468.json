@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "bb69417f3e8af08df1ba504a611d25a0f8e919bd35e12295d1236f543a5cf468",
+  "size_bytes": 244038,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-24T20:59:52-03",
+  "modification_date": "2026-04-24T20:59:52-03",
+  "raw_creation_date": "D:20260424205952-03'00'",
+  "raw_modification_date": "D:20260424205952-03'00'",
+  "pages": "24",
+  "first_page_text": "     Ownership Without Understanding:\nObstruction, Deskilling, and the Sheaf-Theoretic\n            Geometry of Extraction\n                                    Flyxion\n                                April 24, 2026\n\n\n                                    Abstract\n     Contemporary political economy identifies a persistent asymmetry between\n those who perform generative work and those who capture its returns, but ex-\n isting accounts tend to remain either descriptive or narrowly Marxian. This\n paper develops a geometric framework, grounded in sheaf theory, RSVP field\n dynamics, and \u010cech cohomology, that gives this asymmetry a precise struc-\n tural expression. We distinguish three forms of capital\u2014financial, managerial,\n and embodied ecological\u2014and show that the modern economy systematically\n rewards them in an order inverse to their contribution to systemic resilience. We\n formalize deskilling as a sheaf-tearing functor, credential inflation as spectral\n collapse of the \u010cech Laplacian, and apprenticeship as an obstruction-reducing\n homotopy. The central result is a Regeneration\u2013Obstruction Correspondence: a\n system is regenerative if and only if its average \u010cech obstruction remains be-\n low a computable threshold, a condition that holds precisely when valuation is\n coupled to compatibility rather than decoupled from it. We conclude by situat-\n ing the mythic figure of the \u201cservant of all\u201d as a compressed attractor in model\n space, encoding the limiting case of full constraint traversal that no individual\n can literally achieve but that distributed practice approximates.\n\n\n\n\n                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-24T20:59:52-03\nModDate:         2026-04-24T20:59:52-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       244038 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260424205952-03'00'\nModDate:         D:20260424205952-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       244038 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

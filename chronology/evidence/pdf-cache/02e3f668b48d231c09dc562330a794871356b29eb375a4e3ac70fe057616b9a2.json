@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "02e3f668b48d231c09dc562330a794871356b29eb375a4e3ac70fe057616b9a2",
+  "size_bytes": 81588,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-05T20:57:00-03",
+  "modification_date": "2026-07-05T20:57:00-03",
+  "raw_creation_date": "D:20260705205700-03'00'",
+  "raw_modification_date": "D:20260705205700-03'00'",
+  "pages": "5",
+  "first_page_text": "                            The Compression of Expertise\n\n                                                    Flyxion\n\n                                                      2026\n\n\n                                                    Abstract\n          Expertise appears mysterious because experts often arrive at correct judgments without\n      exhibiting the intermediate reasoning a novice would need to reach the same conclusion. This\n      essay argues that expertise is not primarily a stock of knowledge but a compressed repair\n      and intervention history. Drawing on the retention-lattice formalism of History Before Function,\n      expertise is characterized as an operator whose generating history has been compressed into\n      a form that supports rapid enactment while reducing visibility into the diagnostic traces that\n      originally produced it. The apparent opacity of expert judgment is therefore not a defect of\n      explanation but a structural consequence of compression. The essay develops this account using\n      the distinction between enactment and representation, interprets deliberate-practice research as\n      trace accumulation prior to compression, and reinterprets classical findings in chess expertise as\n      evidence for retained historical structure rather than superior raw calculation.\n\nThis essay is not a theory of skill acquisition, forgetting, or expertise maintenance. It treats the retained trace\nT as fixed and asks a narrower question: what kind of object is expertise once it exists? The dynamics by\nwhich T is accumulated through practice, compressed through experience, maintained through rehearsal, or\nrepaired after degradation are deferred. Those questions belong to a separate theory of expertise as recursive\ncontinuation rather than to the present account of expertise as compressed history.\n\n\n1    The Puzzle of Expertise\nNovices show work; experts skip steps. A chess master rejects a losing move before articulating\nwhy. A mechanic diagnoses a fault from a sound alone. A physician recognizes a presentation\nbefore running the differential a textbook would specify. A senior programmer flags a bug on sight\nthat a code-review checklist would take twenty minutes to surface systematically. The standard\nexplanations on offer \u2014 more knowledge, better intuition, faster reasoning \u2014 are not wrong so\nmuch as they restate the phenomenon in different words without saying what intuition or speed\nactually consist in.\n   This essay proposes a specific, structural alternative:\n\n      The expert is not performing fewer operations. The operations have been relocated from execution-\n      time to compression-time.\n\n   Nothing about the expert\u2019s judgment involves less computation than the novice\u2019s explicit proce-\ndure. What differs is when the computation happened. The novice performs it live, in view, at the\nmoment of the decision. The expert performed an equivalent reduction long before, across many\nprior cases, and what remains visible now is only the output of that reduction \u2014 an operator that\nruns quickly because its internal search has already been done and discarded.\n\n                                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-05T20:57:00-03\nModDate:         2026-07-05T20:57:00-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       81588 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260705205700-03'00'\nModDate:         D:20260705205700-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       81588 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

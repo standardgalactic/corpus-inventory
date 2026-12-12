@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4fea45e1123e1bd6a100d01a35b4e437be0b608511cc48494536d4185b827881",
+  "size_bytes": 262308,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-09T19:24:58-03",
+  "modification_date": "2026-05-09T19:24:58-03",
+  "raw_creation_date": "D:20260509192458-03'00'",
+  "raw_modification_date": "D:20260509192458-03'00'",
+  "pages": "78",
+  "first_page_text": "                      The Geometry of Rewiring:\n       Ecological Networks, Admissible Trajectories,\n          and the Conservation of Transformability\n\n                                  Flyxion\n                           Independent Researcher\n\n                                   May 9, 2026\n\n                                      Abstract\n\n    Contemporary ecological theory is undergoing a conceptual transition from equilibrium-\ncentered descriptions of stability toward process-oriented accounts of adaptive re-\nconfiguration. Recent work on ecological network \u201crewiring\u201d demonstrates that\necosystems persist not by preserving fixed interaction topologies, but by continuously\nreorganizing the relationships among species in response to environmental varia-\ntion. This essay develops a broader theoretical interpretation of rewiring through\nthe frameworks of the Relativistic Scalar\u2013Vector Plenum (RSVP), Spherepop, and\nadmissibility-based dynamics.\n    Rather than treating resilience as the preservation of a particular ecological state,\nthe present framework interprets resilience as the preservation of admissible transfor-\nmations through configuration space. Ecological systems are modeled as constrained\nscalar\u2013vector manifolds whose persistence depends upon maintaining sufficient geo-\nmetric depth within their future trajectory space. Rewiring is therefore interpreted\nnot merely as graph modification, but as the distributed redistribution of constraints\nacross an adaptive manifold.\n    This reinterpretation leads to several broader conclusions. Ecological redundancy\nbecomes a manifestation of functional degeneracy and excess capacity rather than\ninefficiency. Anthropogenic homogenization emerges as a process of topological\ncompression that progressively reduces the dimensionality of admissible futures.\nCollapse occurs not only through species extinction, but through the narrowing of\nfuture navigability itself. Conservation, accordingly, must shift away from preserving\nstatic ecological inventories and toward preserving the transformability of adaptive\nsystems.\n    The resulting framework proposes that resilience across ecological, computational,\nsocial, and cognitive systems is fundamentally geometric in character. Stable systems\nare not those that resist change absolutely, but those that preserve enough manifold\ndepth to survive continuous transformation.\n\n\n\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-09T19:24:58-03\nModDate:         2026-05-09T19:24:58-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           78\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       262308 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260509192458-03'00'\nModDate:         D:20260509192458-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           78\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       262308 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

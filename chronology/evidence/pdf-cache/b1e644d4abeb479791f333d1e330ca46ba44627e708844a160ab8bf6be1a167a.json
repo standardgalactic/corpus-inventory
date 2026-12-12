@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b1e644d4abeb479791f333d1e330ca46ba44627e708844a160ab8bf6be1a167a",
+  "size_bytes": 628047,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-06-19T00:13:29Z",
+  "modification_date": "2026-06-19T00:13:29Z",
+  "raw_creation_date": "D:20260619001329Z",
+  "raw_modification_date": "D:20260619001329Z",
+  "pages": "80",
+  "first_page_text": "   Process, Distinction, and Reachability\n   A Comprehensive Briefing on the Flyxion Research Program\n      Covering RSVP, Admissibility, Distinguishability Geometry,\nRepair Theory, CPR, and the Broader Software and Creative Ecosystem\n\n\n\n\n                             Flyxion\n                       Independent Researcher\n                   github.com/standardgalactic\n\n\n                            June 2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-06-19T00:13:29Z\nModDate:         2026-06-19T00:13:29Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           80\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       628047 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260619001329Z\nModDate:         D:20260619001329Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           80\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       628047 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

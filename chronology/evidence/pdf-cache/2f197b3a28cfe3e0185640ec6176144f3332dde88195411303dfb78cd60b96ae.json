@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2f197b3a28cfe3e0185640ec6176144f3332dde88195411303dfb78cd60b96ae",
+  "size_bytes": 340183,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-05T15:58:06-03",
+  "modification_date": "2026-07-05T15:58:06-03",
+  "raw_creation_date": "D:20260705155806-03'00'",
+  "raw_modification_date": "D:20260705155806-03'00'",
+  "pages": "42",
+  "first_page_text": "                            Recursive Continuation\n       Autopoiesis, Sympoiesis, and the Compression of Self-Modification\n\n\n                                              Flyxion\n\n                                                2026\n\n                                              Abstract\n\n    Discussions of recursive self-improvement (RSI) in artificial intelligence typically treat it as a\nthreshold event: a future moment at which a sufficiently capable system begins inspecting and\nrewriting itself, triggering an accelerating spiral of capability. This essay argues that the underlying\nphenomenon \u2014 a system modifying the rule that governs its own future modification \u2014 is neither\nfuture nor rare. Autopoietic systems (cells, organisms) and sympoietic systems (ecosystems, lan-\nguages, scientific communities, civilizations) have exhibited rule-level recursive modification for as\nlong as life and culture have existed. What is misleading is the word improvement: autopoiesis and\nsympoiesis are not, in general, optimization processes. Their recursion is aimed at continuation \u2014\nat preserving the conditions under which the system\u2019s activity remains admissible \u2014 and improve-\nment, where it occurs, is one trajectory among many available to a continuation-preserving system,\nnot the defining one. This reframing yields a formal hierarchy, Recursive Self-Improvement \u2282\nAdmissible Recursive Modification \u2282 Recursive Continuation Dynamics, and a small number of\ntheorems governing when recursive modification remains viable: a complexity\u2013repair relation\nbounding sustainable capability growth, a repair-dominance result showing that mature systems\nbecome repair-limited rather than capability-limited, and a compression principle locating the\ngenuine novelty of AGI not in recursion itself but in the concentration of recursive modification\ninto a single, low-diversity substrate. Artificial general intelligence is then reframed as one case,\nnot the central case, of a general theory of recursive continuation under admissibility constraints.\n\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-05T15:58:06-03\nModDate:         2026-07-05T15:58:06-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           42\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       340183 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260705155806-03'00'\nModDate:         D:20260705155806-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           42\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       340183 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

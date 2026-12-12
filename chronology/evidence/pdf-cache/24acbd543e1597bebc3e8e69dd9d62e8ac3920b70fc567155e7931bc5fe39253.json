@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "24acbd543e1597bebc3e8e69dd9d62e8ac3920b70fc567155e7931bc5fe39253",
+  "size_bytes": 192590,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-17T22:28:25Z",
+  "modification_date": "2025-12-17T22:28:25Z",
+  "raw_creation_date": "D:20251217222825Z",
+  "raw_modification_date": "D:20251217222825Z",
+  "pages": "5",
+  "first_page_text": "Neural Commit Semantics and the Algebraic Structure of Language\n                                                 Flyxion\n\n                                            December 2025\n\n\n                                                Abstract\n         Human language exhibits algebraic properties\u00e2\u0102\u0164most notably commutativity with respect\n     to linear order and nonassociativity under hierarchical composition\u00e2\u0102\u0164that resist explanation\n     in purely statistical or state-based models. Recent neurocomputational theories, including Mur-\n     phy\u00e2\u0102\u0179s ROSE framework, argue that these properties are enforced by neural control dynamics\n     rather than symbolic rules. In this paper, we provide a formal account of this claim by introduc-\n     ing neural commit semantics: an event-first architecture in which irreversible commit operations\n     enforce algebraic invariants over replayable histories. We show that commutativity arises natu-\n     rally from order-insensitive merge under canonical collapse, while nonassociativity is enforced by\n     commit-induced irreversibility. We reinterpret the ROSE architecture as a perceptual control\n     system operating over an authoritative event history, and we argue that contemporary large\n     language models lack the architectural capacity to enforce these invariants under counterfac-\n     tual intervention. The result is a unified account of linguistic structure, neural dynamics, and\n     explanation itself, grounded in counterfactual control rather than prediction.\n\n\n1    Introduction\nHuman language combines unbounded generativity with strict structural constraint. Speakers\neffortlessly construct and interpret expressions they have never encountered before, yet those ex-\npressions obey precise algebraic regularities. Among the most striking of these are two properties\nemphasized throughout generative linguistics: syntactic composition is commutative with respect\nto linear order, yet nonassociative with respect to hierarchical grouping (Chomsky 1995).\n    Recent advances in large language models have sharpened, rather than resolved, the explana-\ntory challenge posed by these properties. Although such models achieve impressive predictive\nperformance and correlate with neural measurements, they systematically fail to enforce higher-\norder structural constraints under counterfactual manipulation. This raises a central question:\nwhat kind of architecture is required not merely to predict linguistic behavior, but to explain the\nalgebraic structure that defines it?\n    A growing body of theoretical work suggests that explanation must appeal to control rather than\nprediction. In particular, Murphy\u00e2\u0102\u0179s ROSE (Representation, Operation, Structure, Encoding)\nframework proposes that linguistic structure is enforced by neural coordination dynamics operating\nacross multiple timescales, rather than by stored symbolic representations (Murphy 2023). On this\nview, algebraic properties such as headedness and nonassociativity emerge from the timing and\nirreversibility of neural events.\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-17T22:28:25Z\nModDate:         2025-12-17T22:28:25Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       192590 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251217222825Z\nModDate:         D:20251217222825Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       192590 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

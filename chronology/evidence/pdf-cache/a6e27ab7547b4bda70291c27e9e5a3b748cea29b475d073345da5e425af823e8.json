@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a6e27ab7547b4bda70291c27e9e5a3b748cea29b475d073345da5e425af823e8",
+  "size_bytes": 136337,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-20T22:59:02-03",
+  "modification_date": "2026-07-20T22:59:02-03",
+  "raw_creation_date": "D:20260720225902-03'00'",
+  "raw_modification_date": "D:20260720225902-03'00'",
+  "pages": "10",
+  "first_page_text": "         Boundaries Are Computational Objects\nScreening, Pursuit, and Refusal as Three Theories of What a Boundary Does\n\n                                          Flyxion\n\n                                         July 2026\n\n\n                                          Abstract\n  Three independent research programs have converged on the claim that the boundary\n  of a living or cognitive system is not a passive geometric fact about where one region of\n  space ends and another begins, but an object that does computational work. The free-\n  energy principle formalizes an organism\u2019s boundary as a Markov blanket: a statistical\n  partition inducing conditional independence between internal and external states.\n  Developmental bioelectricity formalizes a tissue\u2019s boundary as a bioelectric pattern-\n  memory layer that stores a target morphology and drives correction toward it. A\n  separate formalization of refusal, developed within an admissibility-theoretic account\n  of irreversible computation, treats a commitment\u2019s boundary as the deletion of a region\n  of future trajectory-space from what remains admissible at all. This paper argues that\n  these are not three notations for one underlying mechanism. They are three different\n  mechanisms, screening, pursuit, and deletion, answering three different questions about\n  what a boundary does, and at least one pair of them is in genuine tension rather than\n  harmless variation: refusal, formalized as an inadmissibility prior that sets the support\n  of a trajectory distribution to zero, is shown by its own source theory to be incompatible\n  with free-energy minimization unless an active-inference generative model is extended\n  with commitment variables as latent structure. The paper develops each account on\n  its own terms, states the point of friction precisely, and argues that the right response\n  is not to unify the three mechanisms under a single metaphor but to treat boundary-\n  formation as a genuine category of computational object with more than one known\n  implementation.\n\n\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-20T22:59:02-03\nModDate:         2026-07-20T22:59:02-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       136337 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260720225902-03'00'\nModDate:         D:20260720225902-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       136337 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

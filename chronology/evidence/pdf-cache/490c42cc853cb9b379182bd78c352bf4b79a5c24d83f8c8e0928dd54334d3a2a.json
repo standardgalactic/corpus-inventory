@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "490c42cc853cb9b379182bd78c352bf4b79a5c24d83f8c8e0928dd54334d3a2a",
+  "size_bytes": 136627,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-02-23T23:21:23Z",
+  "modification_date": "2026-02-23T23:21:23Z",
+  "raw_creation_date": "D:20260223232123Z",
+  "raw_modification_date": "D:20260223232123Z",
+  "pages": "27",
+  "first_page_text": " Spectacle Runtime and the Compression of\n                                    Meaning\n       Temporal Form Social Media and the\n           Reformatting of Collective Belief\n           A Study in Media Ecology and Epistemic Architecture\n\n\n                                        Flyxion\n\n\n                                 February 23, 2026\n\n                                       Abstract\n\n    This essay advances a structurally unconventional thesis: the cultural dominance of\nshort-form digital media and the contemporary transformation of institutional meaning-\nmaking share a common temporal grammar. The central problem is not reducible to\nideology or technological excess in isolation, but concerns runtime and form. When\nnarrative, ritual, and communal life are reorganized around spectacle segmentation and\nvisual optimization, the maximum depth of meaning that can be sustained contracts.\nDrawing on media theory\u2014including Marshall McLuhan, Guy Debord, Neil Postman,\nand Jacques Ellul\u2014alongside cognitive science and the sociology of knowledge, this paper\nargues that social media platforms and performance-oriented institutions increasingly\noperate according to the same logic of visibility, affect management, and compressed\nduration. The consequences extend beyond aesthetics into cognition and epistemology,\nproducing thinner moral complexity, weakened sustained attention, and fragmentation of\nshared reality. The essay further contends that the erosion of depth is not merely a loss\nof content but a structural shift in temporal ecology and semantic integration, generating\nwhat is here termed \u201cepistemic sharding\u201d\u2014the dissolution of a common ontological\nsubstrate into algorithmically curated, mutually opaque informational environments. It\nconcludes by proposing that any recovery of coherence requires architectural reform:\nshared semantic scaffolding, institutional incentives for synthesis, and deliberate resis-\ntance to acceleration. Depth in this account is not primarily doctrinal but temporal and\nstructural.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-02-23T23:21:23Z\nModDate:         2026-02-23T23:21:23Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       136627 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260223232123Z\nModDate:         D:20260223232123Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       136627 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

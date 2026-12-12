@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8b383a692712d3f86308510ee2627497ed9ca18f510614bb6c92910418e67219",
+  "size_bytes": 215532,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-02-15T00:07:27Z",
+  "modification_date": "2026-02-15T00:07:27Z",
+  "raw_creation_date": "D:20260215000727Z",
+  "raw_modification_date": "D:20260215000727Z",
+  "pages": "45",
+  "first_page_text": "   Transformation Before Representation:\nA Compositional Operator Basis for Cognition,\n          Gesture, and Narrative\n\n                                   Flyxion\n\n                            February 14, 2026\n\n\n                                   Abstract\n\n    This essay develops a transformation-first ontology of cognition grounded\nin the notion of a compositional operator basis. Drawing inspiration from\nvisual complex analysis, particularly the geometric interpretation of complex\nmultiplication as rotation and scaling, we generalize the idea of generator-\nbased composition beyond calculus into domains of motor control, narrative\nconstruction, semantic embedding, and interface design. We argue that complex\nbehavior becomes tractable when expressed not as static representations but as\ncompositions of primitive transformations invoked hierarchically and internalized\nthrough repeated traversal of a configuration manifold.\n    Examples are drawn from gestural control in tool use, hierarchical hotkey\ngrammars for narrative manipulation, latent space navigation in word embed-\ndings, and cascades of complex-plane transformations as universal approximators.\nAcross these domains, a common structural architecture emerges: a configuration\nspace endowed with local generators, compositional chaining, and hierarchical\ninvocation. This architecture unifies embodied cognition, semantic traversal,\nand generative narrative systems under a single operator-theoretic framework.\n\n\n\n\n                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-02-15T00:07:27Z\nModDate:         2026-02-15T00:07:27Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           45\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       215532 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260215000727Z\nModDate:         D:20260215000727Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           45\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       215532 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

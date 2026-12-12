@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b071e8481592e8cc7360528562472bf289c8a80166b382895337d06be2d4d08a",
+  "size_bytes": 57693,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-20T19:18:25-03",
+  "modification_date": "2026-07-20T19:18:25-03",
+  "raw_creation_date": "D:20260720191825-03'00'",
+  "raw_modification_date": "D:20260720191825-03'00'",
+  "pages": "9",
+  "first_page_text": "               Restoration Before Explanation\n      Why Systems Can Be Repaired Before They Are Understood\n\n                                       Flyxion\n\n                                      July 2026\n\n\n                                       Abstract\nTwo independent results, developed separately and for different purposes, converge\non the same claim without ever being placed side by side. The first, developed within\na general theory of recoverable persistence, holds that explanation is a species of dis-\ntinction repair: a theory succeeds when it increases the recoverability of distinctions\nthat observation alone leaves fragmented, and this repair function is available inde-\npendently of, and prior to, whatever predictive competence a system already has. The\nsecond, developed within a formal architecture for admissibility tracking, distinguishes\nfunctional adequacy\u2014a system\u2019s behavior correctly tracks a distinction, by whatever\ninternal means\u2014from architectural transparency\u2014an explicit, inspectable object exists\nwhose state can be checked against that distinction without probing the system\u2019s in-\nternals. The second result shows that a system can clear the first bar while remaining\nindefinitely short of the second. This paper argues that the two results instantiate\nthe same underlying decoupling, arrived at independently in the vocabulary of repair\ntheory and the vocabulary of architecture theory, and that a diverse body of evidence\nfrom reinforcement learning, software infrastructure, biological repair, and transformer\nbehavior confirms the decoupling a third way: functional restoration of a system rou-\ntinely precedes, and does not require, an explanation of how that restoration works. The\npaper does not propose a third theory. It shows that two existing theories, apparently\nunrelated, have already separated restoration from explanation under different names,\nand it supplies the domain evidence neither one develops.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-20T19:18:25-03\nModDate:         2026-07-20T19:18:25-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       57693 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260720191825-03'00'\nModDate:         D:20260720191825-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       57693 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

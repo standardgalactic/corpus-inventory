@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3300951e960bc6732968e7b147c776f55aa3d6763ec8350b2205415305ceca45",
+  "size_bytes": 382181,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-29T20:56:19-03",
+  "modification_date": "2026-04-29T20:56:19-03",
+  "raw_creation_date": "D:20260429205619-03'00'",
+  "raw_modification_date": "D:20260429205619-03'00'",
+  "pages": "74",
+  "first_page_text": "S ELECTION W ITHOUT D ESIGN                                                    Flyxion\n\n\n\n\n                 S ELECTION W ITHOUT D ESIGN\n\n             Constraint, Projection, and the Geometry of the Unseen\n\n\n                                     Flyxion\n                               Independent Researcher\n\n                                 April 29, 2026\n\n\n                                     A BSTRACT\n\n\n         What appears as optimization in biology, intrinsic function in phi-\n     losophy of mind, and cumulative knowledge in epistemology are all\n     consequences of a single deeper structure: the persistence of closed sys-\n     tems under constraint, combined with the irreducibly partial character\n     of observation. This essay argues in three movements. The first estab-\n     lishes that natural selection is not an optimizer but a filter, and that the\n     appearance of design in living systems is an artifact of conditioning on\n     survival within a constraint field rather than evidence of any directed\n     process. The second applies this conclusion to the philosophy of func-\n     tion: functional attribution requires a privileged coordinate over system\n     behavior that the underlying dynamics never supply, and therefore both\n     teleological and computational functionalism rest on an ungrounded\n     projection rather than an intrinsic property of physical systems. The\n     third extends the same structure to observation itself, showing that any\n     observer is a constrained subsystem whose reachable set is a proper\n     subset of the full state space, that invariant regions may exist beyond\n     every reachable set, and that such inaccessible regions deform the ge-\n     ometry of what is accessible in ways that are in principle detectable as\n     epistemic curvature. The essay concludes that being and knowing are\n     not independent domains but dual projections of a single constraint-\n     governed dynamical field, and that any claim about purpose, progress,\n     or knowledge must first specify which constraints, which projection,\n     and which reachable set it presupposes.\n\n\n\n\n                                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-29T20:56:19-03\nModDate:         2026-04-29T20:56:19-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           74\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       382181 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260429205619-03'00'\nModDate:         D:20260429205619-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           74\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       382181 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

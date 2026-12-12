@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b62cc03cc1b9b03c745b87455b745add5274dbc77a4b7f21d0b9a5da3c793d90",
+  "size_bytes": 67120,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-13T23:18:39-03",
+  "modification_date": "2026-07-13T23:18:39-03",
+  "raw_creation_date": "D:20260713231839-03'00'",
+  "raw_modification_date": "D:20260713231839-03'00'",
+  "pages": "9",
+  "first_page_text": "                                    Operator Ecology\n\n                                               Flyxion\n\n                                              July 2026\n\n\n                                               Abstract\n         Two cities, identical in every recorded particular, are shown to diverge not in state but\n     in something a survey cannot record: the persistence of the operators \u2014 maintenance,\n     training, governance, record-keeping \u2014 that keep each city able to renew itself. The essay\n     develops a hierarchy of increasingly demanding notions of sameness between systems under\n     damage and repair. State equivalence and structural equivalence are shown insufficient first;\n     behavioral equivalence, in the sense of coalgebraic bisimulation, improves on them but is\n     shown insufficient in turn, since it says nothing about a system once its current behavior has\n     already been lost. Regenerative equivalence \u2014 agreement not in current state or behavior but in\n     the capacity to recreate future behavior after damage \u2014 is proposed as the operative notion,\n     and an operator ecology, following Alicia Juarrero\u2019s account of constraint-based causation, is\n     defined as the constraint network responsible for maintaining that capacity rather than as a\n     mere inventory of operators. The vocabulary this yields \u2014 keystone operators, extinction,\n     ecological health \u2014 is then shown to already be latent in the finite characterization theorem\n     of Repair Categories and the Local Geometry of Continuation: this essay adds no new theorem to\n     that result, only the reading under which its reachability neighborhoods are niches, its repair\n     operators are maintenance species, and its reconstructions are ecological restorations.\n\n\n1   Two Cities\nConsider two cities, alike in every particular that a survey could record. The same streets run\nat the same widths through the same neighborhoods. The same buildings stand at the same\naddresses, built to the same codes from the same materials. The same population occupies them,\ndistributed across the same trades, the same households, the same schools. If a census were\ntaken of either city on the day the comparison begins, the two censuses would not disagree.\n    In the first city, the ordinary work of maintenance continues. Roads are resurfaced before\nthey crack open. Water and power lines are repaired on schedule rather than after failure.\nApprentices are trained by masters who were themselves once apprentices, and the training is\nnot occasional but structured, funded, and expected. Civil institutions are staffed, records are\nkept and consulted, and the offices of governance turn over their functions from one occupant\nto the next without the functions themselves lapsing. In the second city, this work stops. Not\nall at once, and not through any single catastrophe: the maintenance schedule quietly slips, the\napprenticeship program loses funding and is not restarted, the records office is short-staffed and\nthen unstaffed, the offices of governance persist in name after the people who understood how\nto run them have gone. No building falls down on the first day. No law is repealed. Nothing\nvisible changes.\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-13T23:18:39-03\nModDate:         2026-07-13T23:18:39-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       67120 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260713231839-03'00'\nModDate:         D:20260713231839-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       67120 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

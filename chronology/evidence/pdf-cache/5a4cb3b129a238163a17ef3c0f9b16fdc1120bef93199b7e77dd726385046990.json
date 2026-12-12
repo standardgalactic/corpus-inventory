@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5a4cb3b129a238163a17ef3c0f9b16fdc1120bef93199b7e77dd726385046990",
+  "size_bytes": 137457,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20210609)",
+  "creation_date": "2025-09-14T00:15:51-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20250914001551-02'00'",
+  "raw_modification_date": null,
+  "pages": "27",
+  "first_page_text": "    Relativistic Scalar Vector Plenum: Unified\n      Encodings Across Physics, Cognition, and\n                   Semantic Systems\n                                      Flyxion\n                               September 14, 2025\n\n                                          Abstract\n          The Relativistic Scalar Vector Plenum (RSVP) proposes a three-field\n     substratescalar capacity \u03a6, vector flow v, and entropy S that unifies descrip-\n     tions of cosmology, cognition, computation, and semantic systems. RSVP re-\n     frames gravitational redshift as an entropic path integral, neural dynamics as\n     PDEs driven by entropy and negentropic flows, replicator dynamics as RSVP-\n     modulated gradient systems, and semantic infrastructures as sheaf-theoretic\n     gluing constrained by entropy budgets. What first appeared as protocol en-\n     codings can thus be interpreted as a consistent mathematical framework with\n     BV/AKSZ closure. We survey cosmological tests, neural models, semantic\n     operators, ethical implications, and governance strategies under entropic con-\n     straints.\n\n\n1    Introduction\nThe aspiration to develop a unified framework that spans cosmology, cognition,\nand computation is not new, but it has become increasingly urgent as distinct domains\nof theory begin to display overlapping structures. The drive to unify arises\nfrom the recognition that all three domains\u2014physical spacetime, neural dynamics,\nand informational or computational processes\u2014share a common reliance on entropic\nregulation, scalar capacities, and vectorial flows. To treat them separately risks\nmissing the deeper substrate in which they are embedded.\n    Mainstream approaches have already laid much of the groundwork. In cos-\nmology, the idea that gravitational dynamics can be derived from thermodynamic\nand entropic principles has been explored extensively Jacobson (1995); Verlinde\n(2011); Padmanabhan (2010); Carney et al. (2022). These works interpret spacetime\ngeometry not as a primitive structure but as an emergent consequence of entropy\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20210609)\nCreationDate:    2025-09-14T00:15:51-02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       137457 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20210609)\nCreationDate:    D:20250914001551-02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       137457 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

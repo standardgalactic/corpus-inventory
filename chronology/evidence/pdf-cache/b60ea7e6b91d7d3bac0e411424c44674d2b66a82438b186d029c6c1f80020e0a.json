@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b60ea7e6b91d7d3bac0e411424c44674d2b66a82438b186d029c6c1f80020e0a",
+  "size_bytes": 143144,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-04-23T12:57:09Z",
+  "modification_date": "2026-04-23T12:57:09Z",
+  "raw_creation_date": "D:20260423125709Z",
+  "raw_modification_date": "D:20260423125709Z",
+  "pages": "13",
+  "first_page_text": "                  T HE T OPOLOGY OF I NTENTION\n               Process-Based Identity and the Geometric Binding of the Self\n\n\n                                          Flyxion\n\n                                      April 23, 2026\n\n                                        A BSTRACT\nWhat persists when the physical substrate changes? Traditional accounts of personal identity\nrely on material or psychological continuity\u2014the preservation of the same body or the same\nchain of memories. This paper develops a structural alternative grounded in dynamical\nsystems theory: identity as a dynamical fixed point, defined not by the conservation of matter\nor memory but by the persistence of context-sensitive constraint structures across transfor-\nmation. Drawing on Alicia Juarrero\u2019s Juarrero (1999, 2002) framework of interlevel causality\nand Gatlin\u2019s Gatlin (1972) constraint taxonomy, we interpret information as the reduction of\npossibility, intentions as attractor basins in neural phase space, and the self as a recursive\nclosure of constraints that reproduces its own organizational conditions under the dynamics\nthose conditions generate.\nThe distinction between context-free and context-sensitive constraints is formalized as an on-\ntological duality between recomposability recomp(c)\u2014context-independent stability under\nfragmentation\u2014and binding force bind(c)\u2014the coherence depth of globally interdependent\nstructure. This yields a geometric picture in which identity occupies regions of deep attractor\ntopology while decomposability and noise correspond to flat manifolds. We extend the\nframework to the domain of context itself, arguing that context is not an accumulation\nof data but a structured constraint field: a relational topology that cannot be expanded by\nappending tokens but only by modifying the system\u2019s internal attractor structure through\ninteraction. We further argue that genuine learning requires not parameter adjustment\nwithin a fixed space but transformation of the constraint topology itself\u2014a bifurcation in\nthe space of possible trajectories. The paper concludes that meaning, action, and selfhood\nare unified instances of a single structural phenomenon: the survival of a constraint across\ntransformation, at discourse, cognitive, and personal scales respectively.\n\n\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-04-23T12:57:09Z\nModDate:         2026-04-23T12:57:09Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       143144 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260423125709Z\nModDate:         D:20260423125709Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       143144 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

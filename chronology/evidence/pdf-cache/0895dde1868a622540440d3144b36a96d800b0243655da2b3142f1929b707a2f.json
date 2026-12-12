@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0895dde1868a622540440d3144b36a96d800b0243655da2b3142f1929b707a2f",
+  "size_bytes": 103694,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-01-10T13:03:49Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260110130349-00'00'",
+  "raw_modification_date": null,
+  "pages": "23",
+  "first_page_text": "                   Gallery Before Feed:\n   Why Engagement-Optimized Interfaces Destroy Coherence\n      and How Merge-Aware Systems Restore Meaning\n                                                   Flyxion\n\n                                             January 10, 2026\n\n\n                                                   Abstract\n\n          Contemporary social media platforms present themselves as tools for expression, memory,\n      and connection, yet their engagement-optimized architectures systematically undermine these\n      functions. Users attempting to treat timelines as galleries, archives, or coherent identity surfaces\n      encounter persistent interface intrusions, forced duplication, semantic fragmentation, and non-\n      consensual content insertion. This paper argues that these failures are not incidental design flaws\n      but necessary consequences of feed-based architectures that collapse semantic objects, events, and\n      projections into a single irreversible stream.\n          We develop a gallery-first, merge-aware alternative grounded in event-sourced semantics, ex-\n      plicit object identity, and lossless consolidation. By separating persistent semantic objects from\n      the events that reference them, treating feeds as projections rather than sources of truth, and\n      formalizing merge as a first-class operation, the proposed architecture permits repetition with-\n      out fragmentation and accumulation without drift. Interaction affordances are made latent rather\n      than persistent, and interface states are explicitly separated into gallery, interaction, and annota-\n      tion modes with formal transition rules.\n          The framework is situated in relation to conceptual blending, remix culture, and cognitive\n      theories of analogy, showing how engagement-driven systems instantiate unconstrained blend-\n      ing as infrastructure and thereby guarantee semantic entropy. A formal appendix proves that\n      semantic drift is inevitable under minimal feed-based assumptions, while semantic accumulation\n      is guaranteed under merge-aware constraints.\n          The paper concludes that meaning cannot be optimized into existence through engagement\n      metrics. It must be conserved by design. Gallery-first, merge-aware systems represent not a\n      stylistic alternative to existing platforms, but a different architectural regime\u2014one aligned with\n      human sense-making, durable identity, and the preservation of meaning over time.\n\n\n1 Introduction\nContemporary social media platforms increasingly present themselves as neutral tools for expression,\nmemory, and social connection. Yet their interfaces betray a radically different purpose. What ap-\npears to the user as a personal timeline or gallery is, in practice, an instrument panel for engagement\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-01-10T13:03:49Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       103694 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260110130349-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       103694 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

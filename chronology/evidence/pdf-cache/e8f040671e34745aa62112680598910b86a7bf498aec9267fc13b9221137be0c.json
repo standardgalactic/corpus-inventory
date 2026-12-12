@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e8f040671e34745aa62112680598910b86a7bf498aec9267fc13b9221137be0c",
+  "size_bytes": 199933,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-03-06T12:40:02Z",
+  "modification_date": "2026-03-06T12:40:02Z",
+  "raw_creation_date": "D:20260306124002Z",
+  "raw_modification_date": "D:20260306124002Z",
+  "pages": "30",
+  "first_page_text": "               History as Identity:\n       The Append-Only Algebra of Spherepop\n                                       Flyxion\n\n                                  March 6, 2026\n\n\n                                       Abstract\n\n   Many computational models identify a process with its observable input-output\nbehavior and discard the internal sequence of operations that produced that behavior.\nIn systems governed by irreversible commitments, however, this internal sequence often\ncarries essential information about causality and provenance.\n   This paper introduces Spherepop, a minimal algebraic framework in which the iden-\ntity of a computation is its append-only history of commitments rather than its final\nstate. A Spherepop state is represented by a residual option space together with\nan accumulated commitment history. Three primitive operators\u2014Pop, Bind, and\nCollapse\u2014govern the evolution of this structure: Pop records irreversible commit-\nments, Bind restricts admissible options without committing, and Collapse recon-\nstructs observable state from the resulting history.\n   We show that these operators generate a free history category whose morphisms are\nordered commitment sequences, prove that the operator set is minimal, and establish\nthat conventional state semantics arises as a quotient of this structure obtained by\nidentifying histories with identical observable outcomes. This perspective clarifies the\nstructure of systems whose natural representation is append-only, including event-\nsourced architectures, version control systems, and causal process models.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-03-06T12:40:02Z\nModDate:         2026-03-06T12:40:02Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           30\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       199933 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260306124002Z\nModDate:         D:20260306124002Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           30\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       199933 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c806f7af4c7f83645012f862af28aa3e40f9d7ae286f9ec9287747caef8b71a4",
+  "size_bytes": 225731,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-01T21:08:43-03",
+  "modification_date": "2026-04-01T21:08:43-03",
+  "raw_creation_date": "D:20260401210843-03'00'",
+  "raw_modification_date": "D:20260401210843-03'00'",
+  "pages": "32",
+  "first_page_text": " The Monetization of Redundancy:\n Tokenization and the Enclosure of\n           Computation\n                                   Flyxion\n\n                               April 1, 2026\n\n\n                                   Abstract\n\n\n   The contemporary shift toward token-metered artificial intelligence systems\nmarks a structural transformation in the ontology of computation. What was\nonce governed by principles of reuse, caching, and amortized cost is increasingly\norganized around a unit of billing that fragments linguistic expression into\ndiscrete, monetizable elements. This paper argues that the token is not\na natural computational primitive but an imposed economic abstraction\nthat decouples price from physical work and severs the relationship between\nredundancy and cost collapse.\n   By examining the asymmetry between internal system optimizations and\nexternal pricing models, it is shown that modern AI infrastructures are col-\nlectively amortized while remaining individually charged. This produces a\nregime in which identical and semantically equivalent computations fail to\nconverge in cost, violating the principle of computational reciprocity. The\nconsequence is not merely economic inefficiency but an epistemic distortion,\nwherein the iterative and redundant processes intrinsic to human thought are\nsystematically penalized.\n   The analysis further demonstrates that language itself has been transformed\nfrom a mechanism of compression into a surface of billing, with tokenization\nserving as the structural condition for monetizing expression. In response,\nan alternative framework is outlined in which cost tracks novelty rather than\nrepetition, restoring alignment between the mechanics of cognition and the\neconomics of computation. The paper concludes that the central issue is not\npricing per se, but the emergence of an access regime in which the cost of\nthinking is mediated by a centralized and non-collapsing interface.\n\n\n\n\n                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-01T21:08:43-03\nModDate:         2026-04-01T21:08:43-03\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           32\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       225731 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260401210843-03'00'\nModDate:         D:20260401210843-03'00'\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           32\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       225731 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

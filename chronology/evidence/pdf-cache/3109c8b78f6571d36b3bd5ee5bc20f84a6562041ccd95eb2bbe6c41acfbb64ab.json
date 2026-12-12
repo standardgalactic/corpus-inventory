@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3109c8b78f6571d36b3bd5ee5bc20f84a6562041ccd95eb2bbe6c41acfbb64ab",
+  "size_bytes": 305404,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-02-07T20:14:43Z",
+  "modification_date": "2026-02-07T20:14:43Z",
+  "raw_creation_date": "D:20260207201443Z",
+  "raw_modification_date": "D:20260207201443Z",
+  "pages": "21",
+  "first_page_text": "      Local Tractability and Global Dysfunction\nEpistemic Efficiency, Institutional Ritual, and the Logic\n                  of Non-Intervention\n                                           Flyxion\n\n                                    February 7, 2026\n\n\n                                           Abstract\n\n      Across a wide range of human domains\u2014including education, nutrition, manu-\n   facturing, language acquisition, aesthetic production, and technological repair\u2014there\n   exists a striking disparity between the intrinsic tractability of problems at local scales\n   and their apparent intractability at global or institutional scales. This paper argues\n   that many systems widely regarded as complex or difficult are not constrained primar-\n   ily by technical limits, but by layers of institutional ritual, incentive misalignment, and\n   symbolic mediation that obscure otherwise straightforward processes. The resulting\n   inefficiencies produce not only material waste and pedagogical stagnation, but also\n   social resistance to clarity and competence. Drawing on examples from pedagogy, in-\n   dustrial production, and media ecosystems, the paper develops a general account of\n   how epistemic efficiency is suppressed in large-scale systems, why early or unbuffered\n   insight is often socially penalized, and how doctrines of non-intervention emerge as ra-\n   tional responses to asymmetric understanding. The analysis reframes non-intervention\n   not as ethical indifference, but as a stability-preserving strategy under conditions of\n   coordination failure.\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-02-07T20:14:43Z\nModDate:         2026-02-07T20:14:43Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       305404 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260207201443Z\nModDate:         D:20260207201443Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       305404 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

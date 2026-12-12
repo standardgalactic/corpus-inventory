@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "949357816117df05ead7e0e432f272f2634dbf663b05f66edc341d0632668acf",
+  "size_bytes": 372636,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "CLIO: A Unified Architecture of Feeling, Cognition, and Coherence",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-19T08:37:26-04",
+  "modification_date": "2025-11-19T08:37:26-04",
+  "raw_creation_date": "D:20251119083726-04'00'",
+  "raw_modification_date": "D:20251119083726-04'00'",
+  "pages": "43",
+  "first_page_text": "CLIO: A Unified Architecture of Feeling, Cognition, and Coherence\n       Solmsian Affective Neuroscience, RSVP Field Theory, and Recursive Inference\n\n\n                                              Flyxion\n\n                                                2025\n\n\n\n\nContents\n\nPreface                                                                                             ii\n\n\nI The Computational Architecture of Feeling                                                         1\n\n1 Ontological Commitments: What Minds Are Made Of                                                   2\n  1.1 The Organism as a Control Manifold . . . . . . . . . . . . . . . . . . . . . . . . . . .      2\n  1.2 Valence as a Gradient Field on State Space . . . . . . . . . . . . . . . . . . . . . . .      3\n  1.3 Drives as Homeostatic Submanifolds . . . . . . . . . . . . . . . . . . . . . . . . . . .      3\n\n2 Functional Anatomy of the Felt State                                                              4\n  2.1 Three Core Subsystems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     4\n  2.2 Where and How Feeling is Generated . . . . . . . . . . . . . . . . . . . . . . . . . . .      4\n  2.3 Global Broadcast as Metabolic Priority . . . . . . . . . . . . . . . . . . . . . . . . .      5\n\n3 The Formal Structure of Affective Computation                                                     6\n  3.1 Error \u2192 Feeling \u2192 Action . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    6\n  3.2 The Energetic Cost Model . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    6\n  3.3 Affective Compression . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   6\n\n4 Global Control Through Affect                                                                     8\n  4.1 Affect as Coordination Layer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    8\n  4.2 Why Affect Must Have Phenomenology . . . . . . . . . . . . . . . . . . . . . . . . .          8\n  4.3 The Organism as Thermodynamic Controller . . . . . . . . . . . . . . . . . . . . . .          8\n\n\n\n                                                  i\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           CLIO: A Unified Architecture of Feeling, Cognition, and Coherence\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-19T08:37:26-04\nModDate:         2025-11-19T08:37:26-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           43\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       372636 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           CLIO: A Unified Architecture of Feeling, Cognition, and Coherence\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251119083726-04'00'\nModDate:         D:20251119083726-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           43\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       372636 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

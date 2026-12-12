@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e90fe6b66f8516537c7cc023442fd4306ef273cfceb8458cda1588fe934ed1b4",
+  "size_bytes": 348472,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-14T19:52:15-03",
+  "modification_date": "2026-05-14T19:52:15-03",
+  "raw_creation_date": "D:20260514195215-03'00'",
+  "raw_modification_date": "D:20260514195215-03'00'",
+  "pages": "46",
+  "first_page_text": "                 Globally Persistent Recomposable Thought\n                         GitHub, the Intelligence Explosion, and\n\n                  the Admissibility Geometry of Collective Cognition\n\n\n                                           Flyxion\n\n                                        May 14, 2026\n\n\n                                           Abstract\n\n    The conventional narrative attributes the current acceleration in technological capability\nto the emergence of generative artificial intelligence. This essay argues that this attribution\nis substantially mislocated. The more fundamental cause is a structural transformation in the\norganization of human technical cognition that preceded large language models by nearly\ntwo decades: the creation, through GitHub and adjacent open-source infrastructure, of a\nglobally persistent, recursively recomposable substrate for executable thought. Generative AI\nfunctions as a compression interface and navigational accelerant over that substrate, not as its\nsource. We develop this argument in five stages: first, as a historical and infrastructural claim\nabout the bottlenecks that GitHub dissolved; second, as an epistemic economy argument\nabout the incentive structures GitHub created across academia, industry, and independent\nresearch; third, through a concrete worked example in which Spherepop semantics are im-\nplemented over the probabilistic substrate language /\u00e6mbi\u02d0\u025bf/, demonstrating the three-tier\ntaxonomy of admissible, boundary, and inert repository contributions; fourth, as a connection\nto the Quantum SpherePop field-theoretic framework, in which developmental geometry\nis interpreted as a semantic quantization sequence and repository replay is formalized as\ncoarse-grained semantic reconstruction; and fifth, as a connection to the RSVP admissibility\nframework, in which the GitHub substrate is understood as a planetary-scale coherence field\nwhose dynamics are governed by the same lamphron\u2013lamphrodyne duality that governs\nphysical structure formation. Mathematical appendices formalize the stochastic tape geome-\ntry, bubble energy, mortality functional, stabilization operators, and attractor semantics of\nthe worked example.\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-14T19:52:15-03\nModDate:         2026-05-14T19:52:15-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           46\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       348472 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260514195215-03'00'\nModDate:         D:20260514195215-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           46\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       348472 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

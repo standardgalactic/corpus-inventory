@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6e1b10461b837d56c63becc575cb68eeb077c2128a3297b2a93eb09b1bea5891",
+  "size_bytes": 104655,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Specification of the Distinction-First Pipeline",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-12T22:00:55-03",
+  "modification_date": "2026-07-12T22:00:55-03",
+  "raw_creation_date": "D:20260712220055-03'00'",
+  "raw_modification_date": "D:20260712220055-03'00'",
+  "pages": "17",
+  "first_page_text": "  Specification of the Distinction-First Pipeline:\nContinuation, Accretion, and Externalized Memory\n     in a Local-Model Essay-Writing System\n\n                                         Flyxion\n                                Independent Researcher\n\n                                     July 12, 2026\n\n\n                                         Abstract\n    This essay specifies a nine-stage pipeline for producing chapter-length LaTeX prose\nwith a locally hosted language model, and gives the rationale and full mechanics of\nevery stage. The system is organized around a single claim: its purpose is continu-\nation, not generation. Every stage exists to treat something already established \u2014 a\ndistinction, a definition, an intent, an earlier chapter\u2019s conclusion \u2014 as a constraint on\nwhat a later stage may produce, rather than to produce content from an unconstrained\nspace. This follows the same commitments that organize the author\u2019s broader theoret-\nical program: history before state, repair before correctness, admissibility before pre-\ndiction. It also follows from nine more specific, independently observed habits in how\nthe author actually writes: essays begin from a distinction judged worth preserving\nrather than from a thesis; writing functions as a discovery process rather than a re-\nport of something already known; memory is externalized into structure rather than\nheld in mind; a corpus grows by accretion, one paper becoming a chapter becoming\na monograph becoming a sequence; there is a recurring search for what survives a\ntransformation rather than a fixed claim proved for its own sake; recurring criticism is\npromoted into permanent mechanism rather than treated as a local fix; concrete exam-\nples function as witnesses of an already-established abstract structure rather than as\nits motivation; long works grow by discovering a missing dependency and writing it\nas the next chapter, rather than by planning a fixed table of contents in advance; and\nunderneath all of this sits a persistent concern with how a large structure maintains its\nidentity while changing, as opposed to simply producing more of it. Nine stages imple-\nment these commitments: a distinction-extraction stage that replaces thesis-first outlin-\ning; an exploratory drafting stage in which the main claim crystallizes only at the end;\nan admissibility gate that tests for a locatable distinction rather than a locatable thesis;\na dependency-discovery stage that queues missing concepts as new chapters instead\nof patching over them; a resonance-ranked, pin-overridden, ledger-augmented corpus\ncross-referencing stage; a critique-revision loop that distinguishes genuine convergence\nfrom mere stalling and checks explicitly for a named invariant; a witness-finding stage\nthat constructs concrete instances of the draft\u2019s abstract structure only after that struc-\nture is finished; and a fidelity audit against the original distinction. A persistent ledger\nand a persistent critique log externalize memory across runs, and a companion driver\nscript accretes a small graph of chapters by recursively processing whatever dependen-\ncies a given chapter discovers it needs. Four of the nine stages were derived by taking\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Specification of the Distinction-First Pipeline\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-12T22:00:55-03\nModDate:         2026-07-12T22:00:55-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       104655 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Specification of the Distinction-First Pipeline\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260712220055-03'00'\nModDate:         D:20260712220055-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       104655 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ce3d732fba034611748a66b8e2f779d738a2727e958b127f70703bd0988597f2",
+  "size_bytes": 86612,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-31T07:59:01Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251231075901-00'00'",
+  "raw_modification_date": null,
+  "pages": "11",
+  "first_page_text": "          Admissible Histories as a Unifying Principle of Neural\n                                        Decision-Making\n                                                 Flyxion\n\n                                           December 31, 2025\n\n\n                                                 Abstract\n           Decision-making in neuroscience is dominated by state-based models in which choices emerge\n      from the gradual accumulation of evidence toward a threshold. Errors, within this framework,\n      arise from noise, insufficient evidence, or premature commitment. Recent empirical findings\n      fundamentally challenge this ontology. A biomimetic corticostriatal model, validated against\n      macaque data, reveals a class of neurons\u2014termed incongruent neurons\u2014whose activity within\n      the first 200 ms of a trial reliably predicts erroneous outcomes more than one second before\n      behavioral expression (Pathak et al., 2025). These signals are stable, selective, and causally\n      efficacious. We argue that such findings cannot be accommodated within drift\u2013diffusion or\n      related state-first models without ad hoc modification. Instead, they motivate a trajectory-\n      first framework in which neural computation operates over admissible histories: temporally\n      extended, dynamically permitted sequences of states. Errors are not failures of computation\n      but the execution of admissible, internally coherent histories that are externally disfavored. We\n      develop this framework, show how it subsumes attractor dynamics and reinforcement learning,\n      and demonstrate that real-time intervention experiments constitute causal evidence for history-\n      based selection. We conclude that admissible histories provide a unifying ontology for neural\n      decision-making across biological scales.\n\n\n1    Introduction: The Limits of State-First Decision Models\nThe dominant theoretical frameworks for decision-making in neuroscience are state-first. Whether\ninstantiated as drift\u2013diffusion processes, race models, or Bayesian evidence accumulation, these\nframeworks share a common ontology: at each moment in time, the system occupies a state that\nsummarizes accumulated information, and a decision is made when this state crosses a criterion\n(Ratcliff, 1978; Bogacz et al., 2006; Ratcliff and McKoon, 2008). Within this ontology, time is a\nparameter indexing progress toward a decision, not a constitutive element of the decision itself.\n    Errors, in such models, are necessarily pathological. They arise because noise perturbs the\naccumulation process, because evidence is weak or misleading, or because thresholds are set inap-\npropriately. Correct decisions reflect successful computation; incorrect decisions reflect its failure.\nThis explanatory schema has been extraordinarily productive, accounting for reaction time distri-\nbutions, speed\u2013accuracy tradeoffs, and psychometric curves across a wide range of tasks.\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-31T07:59:01Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       86612 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251231075901-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       86612 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8423f5bf2e4c64d546323e20f363c30e38e421269481418d1761820b5fecefe7",
+  "size_bytes": 61640,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-29T12:31:56Z",
+  "modification_date": "2025-12-29T12:31:56Z",
+  "raw_creation_date": "D:20251229123156Z",
+  "raw_modification_date": "D:20251229123156Z",
+  "pages": "6",
+  "first_page_text": "               Facebook and the Degradation of Social Reality:\n                Advertising, Attention, and Structural Harm\n                                                  Flyxion\n\n                                           December 29, 2025\n\n\n                                                  Abstract\n          This essay argues that Facebook is not merely a harmful or negligent platform, but a struc-\n      turally destructive one. Its core business model systematically degrades social reality by mon-\n      etizing attention under conditions of constraint, selling false hope to advertisers, dissolving\n      the meaning of visibility, and displacing embodied forms of knowledge and social reproduc-\n      tion. These effects are not accidental outcomes of scale or misuse, but stable equilibria of an\n      advertising-driven extraction system.\n          Beyond cultural critique, the essay advances a systems-level interpretation grounded in ther-\n      modynamics and constraint-based dynamics. Short-form algorithmic media, attention capture,\n      and failure-compatible advertising are shown to constitute an entropic regime that erodes long-\n      horizon cognition, embodied skill transmission, and material competence. At civilizational scale,\n      this process risks the irreversible loss of practical knowledge, social trust, and future capacity,\n      raising the possibility that such platforms constitute a form of structural harm without historical\n      precedent.\n\n\n1    Introduction\nThere is a particular kind of exhaustion associated with using Facebook. It is not primarily the\nfatigue of disagreement, political conflict, or even hostility. It is the exhaustion of persistent expo-\nsure to falsity: an environment in which nearly every third item presented is an advertisement, and\nwhere those advertisements overwhelmingly promote scams, hollow products, speculative schemes,\nor implausible promises of rapid success.\n     This is not a marginal irritation. It is the dominant experiential texture of the platform.\nParticipation increasingly consists of unpaid defensive labor: blocking ads, hiding posts, reporting\nfraudulent pages, and attempting to preserve a minimal sense of coherence in ones own feed. These\nactions do not improve the system. They merely allow individual users to locally reduce harm while\nthe global dynamics remain unchanged.\n     The standard defenses of Facebook treat these outcomes as side effects of scale, abuse by bad\nactors, or incomplete moderation. This essay rejects that framing. The central claim advanced here\nis stronger: the degradation of social reality observed on Facebook is not accidental, but structural.\nIt arises directly from the platforms advertising model and incentive structure, and persists because\nit is profitable.\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-29T12:31:56Z\nModDate:         2025-12-29T12:31:56Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       61640 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251229123156Z\nModDate:         D:20251229123156Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       61640 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

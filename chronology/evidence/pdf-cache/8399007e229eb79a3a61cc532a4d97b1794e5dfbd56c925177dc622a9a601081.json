@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8399007e229eb79a3a61cc532a4d97b1794e5dfbd56c925177dc622a9a601081",
+  "size_bytes": 179361,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-17T15:25:25-03",
+  "modification_date": "2026-04-17T15:25:25-03",
+  "raw_creation_date": "D:20260417152525-03'00'",
+  "raw_modification_date": "D:20260417152525-03'00'",
+  "pages": "7",
+  "first_page_text": "    Incompleteness, Null Signals, and the Cosmological\n                         Plenum\n                                                Flyxion\n\n                                            April 17, 2026\n\n                                                Abstract\n         This paper explores incompleteness as a unifying principle across logic, computation, cog-\n     nition, thermodynamics, and cosmology. Beginning with G\u00f6del\u2019s incompleteness theorems and\n     Turing\u2019s Halting Problem, it examines how formal systems are inherently limited by their in-\n     ability to encompass their embedding supersets. Karl Fant\u2019s null convention logic (NCL) opera-\n     tionalizes this in hardware, using null states to signal incompletion, with parallels in everyday\n     life such as learner\u2019s permits, amber traffic lights, and scriptural suspensions (e.g., Matthew\n     26:29). Michael Anderson\u2019s critiques of Good Old-Fashioned Artificial Intelligence (GOFAI) high-\n     light similar limitations in symbolic systems, advocating for sub-symbolic adaptability. Func-\n     tional programming\u2019s monadic deferral of side-effects mirrors Ilya Prigogine\u2019s dissipative struc-\n     tures, which export entropy to maintain order, akin to economic externalization in systems like\n     Uber. The Relativistic Scalar-Vector-Potential (RSVP) model reframes cosmic expansion as an\n     entropic \u201cfalling outward,\u201d constrained by Cosmic Microwave Background (CMB) dipole obser-\n     vations to disfavor multiverse scenarios with varying Friedmann-Robertson-Walker-Lema\u00eetre\n     (FRW) parameters. Humor, as a meta-level displacement, further illustrates how systems sig-\n     nal their own boundaries. The Law of Superset Entropy unifies these domains: order requires\n     exporting incompleteness to a superset or internalizing it via structural reorganization. The\n     cosmos, like logic and computation, is a plenum of null signals, perpetually incomplete yet co-\n     herent within a greater whole.\n\n\n\n1   Introduction\nThe concept of incompleteness, first formalized by Kurt G\u00f6del, reveals a profound limitation: any\nformal system sufficiently expressive to encode arithmetic contains true propositions that can-\nnot be proven within its axioms [G\u00f6del, 1931]. This structural feature of categoricity\u2014defining a\ndomain excludes its embedding metalevel\u2014extends beyond mathematics to computation, cogni-\ntion, thermodynamics, and cosmology. This paper traces incompleteness across these domains,\nlinking G\u00f6del\u2019s logical insights, Alan Turing\u2019s computational undecidability, Karl Fant\u2019s null con-\nvention logic (NCL), Michael Anderson\u2019s critiques of Good Old-Fashioned Artificial Intelligence\n(GOFAI), functional programming\u2019s monadic structures, Ilya Prigogine\u2019s dissipative structures,\nand the Relativistic Scalar-Vector-Potential (RSVP) cosmological model.\n   The paper is structured to build progressively from foundational logic to cosmic scales, em-\nphasizing the interplay of incompleteness and order. Section 2 delves into G\u00f6delian incomplete-\nness and Turing\u2019s Halting Problem, establishing self-reference as a universal limit. Section 3\nintroduces NCL, detailing its mechanics and everyday analogues to illustrate embodied incom-\npleteness. Section 4 explores humor as a meta-level displacement, reflecting systemic bound-\naries through fourth-wall breaks and paradoxical twists. Section 5 examines functional pro-\ngramming\u2019s deferral of side-effects and Prigogine\u2019s thermodynamic principles, introducing the\nLaw of Superset Entropy. Section 6 details RSVP\u2019s fields, dynamics, and \u201cfalling outward\u201d anal-\nogy, incorporating historical and inflationary context. Section 7 analyzes CMB dipole constraints,\narguing against multiverse variability. Section 8 synthesizes these under the Law of Superset\nEntropy, with philosophical reflections. Appendices provide technical details on RSVP\u2019s CMB\nconstraints and \u201cfalling outward\u201d mechanism.\n   This interdisciplinary approach reveals incompleteness as an architectural necessity, with\nnull signals and entropy export ensuring continuity across domains, as exemplified by the scrip-\ntural metaphor of Matthew 26:29, where a deferred act signals a greater fulfillment.\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-17T15:25:25-03\nModDate:         2026-04-17T15:25:25-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       179361 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260417152525-03'00'\nModDate:         D:20260417152525-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       179361 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

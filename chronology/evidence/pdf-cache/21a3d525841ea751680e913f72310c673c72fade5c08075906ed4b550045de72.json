@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "21a3d525841ea751680e913f72310c673c72fade5c08075906ed4b550045de72",
+  "size_bytes": 120049,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-04-17T20:46:51Z",
+  "modification_date": "2026-04-17T20:46:51Z",
+  "raw_creation_date": "D:20260417204651Z",
+  "raw_modification_date": "D:20260417204651Z",
+  "pages": "9",
+  "first_page_text": "              Field-Theoretic Political Economy\n\n         The Entropy of Austerity:\n       Modeling the Capital Order via\n       RSVP and Spherepop Dynamics\n\n                                      Flyxion\n                              Independent Researcher\n\n\n                                     April 2026\n\n                                      Abstract\n\nThis essay synthesizes Clara E. Mattei\u2019s historical and economic critique of austerity\nwith the Relativistic Scalar-Vector Plenum (RSVP) and Spherepop architectures.\nAusterity is analyzed not merely as a set of fiscal and monetary policies, but as a\nrigid, low-entropy configuration of social information that enforces market dependence\nby restricting the topological degrees of freedom available within the social plenum.\nDrawing on Mattei\u2019s \u201causterity trinity\u201d and her concept of the Capital Order, the\nessay constructs a field-theoretic model in which institutional boundaries generate\npersistent nonlocal signals that continuously deform the scalar potential of the social\nfield\u2014channeling vector flow toward configurations compatible with private ownership\nand wage dependence, and suppressing high-entropy alternatives. The Spherepop\ncalculus of events formalizes the irreversibility of austerity measures, while the RSVP\npotential decomposition provides a structural account of technocratic persistence. The\nconcluding section argues that economic freedom, understood as re-democratization,\ncorresponds formally to the restoration of high-entropy potential and the expansion\nof admissible topological configurations within the plenum.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-04-17T20:46:51Z\nModDate:         2026-04-17T20:46:51Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       120049 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260417204651Z\nModDate:         D:20260417204651Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       120049 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "dc509079ec461567a8a76cdb520bed0c0ce4a3f1a2b831990bd12e3d40204330",
+  "size_bytes": 142459,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-02-02T07:35:26Z",
+  "modification_date": "2026-02-02T07:35:26Z",
+  "raw_creation_date": "D:20260202073526Z",
+  "raw_modification_date": "D:20260202073526Z",
+  "pages": "18",
+  "first_page_text": "                     From Minerals to Minds:\n     Irreversibility and the Physical Origins of Intelligence\n                                             Flyxion\n\n                                       February 2, 2026\n\n\n                                            Abstract\n\n    Recursive self-improvement is commonly framed as a property of advanced software systems\ncapable of modifying their own source code in increasingly effective ways. Such treatments\ntypically cast the problem in logical, computational, or syntactic terms, emphasizing self-\nreference, verification, and algorithmic complexity. In this essay, we argue that this framing is\nhistorically and physically incomplete. Recursive self-improvement is neither unique to software\nnor dependent on reflective self-modification. Instead, it is a general property of irreversible\nsystems operating far from equilibrium, in which structured pathways for dissipating energy and\nexploring constraints are progressively amplified.\n    We develop an alternative, substrate-independent account in which recursive improvement\narises from the accumulation and stabilization of successful processes rather than from explicit\nself-evaluation or proof. Under this view, recursion is not achieved by systems reasoning about\nthemselves globally, but by local mechanisms that increase the density of viable transformations\nper unit time and energy. This perspective allows recursive self-improvement to be identified across\na continuous evolutionary spectrum, beginning with mineral evolution and prebiotic chemistry,\ncontinuing through autocatalytic reaction networks, cellular membranes and endosymbiosis,\ncollective and swarm intelligence in microorganisms, large-scale coordination in animal lineages,\nand finally the emergence of cumulative innovation in human societies and individual cognitive\npractice.\n    By grounding recursive self-improvement in thermodynamics, irreversibility, and constraint\nreconfiguration, we show that many of the standard objections to recursive self-improvementsuch\nas logical self-reference paradoxes, verification impossibility, and convergence to a single optimal\narchitecturearise from category errors. Recursive improvement historically proceeds without\nglobal self-models, without centralized control, and without convergence to a single agent or\ndesign. The true limiting factors are not formal undecidability or syntactic complexity, but\nthe exhaustion of exploitable entropy gradients and the loss of diversity required for further\nexploration. This framework repositions recursive self-improvement as a fundamental physical\nand evolutionary process, of which artificial intelligence is only a recent and narrow instantiation.\n\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-02-02T07:35:26Z\nModDate:         2026-02-02T07:35:26Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       142459 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260202073526Z\nModDate:         D:20260202073526Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       142459 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

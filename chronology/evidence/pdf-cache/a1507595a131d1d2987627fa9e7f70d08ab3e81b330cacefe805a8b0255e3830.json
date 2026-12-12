@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a1507595a131d1d2987627fa9e7f70d08ab3e81b330cacefe805a8b0255e3830",
+  "size_bytes": 157116,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-20T22:59:09-03",
+  "modification_date": "2026-07-20T22:59:09-03",
+  "raw_creation_date": "D:20260720225909-03'00'",
+  "raw_modification_date": "D:20260720225909-03'00'",
+  "pages": "10",
+  "first_page_text": "              The Economics of Irreversibility\n From Event Cost to Historical Field: Three Scales of a Single Quantity\n\n                                       Flyxion\n\n                                      July 2026\n\n\n                                       Abstract\nThree independently developed formal treatments of irreversible commitment already\nexist within the same research program, at three different temporal scales, without\nhaving been read together. At the scale of a single event, a theory of refusal defines\nthe cost of an irreversible commitment as a Kullback\u2013Leibler divergence between a\ntrajectory distribution before and after a region of possibility is deleted, and shows\nthis cost is conserved as constraint rather than dissipated as noise. At the scale of\naccumulated history, a theory of measurement defines a debt that accumulates when\nthe rate of such costs exceeds a system\u2019s capacity to regenerate what they consume, with\nexplicit boundedness and collapse conditions. At the scale of civilizational and physical\nhistory, a field-theoretic account describes economies, institutions, and cosmological\nhistory alike as regions of accumulating entropy that saturate into structural plateaus.\nThis paper shows that the accumulation dynamics derive naturally from the event-scale\nformalism, while the identification of the event cost with the accumulation theory\u2019s\ngeneral admissibility-distortion metric is shown to be partial rather than complete: the\nevent-level cost realizes part of that metric, and the accumulation equation is exactly\nwhat a sum of such event costs becomes in continuous time, but a specific component\nof the distortion metric, damage to a system\u2019s capacity to regenerate distinctions at\nall, is left unpriced by the event theory\u2019s minimal model. The connection to the third,\nfield-theoretic scale is stated honestly as unfinished rather than claimed as complete.\nHaving established what is already unified and what is not, the paper turns to what is\nnot yet covered by any of the three: physical computation, engineering systems built\nto operate after real-time intervention becomes impossible, and legal and institutional\nmechanisms for allocating irrevocability. The contribution is therefore not a new theory\nof irreversibility but a precise account of how much of one already exists, a demonstra-\ntion of where it still needs to be extended, and an identification of the specific gap in\nthe hierarchy\u2019s own foundations that the extension will eventually need to close.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-20T22:59:09-03\nModDate:         2026-07-20T22:59:09-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       157116 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260720225909-03'00'\nModDate:         D:20260720225909-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       157116 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

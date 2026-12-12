@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "449825f8bbb46fd8d15368dfce71aef6bd528630af861f2213f0a4ea8e805d24",
+  "size_bytes": 101622,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-02-12T08:44:44Z",
+  "modification_date": "2026-02-12T08:44:44Z",
+  "raw_creation_date": "D:20260212084444Z",
+  "raw_modification_date": "D:20260212084444Z",
+  "pages": "12",
+  "first_page_text": "        The Politics of Oracle-Free Evaluation:\nConstraint, Generativity, and the Problem of Validation\n\n                                        Flyxion\n\n                                  February 12, 2026\n\n\n                                       Abstract\n\n    Recent proposals for \u201coracle-free\u201d evaluation of mathematical reasoning, most promi-\nnently Consequence-Based Utility (CBU), seek to validate candidate solutions without\naccess to ground-truth answers by measuring their ability to generate correct reasoning\nacross curated neighborhoods of related problems (Son et al., 2026). These approaches\nreplace verification by correspondence with verification by generativity. While techni-\ncally innovative, this substitution encodes substantive epistemological commitments. It\npresumes that structural fertility within a formal manifold can function as a proxy for\ncorrectness, and that validation may be relocated from shared disciplinary practices into\ncomputational infrastructures.\n    This essay argues that consequence-based validation is reliable only within closed\nformal domains and becomes systematically biased when extended to open, physically\ninstantiated, or temporally evolving systems. I introduce the notion of constraint-indexed\ncorrectness, according to which the validity of an explanation is determined not merely\nby inferential propagation but by its stability under transformations imposed by physical\nlaw, scale transition, measurement, and historical evolution. The analysis situates CBU\nwithin a longer history of shifts from correspondence to operational adequacy (Kuhn,\n1962; Lakatos, 1976; Hacking, 1983) and examines how contemporary platform-centered\ninfrastructures reshape what counts as knowledge (Lessig, 1999; Marres, 2017).\n    Rather than rejecting consequence-based reasoning outright, the paper proposes\na hybrid research program in which generative validation operates as an inner-loop\nheuristic embedded within outer-loop constraint tests. Such an approach restores what\nearlier philosophies of science treated as indispensable: friction with reality as the\nultimate arbiter of explanation.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-02-12T08:44:44Z\nModDate:         2026-02-12T08:44:44Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       101622 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260212084444Z\nModDate:         D:20260212084444Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       101622 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

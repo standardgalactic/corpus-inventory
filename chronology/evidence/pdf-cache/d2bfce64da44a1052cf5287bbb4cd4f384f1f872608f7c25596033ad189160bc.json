@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d2bfce64da44a1052cf5287bbb4cd4f384f1f872608f7c25596033ad189160bc",
+  "size_bytes": 245160,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-16T20:46:47-04",
+  "modification_date": "2025-12-16T20:46:47-04",
+  "raw_creation_date": "D:20251216204647-04'00'",
+  "raw_modification_date": "D:20251216204647-04'00'",
+  "pages": "51",
+  "first_page_text": "                       Intelligence Under Constraint:\n             Construction, Legibility, and Boundary Conditions\n                                                  Flyxion\n\n                                           December 16, 2025\n\n\n                                                  Abstract\n\n          Contemporary discussions of intelligence, both biological and artificial, are dominated by per-\n      formance metrics, representational models, and optimization-based framings. These approaches\n      obscure a more fundamental question: what structural conditions must remain invariant for\n      intelligence to persist, generalize, and survive exposure under reuse?\n          This essay develops a constraint-first account of intelligence grounded in construction his-\n      tory, invariant-preserving abstraction, modularity, and refusal. Intelligence is treated not as\n      a static capacity or a bundle of skills, but as a mode of regulated interaction with an envi-\n      ronment, mediated by semi-permeable boundaries. Drawing on biological membranes, cortical\n      synchronization, evolutionary redundancy, operating system privilege separation, and formal\n      mathematical structure, the essay argues that mature intelligence necessarily regulates its own\n      legibility.\n          On this view, refusal is not an ethical afterthought but a constitutive operation; abstraction\n      is compression under lawful transformation; and responsible publication requires effort-gated\n      legibility rather than secrecy or unrestricted openness. The form of the argument enacts these\n      claims by requiring cumulative discipline rather than extractable instruction.\n\n\n1    Introduction\nThere is a persistent expectation, in both technical and public discourse, that intelligence should\nbe immediately legible. Explanations should be compressible, systems should be reproducible,\nand ideas should be deployable without extended reconstruction. Within artificial intelligence\nresearch, this expectation appears as benchmark-driven evaluation, architectural recipes, and the\npresumption that progress consists primarily in scaling or optimization. In broader intellectual\nculture, it appears as demands for accessibility, summarizability, and rapid dissemination.\n    This essay begins from the claim that this expectation is not neutral. It functions as a selection\npressure that privileges shallow correctness, discourages cumulative reasoning, and systematically\nerodes the very properties that make intelligence general rather than brittle. Ideas that survive\nsuch environments do so not because they are structurally robust, but because they are easily\nparaphrased, weakly constrained, or trivially recontextualized.\n    The central thesis advanced here is that intelligence is best understood not as a set of capabilities\nor representations, but as construction under constraint. To be intelligent is to build structures\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-16T20:46:47-04\nModDate:         2025-12-16T20:46:47-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           51\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       245160 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251216204647-04'00'\nModDate:         D:20251216204647-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           51\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       245160 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

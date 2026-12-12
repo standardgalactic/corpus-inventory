@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "036a0ada48ec413c33764d28086084ab9e7d81f6944069c105372961dba6963e",
+  "size_bytes": 334861,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-03-07T15:15:12Z",
+  "modification_date": "2026-03-07T15:15:12Z",
+  "raw_creation_date": "D:20260307151512Z",
+  "raw_modification_date": "D:20260307151512Z",
+  "pages": "34",
+  "first_page_text": "                  Introducci\u00f3n a Spherepop\n               Un c\u00e1lculo de historia de eventos\n                                        Flyxion\n                                7 de marzo de 2026\n\n\n                                        Resumen\n    Este ensayo introduce Spherepop, un marco conceptual, visual y formal basado en\neventos irreversibles para construir significado, identidad y computaci\u00f3n. A diferencia\nde muchos sistemas matem\u00e1ticos y computacionales que parten de estados, conjuntos\no axiomas atemporales, Spherepop comienza con eventos que ocurren una sola vez,\nmodifican el espacio de posibilidades posteriores y dejan un historial auditable. Bajo\nesta perspectiva, la estructura no se supone previamente dada sino que emerge de la\nacumulaci\u00f3n hist\u00f3rica de acciones.\n    El enfoque propone una forma de mereolog\u00eda constructiva basada en la historia,\ndonde las relaciones parte-todo se forman gradualmente conforme ocurren eventos que\nintegran nuevos componentes en estructuras existentes. De esta manera, la identidad\nde los objetos no se define por pertenencia abstracta ni por propiedades intr\u00ednsecas\naisladas, sino por el historial de eventos que los ha producido. Dos entidades se consideran\nid\u00e9nticas si comparten exactamente el mismo historial de eventos que les dio origen.\n    Adem\u00e1s de su formulaci\u00f3n conceptual, Spherepop se presenta como un lenguaje\nvisual de \u00e1mbitos anidados representados por burbujas que se eval\u00faan expl\u00edcitamente.\nEste lenguaje hace visibles relaciones que con frecuencia permanecen impl\u00edcitas en otros\nsistemas formales, como el alcance, el orden de evaluaci\u00f3n y las dependencias hist\u00f3ricas\nentre eventos. El resultado es un marco capaz de describir sistemas donde la historia\nirreversible desempe\u00f1a un papel fundamental.\n    El ensayo desarrolla estas ideas de manera gradual. Primero se introducen ejemplos\ncotidianos que ilustran c\u00f3mo los eventos irreversibles generan estructura y significado\nen contextos ordinarios de la vida diaria. Posteriormente se formalizan estas intuiciones\nmediante definiciones matem\u00e1ticas y derivaciones que muestran c\u00f3mo pueden surgir\nsistemas complejos a partir de la acumulaci\u00f3n de eventos hist\u00f3ricos sin recurrir a\npertenencia global ni a comprensi\u00f3n irrestricta.\n\n\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-03-07T15:15:12Z\nModDate:         2026-03-07T15:15:12Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       334861 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260307151512Z\nModDate:         D:20260307151512Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       334861 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

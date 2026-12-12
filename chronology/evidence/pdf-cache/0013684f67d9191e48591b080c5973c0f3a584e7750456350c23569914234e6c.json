@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0013684f67d9191e48591b080c5973c0f3a584e7750456350c23569914234e6c",
+  "size_bytes": 107271,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20210609)",
+  "creation_date": "2025-09-18T22:12:06-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20250918221206-02'00'",
+  "raw_modification_date": null,
+  "pages": "11",
+  "first_page_text": "Divided We Stand: RSVP and the Limits of Coherence\n                   in AI Safety\n                                             Flyxion\n                                     September 18, 2025\n\n\n                                             Abstract\n          This article situates the Relativistic Scalar Vector Plenum (RSVP) framework\n      within current debates on artificial intelligence safety. It contrasts Eliezer Yudkowsky\n      and Nate Soares\u2019s book If Anyone Builds It, Everyone Dies [Yudkowsky and Soares,\n      2025] with critiques by Scott Alexander [Alexander, 2025], Clara Collier [Collier, 2025],\n      and Robin Hanson [Hanson, 2024]. The analysis highlights RSVP\u2019s distinctive con-\n      tribution: resilience through entropy-respecting diversity. Where the Machine Intelli-\n      gence Research Institute (MIRI) emphasizes singular clarity and diamond-hard priors,\n      RSVP insists that survival depends on recursive adaptability, re-bubbling, and disper-\n      sion across scalar, vector, and entropic fields (\u03a6, v, S). Building on foundational ther-\n      modynamic and quantum theories [Jacobson, 1995, Verlinde, 2011, Barandes, 2022],\n      RSVP offers a unified architecture for physics, cognition, and governance, providing a\n      counterpoint to MIRI\u2019s over-coherent worldview.\n\n\n\nContents\n1 Introduction                                                                                    2\n\n2 The Core Framework                                                                              3\n\n3 Beyond the Core Framework                                                                       3\n  3.1 Topological Domain . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            3\n  3.2 Quantum Domain . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            4\n  3.3 Ethical Domain . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          4\n  3.4 Socio-Political Domain . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          4\n  3.5 Integrative Closure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         4\n\n4 Comparative Frameworks                                                                          5\n  4.1 Incrementalism vs. Radical Clarity . . . . . . . . . . . . . . . . . . . . . . .            5\n  4.2 Parables and Archetypes . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           5\n  4.3 The Problem of Non-Update (Collier\u2019s Critique) . . . . . . . . . . . . . . . .              5\n  4.4 Implications for Governance . . . . . . . . . . . . . . . . . . . . . . . . . . .           5\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20210609)\nCreationDate:    2025-09-18T22:12:06-02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       107271 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20210609)\nCreationDate:    D:20250918221206-02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       107271 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

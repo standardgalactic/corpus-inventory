@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "89179bc3b384226ec4b3ac9c7acc676f41935c1013981d2cc7e9ab8129c6a036",
+  "size_bytes": 190263,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-03-16T16:29:33Z",
+  "modification_date": "2026-03-16T16:29:33Z",
+  "raw_creation_date": "D:20260316162933Z",
+  "raw_modification_date": "D:20260316162933Z",
+  "pages": "39",
+  "first_page_text": "      Steam-Formed Cellulose Domes:\nMorphogenetic Construction Using Intermittent\n              Steam Inflation\n    and Magnet-Directed Reinforcement\n\n                                    Flyxion\n\n                                 March 16, 2026\n\n                                    Abstract\n\n    This paper proposes a morphogenetic construction method for lightweight\n architectural shells using steam-inflated cellulose composites and magnetically\n guided reinforcement networks. The technique begins with a flexible membrane\n coated in cellulose slurry anchored to a perimeter ring. Intermittent steam\n pulses inflate the membrane while heat drives evaporation and fiber alignment.\n During inflation, reinforcement cables embedded with magnetically responsive\n nodes are guided by an external magnetic field, producing differentiated\n ribbing that stabilizes the emerging shell.\n    Unlike conventional dome construction, which relies on rigid formwork\n or prefabricated elements, the proposed method allows geometry to emerge\n from coupled pressure, material transport, and reinforcement guidance. The\n resulting structure behaves as a ribbed cellulose shell whose strength derives\n from curvature, fiber alignment, and embedded tension members.\n    A simplified mathematical model is presented describing shell evolution\n under pulsed pressure, cable tension, and magnetic steering. The model\n illustrates how rib networks arise naturally from anisotropic reinforcement\n during the inflation process.\n    Because the primary materials consist of plant fiber, water, and heat, the\n method may offer a pathway toward low-energy, biodegradable construction.\n Potential applications include temporary shelters, ecological pavilions, and\n distributed fabrication systems in resource-constrained environments.\n\n\n\n\n                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-03-16T16:29:33Z\nModDate:         2026-03-16T16:29:33Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       190263 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260316162933Z\nModDate:         D:20260316162933Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       190263 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

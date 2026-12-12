@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8402ea604658f8becae8827244baf27632cf94de9ff689cf7e4ab0ba9191c777",
+  "size_bytes": 168478,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-08T21:54:54-03",
+  "modification_date": "2026-07-08T21:54:54-03",
+  "raw_creation_date": "D:20260708215454-03'00'",
+  "raw_modification_date": "D:20260708215454-03'00'",
+  "pages": "13",
+  "first_page_text": "Diagnostic Coordinates and the Time of Repair:\n A Correction to the Anti-Alignment Theorem\n\n                                       Flyxion\n\n                                      July 2026\n\n\n                                       Abstract\nHistory Before Function\u2019s Anti-Alignment Theorem shows that the most efficient\ncompression of a history into an operator generically maximizes repair entropy,\ndiscarding the diagnostic surplus needed to repair the operator later. This note\nargues that the theorem, as stated, carries an unexamined assumption: that the trace\nevaluated at compression time and the trace available at repair time coincide. Four\ncases separate origin from availability. A folk recipe compressed from decades of\ntrial and error never retains the coordinates at all. A theory-first legacy codebase\nretains them at design time and loses them passively through transmission. An\nerror-correcting decoder retains coordinates sufficient for an assumed fault space\nand silently misapplies them, with full confidence, to faults outside that scope. A\nDRAM cell would lose its coordinates on a fixed physical schedule but does not,\nbecause a scheduled, active process continually regenerates them. Together these\ncases motivate diagnostic coordinate availability D(O, t; E), evaluated at the time\nof repair and relative to a stated fault space, as the operative variable, with history-\nfirst compression, transmission decay, scope mismatch, and absence of maintenance\nstanding as four distinct mechanisms by which D can fail rather than four different\nphenomena requiring separate theories. A further distinction, drawn from the\ndifference between working within an accepted framework and adopting a new one,\nseparates vertical repair, which recovers or extends coordinates already representable\nin an operator\u2019s diagnostic vocabulary, from horizontal repair, which requires a\ncoordinate type that vocabulary never contained; the altitude recipe\u2019s eventual\nresolution is shown to be horizontal rather than a case of restored availability. The\ncentral claims are stated as conjectures, and a stripped-documentation test case\ndesigned to isolate origin from availability directly is proposed and left unrun.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-08T21:54:54-03\nModDate:         2026-07-08T21:54:54-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       168478 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260708215454-03'00'\nModDate:         D:20260708215454-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       168478 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

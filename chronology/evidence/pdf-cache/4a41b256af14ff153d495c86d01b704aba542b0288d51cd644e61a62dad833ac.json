@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4a41b256af14ff153d495c86d01b704aba542b0288d51cd644e61a62dad833ac",
+  "size_bytes": 130177,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-01-10T13:04:44Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260110130444-00'00'",
+  "raw_modification_date": null,
+  "pages": "30",
+  "first_page_text": "                Gallery Before Feed:\nWhy Engagement-Optimized Interfaces Destroy Coherence\n   and How Merge-Aware Systems Restore Meaning\n                                               Flyxion\n\n                                         January 10, 2026\n\n\n                                               Abstract\n\n     Social media platforms increasingly present themselves as neutral infrastructures for expres-\n sion, memory, and social connection. Yet their dominant architectural form\u2014the engagement-\n optimized feed\u2014systematically undermines these functions. Users who attempt to treat timelines\n as galleries, archives, portfolios, or coherent identity surfaces encounter persistent interface intru-\n sions, forced duplication, semantic fragmentation, and non-consensual content insertion. These\n failures are commonly attributed to poor interface design, inadequate moderation, or misaligned\n recommendation algorithms. This paper argues instead that they are necessary consequences of\n feed-based architectures that collapse semantic objects, events, projections, and interaction states\n into a single irreversible stream.\n     We develop a gallery-first, merge-aware alternative grounded in event-sourced semantics, ex-\n plicit object identity, and lossless consolidation. In contrast to feed architectures\u2014where posts\n function as ephemeral, feed-ordered atoms\u2014gallery-first systems treat images, texts, and other\n artifacts as persistent semantic objects referenced by events over time. By separating objects\n from events, treating feeds as projections rather than sources of truth, and formalizing merge\n as a first-class operation, the proposed architecture permits repetition without fragmentation,\n resurfacing without duplication, and accumulation without semantic drift. Meaning strengthens\n through revisitation rather than dissolving through recontextualization.\n     The paper situates this architectural critique within three complementary theoretical frame-\n works. First, conceptual blending theory (Fauconnier and Turner 2002; Turner 2014) explains\n how humans generate meaning through the integration of multiple mental spaces. We show that\n engagement-driven platforms inadvertently instantiate unconstrained blending as infrastructure,\n turning feeds into perpetual blend spaces in which identity cannot stabilize. Second, remix cul-\n ture (Lessig 2008; Manovich 2001) clarifies how contemporary platforms privilege propagation\n and transformation at the expense of archival integrity. We argue that while remix logic is pro-\n ductive as a creative paradigm, it fails catastrophically as a memory substrate. Third, cognitive\n theories of analogy and essence recognition (Hofstadter and Sander 2013) illuminate why instance-\n bound representations prevent meaning from consolidating: when systems fail to acknowledge\n that multiple surface encounters refer to the same underlying essence, repetition produces noise\n rather than understanding.\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-01-10T13:04:44Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           30\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       130177 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260110130444-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           30\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       130177 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

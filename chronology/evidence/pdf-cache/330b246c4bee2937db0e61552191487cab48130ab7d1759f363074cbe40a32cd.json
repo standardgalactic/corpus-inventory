@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "330b246c4bee2937db0e61552191487cab48130ab7d1759f363074cbe40a32cd",
+  "size_bytes": 174287,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-10T21:18:44-03",
+  "modification_date": "2026-08-10T21:18:44-03",
+  "raw_creation_date": "D:20260810211844-03'00'",
+  "raw_modification_date": "D:20260810211844-03'00'",
+  "pages": "20",
+  "first_page_text": "Monotonic Continuation: Intelligence Across Unequal\n                   Timescales\n                                          Flyxion\n                                   Independent Researcher\n\n                                        August 2026\n\n\nI. The Mistake of Equating Intelligence with Speed\nThere is an old observation from interface design worth recovering here: a system did not\nneed to be fast everywhere to feel fast. It needed only to be fast at the point where a human\nwas waiting on it. Everything behind that point could take as long as it needed to take,\nprovided the interface did not make the human wait for it.\n     Artificial systems inherit this constraint, but they also invert it in a way the original\nobservation did not anticipate. Latency is not one thing. An interaction has a latency \u2014\nhow long before something responds at all. A deliberation has a latency \u2014 how long before\na considered judgment is reached. A resolution has a latency \u2014 how long before a question\nis actually settled, as opposed to merely answered. These three need not move together, and\nthe assumption that they should is where the trouble starts.\n     Low interaction latency is close to an unqualified good; a system that leaves a person\nwaiting for acknowledgment is failing at something basic. But low resolution latency is\nnot obviously good at all. A question resolved instantly is sometimes a question resolved\ncorrectly and quickly. It is just as often a question that has been forced to closure before the\ncomputation its answer required had time to occur. An instantaneous answer to a ques-\ntion that needed deliberation is not evidence of intelligence. It is evidence that something\nupstream refused to let deliberation latency and interaction latency come apart.\n     This is the mistake the title names. Speed is not a single axis a system can be more\nor less good at. A system can be immediately responsive and, at the very same moment,\nstill working on something difficult \u2014 provided its architecture allows the two to run at\ndifferent rates rather than forcing every question through the same clock.\n\n\nII. One Intelligence, Several Clocks\nIf interaction latency and resolution latency can legitimately differ, the architectural ques-\ntion is what makes that difference possible. The answer is that the different latencies do\nnot have to be produced by a single synchronous process asked to do everything at once.\nThey can instead be produced by several processes, running on several clocks, that remain\nparts of one continuing intelligence rather than an interaction layer bolted onto a separate\nreasoning layer.\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-10T21:18:44-03\nModDate:         2026-08-10T21:18:44-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       174287 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260810211844-03'00'\nModDate:         D:20260810211844-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       174287 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

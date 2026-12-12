@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c679dc42ab78ac0b494d4d0945c7d33b0657e075117d49796d53c0a0295c6b00",
+  "size_bytes": 274781,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20250410)",
+  "creation_date": "2025-09-27T20:59:54-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20250927205954-03'00'",
+  "raw_modification_date": null,
+  "pages": "44",
+  "first_page_text": "      The Bicameral Illusion: Spectral Attractors and\n               Autoregressive Cognition\n\n                                           Flyxion\n\n                                    September 27, 2025\n\n                                           Abstract\n         The bicameral mind is not a vanished neurological stage but a culturally rein-\n     forced illusion of dual selves. Cognitive asymmetries (leftedness/rightedness) emerge\n     as spectral attractors in RSVP fields. This paper formalizes a model showing how war-\n     bling activates leftedness, while going with the flow realizes rightedness, integrating\n     autoregressive cognition and implications for psychology, anthropology, philosophy,\n     and AI. Drawing on recent critiques and extensions of Jaynes\u2019s theory, we explore its\n     intersections with modern neuroscience, including amplitwistor cascades and ther-\n     modynamic constraints like Landauer distances.\n\n\n1   Introduction\nJulian Jaynes\u2019s provocative thesis of the bicameral mind [Jaynes, 1976] proposed that\nearly human consciousness was structured as a division between a \u201cspeaking\u201d hemi-\nsphere and a \u201clistening\u201d hemisphere, such that commands experienced as auditory hal-\nlucinations guided behavior. This framework, though influential, has faced enduring\ncriticism. Neuroscientific evidence does not support a discrete bicameral phase in hu-\nman brain evolution [McVeigh, 2018], and anthropological records suggest far greater\ncultural and cognitive continuity than Jaynes\u2019s model implies. For instance, critiques\nhighlight the lack of in-depth understanding leading to weak arguments, as noted by\nthe Julian Jaynes Society [jay, 2025]. Reddit discussions point to the theory\u2019s focus on\nleft-right brain differences, but emphasize its dismissal in philosophy due to lack of em-\npirical support [red, 2024]. Medium reviews call it a myth, appreciating its creativity\nbut questioning its scientific validity [Seltzer, 2022]. The Julian Jaynes Society poses ten\nquestions critics fail to answer, defending the theory\u2019s explanatory power [jay, 2019].\nA PMC article discusses its implications for understanding auditory hallucinations in\nschizophrenia [Frontiers in Psychology, 2021]. Slate Star Codex praises its brilliance de-\nspite flaws [Alexander, 2020]. Quora users note Jaynes addressed many criticisms in\nhis afterword [quo, 2023]. ResearchGate compiles critiques and responses [res, 2021].\nHacker News reappraises the theory after 30 years [hac, 2018].\nNevertheless, the central phenomenological puzzle persists: why do so many cultures\nreport inner voices, divine commands, or dialogical forms of thought? Recent X posts\nreflect ongoing interest, with users recommending the book for its insights into con-\nsciousness and decision-making stress [Baal-\ufffd\ufffd\ufffd, 2025, Society, 2025].\nWe suggest that Jaynes\u2019s intuition is best understood not as an evolutionary stage but\nas a cognitive illusion of duality. In this view, the bicameral mind is not an architec-\ntural fact but a recurrent experiential stance stabilized by cultural metaphors, bodily\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    2025-09-27T20:59:54-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           44\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       274781 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    D:20250927205954-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           44\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       274781 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

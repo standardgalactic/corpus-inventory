@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b6df85830b3209d96c073fe2f7c951c09204f89a6b247246c2f7aed60e47138c",
+  "size_bytes": 200401,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-05T20:57:39-03",
+  "modification_date": "2026-07-05T20:57:39-03",
+  "raw_creation_date": "D:20260705205739-03'00'",
+  "raw_modification_date": "D:20260705205739-03'00'",
+  "pages": "11",
+  "first_page_text": "                        The Threshold of Deferral\n                 A Crossover Theorem for Maintenance and Repair\n\n                                            Flyxion\n\n                                              2026\n\n\n                                            Abstract\n    This essay distinguishes continuous maintenance from discontinuous repair and derives a\ncrossover condition governing when deferred correction becomes more costly than distributed\nintervention. Under compounding deviation dynamics and convex correction costs, maintenance\nand repair occupy distinct operational regimes separated by a threshold of deferral. The central\nresult is a separation between two questions usually run together. Whether a deferral window\nopens immediately is governed entirely by the ratio of fixed overheads \u2014 continuous monitoring\ncost against per-event repair-initiation cost \u2014 independent of how fast deviation compounds or\nhow convex correction cost is. Whether a deferral window can open later, under the opposite\noverhead ratio, is governed instead by a second, purely geometric comparison against a critical\nrepair-overhead value built from the location of the cost differential\u2019s own unconstrained mini-\nmum. Together these two comparisons yield a complete, exhaustive classification of deferral\nregimes, including the fact \u2014 not obvious in advance \u2014 that late-opening deferral windows\nare finite intervals rather than permanent cutovers. This essay is a short companion to Recursive\nContinuation, refining the repair capacity term Rt of that essay\u2019s admissibility apparatus into its\ncontinuous (maintenance) and discontinuous (repair) constituents, and is intended to be read\nalongside it.\n\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-05T20:57:39-03\nModDate:         2026-07-05T20:57:39-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       200401 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260705205739-03'00'\nModDate:         D:20260705205739-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       200401 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

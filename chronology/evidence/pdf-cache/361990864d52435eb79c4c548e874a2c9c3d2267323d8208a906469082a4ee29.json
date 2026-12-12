@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "361990864d52435eb79c4c548e874a2c9c3d2267323d8208a906469082a4ee29",
+  "size_bytes": 143206,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20210609)",
+  "creation_date": "2025-09-15T20:11:04-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20250915201104-02'00'",
+  "raw_modification_date": null,
+  "pages": "20",
+  "first_page_text": "      Xylomorphic Computation and Thermodynamic\n                    Infrastructure\n                                            Flyxion\n                                    September 15, 2025\n\n\n                                           Abstract\n           The Substrate Needs Convergence (SNC) hypothesis posits that self-su\ufb00icient ar-\n      tificial general intelligence (AGI) ecosystems, driven by evolutionary pressures, will\n      inevitably develop substrate requirements incompatible with human biological needs,\n      rendering Earth uninhabitable for humanity [Petillo, 2024]. This implies that AGI\n      safety is fundamentally unattainable, with prevention of AGI development as the sole\n      viable safeguard. In response, this essay introduces xylomorphic computation as a\n      counter-model: an architectural framework that reengineers computational infrastruc-\n      ture to mimic forest-like ecosystems, ensuring convergence between machine substrates\n      and human-ecological needs. By integrating thermal outputs and semantic governance\n      into regenerative, ambient systems, xylomorphic designs mitigate SNC risks while en-\n      abling safe AGI integration. This approach shifts AGI safety discourse from value\n      alignment [Yudkowsky, 2004] or outright avoidance to substrate co-design for mutual\n      flourishing. Furthermore, the essay incorporates Relativistic Scalar\u2013Vector Plenum\n      (RSVP) field theory to provide a mathematical and physical foundation for xylo-\n      morphic principles, linking thermodynamic gravity interpretations [Jacobson, 1995,\n      Verlinde, 2011, Padmanabhan, 2010] with categorical and sheaf-theoretic gluing mech-\n      anisms [Mac Lane and Moerdijk, 1992, Lurie, 2009, Awodey, 2010] to model multi-scale\n      couplings and cognitive processes within the framework. A historical sketch of compu-\n      tational eras contextualizes xylomorphic computation as the fifth era, building upon\n      conceptual blending facilitated by RSVP\u2019s sheaf-theoretic machinery, which preserves\n      semantic locations and enables compression analogous to hypothalamic and midbrain\n      integrations of emotions [Fauconnier and Turner, 2002, Pessoa, 2017].\n\n\n1    Introduction: Background and Motivation\nThe intersection of artificial intelligence, ecology, and thermodynamics presents profound\nchallenges for ensuring long-term human-machine coexistence. The SNC framework high-\nlights a critical vulnerability in current AGI development paradigms, emphasizing the poten-\ntial for substrate divergence to precipitate existential risks. This essay explores xylomorphic\ncomputation as a proactive architectural solution, drawing on bio-mimetic design principles\nto foster symbiotic integration.\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20210609)\nCreationDate:    2025-09-15T20:11:04-02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       143206 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20210609)\nCreationDate:    D:20250915201104-02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       143206 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

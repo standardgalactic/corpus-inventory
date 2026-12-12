@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4dface13f8305081e3733a29b283d0aecdd0cd2d0d0b582696acad05e4edd0ec",
+  "size_bytes": 50910,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-13T01:45:00Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251213014500-00'00'",
+  "raw_modification_date": null,
+  "pages": "6",
+  "first_page_text": "             Attention as a Minimal Relational Interaction\n                in Entropy-Regulated Field Dynamics:\n                A Derived Geometric and BV-Theoretic Formulation of RSVP\n\n                                                  Flyxion\n\n                                           December 13, 2025\n\n\n                                                   Abstract\n\n         Attention mechanisms are commonly presented as architectural primitives motivated by em-\n     pirical performance. In this work, we show that attention instead arises as a structurally inevitable\n     interaction within a broad class of entropy-regulated relational field theories. Working within\n     the Relativistic Scalar\u2013Vector\u2013Plenum (RSVP) framework, we identify analyticity, relational in-\n     variance, controlled symmetry breaking, and bottlenecked mediation as sufficient conditions\n     forcing attention to appear as the unique lowest-order nontrivial interaction.\n         We first establish this result at the level of effective field theory: under permutation-equivariant\n     dynamics with implicit entropy, the minimal admissible interaction is quartic and coincides\n     with self-attention. We then lift the construction to a derived moduli stack of RSVP configura-\n     tions, equipped with a canonical shifted symplectic structure. In this setting, attention emerges\n     as the universal cotangent lift of relational coupling maps. Finally, we formulate the theory in\n     the Batalin\u2013Vilkovisky (BV) formalism and show that the minimal BRST-invariant interacting\n     term satisfying the classical master equation is precisely the attention interaction.\n         By making entropy explicit, we further demonstrate that attention is a phase-dependent phe-\n     nomenon: it collapses, sparsifies, or deforms when entropy gradients, constraints, or symmetry\n     regimes change. Attention is thus characterized not as an architectural convenience, but as a\n     renormalizable interaction in a derived, entropy-regulated field theory of structured computa-\n     tion.\n\n\n1   Introduction\nSelf-attention has become the dominant interaction mechanism in modern sequence models. De-\nspite its empirical success, its conceptual status remains ambiguous: attention is frequently treated\nas an engineered solution rather than as a consequence of deeper structural constraints.\n    The RSVP framework proposes a different starting point. It models cognition and computation\nas entropy-regulated field dynamics governed by relational invariance, symmetry breaking, and\nbottlenecked interaction channels. From this perspective, architectural mechanisms should not be\npostulated but derived as minimal interactions compatible with these constraints.\n    The purpose of this paper is to show that attention is precisely such a derived interaction. We\ndemonstrate that, under RSVP structural axioms, attention is the unique lowest-order nontrivial\n\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-13T01:45:00Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       50910 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251213014500-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       50910 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

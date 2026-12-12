@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e9ae9b8e3966dd0be8bb56a4afad554fea3ced4921509e0661ea2ded0f2e8b96",
+  "size_bytes": 138859,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-07T21:42:31-03",
+  "modification_date": "2026-07-07T21:42:31-03",
+  "raw_creation_date": "D:20260707214231-03'00'",
+  "raw_modification_date": "D:20260707214231-03'00'",
+  "pages": "12",
+  "first_page_text": "Histories Become Operators: Biological Notes on\n             Retained Admissibility\n\n                                        Flyxion\n\n                                       July 2026\n\n\n                                        Abstract\n This essay develops a companion argument to the Admissibility Program\u2019s account of\n continuation, occasioned by a public conversation between Michael Levin and Katrina\n Schleisman on memory, agency, and learning across biological and artificial systems.\n Its purpose is not to summarize that conversation but to place it against existing\n formal apparatus in this corpus: the Ecology of Distinctions\u2019 account of memory as\n preserved recoverability rather than storage, Recursive Continuation\u2019s Adaptation\n Hierarchy, and History Before Function\u2019s compression map, read together here under\n a reinterpretation this essay calls Histories Become Operators. The essay argues for\n three separations: trace is not storage, constraint is not determination, and robustness\n is not control, the first of these already established rather than newly derived, with\n the biological conversation serving as convergent confirmation. It then places two\n further cases against the Adaptation Hierarchy: a developmental case concerning\n genomic interpretation, placed cleanly at the state level, and a learning-theoretic\n case concerning causal emergence, whose level the essay leaves explicitly open,\n since the source\u2019s own warning against conflating parameter-level and rule-level\n revision applies directly to it and the deciding evidence is not yet public. The essay\n closes with a sharpened open question, under what conditions learning-induced\n revision inherits irreversibility from the history that produced it, noted to recur one\n level up the hierarchy in the Geometry of Witnesses\u2019 own unresolved dynamics\n of second-order repair; a candidate mechanism connecting Hoel\u2019s decomposition\n of causal emergence to the Ecology of Distinctions\u2019 Recoverability and Semantic\n Horizon Theorems and to History Before Function\u2019s Anti-Alignment Theorem; and a\n coda that steps outside the single-system frame, formalized through the Geometry of\n Witnesses\u2019 reconstruction redundancy and articulation-point apparatus, to describe\n a distinct, population-level case: what a lineage of continuers loses when the direct\n carriers of a history are mortal and finite.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-07T21:42:31-03\nModDate:         2026-07-07T21:42:31-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       138859 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260707214231-03'00'\nModDate:         D:20260707214231-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       138859 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

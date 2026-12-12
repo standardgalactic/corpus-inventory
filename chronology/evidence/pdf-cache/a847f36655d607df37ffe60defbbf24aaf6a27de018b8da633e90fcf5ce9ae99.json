@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a847f36655d607df37ffe60defbbf24aaf6a27de018b8da633e90fcf5ce9ae99",
+  "size_bytes": 210099,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-06-29T01:35:07Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260629013507-00'00'",
+  "raw_modification_date": null,
+  "pages": "55",
+  "first_page_text": "   Procedural Generation of Attention:\n Gaze Trajectories and the Grammar of\n                     Cinematic Space\n\n                                 Flyxion\n\n                         Independent Researcher\n\n                               June 2026\n\n\n                                 Abstract\n\n   We propose a formal theory of admissibility-guided traversal and use cin-\nema as its primary motivating example. The central claim is that designed\nsystems generate experience by shaping admissibility structures (X , A) that\nconstrain and guide trajectories through possibility spaces. A designer con-\nstructs (X , A); an observer generates a trajectory \u03b3 satisfying \u03b3(t + 1) \u2208\nA(\u03b3(t)); experience emerges from the properties of \u03b3 rather than from the\nterminal state \u03b3(T ) alone. This structure \u2014 which we call a traversal sys-\ntem \u2014 is instantiated by cinema, game design, musical composition, and\nmathematical proofs, among other systems.\n   In cinema, the state space is the visual fixation field t, and A is deter-\nmined by salience gradients, saccadic transport cost, and editing structure.\nWe show that the gaze density field evolves according to a Fokker\u2013Planck\nadvection-diffusion equation driven by the salience function, that camera\nmovement induces a vector-field coupling whose stability is governed by\nthe smooth pursuit threshold, and that classical editing conventions \u2014 the\n180-degree rule, eyeline matching, the 30-degree rule \u2014 emerge as approx-\nimate solutions to a re-acquisition minimization over gaze anchor density,\nderivable from perceptual principles without reference to narrative con-\nvention.\n\n                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-06-29T01:35:07Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           55\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       210099 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260629013507-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           55\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       210099 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

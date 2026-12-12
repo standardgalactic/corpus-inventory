@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "87e8872c01fb27e2a6b135fcd8d418ed26ab7f11df8912ebec5d712b2e337a4c",
+  "size_bytes": 339763,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-03-03T17:16:04Z",
+  "modification_date": "2026-03-03T17:16:04Z",
+  "raw_creation_date": "D:20260303171604Z",
+  "raw_modification_date": "D:20260303171604Z",
+  "pages": "24",
+  "first_page_text": "Spherepop as an Entropy-Decreasing\n       Rewriting Category:\n Axiomatic Foundations, Functorial\nGeometry, and the RSVP Embedding\n                                 Flyxion\n\n                             March 3, 2026\n\n\n                                 Abstract\n\n    We present a unified axiomatic treatment of the Spherepop framework,\n drawing on its instantiations as an event-history calculus, a typed func-\n tional language (SPC), an OS kernel semantics, and a geometric theory of\n coherence within the Relativistic Scalar-Vector Plenum (RSVP). The paper\n proceeds in four movements. First, we formalize the event-history calculus\n through five axioms\u2014sequential irreversibility, entropy monotonicity, a\n quartet of primitive morphisms (Pop, Refuse, Bind, Collapse), authority\n of history, and a collapse-induced identity relation\u2014and establish that the\n resulting category SP carries the structure of a strict monoidal category\n with an entropy functional. Second, we connect this to the Spherepop\n Calculus (SPC), showing that SPC\u2019s typed primitives (Sphere, Pop, Merge,\n Choice) correspond precisely to the generating morphisms of SP inter-\n preted in a presheaf topos enriched with the Giry distribution monad.\n Third, we construct a geometric realization functor F : SP \u2192 RSVP\n mapping option-spaces to smooth manifolds carrying scalar, vector, and en-\n tropy fields, and translating each primitive morphism into a localized field\n perturbation\u2014option-elimination becomes boundary sharpening, depen-\n dency binding becomes directed vector-field coupling, and quotient collapse\n becomes Wilsonian renormalization. Fourth, we characterize the deep\n structural asymmetry between the two frameworks: Spherepop accumu-\n lates constraint in a log-bound combinatorial system; RSVP redistributes\n coherence through continuous field dynamics. We conclude with open\n\n\n\n                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-03-03T17:16:04Z\nModDate:         2026-03-03T17:16:04Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       339763 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260303171604Z\nModDate:         D:20260303171604Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       339763 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

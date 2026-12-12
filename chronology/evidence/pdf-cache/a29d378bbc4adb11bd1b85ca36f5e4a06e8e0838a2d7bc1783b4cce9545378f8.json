@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a29d378bbc4adb11bd1b85ca36f5e4a06e8e0838a2d7bc1783b4cce9545378f8",
+  "size_bytes": 409970,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-05T22:41:58-03",
+  "modification_date": "2026-08-05T22:41:58-03",
+  "raw_creation_date": "D:20260805224158-03'00'",
+  "raw_modification_date": "D:20260805224158-03'00'",
+  "pages": "101",
+  "first_page_text": "         Constitutional Cybernetics\n\n     A Control-Theoretic Theory of Government\n\n                                     Flyxion\n\n                                 August 2026\n\n                                     Abstract\n\n   Government has traditionally been interpreted through the language of\nsovereignty, legitimacy, rights, authority, and political obligation. This mono-\ngraph proposes an alternative starting point. Rather than asking who ought\nto rule, it asks what any governing system must accomplish if it is to remain\ndynamically stable while preserving the future capacity of the society it gov-\nerns. The central thesis is that government is most naturally understood as a\ncybernetic system: a continuously operating process of observation, estimation,\nprediction, control, and revision acting upon an evolving social state. This claim\nis not merely metaphorical. The historical relationship between the words gov-\nernment and cybernetics derives from the common Greek root \u03ba\u03c5\u03b2\u03b5\u03c1\u03bd\ufffd\u03c4\u03b7\u03c2, the\nhelmsman or steersman, whose task is not domination but continual correction\nin response to changing conditions. Government is therefore reinterpreted not\nas the exercise of command but as the maintenance of viable trajectories through\nan uncertain environment.\n   This perspective shifts political analysis away from static institutional de-\nscriptions toward dynamic state-space models. Societies are represented as\ntrajectories rather than equilibrium points, legislation becomes the modifica-\ntion of constraint manifolds rather than the issuance of commands, and public\nadministration becomes an estimation-and-control problem carried out under\nsevere informational, computational, fiscal, legal, and temporal limitations. The\nfamiliar concepts of taxation, expenditure, regulation, constitutional law, judicial\nreview, markets, elections, and public administration emerge naturally as com-\nponents of a distributed feedback architecture rather than as isolated political\ninstitutions.\n   A central contribution of this framework is the introduction of fiscal reachability\n\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-05T22:41:58-03\nModDate:         2026-08-05T22:41:58-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           101\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       409970 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260805224158-03'00'\nModDate:         D:20260805224158-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           101\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       409970 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

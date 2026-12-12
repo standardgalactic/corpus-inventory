@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a574b27176e27d7e62a0b8d394546aef1f97324ce551435566810420389e9d6b",
+  "size_bytes": 201812,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-18T07:33:06Z",
+  "modification_date": "2025-12-18T07:33:06Z",
+  "raw_creation_date": "D:20251218073306Z",
+  "raw_modification_date": "D:20251218073306Z",
+  "pages": "4",
+  "first_page_text": "Authoritative History and the Limits of Autoregressive Intelligence\n                                                   Flyxion\n\n                                              December 2025\n\n\n                                                   Abstract\n\n          We present a formal account of why purely autoregressive systems fail to sustain long-horizon\n      coherence, and what architectural structure is required to do so. The central claim is that\n      intelligence requires an authoritative internal history: a deterministic, invariant-preserving record\n      of committed events against which future actions are evaluated. Autoregressive models generate\n      fluent views without commitment and therefore exhibit unavoidable drift under intervention,\n      counterfactual reasoning, or delayed consequences.\n          We formalize autoregressive generation as a view-only sequential conditioning process and\n      show that, under mild mismatch assumptions, invariant violations accumulate inevitably with\n      horizon length. We then introduce invariant-gated event logs as a minimal constructive substrate\n      for coherence, grounding, and refusal. Finally, we show that world models, structural constraint\n      systems, and event logs are equivalent instances of a single abstract class of invariant-preserving\n      transition systems. Efficiency and automaticity arise through compilation of validated transitions\n      rather than relaxation of constraints. The resulting framework clarifies the architectural limits\n      of scale-driven fluency and provides a principled foundation for planning and safety.\n\n\n1    Introduction\nLarge autoregressive models exhibit remarkable surface competence across language, vision, and\ncode. They generate coherent text, synthesize images, and produce executable programs. Nev-\nertheless, these systems fail systematically in settings that require stable reasoning across time,\nexplicit intervention, or counterfactual dependence. Common failure modes include brittle tool use,\nincoherent long-horizon plans, and confident violations of physical, logical, or syntactic constraints.\n    Such failures persist even as model scale, training data, and optimization procedures improve.\nThis persistence suggests that the limitation is not merely contingent on insufficient capacity or data\ncoverage. Instead, it reflects a structural property of autoregressive generation itself. Autoregressive\nsystems extend sequences by conditioning on prior outputs, producing locally plausible continuations\nwithout committing to their consequences. They lack an internal distinction between hypothetical\nextension and irreversible update.\n    This paper argues that the absence of authoritative internal history is the critical limitation.\nSystems that act in the world must distinguish between tentative proposals and committed events.\nWithout this distinction, illegal or incoherent actions cannot be rendered impossible, only unlikely.\nOver extended horizons, even small probabilities of violation accumulate into near certainty.\n\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-18T07:33:06Z\nModDate:         2025-12-18T07:33:06Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       201812 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251218073306Z\nModDate:         D:20251218073306Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       201812 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c11b7ceccf7faf151be159a0f1177f66dc800f675a494bda77b1124f2c4ddc0c",
+  "size_bytes": 360094,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Geometry as Computational Infrastructure",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-21T17:34:09-03",
+  "modification_date": "2026-07-21T17:34:09-03",
+  "raw_creation_date": "D:20260721173409-03'00'",
+  "raw_modification_date": "D:20260721173409-03'00'",
+  "pages": "100",
+  "first_page_text": "Geometry as Computational\n     Infrastructure\n A Study of Coordinate Systems, Admissibility,\n      and the Sphere as Recurring Chart\n\n\n\n\n                   Flyxion\n             Independent Researcher\n\n\n\n\n           An Undergraduate Textbook\n\n\n                  July 21, 2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Geometry as Computational Infrastructure\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-21T17:34:09-03\nModDate:         2026-07-21T17:34:09-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           100\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       360094 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Geometry as Computational Infrastructure\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260721173409-03'00'\nModDate:         D:20260721173409-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           100\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       360094 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ff2f959d6c471b17a7b77272300271a7407cf8c7234ae72a1b9df30c9fbbf001",
+  "size_bytes": 145529,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-03-29T10:23:23Z",
+  "modification_date": "2026-03-29T10:23:23Z",
+  "raw_creation_date": "D:20260329102323Z",
+  "raw_modification_date": "D:20260329102323Z",
+  "pages": "15",
+  "first_page_text": "    Developer Lifecycles and Language Ecosystem\n               Dynamics on GitHub:\n     A Large-Scale Analysis of a Follow Network\n                                        Flyxion\n                                   March 29, 2026\n\n\n                                        Abstract\n          We present a large-scale empirical analysis of developer activity on GitHub\n      using a dataset constructed from a follow network exceeding one million\n      accounts. Unlike prior work focused on repositories, this study adopts a\n      developer-centered perspective, tracking activity lifecycles at the level of\n      individual users. Using metadata collected via the GitHub GraphQL API, we\n      classify accounts as active or inactive based on recent commit activity and\n      associate each developer with a primary programming language inferred from\n      their most recently updated repository. Analysis of approximately 370,000\n      accounts reveals a characteristic developer activity half-life of approximately\n      ten years, strong variation in activity across programming language ecosystems,\n      and evidence of generational turnover in software ecosystems. These findings\n      provide a quantitative framework for understanding the temporal structure of\n      developer participation in open source systems.\n\n\n1    Introduction\nThe growth of open source software has transformed software development into a\nlarge-scale, globally distributed process. GitHub, as one of the central platforms for\nthis activity, provides an unprecedented observational window into developer behav-\nior, collaboration patterns, and the evolution of programming language ecosystems.\n    Most empirical studies of GitHub rely on repository-centric datasets such as\nGitHub Archive or BigQuery mirrors. While these datasets capture detailed event\nhistories, they primarily describe artifacts rather than actors. As a result, they\nprovide limited insight into the lifecycle of individual developers.\n    This paper adopts a complementary perspective by analyzing GitHub as a popu-\nlation of developers. Rather than tracking repositories, we track users: their entry\ninto the system, their persistence over time, and their association with programming\nlanguage ecosystems. The central questions we address concern what fraction of\ndevelopers remain active over time, whether there is a characteristic lifetime of\ndeveloper activity, how activity varies across programming language ecosystems, and\nwhat structural patterns emerge at scale. To answer these questions, we construct\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-03-29T10:23:23Z\nModDate:         2026-03-29T10:23:23Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       145529 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260329102323Z\nModDate:         D:20260329102323Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       145529 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

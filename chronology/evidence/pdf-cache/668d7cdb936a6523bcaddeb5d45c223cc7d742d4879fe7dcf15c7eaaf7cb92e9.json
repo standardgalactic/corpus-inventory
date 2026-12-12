@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "668d7cdb936a6523bcaddeb5d45c223cc7d742d4879fe7dcf15c7eaaf7cb92e9",
+  "size_bytes": 145796,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-29T06:14:23Z",
+  "modification_date": "2025-12-29T06:14:23Z",
+  "raw_creation_date": "D:20251229061423Z",
+  "raw_modification_date": "D:20251229061423Z",
+  "pages": "19",
+  "first_page_text": "    Irreversibility as Structure: A Scalar\u2013Vector\u2013Entropy Framework\n                              for Physical Law\n                                                 Flyxion\n\n                                          December 29, 2025\n\n\n                                                Abstract\n          We present a mathematical foundations program for the Relativistic Scalar\u2013Vector\u2013Entropy\n      Plenum (RSVP), a framework in which structure, flow, and entropy are treated as coupled\n      fields on a geometric substrate. Rather than postulating continuum field equations as axioms,\n      the approach outlined here seeks to derive them from a discrete action principle augmented\n      by irreversible entropy production. The present work formalizes the kinematic setting, field\n      content, and entropy functional required for such a derivation, and clarifies the sense in which\n      RSVP should be understood as an effective theory whose validity rests on coarse-graining and\n      universality rather than microscopic completeness.\n\n\n1     Introduction and Scope\nThe formulation of physical law has traditionally relied on reversible dynamical principles, with\nirreversibility introduced only at a statistical or emergent level. While this strategy has proven\nextraordinarily successful, it leaves unresolved the conceptual tension between microscopic time\nsymmetry and macroscopic entropy production. The Relativistic Scalar\u2013Vector\u2013Entropy Plenum\n(RSVP) is motivated by the inverse perspective: irreversibility is taken as primitive, and reversible\ndynamics emerge only as limiting or approximate descriptions.\n    The goal of the present work is not to propose new fundamental equations by fiat, but to\narticulate a mathematically coherent pathway by which a coupled scalar\u2013vector\u2013entropy system\nmay arise from deeper structural principles. In particular, we seek to identify the minimal geometric\nand variational ingredients required for a theory in which entropy functions not as a force or\nauxiliary bookkeeping variable, but as a constraint shaping admissible configurations and histories.\n    This section establishes the kinematic and geometric framework upon which such a theory\nmust be built. Dynamical equations, conservation laws, and continuum limits will be addressed\nonly insofar as they follow from this foundational structure.\n\n\n2     Discrete Geometric Substrate\nDefinition 1 (Spacetime Lattice). Let \u039b be a countable cell complex embedded in R3 \u00d7R, consisting\nof spatial cells indexed by Z3 and discrete time steps indexed by Z. We refer to \u039b as the RSVP\nspacetime lattice.\n    The lattice \u039b is not assumed to possess a metric a priori. Instead, adjacency relations between\ncells encode the minimal geometric structure required to define locality, neighborhood relations,\nand coarse-graining. Metric notions such as distance or curvature are expected to emerge only at\nlarger scales.\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-29T06:14:23Z\nModDate:         2025-12-29T06:14:23Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       145796 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251229061423Z\nModDate:         D:20251229061423Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       145796 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

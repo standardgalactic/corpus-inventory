@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "98db78f6ab7496f6c8695800951c4fd2d72ef69583252b645ddb66f79f8931e3",
+  "size_bytes": 420404,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-25T21:49:39-03",
+  "modification_date": "2026-04-25T21:49:39-03",
+  "raw_creation_date": "D:20260425214939-03'00'",
+  "raw_modification_date": "D:20260425214939-03'00'",
+  "pages": "56",
+  "first_page_text": "         Kernel Operators, Memory, and\n           Field-Theoretic Dynamics\n                Dynamics as Functionals of Trajectories\n\n                                      Flyxion\n\n                                  April 25, 2026\n\n\n                                      Abstract\n\n\nStandard mathematical formulas are conventionally understood as isolated results.\nFractional calculus is conventionally understood as an extension of classical calculus.\nBoth framings conceal the same hidden object: a continuous operator algebra\nacting on trajectories rather than states, parameterized by a kernel and a memory\norder.\n   This monograph argues that replacing local, state-based operators with ker-\nnel operators on path space is not a technical generalization but a founda-\ntional reorientation. The central object is the trajectory operator TK [f ](t) =\n 0 K(t, \u03c4 ) F (f (\u03c4 )) d\u03c4 , of which classical differentiation, fractional calculus, and\nRt\n\nfield-theoretic transport are all specializations.\n    Five existing theoretical frameworks are then shown to be representations of this\nobject under different constraint and composition regimes: RSVP (scalar-vector-\nentropy field theory), Yarncrawler (sheaf-variational world-state reconstruction),\nSpherepop (irreversible event calculus), KES (kinetic-event synthesis as kernel\ncomposition), and Constraint Closure (trajectory fixed-point theory). The Unified\nMemory Theorem establishes that these frameworks are functorially related facets\nof a single kernel-operator structure, not independent constructions.\n   The core thesis: dynamics are not functions of state but functionals of tra-\njectories, and kernel operators provide the minimal algebra for expressing that\ndependence. Memory, irreversibility, and constraint closure are algebraic conse-\nquences of operator structure, not additional hypotheses.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-25T21:49:39-03\nModDate:         2026-04-25T21:49:39-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           56\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       420404 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260425214939-03'00'\nModDate:         D:20260425214939-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           56\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       420404 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

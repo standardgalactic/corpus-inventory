@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3477b39ba26ebda2a920a16d9e1206231bb840c48c82ddccdb15774a8e41610e",
+  "size_bytes": 390010,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-26T18:28:31-03",
+  "modification_date": "2026-07-26T18:28:31-03",
+  "raw_creation_date": "D:20260726182831-03'00'",
+  "raw_modification_date": "D:20260726182831-03'00'",
+  "pages": "20",
+  "first_page_text": "Glossfero and Popo: Safe Repository Cartography and a\n        Grammar for Naming Under Exception\n\n                                          Flyxion\n                                   Independent Researcher\n\n                                           July 2026\n\n\n                                            Abstract\n      A personal or organizational corpus of tens of thousands of Git repositories accumu-\n  lates faster than any human curator can track it, and it accumulates in a form \u2013 ad hoc di-\n  rectory boundaries, undocumented dependencies, duplicate and near-duplicate projects,\n  filenames scarred by (1), (2), and -final-final \u2013 that resists both manual cleanup and\n  naive automation. Handing an unconstrained large language model free rein to reorganize\n  such a corpus is not a safe alternative: a single confident but wrong semantic judgment,\n  executed directly against real repositories, is exactly the kind of irreversible action a prob-\n  abilistic system should never be trusted to take unsupervised. This essay describes Gloss-\n  fero, a system designed around the opposite discipline \u2013 the model interprets, measurable\n  facts constrain, and a human authorizes every action that cannot be undone \u2013 and Popo,\n  the naming grammar Glossfero\u2019s own object-naming problem forced into existence. Gloss-\n  fero\u2019s architecture, its formal scoring and fingerprinting mathematics, and its N-version\n  conformance methodology are presented first, followed by Popo\u2019s escalation hierarchy, for-\n  mal grammar, evidence ladder, and safety properties. The essay closes with an honest ac-\n  count of what has actually been built and verified as of this writing, including an empirical\n  result the N-version methodology produced rather than merely promised: four indepen-\n  dently written implementations, in four different languages, converged on byte-identical\n  output for the same input, and the one point on which they initially disagreed exposed a\n  real ambiguity in the specification rather than a mere implementation bug. A final section\n  extends both halves toward a single unifying diagnosis, provoked by examining three AI-\n  generated diagrams of unrelated content and a companion evidence-warrant system built\n  for photonic quantum-computing claims: a representation may not acquire stronger se-\n  mantic warrant than is preserved by the constraints of its generating history, and a system\n  safe against individual hallucination can still be unsafe against fluent, internally coherent,\n  and entirely ungrounded semantic consensus unless that principle is enforced structurally\n  rather than merely observed.\n\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-26T18:28:31-03\nModDate:         2026-07-26T18:28:31-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       390010 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260726182831-03'00'\nModDate:         D:20260726182831-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       390010 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

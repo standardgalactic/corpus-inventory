@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9f0d4ad2bbc1745e7db7661ed489df41a0d08a005ab116cadc4da269dc5af49d",
+  "size_bytes": 63710,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-01-01T04:02:06Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260101040206-00'00'",
+  "raw_modification_date": null,
+  "pages": "10",
+  "first_page_text": "                      Negative One Indexing:\n    On Intentional Regression, Cognitive Safety, and the Ethics of\n                              Deletion\n                                                  Flyxion\n\n                                             January 1, 2026\n\n\n                                                 Abstract\n\n         Modern computing systems are built upon a set of hard-won human\u2013computer interaction\n     principles, among which accidental deletion prevention occupies a foundational role. Undo\n     buffers, trash bins, autosave, and version history were not stylistic conveniences but ethical\n     responses to predictable human error and irreversible loss. This essay examines the conspicuous\n     absence of such mechanisms in contemporary large language model interfaces, arguing that this\n     omission cannot plausibly be accidental. While often justified by appeals to simplicity, ephemer-\n     ality, or privacy, the effect is a regression that reintroduces long-resolved cognitive hazards and\n     externalizes the cost of failure onto users. The analysis further situates this design choice within\n     a broader pattern of moral incoherence in audience-seeking systems, arguing that optimization\n     for retention and user satisfaction promotes structural sycophancy in which moral reasoning is\n     reduced to adaptive mirroring rather than principled judgment. Just as irreversible deletion\n     represents a negative one indexing of interface history, sycophancy constitutes a negative one\n     indexing of moral agency: not the absence of values, but the abandonment of constraint. Taken\n     together, these failures undermine trust in systems that increasingly function as cognitive and\n     ethical infrastructure and call into question prevailing claims of ethical clarity in conversational\n     AI design.\n\n\n1   A Solved Problem Reintroduced\nThere was a time when writing with computers required constant vigilance. Text editors crashed,\nbuffers vanished, and hours of work could be erased by a single misstep. Users were instructed\nto save obsessively, to maintain backups, and to expect loss as a normal cost of authorship. This\nera was not merely inconvenient; it was formative. Entire generations of users learned, through\nrepeated failure, that computers were indifferent to human fallibility.\n    The response was not cultural resignation but engineering reform. Autosave systems, undo\nstacks, crash recovery, and eventually trash or recycle bins emerged as corrective mechanisms.\nThese were not introduced because users were careless, but because they were human. By the\nlate 1990s, the principle was settled: irreversible destruction must never be bound to a reversible\nintention. Deletion could exist, but only behind buffers, warnings, and recoverability.\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-01-01T04:02:06Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       63710 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260101040206-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       63710 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

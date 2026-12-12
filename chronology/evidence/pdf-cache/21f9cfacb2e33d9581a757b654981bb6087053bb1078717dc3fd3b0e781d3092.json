@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "21f9cfacb2e33d9581a757b654981bb6087053bb1078717dc3fd3b0e781d3092",
+  "size_bytes": 181973,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-15T20:04:15-03",
+  "modification_date": "2026-06-15T20:04:15-03",
+  "raw_creation_date": "D:20260615200415-03'00'",
+  "raw_modification_date": "D:20260615200415-03'00'",
+  "pages": "16",
+  "first_page_text": "  Civilizations as Reachability Systems\nA Geometric Reading of Turchin, McKee, and the Biology of\n                                Innovation\n\n                                   Flyxion\n                       Independent Researcher\n\n\n                                   Abstract\n\n   Three recent works\u2014Peter Turchin\u2019s Ultrasociety and Ages of Discord, and\nDarren McKee\u2019s Uncontrollable\u2014are conventionally read as addressing distinct\nproblems: the emergence of large-scale cooperation, the cyclical destabiliza-\ntion of complex societies, and the alignment of artificial intelligence. This\nessay argues that all three are studying the same underlying object from three\ntemporal vantages: the admissible future manifold A(s, T ), the region of state\nspace reachable while preserving the repair pathways that make continued\nnavigation possible. We develop the formal machinery of weighted reachabil-\nity volume V R (t), reachability entropy HR over finite macroscopic partitions,\nreachability elasticity ER , and reachability curvature \u03ba R defined via forward-\nadmissible cones. Four theorems are proved: Repair Corridor Monotonicity,\nReachability Extinction, Distinction Collapse, and Repair Generation. A drift-\ndiffusion decomposition formalizes the optimization/exploration distinction\nand identifies supp(\u03c1t ) = A(s(t), T ) as the link between the two geometric\nstructures. A fully worked toy example of CLIO projection collapse grounds\nthe abstract formalism. A civilizational phase diagram\u2014with Expansion, Con-\nsolidation, Fragility, and Collapse regimes organized by (V\u0307 R , H\u0307R )\u2014identifies\nthe Fragility regime (V\u0307 R \u2265 0, H\u0307R < 0) as the most dangerous and least de-\ntectable failure mode. The central thesis is that civilization is a reachability\nmaintenance system, a framing that unifies the three books into a single theory\nof civilizational dynamics spanning prehistory, imperial collapse, and artificial\nsuperintelligence.\n\n\n\n\n                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-15T20:04:15-03\nModDate:         2026-06-15T20:04:15-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       181973 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260615200415-03'00'\nModDate:         D:20260615200415-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       181973 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

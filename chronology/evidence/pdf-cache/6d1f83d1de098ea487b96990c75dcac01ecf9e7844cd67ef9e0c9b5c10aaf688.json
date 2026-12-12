@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6d1f83d1de098ea487b96990c75dcac01ecf9e7844cd67ef9e0c9b5c10aaf688",
+  "size_bytes": 194379,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-27T20:01:21-04",
+  "modification_date": "2025-11-27T20:01:21-04",
+  "raw_creation_date": "D:20251127200121-04'00'",
+  "raw_modification_date": "D:20251127200121-04'00'",
+  "pages": "23",
+  "first_page_text": "             MAGI as a Geometric Generalization of\n               Momentum-Based Optimization\n                                        Flyxion\n                                 November 27, 2025\n\n\n1    Introduction\nClassical optimization methods in machine learning treat parameter spaces as undifferen-\ntiated Euclidean domains. Gradient descent and its momentum-based variants, including\nStochastic Gradient Descent with Momentum (SGDM) Polyak1964,Sutskever2013, assume\nthat all directions in the ambient space are semantically valid and that the geometry of\nmeaningful representation plays no explicit role in the learning process. The resulting al-\ngorithms are powerful but exhibit characteristic failure modes: drift into regions with no\ncoherent interpretation, oscillation in directions orthogonal to underlying data manifolds,\nand sensitivity to local distortions of coordinate systems.\n    The Manifold-Aligned Generative Inference (MAGI) framework provides a structured al-\nternative. MAGI is built upon the premise that learning does not occur in an arbitrary Eu-\nclidean space but instead unfolds along a stratified Riemannian semantic manifold that cap-\ntures the intrinsic geometry of meaningful representations. This manifold, denoted M \u2282 Rn ,\nis Whitney-stratified Whitney1965,Thom1969,Mather1973 and equipped with a family of\nRiemannian metrics across its strata LeeRiemannian2018,doCarmoRiemannian1992. Learn-\ning proceeds through a constrained form of heavy-ball dynamics Polyak1964,Wibisono2016\nthat projects gradients onto tangent spaces, suppressing motion orthogonal to the manifold\nand ensuring that updates remain coherent with the underlying semantic structure.\n    A central contribution of this chapter is the demonstration that SGDM arises naturally\nas a degenerate case of MAGI when all geometric structure is suppressed. When M is taken\nto be the entire ambient space, when the stratification is trivial GoreskyMacPherson1988,\nand when the tangent projection operator is the identity, the MAGI update reduces exactly\nto the SGDM update. This containment relation reveals SGDM as a boundary case of a\nmore general geometric theory.\n    The geometric enhancements introduced by MAGI provide stability properties that SGDM\ncannot match. In particular, the explicit suppression of normal components\u2014made precise\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-27T20:01:21-04\nModDate:         2025-11-27T20:01:21-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       194379 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251127200121-04'00'\nModDate:         D:20251127200121-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       194379 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

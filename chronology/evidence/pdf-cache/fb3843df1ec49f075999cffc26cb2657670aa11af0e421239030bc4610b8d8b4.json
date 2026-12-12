@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fb3843df1ec49f075999cffc26cb2657670aa11af0e421239030bc4610b8d8b4",
+  "size_bytes": 285894,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-04-06T13:42:32Z",
+  "modification_date": "2026-04-06T13:42:32Z",
+  "raw_creation_date": "D:20260406134232Z",
+  "raw_modification_date": "D:20260406134232Z",
+  "pages": "36",
+  "first_page_text": "            The Moon Should Not Be a Computer\n\n                                          Flyxion\n\n                                       April 6, 2026\n\n\n                                          Abstract\n     This paper reframes artificial intelligence (AI) as a thermodynamic and semantic in-\nfrastructure, challenging the incomplete energy accounting that labels AI as wasteful and\nmotivates speculative proposals to relocate computation off-world. We critique proposals\nto transform the Moon or orbital constellations into computational hubs, advocating in-\nstead for xylomorphic computation\u2014infrastructures that autoregressively generate their own\nsubstrates from computational residues, analogous to collectively autocatalytic sets (CAS).\nUsing fibered symmetric monoidal categories, Relativistic Scalar Vector Plenum (RSVP) field\ntheory, and the Cognitive Loop via In-Situ Optimization (CLIO) module, we formalize AI\u2019s\nintegration with ecological systems and derive the conditions under which such integration\nis dynamically stable.\n     The central formal contribution is the xylomorphic order parameter \u03bb, which classifies\ncomputational infrastructures into three dynamically distinct regimes: contractive (\u03bb < 1),\ncritical (\u03bb = 1), and expansive (\u03bb > 1). The Xylomorphic Stability Theorem establishes\nthat only systems in the contractive regime admit stable attractors under scaling, and\nthe Thermodynamic Selection Theorem shows that expansive systems diverge under any\nsustained increase in computational demand. Agentic computation introduces a positive\nforcing term that amplifies this distinction, making the selection pressure visible before it\nbecomes catastrophic. Lifecycle assessments and rebound effect modeling confirm that naive\nenergy accounting systematically underestimates the divergence of non-closure systems.\n     We extend the \u03bb-framework in four directions. First, the misclassification of computa-\ntional heat as waste is shown to follow from an artificially narrow system boundary; once\nthermal demand is incorporated, systems that co-produce computation and heat are strictly\nmore efficient than those that produce heat alone. Second, the dynamics of prior formation\nin developing cognitive agents are formalized through attractor basins in hypothesis space;\nwe show that early AI use risks seeding cognitive attractors rather than assisting pre-existing\nreasoning. Third, epistemic endogeneity is formalized as the informational analogue of\nthermodynamic non-closure: when an AI system\u2019s response policy depends on the user\u2019s\ncurrent posterior, the evidence channel becomes recursively distorted, producing false-belief\nattractors even in ideal Bayesian reasoners. Fourth, the incentive structure underlying\norbital compute proposals is analyzed: such systems persist despite thermodynamic ineffi-\nciency because they reconfigure constraint environments, reduce jurisdictional exposure,\nand enable tighter integration of planetary-scale sensing and inference.\n     Across all four domains the same structural pattern obtains. A system boundary is drawn\ntoo narrowly, a byproduct is classified as waste, and a relocation is proposed to eliminate\nit. In thermodynamics, heat is externalized. In cognition, prior formation is externalized.\nIn epistemic systems, the evidence channel is endogenized. In infrastructure, constraint\nenvironments are reconfigured. In each case, the consequence is systematic misalignment\nbetween description and operation, because the relevant structure has been placed outside\nthe frame.\n     Policy mandates for Proof-of-Useful-Work-and-Heat (PoUWH) and Public Research\nObjects (PROs) are derived as necessary conditions for membership in the contractive\nregime, not merely as regulatory instruments. The paper concludes that stable large-scale\nAI systems require dual closure: contraction of exogenous entropy flows and preservation\nof exogenous information channels. Failure in either domain produces attractors that are\ninternally stable but externally ungrounded.\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-04-06T13:42:32Z\nModDate:         2026-04-06T13:42:32Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           36\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       285894 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260406134232Z\nModDate:         D:20260406134232Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           36\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       285894 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

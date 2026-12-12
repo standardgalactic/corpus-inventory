@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "efcac22bd5e24ed1e82a2a67561217c9f024e75a5807030e91b1f0927e89fda5",
+  "size_bytes": 48711,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-31T07:57:56Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251231075756-00'00'",
+  "raw_modification_date": null,
+  "pages": "5",
+  "first_page_text": "         Admissible Histories and the Neural Structure of Error\n                                                  Flyxion\n\n                                           December 31, 2025\n\n\n                                                 Abstract\n         Recent work has identified a class of neural signals\u2014termed incongruent neurons\u2014that re-\n     liably predict erroneous behavioral outcomes more than one second before response execution\n     (Pathak et al., 2025). These signals emerge early, are stable across trials, and are causally up-\n     stream of behavioral error. Such properties are difficult to reconcile with traditional accounts\n     that treat error as late-stage noise, stochastic drift, or failure of evidence accumulation. In this\n     paper, we argue that incongruent neurons reveal a deeper organizational principle: neural sys-\n     tems operate over a space of admissible histories\u2014temporally extended trajectories permitted\n     by circuit dynamics\u2014rather than selecting actions at a single moment in time. Errors are not\n     computational failures but the execution of internally coherent, though externally disfavored,\n     trajectories. We formalize this perspective using a trajectory-based framework in which learning\n     assigns valuations to histories while control operates by pruning futures rather than correcting\n     states. Real-time intervention experiments provide causal support for this interpretation. We\n     conclude that rationality and accuracy are emergent properties of history selection, not axioms\n     of neural computation.\n\n\n1   Introduction\nErrors occupy an uneasy position in cognitive neuroscience. On the one hand, they are ubiquitous\nand systematic; on the other, they are typically treated as deviations from an otherwise normative\ncomputational process. Across a wide range of models\u2014from drift-diffusion accounts of decision\nmaking to Bayesian inference frameworks\u2014errors are explained as the consequence of noise, in-\nsufficient evidence, or premature commitment (Ratcliff, 1978; Bogacz et al., 2006; Ratcliff and\nMcKoon, 2008). In this view, correct behavior reflects the successful execution of the system\u2019s\nintended computation, whereas error reflects its breakdown.\n    Recent findings challenge this picture at a fundamental level. Using a biomimetic model of\ncorticostriatal micro-assemblies, Pathak et al. (2025) identified a population of neurons whose\nactivity during the first two hundred milliseconds of a trial reliably predicts an incorrect behavioral\nresponse occurring more than one second later. These so-called incongruent neurons are not weakly\ncorrelated with error; they are strongly predictive, stable across trials, and causally implicated in\ndriving the incorrect action. Their activity is indistinguishable in robustness from that of neurons\nassociated with correct responses, differing only in the outcome they predict.\n    The temporal structure of this finding is especially striking. If an erroneous outcome can be\npredicted with high confidence within the first fifth of the trial, then the decisive commitment must\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-31T07:57:56Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       48711 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251231075756-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       48711 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

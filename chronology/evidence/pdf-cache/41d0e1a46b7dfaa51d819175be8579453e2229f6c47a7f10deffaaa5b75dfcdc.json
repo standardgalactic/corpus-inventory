@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "41d0e1a46b7dfaa51d819175be8579453e2229f6c47a7f10deffaaa5b75dfcdc",
+  "size_bytes": 164447,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-28T19:02:10-03",
+  "modification_date": "2026-05-28T19:02:10-03",
+  "raw_creation_date": "D:20260528190210-03'00'",
+  "raw_modification_date": "D:20260528190210-03'00'",
+  "pages": "22",
+  "first_page_text": "The Unreadability of Dynamic Readability:\n        An Explicit Specification of a Conceptualization\n                  With Progressive Methodological Refinement and\n                  Increasingly Rigorous Framework Instantiation\n\n\n                                    Flyxion\n                             Independent Researcher\n\n                          github.com/standardgalactic\n\n                     Working Paper \u2014 Circulated for Comment\n\n\n\n                                     Abstract\n\n     This paper investigates the phenomenon of dynamic unreadability as\n  instantiated within and through academic discourse, attending particularly\n  to the mechanisms by which communicative opacity is generated, sustained,\n  and mistaken for intellectual depth. The argument proceeds from a simple\n  premise \u2014 that clarity is not simplification, but navigability \u2014 and demon-\n  strates this thesis by example, the example in question being the present\n  paper itself.\n     We introduce several analytical tools: the Semantic Density Ratio (SDR),\n  the Referential Fog Index (RFI), the Recursive Qualification Depth (RQD),\n  and the Average Noun Stack Length (ANSL). We further develop a distinc-\n  tion between World-Topological Coupling (WTC) and Citation-Topological\n  Closure (CTC) as diagnostic indices of disciplinary epistemic health. We\n  compare contemporary academic obscurantism unfavorably with the vi-\n  sual epistemology of Athanasius Kircher, whose diagrams demonstrate that\n  density and navigability are not, in principle, opposed.\n     The paper\u2019s formal properties will be found to undergo a gradual trans-\n  formation across its sections. Readers are encouraged to notice this.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-28T19:02:10-03\nModDate:         2026-05-28T19:02:10-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       164447 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260528190210-03'00'\nModDate:         D:20260528190210-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       164447 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

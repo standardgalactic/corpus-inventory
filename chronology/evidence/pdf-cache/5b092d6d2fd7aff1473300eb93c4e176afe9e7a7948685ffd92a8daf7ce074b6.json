@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5b092d6d2fd7aff1473300eb93c4e176afe9e7a7948685ffd92a8daf7ce074b6",
+  "size_bytes": 226498,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-24T17:25:23-03",
+  "modification_date": "2026-05-24T17:25:23-03",
+  "raw_creation_date": "D:20260524172523-03'00'",
+  "raw_modification_date": "D:20260524172523-03'00'",
+  "pages": "31",
+  "first_page_text": " Propagating Constraint Fields and Dynamic\n                   Structural Redistribution:\n          Toward a Field-Theoretic Interpretation of Neural\n\n              Heterogeneity and Collective Cell Migration\n\n\n                                      Flyxion\n                             Independent Researcher\n\n                                    May 2026\n\n                                      Abstract\n\n    Two recently published empirical studies, one investigating structural brain aging\nin generalized anxiety disorder and the other characterizing the dynamic redistri-\nbution of the tight-junction protein ZO-1 during collective epithelial cell migration,\nexhibit a shared organizational structure that resists explanation by standard lo-\ncalist or entity-centered biological models. In the brain-aging study, individuals\nwith generalized anxiety disorder do not uniformly display the accelerated aging\nsignature that disease-model reasoning would predict; instead they exhibit dramati-\ncally increased variance in predicted age difference, suggesting that the disorder\nbroadens the space of accessible neural trajectories rather than displacing the entire\npopulation along a single developmental axis. In the cell-migration study, ZO-1\ndoes not remain fixed at apical junctional complexes but dynamically shuttles to\npodosome-like basal structures in response to propagating ERK activation waves,\nreorganizing the tissue\u2019s mechanical and signaling architecture collectively across\nspace and time. We argue that both phenomena are most coherently interpreted\nwithin a generalized field-theoretic framework grounded in the Relativistic Scalar-\nVector Plenum formalism, in which local organizational states are characterized\nby a scalar coherence field, a vector transport field, and an entropic accessibility\nmeasure. Under this interpretation, psychiatric heterogeneity becomes a widening\nof admissible trajectory distributions rather than a categorical pathological shift,\nwhile collective tissue migration becomes a case of constraint redistribution driven\nby propagating activation fronts. The analysis yields specific structural predictions\nabout variance geometry, wave-coupled phase transitions between stabilizing and\nexploratory organizational regimes, and the general insufficiency of mean-field\nbiomarker approaches for systems governed by distributed constraint dynamics.\n\n\n\n\n                                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-24T17:25:23-03\nModDate:         2026-05-24T17:25:23-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           31\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       226498 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260524172523-03'00'\nModDate:         D:20260524172523-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           31\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       226498 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "853a8b0e8edbdc0546d05c22e79e86657fd0bbbac2668b4b663b6c7e7cef5382",
+  "size_bytes": 117930,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-07T21:57:36-03",
+  "modification_date": "2026-07-07T21:57:36-03",
+  "raw_creation_date": "D:20260707215736-03'00'",
+  "raw_modification_date": "D:20260707215736-03'00'",
+  "pages": "6",
+  "first_page_text": "      Selective Retention and the Geometry of Continuation\n\n                                                 Flyxion\n\n                                                July 2026\n\n\n    Two earlier pieces approached the same unresolved question from progressively narrower angles\nand, in retrospect, from the wrong direction each time. The first treated it as a complaint about\nprogramming languages: state-primitive design in C++ and Swift accumulates historical complexity,\nand a history-primitive calculus like Spherepop was offered as a counterexample showing that\nmuch of that complexity is contingent rather than essential. The second treated it as a compression\nproblem: Spherepop\u2019s Collapse operator was formalized as a rate\u2013distortion optimization, trading\nstorage cost against the expected cost of failing some future query, with ordinary mutable state\nand unbounded history retention falling out as limiting cases of a single Lagrangian. Both pieces\nwere correct as far as they went, and both stayed inside a frame that made the question look smaller\nthan it is. The question was never really about programming languages, and it was never really\nabout compression in the information-theoretic sense either. It is a question that already has a name\nin the parts of this research program that have nothing to do with software: which distinctions\nmust survive a transformation in order for a system\u2019s future continuations to remain admissible.\nSpherepop\u2019s Collapse, Git\u2019s commit graph, a consolidated memory trace, and a published scientific\nrecord are five different substrates answering the same question, and treating any one of them as\nthe primary case obscures rather than clarifies what the question actually is.\n\n\n1   Continuation as the Unit of Value\nA history has no value in itself. Neither does a compressed representation of one. What has value\nis a system\u2019s continuation capacity: the space of admissible future trajectories still reachable from\nwhere it currently stands, evaluated with respect to whatever tasks, decisions, or reconstructions\nthat system will actually be called on to perform. A retention policy, whatever substrate it operates\non, is good exactly to the degree that it preserves the distinctions those future continuations will\ndepend on, and bad exactly to the degree that it discards them, regardless of how much or how\nlittle it happens to store in absolute terms. This reframing matters because the earlier framing in\nterms of state versus history invited a category error: it made retention sound like a question about\nwhich representation is more fundamental, ontologically, when it is actually a question about which\ndistinctions are functionally load-bearing for a specific population of futures. A state-primitive\nsystem that happens to retain exactly the distinctions its continuations require is not doing anything\nwrong by being state-primitive. A history-primitive system that retains distinctions no future\ncontinuation will ever need is not doing anything virtuous by being history-primitive; it is merely\npaying a storage cost for a form of safety it does not actually possess, since the distinctions it failed to\nidentify as relevant are exactly as likely to be lost in an unhelpful compressed summary somewhere\ndownstream as they would have been in a state-primitive system that never kept them at all.\n\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-07T21:57:36-03\nModDate:         2026-07-07T21:57:36-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       117930 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260707215736-03'00'\nModDate:         D:20260707215736-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       117930 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

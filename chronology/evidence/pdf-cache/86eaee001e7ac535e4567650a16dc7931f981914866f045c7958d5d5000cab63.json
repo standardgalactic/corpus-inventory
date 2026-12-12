@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "86eaee001e7ac535e4567650a16dc7931f981914866f045c7958d5d5000cab63",
+  "size_bytes": 106850,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-31T07:54:27Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251231075427-00'00'",
+  "raw_modification_date": null,
+  "pages": "19",
+  "first_page_text": "                       Admissible Histories:\n    The Incongruent Neuron and the Ontological Structure of Error\n                                                 Flyxion\n\n                                          December 31, 2025\n\n\n                                                Abstract\n\n         We present a formal ontology of neural error based on recent empirical findings of incongruent\n     neurons\u2014units whose early activity reliably predicts incorrect behavioral outcomes more than\n     one second before expression. Traditional theories treat error as computational failure, noise,\n     or late-stage deviation from target representations. The incongruent neuron contradicts this\n     picture: it exhibits stable, early, causally efficacious activity that unfolds coherently toward\n     a disfavored outcome. We argue that such neurons authorize admissible histories\u2014complete\n     dynamical trajectories that are internally coherent but externally unrewarded. Error is thus\n     reframed as the execution of legitimate alternative futures, not as malfunction. We develop a\n     formal framework in which neural dynamics generate a space of admissible histories, learning\n     assigns valuations to these histories, and behavioral accuracy emerges from pruning rather than\n     correction. Intervention experiments provide direct causal evidence: real-time detection and\n     suppression of incongruent activity increases accuracy by excluding futures, not by repairing\n     computation. The framework resolves longstanding puzzles about the timing of commitment,\n     the relationship between deliberation and decision, and the structural inevitability of error in\n     competitive architectures. We conclude that rationality is an algebraic property of successful\n     history pruning, not an axiom of neural computation.\n\n\n1    Introduction: The Epistemic Shock of the Incongruent Neuron\nRecent experimental work on biomimetic corticostriatal models has revealed a class of neural signals\nthat challenges foundational assumptions about the nature of error in cognitive systems. These\nsignals, termed incongruent neurons, exhibit stable activity within the first two hundred millisec-\nonds of stimulus presentation that reliably predicts an incorrect behavioral response occurring more\nthan one second later. The temporal gap between neural commitment and behavioral expression\nis not a minor quantitative detail but a qualitative disruption of standard theoretical frameworks.\nIn conventional accounts, error arises late: as noise accumulation in drift-diffusion processes, as\ninsufficient evidence integration, as premature threshold crossing, or as failure to converge on the\ncorrect attractor. Under such views, error marks the point where computation breaks down, where\nthe system deviates from an ideal trajectory it was attempting to follow.\n    The incongruent neuron inverts this picture. It does not signal the absence of computation\nbut the presence of a fully specified, internally coherent process that unfolds deterministically\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-31T07:54:27Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       106850 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251231075427-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       106850 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

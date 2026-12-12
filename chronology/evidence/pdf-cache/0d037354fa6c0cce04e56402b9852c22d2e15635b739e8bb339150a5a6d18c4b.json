@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0d037354fa6c0cce04e56402b9852c22d2e15635b739e8bb339150a5a6d18c4b",
+  "size_bytes": 185108,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-07T21:57:21-03",
+  "modification_date": "2026-07-07T21:57:21-03",
+  "raw_creation_date": "D:20260707215721-03'00'",
+  "raw_modification_date": "D:20260707215721-03'00'",
+  "pages": "20",
+  "first_page_text": "    Against the Kitchen Sink: On Vendor-Gravity Languages,\n         Cognitive Load, and What Spherepop Proves\n\n                                               Flyxion\n\n                                              July 2026\n\n\n    There is a particular flavor of exhaustion that comes from opening a C++ header file and\nrealizing that before you write a single line of logic you must first make peace with templates,\nwith the preprocessor, with three overlapping systems of polymorphism, with a memory model\nthat assumes you are simultaneously a systems engineer and a masochist, and with forty years of\naccumulated syntax that nobody had the courage to deprecate. Swift offers a gentler version of\nthe same exhaustion: a language whose elegance is real but whose gravity well is Apple\u2019s own,\nwhose idioms bend toward one platform\u2019s frameworks, and whose long-term legibility outside\nthat platform is perpetually uncertain. Neither language is proprietary in the narrow legal sense \u2014\nC++ is an ISO standard and Swift is open source \u2014 but both exhibit what might be called vendor\ngravity: a center of mass so heavily determined by one corporate ecosystem, one toolchain, one set\nof institutional priorities, that the language\u2019s evolution is never quite free of its patron. Microsoft\u2019s\ntooling shapes how C++ is actually written in practice across enormous swaths of industry; Apple\u2019s\nframeworks shape what Swift is actually for. The result in both cases is the same complaint dressed\nin different clothes: a language that increases cognitive load not because complexity is intrinsically\nnecessary to the problems being solved, but because complexity has been allowed to accrete as a\nside effect of institutional history, backward compatibility obligations, and the gravitational pull of\na single vendor\u2019s roadmap.\n    This is not a small aesthetic quibble. Cognitive load has real costs. Every hour spent memorizing\nthe difference between std::unique_ptr and std::shared_ptr, or reasoning about ARC retain\ncycles in Swift closures, is an hour not spent thinking about the actual problem the software is\nmeant to solve. Worse, these languages actively resist interoperability and diversity of thought. A\ncodebase steeped in C++ template metaprogramming becomes a fortress that only initiates can\nenter; a Swift codebase wired tightly into UIKit or SwiftUI becomes portable in name only. The\nlanguages do not merely fail to reduce cognitive load \u2014 they actively convert cognitive load into a\nmoat, a barrier to entry that happens to correlate suspiciously well with vendor lock-in. Learning\nC++ deeply is learning to think the way three decades of committee compromise wanted you to\nthink. Learning Swift deeply is learning to think the way Apple\u2019s frameworks want you to think.\nNeither is learning to think about computation itself.\n\n\n1   Three Kinds of Gravity\nIt is worth being more precise about what vendor gravity actually names, because the phenomenon\nis not uniform across languages and collapsing it into a single complaint invites an easy rebuttal.\nC++ suffers from what is better called committee gravity: no single corporation owns it, but the\nISO standardization process guarantees that every proposed feature must survive contact with\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-07T21:57:21-03\nModDate:         2026-07-07T21:57:21-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       185108 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260707215721-03'00'\nModDate:         D:20260707215721-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       185108 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

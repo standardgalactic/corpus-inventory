@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d9f3376db73ca1b3bc3861b7cd1712c861f9f46e374184703605e8a14f05bbd0",
+  "size_bytes": 397476,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-27T21:04:03-03",
+  "modification_date": "2026-06-27T21:04:03-03",
+  "raw_creation_date": "D:20260627210403-03'00'",
+  "raw_modification_date": "D:20260627210403-03'00'",
+  "pages": "33",
+  "first_page_text": "                        The Admissibility Crisis\n                        On the Collapse of Future Option Space\n\n\n                                           Flyxion\n\n\n                                        June 27, 2026\n\n                                           Abstract\n\n   This paper formalizes the structural dynamics of the metacrisis by pivoting from standard\nresource-depletion models to a rigorous geometric framework of state-space reachability and\nstructural coherence (RA (t)). By synthesizing Ellul\u2019s technique, Baudrillard\u2019s hyperreality, Doc-\ntorow\u2019s chokepoints, and Mattei\u2019s austerity, we map how complex socio-technical systems ac-\ntively optimize for their own status quo through the systematic foreclosure of future states. We\nintroduce the Carelessness Principle ( \u2202M\n                                       \u2202x \u2248 0) to model systemic externalization without requir-\ning individual malice, and detail how non-linear feedback loops\u2014the sigmoidal repair floor \u03c6(VA )\nand the hyperbolic distinction loss term k/VA \u2014trigger sudden bifurcation cascades at critical\nvolume thresholds (Vcrit ). We further introduce a novelty generation term N (t) to distinguish\nrepair of prior admissible states from the boundary reconfiguration through which genuinely\nnew regions of state space become accessible. The framework yields a coupled nonlinear dy-\nnamical system whose variables are empirically proxiable, whose central claim\u2014that dV\n                                                                                    dt < 0\n                                                                                      A\n\n\nunder current conditions\u2014is falsifiable in principle, and whose core inversion\u2014that admissibility\nis prior to preference, not downstream of it\u2014distinguishes this account from welfare-economic\nand game-theoretic approaches to civilizational risk.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-27T21:04:03-03\nModDate:         2026-06-27T21:04:03-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       397476 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260627210403-03'00'\nModDate:         D:20260627210403-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       397476 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

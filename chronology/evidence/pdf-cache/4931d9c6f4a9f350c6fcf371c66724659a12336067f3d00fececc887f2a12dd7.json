@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4931d9c6f4a9f350c6fcf371c66724659a12336067f3d00fececc887f2a12dd7",
+  "size_bytes": 244445,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-09T07:20:34-04",
+  "modification_date": "2025-11-09T07:20:34-04",
+  "raw_creation_date": "D:20251109072034-04'00'",
+  "raw_modification_date": "D:20251109072034-04'00'",
+  "pages": "19",
+  "first_page_text": "Stochastic Revision Models for Document Evolution, Generative\n        Writing Dynamics, and Visualization Pipelines\n                                                 Flyxion\n\n                                           November 9, 2025\n\n\n                                                 Abstract\n          Iterative text composition exhibits noisy, burst-structured revision dynamics analogous\n      to burst-regulated gene expression Raj et al. 2006; Dar et al. 2022 and stochastic reaction\n      networks Anderson and Kurtz 2015. Although LLM-assisted writing is widespread Brown\n      et al. 2020, document evolution itself is rarely modeled as an identifiable dynamical system\n      with uncertainty quantification Bishop 2006. We formalize Text-Monod, adapting Monod\u2019s\n      burst/noise-aware inference framework Gorin et al. 2025 to document revision sequences,\n      using analogous draft, revised, and discarded token species. Parameters are estimated by\n      KLD-minimizing distributional fits Kullback and Leibler 1951; Cover and Thomas 2006,\n      technical terms resolved by grid search Gorin et al. 2025, and uncertainty estimated using the\n      Fisher information matrix Fisher 1925; Ly et al. 2017. We recover constitutive, bursty, and\n      extrinsic revision regimes mirroring transcriptional variability classes Dar et al. 2022. Learned\n      parameters predict pruning aggressiveness, motif reuse, and elaboration pressure, and can\n      steer generative LLM pipelines Brown et al. 2020; Vaswani et al. 2017. Finally, we map\n      inferred revision parameters to narrative pacing and visual rhythm controls in automated\n      cinematic rendering Jiang et al. 2021; Heusel et al. 2017.\n\n\n1   Introduction\nWriting evolves through iterative cycles of generation, rewriting, deletion, and elaboration,\nproducing noisy, burst-structured revision traces similar to transcriptional bursting in single cells\nRaj et al. 2006; Dar et al. 2022; Gorin et al. 2025. Unlike language modeling, which estimates\nnext-token likelihoods Vaswani et al. 2017; Brown et al. 2020, revision modeling requires inferring\nlatent process dynamics, noise sources, and identifiable mechanisms Bishop 2006; Murphy 2012.\n    Mechanistic modeling of noisy discrete processes is well established in systems biology via\nstochastic reaction networks Anderson and Kurtz 2015; Elowitz et al. 2002, including identifiable\ntranscription models fit via exact likelihood or KLD objectives Gorin et al. 2025; Singer et al.\n2014. These frameworks explicitly model overdispersion Dar et al. 2022, burst statistics Raj\net al. 2006, and distinguish biological vs technical noise Lonergan et al. 2022.\n    Analogously, document edits show: clustered revision episodes Zhang and Litman 2017,\nlength-biased reuse Liu and Lapata 2018, and individual-level extrinsic variability Krishna et al.\n2022. Yet no framework treats revision as an inferable stochastic dynamical system whose\nparameters can steer generative assistants or downstream visualization engines Jiang et al. 2021;\nRamesh et al. 2022.\n    We introduce Text-Monod, adopting Monod\u2019s modeling and inference structure Gorin et\nal. 2025, estimating revision parameters with KLD minimization Kullback and Leibler 1951,\nuncertainty via Fisher information Fisher 1925; Ly et al. 2017, and noise decomposition into\nintrinsic, bursty, and extrinsic components Dar et al. 2022. We further show that learned\nparameters can directly modulate LLM generation and cinematic rendering controls Jiang et al.\n2021; Heusel et al. 2017.\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-09T07:20:34-04\nModDate:         2025-11-09T07:20:34-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       244445 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251109072034-04'00'\nModDate:         D:20251109072034-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       244445 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

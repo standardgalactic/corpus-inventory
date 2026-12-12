@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f913d15f9f5b14d7113406634bcefe53a2ebaaa2420bc48072145bbef967f089",
+  "size_bytes": 139938,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-02-12T00:27:24Z",
+  "modification_date": "2026-02-12T00:27:24Z",
+  "raw_creation_date": "D:20260212002724Z",
+  "raw_modification_date": "D:20260212002724Z",
+  "pages": "20",
+  "first_page_text": "                             Order and Obfuscation\n          Abstraction, Layering, and the Architecture of Computation\n\n                                         Flyxion\n\n                                   February 12, 2026\n\n\n                                         Abstract\n\n    Computer science is commonly described as the science of problem solving, a discipline\ndevoted to rendering the difficult tractable through formalization, algorithmic design,\nand abstraction. This paper advances a more structurally precise thesis. Computer\nscience does not eliminate difficulty; it displaces it. Through abstraction, reduction,\nmodularization, and probabilistic approximation, it relocates irreducible complexity\nbeneath interfaces, across layers of description, and into statistical or physical substrates.\nLocal tractability is achieved by the systematic concealment of global obligation. The\nhalting problem is quarantined through language restriction, undecidability is managed\nthrough type systems, distributed impossibility is absorbed into latency and fault models,\nand symbolic reasoning is re-encoded into weight space. These moves are not failures\nbut necessities: composability requires stabilized surfaces. However, displacement\naccumulates. Technical debt, opacity, brittleness, and large-scale coordination failure\narise not from unsolved problems but from relocated ones. By analyzing abstraction as\ncontrolled reduction and layering as energetic descent in complexity space, this paper\ndevelops a conservation perspective on difficulty. Under this view, computation becomes\nthe disciplined engineering of abstraction boundaries that render intractable structure\nlocally invisible while preserving it globally. The result is not a denunciation of computer\nscience but a reframing of its deepest methodological commitment.\n\n\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-02-12T00:27:24Z\nModDate:         2026-02-12T00:27:24Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       139938 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260212002724Z\nModDate:         D:20260212002724Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       139938 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

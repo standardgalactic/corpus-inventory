@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "acd11c879e44decdc54400fb668e3c4ef1aa8ffedff90e1e2c0925c4bc038731",
+  "size_bytes": 299547,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.22",
+  "creation_date": "2025-08-18T21:10:17-03",
+  "modification_date": "2025-08-18T21:10:17-03",
+  "raw_creation_date": "D:20250818211017-03'00'",
+  "raw_modification_date": "D:20250818211017-03'00'",
+  "pages": "13",
+  "first_page_text": "From Catharsis to Geometric Bayesianism: RSVP and the Demise\n              of the Hydraulic Model of Emotion\n                                                Flyxion\n\n                                           August 18, 2025\n\n\n                                                Abstract\n         This paper critiques the catharsis model of emotion, a Freudian-derived hydraulic metaphor\n     that posits emotional expression as a release of pent-up psychic pressure. We argue this model is\n     theoretically incoherent, as indulging emotions like sadness or anger amplifies their persistence\n     through feedback loops, not dissipation. We propose a field-theoretic alternative: the Relativis-\n     tic Scalar Vector Plenum (RSVP) model, integrated with Geometric Bayesianism with Sparse\n     Heuristics (GBSH). Emotions emerge as attractor basins in a constrained inference geometry,\n     shaped by metabolic sparsity and comparative reference frames. This framework elucidates\n     why catharsis fails, why reframing alters valence without escalating arousal, and why person-\n     ality \u201ctraits\u201d are dynamic environmental averages rather than fixed essences. We extend the\n     model to linguistic gender evolution and the emergence of Boolean logic, demonstrating broader\n     applicability. A comprehensive mathematical appendix and testable predictions ground the\n     synthesis in empirical rigor.\n\n\n1    Introduction\nThese discrepancies highlight a critical need for a dynamic, biologically grounded model of emotion\nthat transcends static metaphors. The Relativistic Scalar Vector Plenum (RSVP) model, coupled\nwith Geometric Bayesianism with Sparse Heuristics (GBSH), offers such an alternative. RSVP\nconceptualizes cognition as interactions among scalar (capacity), vector (flow), and entropy fields,\ndrawing inspiration from physics and systems theory. GBSH extends this by embedding inference\nin a geometric manifold, where sparsity arises from metabolic constraints, aligning with Bayesian\npredictive coding but tailored to biological realities. Together, they reframe emotions as emergent\nattractors, not reservoirs, and reveal catharsis as a feedback-driven amplification process.\n    To engage with this framework, readers should be familiar with partial differential equations\n(PDEs) for modeling spatiotemporal dynamics, Lyapunov stability for dissipative systems, and\nbasic information geometry for manifold-based inference. Key prerequisites include vector calcu-\nlus (gradients, divergences, Laplacians), linear algebra for eigenvalue analysis, and optimization\ntheory (e.g., Karush-Kuhn-Tucker conditions). We provide intuitive explanations to bridge formal\nmathematics with conceptual understanding, ensuring accessibility.\n    The paper is structured as follows: Section 2 critiques catharsis with empirical and theoretical\ndepth; Section 3 presents the RSVP model with detailed dynamics; Section 4 elaborates GBSH\nand sparsity; Section 5 explores comparative affect; Section 6 lists testable predictions; Section\n7 extends to linguistic and logical domains; Section 8 discusses practical implications; Section 9\nconcludes with a synthesis.\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.22\nCreationDate:    2025-08-18T21:10:17-03\nModDate:         2025-08-18T21:10:17-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       299547 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.22\nCreationDate:    D:20250818211017-03'00'\nModDate:         D:20250818211017-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       299547 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

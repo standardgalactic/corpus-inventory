@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f83e3869ef8b5bb43875771f27654d2f11c57b6b1ee379c8e84305c3c69717cf",
+  "size_bytes": 278785,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-12T01:59:12-04",
+  "modification_date": "2025-11-12T01:59:12-04",
+  "raw_creation_date": "D:20251112015912-04'00'",
+  "raw_modification_date": "D:20251112015912-04'00'",
+  "pages": "4",
+  "first_page_text": "                     Supplementary Material:\n              Entropic Redshift and the RSVP Stack\n                                                           Flyxion1\n                                           1\n                                               Independent Researcher\n\n                                                November 12, 2025\n\n\n1    Proof of Theorem 1: Global Weak Solutions\nWe prove existence via Galerkin approximation.\n   Let {wk }\u221ek=1 be the eigenfunctions of \u2212\u2206 with Neumann conditions, orthonormal in L (\u2126).\n                                                                                      2\n\nDefine the finite-dimensional projection\n                         n                                 n                            e lementsk (t)wk (x).\n\n                  \u03a6n =         \u03c6k (t)wk (x),    vn =             vk (t)wk (x),   Sn =\n                         X                                 X                                    X\n\n                         k=1                               k=1                                  k=1\n    The Galerkin system is\n                          d\u03c6j\n                              =\u2212   \u03c6k vk \u00b7 \u2207wj + \u03ba\u03a6 \u03bbj \u03c6j ,                                                     (1)\n                                 X\n                           dt    k\n                                 dvj\n                                     = \u2212 (vk \u00b7 \u2207)vj \u2212   \u03c6k \u2207wj + \u03bav \u03bbj vj ,                                     (2)\n                                        X             X\n                                  dt    k             k\n                            dsj\n                                = \u03c3jn + \u03baS \u03bbj sj \u2212 \u03bbsj ,                                                        (3)\n                             dt\nwhere \u03c3jn = \u03b1|\u2207\u03a6n \u00b7 vn |wj .\n   Energy Estimate: Multiply by \u03c6j , vj , sj , sum over j:\n1d \u0010 n 2                    \u0011\n     k\u03a6 k + kvn k2 + kS n k2 +\u03ba\u03a6 k\u2207\u03a6n k2 +\u03bav k\u2207vn k2 +\u03baS k\u2207S n k2 +\u03bbkS n k2 \u2264 C(1+k\u03a6n k+kvn k2 ).\n2 dt\nGronwall yields uniform bounds in L\u221e (0, T ; H 1 ) \u2229 L2 (0, T ; H 2 ).\n    Compactness: Aubin\u2013Lions lemma gives strong convergence in L2 (0, T ; L2 ).\n    Passage to Limit: Weak-* convergence in L\u221e (0, T ; H 1 ) and strong in L2 (0, T ; L2 ) allow\npassage to weak form.\n\n\n2    Proof of Entropy Bound (Lemma 2)\nIntegrate (??):\n                                 d\n                                                  Z              Z        Z\n                                      S = \u03c3 \u2212 \u03bb S.\n                                 dt\nSince \u03c3 \u2264 \u03b1k\u2207\u03a6k\u221e kvk\u221e \u2264 C(1 + k\u03a6kH 1 + kvkH 1 ) and energy bounds are uniform, \u03c3 \u2264 K. Then\n                                                                              R\n\n                                                                     K\n                                   Z                   Z\n                                                 \u2212\u03bbt\n                                       S(t) \u2264 e            S0 +        (1 \u2212 e\u2212\u03bbt ) \u2264 BS .\n                                                                     \u03bb\n\n                                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-12T01:59:12-04\nModDate:         2025-11-12T01:59:12-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       278785 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251112015912-04'00'\nModDate:         D:20251112015912-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       278785 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

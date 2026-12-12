@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2ebc5c34e047e9d3547c339c4aa45d39d8fec53b690ddd527c4810f2c26b7e60",
+  "size_bytes": 185739,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-21T15:16:24Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251221151624-00'00'",
+  "raw_modification_date": null,
+  "pages": "34",
+  "first_page_text": "                                   The Joy of Spherepop:\n                         An Event\u2013History Calculus for a Finite World\n\n                                                 Flyxion\n\n                                             December 2025\n\n\n                                                 Abstract\n         We introduce Spherepop, an event\u2013history calculus in which meaning, agency, and gener-\n     ation arise from irreversible commitment rather than state, representation, or prediction. In\n     Spherepop, worlds are constructed through primitive operators that exclude, bind, and identify\n     possibilities, producing authoritative histories that constrain future action. We formalize these\n     processes using categorical structure, a discrete Lagrangian accounting of optionality, and sheaf\u2013\n     theoretic gluing conditions that govern the emergence of global coherence from local semantic\n     scopes.\n         Building on these foundations, we show how parallel histories may be synthesized through a\n     policy\u2013guided meld operation, and how higher\u2013order generative programs can operate over se-\n     mantic policies to realize artifacts with minimal irreversible cost. This generative process admits\n     a geometric interpretation as tangent\u2013constrained flow on a semantic manifold, where guidance\n     corresponds to local chart selection and coherence is enforced through overlap compatibility\n     rather than surface prediction.\n         Spherepop provides a unified framework for understanding cognition, authorship, and gen-\n     eration as instances of world construction under finitude. By treating refusal, abstraction, and\n     synthesis as first\u2013class operations, it offers an alternative to state\u2013based and purely predictive\n     paradigms, grounding intelligence in the disciplined expenditure of possibility.\n\n\n1   Introduction\nContemporary accounts of computation, cognition, and generation are dominated by state-based\nand predictive formalisms. Systems are modeled as mappings from inputs to outputs, from states\nto successor states, or from distributions to samples. Within this paradigm, meaning is treated as\nsomething that can be represented, optimized, or inferred, while history is reduced to a transient\nrecord that may be overwritten, reset, or ignored without consequence.\n    Despite their technical success, such formalisms struggle to account for a familiar aspect of\nreal-world agency: the fact that actions matter because they are irreversible. Choices close doors.\nCommitments constrain futures. Explanations, once accepted, shape what can be coherently said\nnext. These features are not peripheral; they are constitutive of what it means to inhabit a world\nrather than merely traverse a state space.\n    This paper proposes an alternative starting point. Instead of asking how a system updates\nits state, we ask how a system constructs a history. Instead of treating meaning as a property of\nrepresentations, we treat it as an accumulation of commitment. From this perspective, intelligence\nis not primarily a matter of prediction or optimization, but of managing irreversibility: deciding\nwhich possibilities to exclude, which dependencies to enforce, and which distinctions to collapse.\n    To formalize this view, we introduce Spherepop, an event\u2013history calculus in which irreversible\noperators act directly on spaces of possibility. The basic primitives\u2014exclusion, refusal, binding,\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-21T15:16:24Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       185739 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251221151624-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       185739 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

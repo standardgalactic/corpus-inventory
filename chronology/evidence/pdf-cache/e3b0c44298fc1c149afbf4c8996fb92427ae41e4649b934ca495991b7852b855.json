@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "size_bytes": 0,
+  "metadata_status": "failed",
+  "first_page_status": "failed",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": null,
+  "producer": null,
+  "creation_date": null,
+  "modification_date": null,
+  "raw_creation_date": null,
+  "raw_modification_date": null,
+  "pages": null,
+  "first_page_text": "",
+  "metadata_command": {
+    "status": "failed",
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "Syntax Error: Document stream is empty\n"
+  },
+  "raw_metadata_command": {
+    "status": "failed",
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "Syntax Error: Document stream is empty\n"
+  },
+  "first_page_errors": "Syntax Error: Document stream is empty\n"
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b785da5ad54da433bf1812bb6b005e1445444f558334f05c6ffb46b7d1ed17bd",
+  "size_bytes": 150178,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-01-19T14:35:27Z",
+  "modification_date": "2026-01-19T14:35:27Z",
+  "raw_creation_date": "D:20260119143527Z",
+  "raw_modification_date": "D:20260119143527Z",
+  "pages": "23",
+  "first_page_text": "    The Hostile Interface: Advertising Saturation and the Collapse of\n                  the Social Information Environment\n                                                       Flyxion\n\n                                                 January 19, 2026\n\n\n                                                       Abstract\n\n           This essay argues that the contemporary experience of Facebook as an advertising-saturated, hostile\n       environment is not a failure of moderation or personalization but the logical endpoint of a revenue ar-\n       chitecture that treats human attention as an extractable resource. When advertising becomes the primary\n       organizing principle of a social system, the platform undergoes an incentive inversion: content quality,\n       social trust, and user well-being are subordinated to throughput efficiency. The resulting interface is not\n       merely annoying but structurally adversarial. What users experience as every third post being an ad is\n       the phenomenological signature of a platform that has ceased to function as a social medium and has\n       become an automated behavioral marketplace.\n\n\n1     From Social Space to Ad Surface\nEarly social networks were framed as digital commons: spaces for communication, memory, and commu-\nnity. Advertising existed as a secondary layer, tolerated as the price of access. Over time, however, this\nrelationship reversed. The social graph ceased to be the product and became the input. Facebook no longer\nprimarily sells social connection to users; it sells users to advertisers. The platform is not a communication\nsystem with ads attached but an advertising system with communication embedded as bait.\n     This inversion explains the contemporary experience of feed collapse. When every third post is an\nadvertisement, the interface no longer optimizes for coherence, relevance, or social meaning. It optimizes\nfor insertion frequency. The feed becomes a conveyor belt of behavioral probes.\n     The user no longer inhabits a social space. They traverse a monetization surface.\n\n\n2     The Elimination of Quality Constraints\nA classical advertising environment imposes quality filters. Television networks, print journals, and physical\nstorefronts all restrict who may advertise and how. These constraints are not moral luxuries but structural\nnecessities: without them, the signaling value of the medium collapses.\n     Facebook removes these constraints by design. Anyone with minimal funds may advertise anything.\nThis creates a market where the marginal advertiser is not a reputable firm but a scammer, grifter, or ideo-\nlogical manipulator. The platform does not filter for truth, quality, or social value. It filters for payment.\n\n\n                                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-01-19T14:35:27Z\nModDate:         2026-01-19T14:35:27Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       150178 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260119143527Z\nModDate:         D:20260119143527Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       150178 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ee9e532ad0bab16cf199fbd50ca4e585abf0715f4c272299e10e2edc0423a80c",
+  "size_bytes": 257255,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2026-02-13T20:07:04-04",
+  "modification_date": "2026-02-13T20:07:04-04",
+  "raw_creation_date": "D:20260213200704-04'00'",
+  "raw_modification_date": "D:20260213200704-04'00'",
+  "pages": "46",
+  "first_page_text": "               Optimization Without Restraint\nGradient Amplification and Extractive Convergence in Digital Platform\n                                      Systems\n\n\n                                      Flyxion\n\n                                February 13, 2026\n\n\n                                      Abstract\n\n        The contemporary internet exhibits a structural drift from participatory\n    infrastructure toward extractive platform regimes characterized by surveillance,\n    lock-in, and asymmetrical optimization. Economic accounts such as Tim Wu\u2019s\n    theory of extraction and Cory Doctorow\u2019s model of enshittification describe\n    the lifecycle through which digital platforms transition from value creation to\n    rent capture. While analytically powerful, these frameworks remain primarily\n    within political economy.\n        This essay develops a structural interpretation grounded in constraint-first\n    ontology and thermodynamic governance. Platforms are modeled as gradient-\n    harvesting systems that convert informational asymmetries into economic work.\n    Surveillance reduces uncertainty, optimization exploits resulting gradients, and\n    weakened institutional constraints permit convergence toward extractive equi-\n    libria. Informational trust collapse, wage discrimination, dynamic pricing,\n    and attention capture are treated as manifestations of unconstrained gradient\n    descent in socio-technical systems.\n        Drawing on scalar\u2013vector field analysis and entropy-bounded semantic con-\n    straint, the essay advances a constructive program centered on interoperability,\n    reversibility, auditability, and bounded surveillance. The decay of the internet\n    is thus understood not as technological inevitability but as constraint erosion.\n    Restoring invariant structural limits can stabilize informational ecosystems\n    and realign digital infrastructures with autonomy, epistemic integrity, and\n    democratic resilience.\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2026-02-13T20:07:04-04\nModDate:         2026-02-13T20:07:04-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           46\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       257255 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20260213200704-04'00'\nModDate:         D:20260213200704-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           46\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       257255 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

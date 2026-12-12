@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a9ff86937588de1f155d23cd022450fa0e6691ee506060b2ac114f138f31def0",
+  "size_bytes": 498192,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-25T16:26:05-03",
+  "modification_date": "2026-06-25T16:26:05-03",
+  "raw_creation_date": "D:20260625162605-03'00'",
+  "raw_modification_date": "D:20260625162605-03'00'",
+  "pages": "173",
+  "first_page_text": "                 Types as Refusal Structures\n           Toward a Calculus of Constructions in Spherepop\n\n                                        Flyxion\n\n                                       June 2026\n\n\n                                         Abstract\n\n         This essay develops a path from the operational calculus of Spherepop\n     to a dependent type calculus and finally to a Spherepop-native version of\n     the calculus of constructions. The guiding idea is that a type is not merely a\n     collection of values, nor merely a proposition, nor merely a syntactic classifier.\n     A type is a disciplined refusal structure: it determines which histories may\n     continue, which collapses are admissible, and which malformed constructions\n     must be refused before they become executable commitments. In ordinary\n     type theory, judgments such as \u0393 ` t : A classify terms relative to contexts. In\n     Spherepop, the same judgment is interpreted dynamically as the claim that\n     the history \u0393 can be extended by the event t without violating the continuation\n     conditions encoded by A. This shifts the emphasis from static membership to\n     controlled continuation. The calculus of constructions is then reconstructed as\n     a hierarchy of admissible continuation principles: terms inhabit types, types\n     depend on terms, propositions are types of proofs, and universes classify the\n     stages at which refusal rules themselves may be formed. The resulting system\n     treats computation, proof, and program construction as modes of history repair\n     under admissibility constraints.\n\n\n\n1   Introduction\nSpherepop begins from a simple operational reversal. Instead of treating programs\nas inert expressions that later acquire histories, it treats histories as primary and\nprograms as controlled ways of extending them. The basic operations of the calculus\nare pop, refuse, collapse, and bind. A computation may open a possible continuation,\nrefuse an inadmissible one, collapse a resolved branch into a committed value, or\nbind one history-producing operation to another. This gives Spherepop the character\nof a process calculus, but its philosophical orientation is closer to repair theory: a\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-25T16:26:05-03\nModDate:         2026-06-25T16:26:05-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           173\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       498192 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260625162605-03'00'\nModDate:         D:20260625162605-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           173\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       498192 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "cb60a9a34fb6932fe8885699cf7752bb0a3e73c5516303120e804e9d5e333d5e",
+  "size_bytes": 189725,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-07T22:06:28-03",
+  "modification_date": "2026-07-07T22:06:28-03",
+  "raw_creation_date": "D:20260707220628-03'00'",
+  "raw_modification_date": "D:20260707220628-03'00'",
+  "pages": "23",
+  "first_page_text": "              Correspondents and Residents\nA Mathematical Treatise on Sampling Regimes, Suspension Observability,\n                   and the Obligations of Interfaces\n\n\n                               Flyxion\n                        Independent Researcher\n\n                              July 2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-07T22:06:28-03\nModDate:         2026-07-07T22:06:28-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       189725 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260707220628-03'00'\nModDate:         D:20260707220628-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       189725 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

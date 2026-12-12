@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "19eb720831f839a909d4773f9cb6ff7f4d880466d8a909f53e648fcf4f0fa043",
+  "size_bytes": 32943,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-01-09T14:58:38Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260109145838-00'00'",
+  "raw_modification_date": null,
+  "pages": "4",
+  "first_page_text": "  Aspirational Exhaust: Semantic Entropy and the Collapse of\n         Identity on Engagement-Optimized Platforms\n                                                  Flyxion\n\n                                             January 9, 2026\n\n\n                                                  Abstract\n\n          Large social platforms increasingly exhibit vast populations of minimally active Pages bearing\n      aspirational identities yet lacking sustained human practice. This paper argues that such entities\n      are not anomalies attributable to spam, bad actors, or user apathy, but are structural byprod-\n      ucts of engagement-optimized architectures that prioritize measurable interaction over semantic\n      coherence. Under these conditions, identity becomes a low-cost, disposable label rather than a\n      binding namespace, and content production shifts from expression toward speculative probing of\n      algorithmic response surfaces.\n          The paper develops the concept of semantic exhaust to describe the accumulation of low-\n      meaning artifacts generated when optimization proceeds without constraints on identity persis-\n      tence, provenance, or semantic drift. It shows how aspirational naming, costless failure, and\n      algorithmic amplification together produce an entropy-rich environment in which meaning fails\n      to stabilize and trust erodes. Drawing on constraint-first design principles, the analysis reframes\n      identity as infrastructural rather than performative, and argues that meaningful participation re-\n      quires irreversible history, bounded transformation, and enforced coupling between action and\n      attribution.\n          The paper concludes by outlining the properties of coherence-first platforms in which identity\n      stabilization emerges naturally from practice rather than declaration. It argues that meaning can-\n      not be recovered through moderation or improved recommendation alone, but must be conserved\n      by design through architectural constraints that precede optimization.\n\n\n1 Introduction\nOver the past several years, large social platforms have undergone a subtle but profound transforma-\ntion in the character of the entities that populate them. What once appeared primarily as a network\nof people and communities now presents itself as a vast landscape of hollow, weakly animated Pages\nbearing aspirational titles and exhibiting minimal or no social activity. These Pages often gesture to-\nward professions, lifestyles, or states of self-realization while remaining conspicuously uninhabited\nby durable human presence. Their proliferation is not accidental, nor is it adequately explained by\nindividual misuse or cultural decline. Rather, it reflects a deeper architectural condition arising from\nthe optimization logic that governs contemporary platforms.\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-01-09T14:58:38Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       32943 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260109145838-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       32943 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

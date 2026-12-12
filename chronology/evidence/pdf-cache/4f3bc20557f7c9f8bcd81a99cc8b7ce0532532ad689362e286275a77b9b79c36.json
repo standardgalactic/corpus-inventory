@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4f3bc20557f7c9f8bcd81a99cc8b7ce0532532ad689362e286275a77b9b79c36",
+  "size_bytes": 434780,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-05T22:21:02-04",
+  "modification_date": "2025-11-05T22:21:02-04",
+  "raw_creation_date": "D:20251105222102-04'00'",
+  "raw_modification_date": "D:20251105222102-04'00'",
+  "pages": "43",
+  "first_page_text": " Takeoff Trajectories in the Stars! RSVP Tech Tree Simulator:\n  Implications for AI Alignment, Civilizational Scaling, and\n                  Morphogenetic Governance\n                                         Flyxion\n                          Center for Morphogenetic Computation\n\n                                       November 5, 2025\n\n\n                                             Abstract\n       The Stars! RSVP Evolutionary Tech Tree Simulator v2.0 models self-accelerating\n   technological ascent within the Relativistic Scalar\u2013Vector Plenum (RSVP) frame-\n   work, where capability dynamics are constrained by thermodynamic dissipation. Evolving\n   12-dimensional genomes over a toroidal lattice produces takeoff trajectories ranging from sta-\n   ble, entropy-minimizing growth to collapse via over-specialization. We: (i) formalize RSVP\n   field equations and stability; (ii) specify a GPU-accelerated simulation; (iii) report Monte\n   Carlo results across 105 runs, revealing a critical transition at \u03bbc = 0.42\u00b10.03; (iv) define an\n   empirical safety bound \u03a3\u0307crit = 2.1 \u00b1 0.4 nats/generation; and (v) recast Yudkowsky\u2013Soares\n   doomsday premises as limiting cases \u03bb \u2192 0. We present operational mappings from RSVP\n   variables to observable quantities (compute, power, inference entropy), add sensitivity and\n   convergence analyses, and provide a conservative alignment theorem with explicit assump-\n   tions. We conclude with governance instruments implementable today.\n\n\nContents\n\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-05T22:21:02-04\nModDate:         2025-11-05T22:21:02-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           43\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       434780 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251105222102-04'00'\nModDate:         D:20251105222102-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           43\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       434780 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

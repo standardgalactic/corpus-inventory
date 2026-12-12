@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ce4f89bc88eb8ebbad9c96ee914ccdcbf717729f42ae7abb741bf95f7eaa15c1",
+  "size_bytes": 75222,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-12T22:00:47-03",
+  "modification_date": "2026-07-12T22:00:47-03",
+  "raw_creation_date": "D:20260712220047-03'00'",
+  "raw_modification_date": "D:20260712220047-03'00'",
+  "pages": "9",
+  "first_page_text": "            Merger, Coordinate, and Legibility:\n            Why Ensemble Casts Fail to Cohere\n\n                                        Flyxion\n                                Independent Researcher\n\n                                       July 2026\n\n\n                                        Abstract\n    Ensemble casting is usually evaluated through an additive model, in which each\nperformer contributes an independent audience and the film\u2019s total reach is treated as\nthe sum of these contributions. This essay argues that the additive model is structurally\nmistaken, and that the correct object of analysis is not audience aggregation but nar-\nrative merger. The merger distinction, drawn from the categorical contrast between a\ncoproduct and a colimit, identifies the phenomenon: it names the difference between\ncomponents that have merely been placed together and components that have actually\nbeen glued into a new object. A second, more predictive distinction, between coor-\ndinate type and coordinate constraint strength, explains the phenomenon: it specifies\nwhat a colimit\u2019s gluing data must look like in a narrative in order for merger to succeed.\nThe essay proposes that an ensemble coheres into a single cultural object only when its\nconstituent character trajectories admit a shared coordinate strong enough to constrain\ntheir behavior, and that this structural coherence must then survive two further filters,\nlegibility and recognition, before it becomes observable as durable cultural memory.\nContrasting examples are drawn from Heat, Jaws, Ocean\u2019s Eleven, Das Boot, 12 Angry\nMen, and Alien. The essay closes by separating compressibility from quality and by\nextending the framework beyond film to institutional and corporate mergers, scientific\ntheories, and other domains in which collections of parts either do or do not become\nobjects. A brief aside notes a structural parallel with the Lacanian quilting point in re-\ncent psychoanalytic film theory, though the two accounts approach the phenomenon\nfrom different directions and are not conflated here.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-12T22:00:47-03\nModDate:         2026-07-12T22:00:47-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       75222 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260712220047-03'00'\nModDate:         D:20260712220047-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       75222 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

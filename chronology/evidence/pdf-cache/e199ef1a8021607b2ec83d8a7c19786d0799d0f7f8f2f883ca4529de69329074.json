@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e199ef1a8021607b2ec83d8a7c19786d0799d0f7f8f2f883ca4529de69329074",
+  "size_bytes": 162262,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-24T20:59:38-03",
+  "modification_date": "2026-04-24T20:59:38-03",
+  "raw_creation_date": "D:20260424205938-03'00'",
+  "raw_modification_date": "D:20260424205938-03'00'",
+  "pages": "14",
+  "first_page_text": "              Trajectory and Residue\n          How Work Becomes What Continues to Hold\n\n\n                                  Flyxion\n\n                              April 24, 2026\n\n                                   Abstract\nWe formalize a selection-theoretic account of why institutions systematically\nreward signal management over real work, and propose an alternative infras-\ntructure in which work is evaluated and compensated according to what persists\nunder pressure. Modern institutions optimize for the management of signals\nrather than the closure of constraints. This produces a stable class of roles\u2014\nidentified by David Graeber as \u201cbullshit jobs\u201d [1]\u2014whose function is not to\nresolve real-world pressures but to mediate, translate, and amplify representa-\ntions of work. This document formalizes that diagnosis as a selection problem\nand proposes an alternative infrastructure in which work is evaluated, routed,\nand compensated according to persistent constraint closure. The core shift\nreplaces activity-based metrics with trajectory-based residue: evidence that a\nsystem resisted, was repaired, and remained stable over time. Three adversarial\nrefinements\u2014causal dependency, distributed attribution, and stress-weighted\npersistence\u2014are incorporated to ensure the residue function cannot be gamed\nwithout genuine interaction with real constraints. The result is a framework\nfor reorganizing labor markets around verifiable interaction with reality rather\nthan credentialed coordination.\n\n\n\n\n                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-24T20:59:38-03\nModDate:         2026-04-24T20:59:38-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       162262 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260424205938-03'00'\nModDate:         D:20260424205938-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       162262 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

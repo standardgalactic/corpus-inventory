@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f631dd6c5b38f8bb396e8675c46d2db974c97bec3acd534acc1481caefdd49fb",
+  "size_bytes": 371386,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-18T07:29:46Z",
+  "modification_date": "2025-12-18T07:29:46Z",
+  "raw_creation_date": "D:20251218072946Z",
+  "raw_modification_date": "D:20251218072946Z",
+  "pages": "39",
+  "first_page_text": "Authoritative History and the Limits of Autoregressive Intelligence\n                                                 Flyxion\n\n                                            December 2025\n\n\n                                                Abstract\n\n         Recent critiques of large autoregressive language models converge on a common diagnosis:\n     despite remarkable fluency, such systems lack a stable internal account of the world. This paper\n     develops a unified formal framework explaining this limitation and proposing a constructive\n     alternative. We argue that robust intelligence requires an authoritative internal history governed\n     by invariant-preserving replay. Autoregressive systems operate exclusively at the level of derived\n     views, lacking any mechanism to commit, verify, or replay causal structure. We formalize this\n     distinction, prove that view-only generation suffers unavoidable long-horizon drift, and introduce\n     deterministic event logs as a minimal substrate for grounded reasoning, planning, and safety.\n     We further show how structural constraint systems in language and action instantiate the same\n     invariant discipline, and how automatic, low-cost behavior emerges naturally through kernel\n     optimization without abandoning authoritative control. The resulting architecture reconciles\n     efficiency, reliability, and grounding without recourse to purely statistical imitation.\n\n\nContents\n1 Introduction                                                                                            1\n  1.1 Contributions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       2\n  1.2 Roadmap . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         3\n\n2 Formal Preliminaries                                                                                    3\n  2.1 States, observations, and actions . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         3\n  2.2 Views and commitments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           3\n  2.3 Invariants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      3\n  2.4 Transition systems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        3\n\n3 World Models as Invariant-Preserving Predictors                                                         4\n  3.1 Historical motivation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       4\n  3.2 Formal definition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       4\n  3.3 Completeness, soundness, and efficiency . . . . . . . . . . . . . . . . . . . . . . . . .           4\n  3.4 Planning as constrained rollout . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         5\n\n\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-18T07:29:46Z\nModDate:         2025-12-18T07:29:46Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       371386 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251218072946Z\nModDate:         D:20251218072946Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       371386 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

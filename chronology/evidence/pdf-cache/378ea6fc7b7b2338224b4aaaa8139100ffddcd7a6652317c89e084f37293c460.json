@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "378ea6fc7b7b2338224b4aaaa8139100ffddcd7a6652317c89e084f37293c460",
+  "size_bytes": 107161,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-02-12T08:42:06Z",
+  "modification_date": "2026-02-12T08:42:06Z",
+  "raw_creation_date": "D:20260212084206Z",
+  "raw_modification_date": "D:20260212084206Z",
+  "pages": "14",
+  "first_page_text": "  The Politics of Oracle-Free Evaluation:\nConstraint, Generativity, and the Problem of\n                Validation\n\n                                    Flyxion\n\n                             February 12, 2026\n\n                                    Abstract\n\n    Recent proposals for \u201coracle-free\u201d evaluation, most notably Consequence-\nBased Utility (CBU), attempt to validate mathematical solutions without\nrecourse to ground-truth answers. Instead of verification by correspondence,\nthese systems assess candidate solutions by measuring their capacity to generate\ncorrect reasoning across curated neighborhoods of related problems. While\ntechnically ingenious, this shift from truth to generativity is not epistemically\nneutral. It encodes a specific philosophy of knowledge in which internal trans-\nportability substitutes for external constraint, and where evaluative authority\nmigrates from shared scientific practice to platform-mediated infrastructures.\n    This essay argues that such frameworks risk mistaking formal fertility for\nempirical adequacy, and that the design choices surrounding their implemen-\ntation are not merely technical but institutional and political. By relocating\nvalidation into proprietary or semi-proprietary ecosystems and redefining cor-\nrectness as consequence within a model-generated manifold, these approaches\nmay inadvertently privilege scalability, monetization, and platform control over\nreproducibility, falsifiability, and integration with the cumulative norms of\nscientific inquiry.\n    Drawing on alternative constraint-centered perspectives, the essay proposes\nthat correctness in open systems must be indexed not only to logical coherence\nbut also to physical law, scale transition, temporal embedding, and historically\nsituated agents. A viable evaluation theory must therefore reintroduce friction\nwith reality rather than optimizing away the need for it. The goal is not to\nreject consequence-based reasoning outright, but to situate it within a broader\nframework in which generativity is treated as a necessary but radically insufficient\ncondition for truth.\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-02-12T08:42:06Z\nModDate:         2026-02-12T08:42:06Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       107161 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260212084206Z\nModDate:         D:20260212084206Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       107161 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

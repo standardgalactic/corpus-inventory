@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "73bd1f8470ad7bceaa23bf3031474fa48aa244256df619dea9dc5356a4e85299",
+  "size_bytes": 91232,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-01-22T17:16:52Z",
+  "modification_date": "2026-01-22T17:16:52Z",
+  "raw_creation_date": "D:20260122171652Z",
+  "raw_modification_date": "D:20260122171652Z",
+  "pages": "18",
+  "first_page_text": "            Persistence Before Efficiency\n                A Constraint-First Theory of Civilization\n\n                                       Flyxion\n\n                                 January 22, 2026\n\n\n                                       Abstract\n\n    Contemporary systems are widely optimized for efficiency, speed, and throughput,\nyet increasingly exhibit fragility, depletion, and loss of human and ecological capacity.\nThis essay argues that these failures arise from a recurrent architectural error: the\nprioritization of fast, legible optimization variables over slow, regenerative substrates\nsuch as attention, learning, ecological health, and material sufficiency. Through exam-\nples drawn from logistics, food distribution, authorization systems, digital platforms,\nand historical practice, the essay shows how apparent efficiency often reflects cost dis-\nplacement rather than true resource minimization. When symbolic abstractions such\nas prices, metrics, and permissions are treated as more real than the physical and cog-\nnitive processes they represent, systems undermine their own foundations. The essay\nproposes a constraint-first design framework in which persistence precedes optimiza-\ntion, emphasizing upper bounds on accumulation, lower bounds on access to essentials,\nstable interfaces, redundancy, and local regeneration loops. The central claim is that\ncivilizations fail not by lacking efficiency, but by allowing efficiency to destroy the\nconditions that make continued operation possible.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-01-22T17:16:52Z\nModDate:         2026-01-22T17:16:52Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       91232 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260122171652Z\nModDate:         D:20260122171652Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       91232 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

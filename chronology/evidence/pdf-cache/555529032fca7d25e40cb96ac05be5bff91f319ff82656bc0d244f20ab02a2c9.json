@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "555529032fca7d25e40cb96ac05be5bff91f319ff82656bc0d244f20ab02a2c9",
+  "size_bytes": 179908,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-02T08:03:34-03",
+  "modification_date": "2026-07-02T08:03:34-03",
+  "raw_creation_date": "D:20260702080334-03'00'",
+  "raw_modification_date": "D:20260702080334-03'00'",
+  "pages": "19",
+  "first_page_text": "                        Radiative Switch Computation\n                                  Computation as Containment\n\n\n                                                Flyxion\n                                        Independent Researcher\n\n                                               July 2026\n\n\n                                                Abstract\n     A radiative switch computer is a heating and cooling system whose thermal dynamics are also\n     its computation: coupled elements that absorb, emit, and exchange heat according to their own\n     material construction, without an intervening digital controller. This essay argues that the in-\n     teresting claim about such a device is not that its waste heat can be put to use \u2014 that framing\n     keeps computation and heating conceptually separate and merely arranges for one to subsi-\n     dize the other \u2014 but that in the strongest version of the device, computation and heating are\n     not separable processes at all. Building from an existing, experimentally demonstrated passive\n     radiative switch that uses a phase-change material to couple sensing, memory, and actuation\n     into a single material event, the essay develops a taxonomy of embodied, or xylomorphic, com-\n     putation: performative versus representational correctness, continuous versus terminal versus\n     accumulative temporal structure, and a sharpened distinction between mere projection and\n     genuine representation, defined by whether a readout can become stale with respect to the\n     process that produced it. The essay concludes that a coupled field of such elements does not\n     merely compute inside the artifact that contains it; the artifact\u2019s boundary and the computa-\n     tion\u2019s boundary become the same boundary. The house does not host a computer. While\n     remaining a livable enclosure, it is one.\n\n\n1   The Domesticated Version\nIt is easy to tell an appealing story about radiative switch computers as clever heating technology.\nOrdinary computation discards most of the energy it consumes as heat; ordinary heating systems\nconsume energy to produce heat and nothing else. A device that performs both at once \u2014 that\ncomputes something useful while heating a room \u2014 looks like an obvious efficiency gain, ther-\nmodynamic double use, waste turned into work. This is not wrong, but it is not the interesting\nclaim, and building the essay on it would let a reader walk away with a smaller idea than the one\non offer.\n     Some context is worth setting out plainly first. Data centers have become a genuine object of\npublic controversy, criticized for the electricity and water they consume and for the heat they ex-\nhaust into the surrounding land and air with no accounting for either cost. Ordinary heaters, heat\npumps, and air conditioners sit at the opposite end of the same complaint. A resistance heater\nconsumes real energy and produces, as its entire output, heat. A heat pump or air conditioner\nconsumes real energy to move heat from one place to another. None of these three devices per-\nforms a calculation. Heat is not a byproduct arrived at after some computation has extracted value\nfrom the energy along the way; for a conventional heater, heat is the whole of the output, reached\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-02T08:03:34-03\nModDate:         2026-07-02T08:03:34-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       179908 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260702080334-03'00'\nModDate:         D:20260702080334-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       179908 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

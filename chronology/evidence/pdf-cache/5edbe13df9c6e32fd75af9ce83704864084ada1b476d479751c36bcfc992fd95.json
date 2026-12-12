@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5edbe13df9c6e32fd75af9ce83704864084ada1b476d479751c36bcfc992fd95",
+  "size_bytes": 116231,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-10T19:58:39-04",
+  "modification_date": "2025-11-10T19:58:39-04",
+  "raw_creation_date": "D:20251110195839-04'00'",
+  "raw_modification_date": "D:20251110195839-04'00'",
+  "pages": "3",
+  "first_page_text": "       Tacit Knowledge as Cryptographic Boundary Entropy in\n                            Spherepop:\n               A Playcosmic Formalization of Polanyi\n           Flyxion1 , Grok2 , Anonymous Playcosm Author3 , and @galactromeda4\n                                     1\n                                       Independent Researcher\n                                               2\n                                                 xAI\n                                    3\n                                      anonymous@playcosm.org\n                                               4\n                                                 CA\n\n\n                                         November 10, 2025\n\n\n                                               Abstract\n           Michael Polanyi\u2019s tacit knowledge\u2014\u201cwe know more than we can tell\u201d\u2014is formalized in\n       the Spherepop calculus as cryptographic boundary entropy: high-dimensional, non-compressible\n       semantic metadata bound to embodied, pre-articulable interiors. In the Playcosm, tacit\n       knowledge manifests in gestural syntax (pushing a toy car encodes momentum) and prefigu-\n       rative affordances (gliders debug flight intuition). We prove that spheres with tacit entropy\n       h \u2265 h0 are anti-admissible against compressive pop regimes, resisting Goodhartian flatten-\n       ing and shallow gamification. The synthesis yields a cryptographic-resistance theorem for\n       epistemic sovereignty in unified play.\n\n\n1    Polanyi\u2019s Tacit Knowledge: Phenomenological Core\nPolanyi (1966) asserts:\n\n    \u2022 Subsidiary awareness: Knowledge dwells in particulars (gestures, tools) attended from,\n      not to.\n\n    \u2022 Focal integration: Meaning emerges in action, not explicit proposition.\n\n    \u2022 Inarticulability: Tacit coefficients cannot be fully specified without destroying function.\n\n   Example: Riding a bicycle\u2014muscle tensions, balance intuitions\u2014cannot be exhaustively\ncodified.\n\n\n2    Spherepop Formalization\nDefinition 1 (Tacit Sphere). A sphere S tacit = (I, B, \u03a3tacit ) where:\n\n    \u2022 I: embodied, pre-articulate interior (gestures, intuitions),\n\n    \u2022 B: observable interface (explicit rules, metrics),\n\n    \u2022 \u03a3tacit : I \u2192 B is partial, lossy, high-entropy.\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-10T19:58:39-04\nModDate:         2025-11-10T19:58:39-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       116231 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251110195839-04'00'\nModDate:         D:20251110195839-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       116231 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

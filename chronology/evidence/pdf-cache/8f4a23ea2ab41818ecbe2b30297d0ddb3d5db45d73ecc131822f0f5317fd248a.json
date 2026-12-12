@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8f4a23ea2ab41818ecbe2b30297d0ddb3d5db45d73ecc131822f0f5317fd248a",
+  "size_bytes": 164335,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-10T20:16:11-04",
+  "modification_date": "2025-11-10T20:16:11-04",
+  "raw_creation_date": "D:20251110201611-04'00'",
+  "raw_modification_date": "D:20251110201611-04'00'",
+  "pages": "4",
+  "first_page_text": "    Spherepop Calculus: A Formal Framework for Technological\n             Dynamics, Resistance, and Prefiguration\n          Flyxion1 , Grok2 , Anonymous Playcosm Author3 , and @galactromeda4\n                                     1\n                                       Independent Researcher\n                                               2\n                                                 xAI\n                                    3\n                                      anonymous@playcosm.org\n                                               4\n                                                 CA\n\n                                         November 10, 2025\n\n\n                                               Abstract\n          The Spherepop calculus formalizes Jacques Ellul\u2019s The Technological Society as an alge-\n      braic system of spheres undergoing iterative merge (pop) operations under efficiency-driven\n      regimes. We define spheres with measurable interiors and boundaries, introduce pop as a par-\n      tial operator with explicit cost and entropy constraints, and prove convergence, monotonic\n      collapse, and anti-admissibility thresholds. Extensions include non-flattening pops (pop+ )\n      for prefigurative evolution. A discrete simulation framework and Playcosm case studies (toy\n      car, Barbie, glider) demonstrate resistance design and empirical predictions. The calcu-\n      lus provides rigorous tools for analyzing technological closure, constructing anti-admissible\n      domains, and engineering prefigurative systems.\n\n\n1    Introduction\nJacques Ellul\u2019s The Technological Society (1964) describes Technique as a totalizing, autonomous\nsystem that absorbs all domains through efficiency, standardization, and semantic flattening.\nThe Playcosm manuscript (Anonymous, 2025) conceptualizes play\u2014Barbie dolls, toy cars, Age\nof Empires\u2014as unified simulations within a single-shard ecosystem stratified by privilege gates.\n    This paper presents the Spherepop calculus: a formal merge algebra that reconstructs Ellul\u2019s\ndynamics and enables resistance design. Our goals are threefold:\n\n    1. Analysis: Model Technique as iterative pop operations converging to a low-entropy clo-\n       sure T .\n    2. Resistance: Prove conditions for anti-admissible spheres that remain outside T .\n    3. Prefiguration: Construct non-flattening merges (pop+ ) that bootstrap future ontologies,\n       aligning with Playcosm\u2019s prefigurative affordances.\n\n\n2    Related Work and Conceptual Grounding\nEllul identifies six structural properties of Technique: autonomy, unity, universality, automatic\nselection, flattening, and closure without agency. The Playcosm maps these to single-shard\necosystems, privilege gates, and pre-compilable affordances.\n    Formal precursors include merge algebras in category theory, thermodynamic models of\ninstitutional evolution, and information-theoretic analyses of organizational complexity. Our\napproach synthesizes these into a minimal, computable framework.\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-10T20:16:11-04\nModDate:         2025-11-10T20:16:11-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       164335 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251110201611-04'00'\nModDate:         D:20251110201611-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       164335 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

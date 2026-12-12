@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b6949cee84a61c4ca877c0b9cf25a88182b7b82652e47d3ced2e81b5f6c629bd",
+  "size_bytes": 41419,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-31T08:01:14Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251231080114-00'00'",
+  "raw_modification_date": null,
+  "pages": "5",
+  "first_page_text": "    Admissible Histories: Incongruent Neurons and the Temporal\n                   Structure of Decision-Making\n                                                  Flyxion\n\n                                           December 31, 2025\n\n\n                                                 Abstract\n         Errors in decision-making are typically explained as the result of noise, insufficient evidence,\n     or late-stage failures of control. Recent findings challenge this view. A biomimetic corticostriatal\n     model and corresponding macaque data reveal a population of neurons\u2014termed incongruent\n     neurons\u2014whose activity during the first 200 ms of a trial reliably predicts an incorrect behavioral\n     response occurring more than one second later (Pathak et al., 2025). These neurons are stable,\n     selective, and causally upstream of error. In this paper, we argue that such findings require a\n     reconceptualization of error. Rather than reflecting a breakdown of computation, errors reflect\n     the early commitment to internally coherent action trajectories that are later evaluated as\n     incorrect. We propose that decision-making is best understood as the selection and suppression\n     of temporally extended histories rather than as the momentary computation of correct responses.\n     This perspective clarifies the timing of commitment, the persistence of error-related neural\n     activity, and the success of early intervention, and it has implications for theories of agency,\n     rationality, and cognitive control.\n\n\n1   Introduction\nErrors are among the most informative events in cognitive science. They reveal the limits of per-\nception, the structure of decision processes, and the constraints under which cognitive systems\noperate. Despite their importance, errors are usually treated as secondary phenomena: deviations\nfrom an otherwise correct computation. In classical decision models, errors arise when noise over-\nwhelms signal, when evidence accumulation terminates prematurely, or when control mechanisms\nfail to suppress incorrect responses (Ratcliff, 1978; Bogacz et al., 2006; Ratcliff and McKoon, 2008).\nUnder these accounts, correct behavior reflects the intended operation of the system, while error\nreflects its failure.\n     Recent work complicates this picture. Using a biologically grounded model of corticostriatal\nmicro-assemblies, Pathak et al. (2025) identified a class of neurons whose activity reliably predicts\nerroneous behavioral outcomes long before those outcomes are expressed. These \u201cincongruent\nneurons\u201d fire selectively within the first 200 ms of stimulus presentation and predict errors that\noccur more than one second later. Importantly, these neurons are not weak or noisy signals. They\nare stable across trials, selective for specific stimulus\u2013response combinations, and causally involved\nin driving the incorrect action.\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-31T08:01:14Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       41419 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251231080114-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       41419 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

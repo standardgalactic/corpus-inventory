@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b67854de6cbf3ced2984d32fcf2c7bd3c312efcd139086391ea7ff8c7daf40c8",
+  "size_bytes": 299381,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.22",
+  "creation_date": "2025-08-15T18:59:06-03",
+  "modification_date": "2025-08-15T18:59:06-03",
+  "raw_creation_date": "D:20250815185906-03'00'",
+  "raw_modification_date": "D:20250815185906-03'00'",
+  "pages": "13",
+  "first_page_text": "    The Fall of Space: Entropic Relaxation and Structure\n       Without Expansion in a Scalar-Vector Plenum\n                                              Flyxion\n\n                                         August 15, 2025\n\n\n                                              Abstract\n         The Relativistic Scalar-Vector Plenum (RSVP) model proposes a cosmological frame-\n     work where redshift, cosmic structure, and gravitational effects emerge from interactions\n     of a scalar density field \u03a6, a vector flow field v, and an entropy field S, without requiring\n     metric expansion. This approach revisits historical debates on static versus expanding\n     universes, from Einstein\u2019s static model to the Big Bang paradigm, highlighting why a\n     return to a static frame with dynamic plenum reorganization addresses persistent anoma-\n     lies in the standard \u039bCDM model. Gravitational collapse (lamphron process) releases\n     binding energy that enhances a vacuum-capacity field \u03a6 (lamphrodyne process), gener-\n     ating outward pressure mimicking inflation and dark energy. Lamphron refers to the\n     inward collapse releasing energy, while lamphrodyne denotes the outward expansion\n     of vacuum capacity. Implemented on a 3D lattice, RSVP reproduces the cosmic web,\n     explains redshift as an entropic gradient (z \u221d \u2206S), and resolves \u039bCDM anomalies like\n     the Hubble tension and CMB cold spot. We present field equations, a minimal simulation\n     algorithm, and testable predictions for void lensing, high-z BAO, and CMB anisotropies,\n     incorporating Cartan torsion for plenomic vorticity. These predictions can be tested with\n     missions such as Euclid for void lensing, Square Kilometre Array (SKA) for large-scale\n     structure, and James Webb Space Telescope (JWST) for high-redshift observations. The\n     Trajectory-Aware Recursive Tiling with Annotated Noise (TARTAN) framework enhances\n     simulations, enabling unistochastic quantum-like behavior to emerge from recursive\n     field dynamics, aligning with Barandes\u2019s reformulation of quantum theory. Falsifiability\n     criteria and comparisons with \u039bCDM strengthen the model\u2019s credibility.\n\n\n1   Introduction\nThe \u039bCDM model, the standard cosmological framework, posits an expanding universe\ndriven by dark energy and cold dark matter. Its successes include precise predictions of\ncosmic microwave background (CMB) anisotropies [1], big bang nucleosynthesis (BBN)\nabundances, and large-scale structure formation. However, persistent anomalies challenge\nits completeness: the Hubble tension, a 5\u201310% discrepancy between local measurements\n(H0 \u2248 73 km/s/Mpc [2]) and CMB-inferred values (H0 \u2248 67 km/s/Mpc, 5\u03c3 significance); CMB\nirregularities, including hemispherical asymmetry, the cold spot\u2019s 3.7-degree scale, and\nunexpected integrated Sachs-Wolfe (ISW) effects; and the missing satellites problem, where\nobserved dwarf galaxies are fewer than predicted. The Relativistic Scalar-Vector Plenum\n(RSVP) model proposes a static universe where space reorganizes through entropic relax-\nation, akin to a foam network settling without size change. Redshift emerges from entropy\ngradients (z \u221d \u2206S), structure forms via scalar-vector coupling, and CMB uniformity arises\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.22\nCreationDate:    2025-08-15T18:59:06-03\nModDate:         2025-08-15T18:59:06-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       299381 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.22\nCreationDate:    D:20250815185906-03'00'\nModDate:         D:20250815185906-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       299381 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

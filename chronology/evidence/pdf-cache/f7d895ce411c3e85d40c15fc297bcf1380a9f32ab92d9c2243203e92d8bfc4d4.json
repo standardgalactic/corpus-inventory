@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f7d895ce411c3e85d40c15fc297bcf1380a9f32ab92d9c2243203e92d8bfc4d4",
+  "size_bytes": 204001,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-29T17:42:15-04",
+  "modification_date": "2025-12-29T17:42:15-04",
+  "raw_creation_date": "D:20251229174215-04'00'",
+  "raw_modification_date": "D:20251229174215-04'00'",
+  "pages": "28",
+  "first_page_text": "      Facebook and the Structural Degradation of Social Reality:\n           Advertising, Attention, and Civilizational Risk\n                                                  Flyxion\n\n                                           December 29, 2025\n\n\n                                                  Abstract\n\n         This paper presents a structural analysis of Facebook as an advertising-driven platform\n     whose core business model produces systematic social harm. Drawing on political economy,\n     media theory, cognitive science, and systems-level thermodynamic reasoning, it argues that\n     Facebook does not merely host harmful content but actively degrades social reality through\n     failure-compatible advertising, attention extraction, and the erosion of long-horizon cognitive\n     and embodied capabilities.\n         The analysis integrates qualitative experience, comparative media history, and existing em-\n     pirical literature to show that advertising saturation, short-form algorithmic media, and virtual-\n     ized social interaction jointly form a stable extraction regime. This regime monetizes aspiration\n     under constraint, decouples visibility from legitimacy, and favors high-entropy attentional states\n     incompatible with skill transmission, knowledge reproduction, and future capacity.\n         At civilizational scale, these dynamics pose a risk of irreversible competence loss and cultural\n     thinning. The paper advances a thermodynamic and constraint-based framework for under-\n     standing platform stability and harm, and proposes a research agenda for empirically testing\n     the claims. Rather than a moral critique, the argument is structural: Facebook persists not\n     despite its harms, but because those harms are profitable.\n\n\n1   Introduction\nContemporary use of Facebook is increasingly characterized by advertising saturation. Estimates\nvary, but observational studies and user reports consistently indicate that advertisements now\nconstitute a substantial fraction of visible content, often approaching or exceeding one-third of\nitems in a typical feed. This density represents a sharp departure from historical media forms,\nincluding broadcast television, print newspapers, and radio, where advertising was constrained by\nformat, regulation, and cost.\n    The experiential consequence is not merely annoyance. Users report spending significant effort\nblocking advertisements, hiding posts, and reporting fraudulent pages in an attempt to preserve\nminimal coherence within their feeds. This unpaid defensive labor does not alter platform dynamics.\nIt allows individual mitigation while leaving aggregate outcomes unchanged.\n    This paper advances the claim that Facebook\u2019s harms are not accidental side effects of scale,\nmisuse, or inadequate moderation. They are structural consequences of an advertising system\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-29T17:42:15-04\nModDate:         2025-12-29T17:42:15-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       204001 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251229174215-04'00'\nModDate:         D:20251229174215-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       204001 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

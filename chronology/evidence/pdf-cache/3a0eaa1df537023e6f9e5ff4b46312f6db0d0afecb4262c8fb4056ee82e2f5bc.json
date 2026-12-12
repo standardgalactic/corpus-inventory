@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3a0eaa1df537023e6f9e5ff4b46312f6db0d0afecb4262c8fb4056ee82e2f5bc",
+  "size_bytes": 171690,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-23T11:35:35-03",
+  "modification_date": "2026-06-23T11:35:35-03",
+  "raw_creation_date": "D:20260623113535-03'00'",
+  "raw_modification_date": "D:20260623113535-03'00'",
+  "pages": "37",
+  "first_page_text": "Computation, Constraint, and Resource\n              Geometry\n   in the Flash\u2013Reluctance Engine\n                                 Flyxion\n                       Independent Researcher\n\n                             June 23, 2026\n\n\n                                 Abstract\n\n   The Flash\u2013Reluctance Engine is typically described as a hybrid ther-\nmodynamic and electromagnetic rotational machine in which flash-steam\nexpansion and switched-reluctance actuation cooperate to produce regu-\nlated shaft power. Such a description, while operationally correct, obscures\na deeper mathematical structure. The present work develops a geometric\nformulation of the engine in which thermal reservoirs, chamber temper-\natures, electromagnetic allocations, and rotor momentum are treated as\ncoordinates on a coupled state manifold subject to admissibility constraints.\n   Within this framework the thermal subsystem appears as a distributed\nresource field, the electromagnetic subsystem as a predictive allocation\nmechanism, and the flywheel as an integrative memory structure that accu-\nmulates the history of torque production. The resulting system is shown\nto possess a rich mathematical architecture involving constrained flows,\nresource competition networks, admissible continuation regions, control-\ninduced curvature, and bifurcations associated with thermal collapse and\nactuator saturation.\n   Several new results are derived. We establish conditions for the existence\nand uniqueness of equilibrium operating states, characterize the geometry of\nthermal admissibility boundaries, derive optimal electromagnetic allocation\nrules from a variational principle, and formulate a continuation volume that\nquantifies the remaining operational freedom of the machine. The resulting\nperspective reveals the Flash\u2013Reluctance Engine as an instance of a broader\n\n\n\n                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-23T11:35:35-03\nModDate:         2026-06-23T11:35:35-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           37\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       171690 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260623113535-03'00'\nModDate:         D:20260623113535-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           37\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       171690 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

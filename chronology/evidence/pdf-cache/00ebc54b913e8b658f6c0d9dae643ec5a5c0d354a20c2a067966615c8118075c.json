@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "00ebc54b913e8b658f6c0d9dae643ec5a5c0d354a20c2a067966615c8118075c",
+  "size_bytes": 182075,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-04T09:20:46-03",
+  "modification_date": "2026-08-04T09:20:46-03",
+  "raw_creation_date": "D:20260804092046-03'00'",
+  "raw_modification_date": "D:20260804092046-03'00'",
+  "pages": "13",
+  "first_page_text": "          Building Forth from Spherepop Primitives:\n         Stacks, Continuations, and Recursive Control\n                                             Flyxion\n                                          August 2026\n\n\n                                             Abstract\n          This essay demonstrates that a small Forth compiler can be derived from a compact\n      Spherepop machine rather than implemented as an unrelated collection of parsing and\n      runtime tricks. Starting from only a few structural operations\u2014introduce a value, re-\n      move a value, duplicate a reachable value, exchange adjacent positions, compose trans-\n      formations, and preserve a continuation for later return\u2014the familiar Forth data stack,\n      return stack, dictionary, reverse Polish notation, colon definitions, conditionals, and\n      nested loops emerge as progressively richer organizations of the same primitive state\n      transitions. The central claim is that Forth exposes precisely the machinery Spherepop\n      is designed to make explicit: values are not merely stored but moved through a struc-\n      tured field of stack positions, words are local transformations of that field, and control\n      flow is constructed from continuation, repetition, and return rather than hidden inside\n      a conventional syntax tree.\n\n\n1    Forth as a Language of Explicit State Transformation\nForth is unusually compatible with Spherepop because it already operates at the level of\nexplicit state transformations. In an ordinary expression language, the source text\n\n                                             (2 + 3) \u2217 4\n\ncontains a syntax tree whose evaluation order must be recovered by the compiler. In Forth,\nthe equivalent expression\n                                        23 + 4\u2217\nalready specifies a sequence of transformations on a stack:\n\n                         [] \u2212\u2192 [2] \u2212\u2192 [2, 3] \u2212\u2192 [5] \u2212\u2192 [5, 4] \u2212\u2192 [20].\n\n    A Forth word can therefore be represented by a stack effect\n\n                                            w : \u03a3 \u2192 \u03a3,\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-04T09:20:46-03\nModDate:         2026-08-04T09:20:46-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       182075 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260804092046-03'00'\nModDate:         D:20260804092046-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       182075 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

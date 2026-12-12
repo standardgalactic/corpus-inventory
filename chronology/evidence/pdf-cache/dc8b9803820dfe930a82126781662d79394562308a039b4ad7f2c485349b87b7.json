@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "dc8b9803820dfe930a82126781662d79394562308a039b4ad7f2c485349b87b7",
+  "size_bytes": 385674,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-02-15T22:32:32Z",
+  "modification_date": "2026-02-15T22:32:32Z",
+  "raw_creation_date": "D:20260215223232Z",
+  "raw_modification_date": "D:20260215223232Z",
+  "pages": "53",
+  "first_page_text": "          The Assumption of Surplus:\nStartup Culture, Advertising Economies, and the\n        Boundary Conditions of Growth\n\n                                     Flyxion\n\n                              February 15, 2026\n\n\n                                     Abstract\n\n     Contemporary startup culture and advertising-based business models present\n themselves as universally applicable engines of innovation and opportunity. This\n essay argues that such models presuppose a condition of systemic surplus that\n is neither historically stable nor socially universalizable. Venture-backed growth,\n platform advertising, and gig-mediated labor operate under implicit boundary\n conditions of capital abundance, infrastructural subsidy, and consumer liquidity.\n When these conditions are absent, the celebrated dynamics of entrepreneurial\n expansion degrade into precarity, risk externalization, and gradient amplification\n within social systems. The essay proceeds from economic and institutional\n analysis toward a structural-dynamical model in which surplus functions as an\n external forcing term that sustains metastable concentrations of capital and\n influence. By identifying surplus as a hidden axiom of growth discourse, this work\n challenges the normative claim that startup logic can serve as a general template\n for social organization. Drawing on political economy frameworks from Marx to\n contemporary theorists of financialization, we demonstrate that entrepreneurial\n singularities represent thermodynamically unstable configurations requiring\n continuous energy injection to persist against entropic dissipation.\n\n\n\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-02-15T22:32:32Z\nModDate:         2026-02-15T22:32:32Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           53\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       385674 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260215223232Z\nModDate:         D:20260215223232Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           53\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       385674 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

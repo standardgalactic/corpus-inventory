@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "120e7a0eb03ef71251701ab4922ef50c3c3e448ddf4fe7403d50dc6cd9019ad1",
+  "size_bytes": 109490,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-07T21:57:29-03",
+  "modification_date": "2026-07-07T21:57:29-03",
+  "raw_creation_date": "D:20260707215729-03'00'",
+  "raw_modification_date": "D:20260707215729-03'00'",
+  "pages": "5",
+  "first_page_text": "     What Collapse Should Forget: A Retention Calculus for\n                         Spherepop\n\n                                                   Flyxion\n\n                                                  July 2026\n\n\n    Against the Kitchen Sink left one objection unresolved on purpose. History-primitive architectures\n\u2014 Git, event sourcing, write-ahead logs, Raft\u2019s replicated log \u2014 keep getting rediscovered at the\nsystems level while general-purpose languages remain stubbornly state-centric, and the essay\u2019s\nproposed explanation, that mainstream languages simply inherited state-primacy from hardware\nhistory rather than conceptual necessity, was conceded there to be too easy an answer. The harder\nquestion it left standing was narrower and more tractable than it first appears: Collapse, the operator\nthat projects an accumulated history onto an observable state, was defined as a reconstruction\nstep whose actual reduction rule was left uninstantiated, gestured at with the phrase coarse-grained\nhistory compression and never specified. This essay specifies it. The claim is that retention is not a\nmatter of taste or architecture but an ordinary optimization problem, and that state, audit logs,\nand full history retention are not three different philosophies of computation but three points on a\nsingle curve, distinguished only by what a system expects to be asked later and how much it costs\nto be wrong.\n\n\n1    Continuations, Queries, and Sufficiency\nFix a history H, an unbounded, growing sequence of tagged events of the kind the earlier essay\u2019s\ntyping rules already produce: atoms marked selected by Pop, rejected by Refuse, narrowed in admis-\nsibility by Bind. The reason to retain any of this at all is that something in the future will need to\nread it back. Call that something a continuation, and formalize the space of things a continuation\nmight need as a class of queries Q, where each q \u2208 Q is a function q : H \u2192 Aq mapping a history\nto some answer in a codomain Aq specific to that query \u2014 what is the current balance, was there a\nwithdrawal over a given threshold in the last month, what did this variable contain three steps ago. A retention\npolicy is a map \u03d5 : H \u2192 H\u0302 compressing a history into some smaller representation H\u0302 = \u03d5(H),\nand \u03d5 is sufficient for Q if every query in Q can still be answered correctly from the compressed\nrepresentation: for every q \u2208 Q there exists q\u0302 such that q\u0302(\u03d5(H)) = q(H) for every admissible H.\nThis is a direct transplant of the classical statistical notion of a sufficient statistic, in which a statistic\nT (X) is sufficient for a parameter \u03b8 exactly when nothing about \u03b8 that the full sample X could tell\nyou is lost by observing only T (X) [1]. Ordinary variable assignment in a state-primitive language\nis the special case Q = { qnow }, where qnow asks only for the current value: the minimal sufficient\n\u03d5 for that single query is the current value itself, and everything else in the history is, correctly,\nthrown away. Spherepop\u2019s original insistence on retaining everything is the opposite special case, Q\nunbounded and unspecified in advance: when any future query might be asked, the only sufficient\n\u03d5 is the identity map, and full retention stops being an ideological commitment and becomes the\nmathematically forced answer to an unbounded query class.\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-07T21:57:29-03\nModDate:         2026-07-07T21:57:29-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       109490 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260707215729-03'00'\nModDate:         D:20260707215729-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       109490 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

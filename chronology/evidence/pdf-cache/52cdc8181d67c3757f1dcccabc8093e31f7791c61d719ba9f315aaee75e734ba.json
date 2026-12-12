@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "52cdc8181d67c3757f1dcccabc8093e31f7791c61d719ba9f315aaee75e734ba",
+  "size_bytes": 267967,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-12T01:58:52-04",
+  "modification_date": "2025-11-12T01:58:52-04",
+  "raw_creation_date": "D:20251112015852-04'00'",
+  "raw_modification_date": "D:20251112015852-04'00'",
+  "pages": "4",
+  "first_page_text": "        Entropic Redshift and the RSVP Stack:\nA Unified Field Ontology for Cosmology, Cognition, and\n                     Institutions\n                                                 Flyxion1\n                                       1\n                                           Independent Researcher\n\n                                            November 12, 2025\n\n\n                                                 Abstract\n          We present the Relativistic Scalar\u2013Vector Plenum (RSVP) stacka mathematically\n      rigorous, computationally scalable field theory that unifies cosmology, semantics, institutional\n      dynamics, memory, and cognitive optimization through a single scalar\u2013vector\u2013entropy triplet\n      (\u03a6, v, S). The dynamics are derived from a universal variational principle with dissipation,\n      yielding a coupled system of advection\u2013diffusion, momentum, and entropy balance equations. We\n      prove global existence of weak solutions, establish conservation laws, and introduce a functorial\n      hierarchy of five coarse-grained layers: RSVP \u2192 EBSSC \u2192 Spherepop         \u2192 TARTAN \u2192 CLIO.\n      Central predictions include entropic redshift zRSVP = exp(\u03b1S \u2202t S dt) \u2212 1 as an alternative to\n                                                                     R\n\n      metric expansion, and agency coherence \u0393 = I(\u03a6; v)/H(S) as a universal persistence metric. TPU-\n      scale 3D simulations at 2563 resolution demonstrate void formation, redshift evolution, and vortex\n      persistence. The framework is falsifiable against \u039bCDM supernova data, fMRI coherence, and\n      historical institutional mergers, offering a new paradigm for physical\u2013informational unification.\n\n\n1     Introduction\nThe fragmentation of scientific formalisms across scalescosmological metric expansion [? ], cognitive\nsymbolic computation [? ], and institutional boundary protocols [? ]obscures deep structural\nanalogies. This work proposes a unified field-theoretic substrate where meaning, directed flow, and\nthermodynamic cost interact under a single dynamical system.\n   The RSVP stack is a hierarchical ontology derived from the Relativistic Scalar\u2013Vector Plenum:\n    \u2022 RSVP: Base layer (\u03a6, v, S) with conserved scalar mass and bounded entropy.\n\n    \u2022 EBSSC: Entropy-bounded sparse semantic calculus.\n\n    \u2022 Spherepop: Institutional closure via permeability and resistance.\n\n    \u2022 TARTAN: Recursive memory lattices with gradient-weighted noise.\n\n    \u2022 CLIO: Cognitive descent optimizing sparsity and flow.\n    We derive the field equations from a variational principle, prove well-posedness, and validate\npredictions via TPU-scale 3D simulations. The framework is falsifiable across three domains and\noffers a new foundation for interdisciplinary science.\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-12T01:58:52-04\nModDate:         2025-11-12T01:58:52-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       267967 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251112015852-04'00'\nModDate:         D:20251112015852-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       267967 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

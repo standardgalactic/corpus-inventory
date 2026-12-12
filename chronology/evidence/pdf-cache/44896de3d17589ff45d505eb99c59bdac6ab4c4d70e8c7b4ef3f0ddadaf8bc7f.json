@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "44896de3d17589ff45d505eb99c59bdac6ab4c4d70e8c7b4ef3f0ddadaf8bc7f",
+  "size_bytes": 172979,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-21T15:26:30Z",
+  "modification_date": "2025-12-21T15:26:30Z",
+  "raw_creation_date": "D:20251221152630Z",
+  "raw_modification_date": "D:20251221152630Z",
+  "pages": "29",
+  "first_page_text": "                                   The Joy of Spherepop:\n                          An Event\u2013History Calculus for a Finite World\n\n                                                 Flyxion\n\n                                            December 2025\n\n\n                                                Abstract\n          We present Spherepop, an event\u2013history calculus whose primitive objects are not states, but\n      irreversible commitments. Spherepop replaces state transition systems with monotone mor-\n      phisms over option\u2013spaces, and replaces optimization with the constructive elimination of fu-\n      tures. By integrating categorical structure, a discrete Lagrangian mechanics of commitment,\n      and an explicit ethics of refusal, we argue that meaning, intelligence, and agency arise only in\n      systems that are capable of permanently constraining themselves. Spherepop thus provides both\n      a formal language and a philosophical stance: that worldhood is generated through irreversible\n      choice.\n\n\n1    Introduction\nContemporary computational systems overwhelmingly adopt a state-based metaphysics. Whether\nin functional programming, automata theory, or machine learning, the dominant abstraction treats\nthe world as a configuration that may be updated, overwritten, or reverted without consequence.\nEven where time is modeled explicitly, it is typically reversible in principle, and history is treated\nas an auxiliary log rather than as a constitutive element of meaning.\n    Spherepop begins from a rejection of this premise. We propose instead that the fundamental\nunit of meaning is not a state, but an event\u2014and more specifically, an irreversible event. In\nSpherepop, a system is not defined by what it currently is, but by what it has permanently ruled\nout. The calculus formalizes this intuition by treating histories as morphisms that monotonically\nreduce, bind, or quotient the space of admissible futures.\n    This shift is not merely technical. It has consequences for how we understand intelligence,\nagency, ethics, and even joy. To choose is to exclude. To commit is to lose freedom. And yet it\nis precisely through this loss that structure, narrative, and purpose arise. Spherepop is therefore\nnot a theory of optimization, but a theory of inhabitation: what it means to live in a world rather\nthan hover over a distribution.\n\n\n2    The Axiom of Irreversibility\nThe foundational axiom of Spherepop is simple:\n\n      The world is not updated; it is constructed.\n\n    Formally, we abandon the paradigm of functions between states,\n\n                                                f : x 7\u2192 y,\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-21T15:26:30Z\nModDate:         2025-12-21T15:26:30Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       172979 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251221152630Z\nModDate:         D:20251221152630Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       172979 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

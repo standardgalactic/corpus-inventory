@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "77f691f2fb7a2a16b93383961524fbd5f946d1ca6fe42d58fa79e5d45bfd15af",
+  "size_bytes": 323765,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-03-07T15:42:41Z",
+  "modification_date": "2026-03-07T15:42:41Z",
+  "raw_creation_date": "D:20260307154241Z",
+  "raw_modification_date": "D:20260307154241Z",
+  "pages": "42",
+  "first_page_text": "                    Introducci\u00f3n a Spherepop\n                       Un c\u00e1lculo de historia de eventos\n\n                                          Flyxion\n                                      March 7, 2026\n\n\n                                           Abstract\nEste ensayo introduce Spherepop, un marco conceptual, visual y formal basado en eventos\nirreversibles para la construcci\u00f3n de significado, identidad y computaci\u00f3n. A diferencia de\nlos sistemas matem\u00e1ticos y computacionales que parten de estados, conjuntos o axiomas\natemporales [7, 22], Spherepop comienza con eventos que ocurren una sola vez, modifican el\nespacio de posibilidades posteriores y dejan un historial auditable. Bajo esta perspectiva, la\nestructura no se supone previamente dada sino que emerge de la acumulaci\u00f3n hist\u00f3rica de\nacciones, en un sentido an\u00e1logo al que Whitehead denomina el car\u00e1cter \u201cprocessual\u201d de la\nrealidad [52].\n    El enfoque propone una mereolog\u00eda constructiva basada en la historia [46], donde las\nrelaciones parte-todo se forman gradualmente conforme ocurren eventos que integran nuevos\ncomponentes en estructuras existentes. La identidad de los objetos no se define por pertenencia\nabstracta ni por propiedades intr\u00ednsecas aisladas, sino por el historial de eventos que los ha\nproducido, en consonancia con el principio de individuaci\u00f3n causal discutido por Kim [24] y\nFine [15]. Dos entidades se consideran id\u00e9nticas si y s\u00f3lo si comparten exactamente el mismo\nhistorial de eventos que les dio origen.\n    Spherepop se presenta tambi\u00e9n como un lenguaje visual de \u00e1mbitos anidados representados\npor burbujas evaluadas expl\u00edcitamente, que hace visibles relaciones frecuentemente impl\u00edcitas\nen otros sistemas formales [19, 1], como el alcance, el orden de evaluaci\u00f3n y las dependencias\nhist\u00f3ricas entre eventos. Su formalizaci\u00f3n matem\u00e1tica se articula dentro de la teor\u00eda de cate-\ngor\u00edas [30, 4], donde los eventos act\u00faan como morfismos irreversibles que transforman espacios\nde opciones. Se demuestra que el sistema resultante es expresivamente equivalente a sistemas\ncomputacionales concatenativos completos [34] y se conecta con trabajos sobre irreversibilidad\ny entrop\u00eda computacional [27, 8]. El ensayo desarrolla estas ideas mediante ejemplos cotidianos\ny formalizaciones matem\u00e1ticas que muestran c\u00f3mo estructuras complejas pueden surgir de la\nacumulaci\u00f3n de eventos hist\u00f3ricos sin recurrir a pertenencia global ni a comprensi\u00f3n irrestricta.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-03-07T15:42:41Z\nModDate:         2026-03-07T15:42:41Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           42\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       323765 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260307154241Z\nModDate:         D:20260307154241Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           42\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       323765 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

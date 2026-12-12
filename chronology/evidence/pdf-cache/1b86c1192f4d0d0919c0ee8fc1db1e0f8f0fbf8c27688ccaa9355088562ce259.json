@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1b86c1192f4d0d0919c0ee8fc1db1e0f8f0fbf8c27688ccaa9355088562ce259",
+  "size_bytes": 301074,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-26T08:34:36Z",
+  "modification_date": "2025-12-26T08:34:36Z",
+  "raw_creation_date": "D:20251226083436Z",
+  "raw_modification_date": "D:20251226083436Z",
+  "pages": "24",
+  "first_page_text": "         Toward a Top-Level Ontology of Entropic Histories:\n    A Scalar\u2013Vector\u2013Entropy Foundation for Ontology Engineering\n                                                   Flyxion\n\n                                            December 26, 2025\n\n\n                                                   Abstract\n          Top-level ontologies such as the Basic Formal Ontology have demonstrated the importance of\n      realist discipline in ontology engineering. However, their core primitives remain fundamentally\n      static, treating entities as primary and processes as derivative. This limits their ability to\n      represent irreversibility, historical dependence, semantic drift, and field-like phenomena now\n      central to physics, computation, and cognition.\n          This paper proposes a new top-level ontology grounded in the Relativistic Scalar\u2013Vector\u2013\n      Entropy Plenum (RSVP). Rather than taking entities as primitive, the proposed framework treats\n      entropic histories, constrained flows, and stabilization regimes as fundamental. Objects, relations,\n      agents, and information arise as low-entropy invariants within a dynamically constrained plenum.\n          The resulting ontology preserves realism while extending it beyond object-centric metaphysics,\n      offering a unified foundation for physical, biological, cognitive, and computational domains.\n\n\n1     Introduction\nOntology engineering has matured to the point where disagreements no longer concern only modeling\nconventions, but the adequacy of the ontological primitives themselves. Persistent difficulties\nsurrounding irreversibility, interoperability, information, and agency suggest that current top-level\nontologies are operating at the limits of their conceptual frameworks.\n    This paper advances the thesis that these difficulties are not engineering failures but ontological\nones. The underlying assumption that entities are ontologically prior to histories, processes, and\nconstraints must be reconsidered. We propose an alternative top-level ontology in which history,\nentropy, and constrained flow are primitive, and entities are derivative.\n\n\n2     Motivation for a New Top-Level Ontology\nThree persistent problems motivate the present proposal.\n\n2.1   Irreversibility\nMost top-level ontologies encode time as an ordering relation on entities or processes. This\nrepresentation fails to capture the constitutive role of irreversibility in physical law, biological\ndevelopment, learning, and computation. History is treated as descriptive rather than generative.\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-26T08:34:36Z\nModDate:         2025-12-26T08:34:36Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       301074 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251226083436Z\nModDate:         D:20251226083436Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       301074 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

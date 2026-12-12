@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "aafd2f79f2fe52d0fe29ad6219ac378e43487010e02b1f6e4e30cdbab42eafb7",
+  "size_bytes": 173763,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-01-16T00:49:29Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260116004929-00'00'",
+  "raw_modification_date": null,
+  "pages": "41",
+  "first_page_text": "                 Active Geodesic Inference\nReasoning as Field Dynamics, Synchronization, and Semantic\n                          Folding\n                                              Flyxion\n\n                                        January 16, 2026\n\n\n                                              Abstract\n\n      Recent advances in large language models suggest that effective long chain-of-thought rea-\n  soning is not well described as a linear symbolic process, but rather as a structured, metastable\n  configuration exhibiting internal cohesion, long-range constraint, and phase-dependent behavior.\n  This paper develops a formal theory of reasoning as active geodesic inference: a dynamical process\n  in which inference trajectories co-evolve with the semantic geometry through which they pass.\n      We propose a unified mathematical framework integrating category theory, information the-\n  ory, and statistical mechanics within the Relativistic Scalar\u2013Vector\u2013Plenum (RSVP) field theory.\n  Reasoning trajectories are modeled as low-action paths of coupled semantic fields, whose sta-\n  ble configurations correspond to synchronized macromolecular-like structures. Under coarse-\n  graining, the RSVP Hamiltonian induces an effective five-dimensional Ising model in which deep\n  reasoning, self-reflection, and self-exploration emerge as coupled order parameters. Distinct rea-\n  soning strategies solving the same task are shown to correspond to semantic isomers: metastable\n  minima of the same energy functional with differing internal bond topologies.\n      The theory provides principled explanations for empirical phenomena observed in modern\n  reasoning systems, including the fragility of chain-of-thought distillation, the emergence of la-\n  tent hybrid reasoning patterns under reinforcement learning, the role of contrastive alignment\n  in domain adaptation, and the robustness benefits of neighborhood-based uncertainty represen-\n  tations. We further show that attention mechanisms admit a Gibbsian interpretation, grounding\n  logical bond strength in effective interaction energies.\n      Finally, we present Spherepop as a concrete execution calculus for active geodesic inference.\n  By treating reasoning as an irreversible, scope-based event process, Spherepop implements RSVP\n  field dynamics directly, preserving semantic bonding and preventing incoherent state superposi-\n  tion. Together, these results suggest that intelligence is best understood not as symbol manipula-\n  tion or sequence prediction, but as the active stabilization of coherent semantic structure under\n  energetic and entropic constraints.\n\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-01-16T00:49:29Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           41\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       173763 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260116004929-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           41\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       173763 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "62cbd78ee3648b2b4fc9ad0b6f462e1b979e77e86e18da482f8974da8fa04fb4",
+  "size_bytes": 156100,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-03-10T17:39:25Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260310173925-00'00'",
+  "raw_modification_date": null,
+  "pages": "34",
+  "first_page_text": "                           Interface Ecologies:\nMotor Language, Process Invocation, and Computational Universality\n\n                                        Flyxion\n\n                                   March 10, 2026\n\n\n                                         Abstract\n\n     Technical communities frequently engage in prolonged ideological conflicts over\n  programming languages, editors, keyboard layouts, and development environments.\n  These disputes are commonly framed as debates about engineering correctness or com-\n  putational capability. This essay argues that such conflicts are better understood as\n  ecological phenomena emerging from what may be called interface ecologies: the in-\n  teraction between human motor habits, cognitive metaphors, and the symbolic gram-\n  mars embedded within software tools.\n     Drawing on concepts from computability theory, particularly the equivalence of\n  the Turing machine and the lambda calculus [1, 2], the paper observes that most\n  modern programming paradigms are computationally equivalent in expressive power.\n  Functional, imperative, object-oriented, and declarative systems therefore differ pri-\n  marily in their cognitive ergonomics rather than in their theoretical capabilities [10].\n  Differences between toolchains are best interpreted as alternative coordinate systems\n  for navigating the same computational space.\n     The analysis further examines how command-line environments, modal editors,\n  and compositional pipelines form a practical grammar of process invocation that re-\n  sembles algebraic function composition [4, 6]. These interaction systems cultivate\n  what may be described as a motor language, in which programming actions become\n  embodied sequences of symbolic transformations [12].\n     Within networked communities, however, such environments often generate identity-\n  forming cultural dynamics referred to here as the scope memeplex, wherein tools evolve\n  from practical instruments into ideological commitments. The resulting editor wars,\n  keyboard wars, and paradigm debates are interpreted not as technical necessities but\n  as sociotechnical phenomena produced by the alignment between human cognition\n  and particular interface grammars [7].\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-03-10T17:39:25Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       156100 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20260310173925-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       156100 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

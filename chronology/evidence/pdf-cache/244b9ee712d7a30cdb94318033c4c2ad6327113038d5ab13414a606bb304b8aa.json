@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "244b9ee712d7a30cdb94318033c4c2ad6327113038d5ab13414a606bb304b8aa",
+  "size_bytes": 554188,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-26T20:10:22-03",
+  "modification_date": "2026-04-26T20:10:22-03",
+  "raw_creation_date": "D:20260426201022-03'00'",
+  "raw_modification_date": "D:20260426201022-03'00'",
+  "pages": "15",
+  "first_page_text": "                              RECOMPOSABLE FRAGMENTATION:\n        A FIELD-THEORETIC CRITIQUE OF THE CLIP ECONOMY\n\n                                                        Flyxion\n\n\n        Abstract. The dominance of short-form media clips is not a cultural preference but a structural\n        phase transition in the physics of communication. We model the clip economy as a driven dissipative\n        field system within the Relativistic Scalar\u2013Vector Plenum (rsvp) framework, identifying engagement\n        potential as a scalar field \u03a6, distributional flux as a vector field v, and context-loss as an entropy\n        production term S. The clip economy is not merely turbulent; it is strategically overdriven: the\n        vector field decomposes into a transport component vtrans and an occupation component vocc\n        that performs territorial saturation of the attentional manifold. Coherence is not lost passively\n        but is actively selected against, since compositional structure constitutes impedance drag in the\n        transport layer. We sharpen the central diagnostic: the pathology is not fragmentation per se\n        but non-recomposable fragmentation\u2014the production of units whose monoidal composition yields\n        no coherent global section. Against this we define admissible fragments: units that are locally\n        transmissible yet carry explicit reconstruction data back to their origin manifold. The system of\n        all such fragments, organised by a controlled projection layer and governed by an admissibility\n        grammar, constitutes an alternative field attractor (\u03a60 , v0 , S 0 ) in which global compatibility is not\n        erased by transport. We prove that this alternative is not merely philosophically preferable but\n        dynamically competitive: any coherence-preserving substrate must re-route the existing energy\n        flow rather than attempt to suppress it.\n\n\n\n\nDate: April 2026.\n2020 Mathematics Subject Classification. 68T01, 91D30, 94A17, 37N99.\nKey words and phrases. clip economy, recomposable fragmentation, semantic torsion, RSVP field theory, driven\ndissipative systems, admissible projection, Spherepop, trajectory-based cognition, occupation dynamics.\n                                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-26T20:10:22-03\nModDate:         2026-04-26T20:10:22-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       554188 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260426201022-03'00'\nModDate:         D:20260426201022-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       554188 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

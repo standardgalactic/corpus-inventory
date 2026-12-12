@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4b7e3e135325599f9fe9f12d07d5ca09098b29f5e7d7ee89bcc53fede112c821",
+  "size_bytes": 233336,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.22",
+  "creation_date": "2025-08-13T09:23:18-03",
+  "modification_date": "2025-08-13T09:23:18-03",
+  "raw_creation_date": "D:20250813092318-03'00'",
+  "raw_modification_date": "D:20250813092318-03'00'",
+  "pages": "8",
+  "first_page_text": "Entropic Smoothing and Relational Geodesics: A Sheaf\u2013Functor\n  Equivalence between RSVP Field Dynamics and Barbour\u2019s\n                    Configuration Space\n                                               Flyxion\n\n                                            August 2025\n\n\n                                              Abstract\n         The nature and direction of time remain central questions in theoretical physics and\n     philosophy. This paper establishes a formal equivalence between two frameworks: the Rela-\n     tivistic Scalar\u2013Vector Plenum (RSVP) field theory, where time emerges as a causal ordering\n     driven by entropic smoothing, and Julian Barbour\u2019s relational configuration space, where\n     time is a smooth curve in a symmetry-reduced manifold. RSVP models the universe via\n     scalar potential \u03a6, vector flux v, and entropy density S, evolving toward lower-energy config-\n     urations under negentropic constraints. Barbour\u2019s approach describes history as a geodesic\n     in configuration space C, with the arrow tied to complexity growth. By treating RSVP\n     fields as a sheaf of solutions F over C, with dynamics as a gradient-flow endofunctor D, we\n     show that the projection \u03c0\u2217 \u25e6 D recovers Barbour\u2019s geodesic-flow functor G. This equiva-\n     lence is expressed via the naturality condition \u03c0\u2217 \u25e6 D = G \u25e6 \u03c0\u2217 . Using a Noonverse-inspired\n     Ringworld, we illustrate how cross-sectional analysis of overlapping temporal regimes recon-\n     structs the arrow of time, analogous to deriving stellar lifecycles from an HR diagram or\n     universal functions from null wavefronts in null convention logic (NCL). Entropy, defined\n     as the multiplicity of macro-equivalent slicings, provides the arrow\u2019s direction as constraint\n     reduction at the macroscopic scale.\n\n\nContents\n\n1    Introduction\nThe nature of time divides physical theories into two camps: those treating it as a fundamental\nbackground parameter and those where it emerges from relational or dynamical structures.\nNewton\u2019s absolute time contrasts with Leibniz\u2019s and Mach\u2019s view that time is the ordering of\nchanges among material configurations (?). Relativity entwines time with space, yet retains a\ngeometric backdrop, while quantum mechanics often assumes an external time parameter. The\narrow of time\u2014its apparent unidirectionality\u2014further complicates matters, with explanations\nranging from thermodynamic entropy increase (?) to cosmological initial conditions (?) or\ncomplexity growth (?).\n    Two contemporary frameworks exemplify these perspectives. Julian Barbour\u2019s shape dy-\nnamics models the universe\u2019s history as a smooth curve in a relational configuration space\nC, quotiented by physical symmetries, with the arrow tied to complexity growth from a low-\ncomplexity Janus point (??). The Relativistic Scalar\u2013Vector Plenum (RSVP) theory posits a\nuniverse of interacting fields\u2014scalar potential \u03a6, vector flux v, and entropy density S\u2014where\ntime emerges as a causal sequence driven by entropic smoothing toward lower-energy states\nunder negentropic constraints. Entropy is defined as the number of ways to slice a system (spa-\ntially, temporally, or configurationally) yielding the same macroscopic result, with the arrow of\ntime as the direction of constraint reduction at the coarsest scale.\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.22\nCreationDate:    2025-08-13T09:23:18-03\nModDate:         2025-08-13T09:23:18-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       233336 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.22\nCreationDate:    D:20250813092318-03'00'\nModDate:         D:20250813092318-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       233336 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

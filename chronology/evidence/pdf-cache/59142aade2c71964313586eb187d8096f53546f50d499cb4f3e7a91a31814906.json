@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "59142aade2c71964313586eb187d8096f53546f50d499cb4f3e7a91a31814906",
+  "size_bytes": 51990,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-08T21:25:32-03",
+  "modification_date": "2026-08-08T21:25:32-03",
+  "raw_creation_date": "D:20260808212532-03'00'",
+  "raw_modification_date": "D:20260808212532-03'00'",
+  "pages": "9",
+  "first_page_text": "                    Persistence Without Reachability\n        A Reading of Aniara Through the Sociology of Unreachable Futures\n\n\n                                             Flyxion\n                                     Independent Researcher\n\n\n                                          August 2026\n\n\n                                             Abstract\n\n         Harry Martinson\u2019s Aniara describes a ship that leaves its planned course, loses all\n     capacity to return or arrive, and drifts through open space for the remainder of its\n     passengers\u2019 lives. The poem is ordinarily read as an allegory of nuclear anxiety or cos-\n     mic pessimism. Read instead through a framework built around the chain distinction,\n     information, diagnosis, repair, admissibility, reachability, continuation, and persistent\n     distinction, the poem becomes something more precise: a phenomenology of a sys-\n     tem whose local operations continue working after its global future has already closed.\n     This essay develops that reading in detail, using Mima, the ship\u2019s central information\n     system, as the organizing case. The central claim is that local admissibility does not im-\n     ply global reachability, and that persistence does not imply continuation, and that the\n     poem dramatizes both distinctions with a precision that the formal vocabulary alone\n     cannot achieve.\n\n\n\n1   Two Failures, Not One\n\nAniara contains two catastrophes, and the distance between them is the argument of this\nessay. The first is the physical one: an evasive maneuver early in the voyage strips the\nship of any means of returning to its intended course, and it begins to travel, at enormous\nand increasing speed, toward nothing in particular. The second catastrophe arrives much\nlater and is easy to underrate on a first reading, because it looks like the breakdown of a\npiece of technology rather than the breakdown of a civilization. Mima, the ship\u2019s onboard\nmachine for generating rich sensory representations of the lost home world, begins to fail,\nand her failure removes something the passengers had come to depend on more than they\nhad realized.\nThe framework used here treats these as two different kinds of failure with two different\nformal signatures. The first breaks the relation between motion and arrival: velocity ac-\ncumulates without any accompanying growth in the reachable set of futures. The second\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-08T21:25:32-03\nModDate:         2026-08-08T21:25:32-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       51990 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260808212532-03'00'\nModDate:         D:20260808212532-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       51990 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

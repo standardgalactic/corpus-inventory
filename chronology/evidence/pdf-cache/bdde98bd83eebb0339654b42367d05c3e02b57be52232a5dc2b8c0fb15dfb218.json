@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "bdde98bd83eebb0339654b42367d05c3e02b57be52232a5dc2b8c0fb15dfb218",
+  "size_bytes": 124071,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-08T18:25:57-04",
+  "modification_date": "2025-12-08T18:25:57-04",
+  "raw_creation_date": "D:20251208182557-04'00'",
+  "raw_modification_date": "D:20251208182557-04'00'",
+  "pages": "1",
+  "first_page_text": "                                Spherepop in Haskell:\n                              Core and Parallel Variants\n                                            Flyxion\n\n                                      December 8, 2025\n\n\n\n1   Building\nFrom the haskell directory:\n\nstack build\nstack test\n\n\n2   Core Usage\nimport Spherepop.Core\n\nlet r1 = Region \"a\" [1 :: Int]\n    r2 = Region \"b\" [2 :: Int]\n    out = merge defaultCollapse r1 r2\n\n\n3   Parallel Evaluation\nThe module Spherepop.Parallel sketches a one-step parallel reduction strategy. It is intended as\na starting point for more serious experiments with parallel, confluent evaluation.\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-08T18:25:57-04\nModDate:         2025-12-08T18:25:57-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       124071 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251208182557-04'00'\nModDate:         D:20251208182557-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       124071 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

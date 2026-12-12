@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6932ac99a374b8033b9d7b1e5559eabeb7833298b2075b91021d4fe888841838",
+  "size_bytes": 148098,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-26T08:38:24Z",
+  "modification_date": "2025-12-26T08:38:24Z",
+  "raw_creation_date": "D:20251226083824Z",
+  "raw_modification_date": "D:20251226083824Z",
+  "pages": "23",
+  "first_page_text": "            Irreversible Histories as Ontological Primitives:\n         A Constraint-First Foundation for Dynamic Ontologies\n                                                 Flyxion\n\n                                          December 26, 2025\n\n\n                                                Abstract\n         This paper argues that irreversible history, rather than entityhood, must be treated as a\n     top-level ontological primitive in any system intended to model dynamic, evolving domains.\n     Contemporary ontology engineering frameworks, particularly those grounded in Description\n     Logic and exemplified by the Basic Formal Ontology (BFO), presuppose identity preservation\n     and monotonic accumulation of facts. These assumptions render them systematically incapable\n     of representing irreversible commitment, entropy-driven divergence, and historical dependence.\n     We propose a constraint-first alternative in which entities emerge as stabilized invariants within\n     admissible histories, rather than serving as foundational primitives. The paper analyzes the\n     formal limits of OWL-based reasoning, demonstrates how ontology drift arises as an entropic\n     phenomenon rather than an engineering defect, and outlines a history-based foundation capable\n     of subsuming classical ontologies as low-entropy special cases.\n\n\n1    Introduction\nOntology engineering has traditionally prioritized entities over processes, treating objects as pri-\nmary and histories as derivative. This orientation has proven effective in static or slowly evolving\ndomains, but it fails systematically when applied to systems characterized by irreversibility, learn-\ning, agency, or semantic drift. This paper argues that these failures are not accidental, nor are they\nmerely limitations of tooling. They arise from a deeper metaphysical commitment to state-based\nidentity that is incompatible with dynamic reality.\n\n\n2    The Entity-Centric Assumption in Formal Ontologies\nWe examine the implicit assumptions shared by dominant ontology frameworks, focusing on the\ntreatment of identity, persistence, and change. Particular attention is paid to the continuantoccur-\nrent distinction in BFO and its reliance on identity-preserving mappings across time.\n\n\n3    Irreversibility and the Failure of State-Based Identity\nThis section formalizes irreversibility as an ontological constraint rather than an epistemic inconve-\nnience. We show that once history is treated as constitutive rather than auxiliary, identity becomes\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-26T08:38:24Z\nModDate:         2025-12-26T08:38:24Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       148098 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251226083824Z\nModDate:         D:20251226083824Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       148098 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

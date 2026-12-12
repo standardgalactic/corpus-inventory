@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f4d9b59542587c04f73775ec04b62116eb651af0fe753b888781f0688a0390d6",
+  "size_bytes": 186199,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-01-06T00:28:04Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260106002804-00'00'",
+  "raw_modification_date": null,
+  "pages": "45",
+  "first_page_text": "                   Coherence Before Engagement:\n      An Architecture for Persistent Meaning in Digital Systems\n                                                    Flyxion\n\n                                                January 6, 2026\n\n\n                                                     Abstract\n\n          Contemporary social media platforms have become foundational infrastructure for public dis-\n      course, knowledge exchange, and collective sense\u2013making. Despite their scale and pervasiveness,\n      these systems exhibit persistent and well\u2013documented pathologies: semantic drift, performative\n      identity, misinformation amplification, and the erosion of interpersonal trust. This paper argues\n      that these failures are not the result of deficient moderation policies or misaligned recommenda-\n      tion algorithms, but instead arise from fundamental architectural commitments embedded in feed\u2013\n      based, engagement\u2013optimized platforms.\n          We present a coherence\u2013first alternative to social media grounded in a formal semantic sub-\n      strate. In this architecture, the primary unit of interaction is not a post or message, but a structured\n      semantic object with explicit modality requirements, provenance, and bounded entropy. Identity\n      is defined by persistence and traceable transformation history rather than visibility or popularity\n      metrics. Evolution of meaning proceeds through typed, entropy\u2013bounded transformations that\n      preserve coherence over time.\n          Rather than proposing incremental reforms to existing platforms, this work outlines a categori-\n      cally different model of social computation. We formalize core concepts, analyze their information\u2013\n      theoretic properties, provide concrete instantiations, and examine scalability, governance, and im-\n      plementation considerations. The result is a principled framework for large\u2013scale digital discourse\n      in which trust and understanding emerge as stable structural properties rather than ephemeral sig-\n      nals.\n\n\n0.1   Contributions\nThis paper makes the following contributions. First, it provides a formal critique of feed\u2013based social\nmedia architectures grounded in information theory and knowledge representation. Second, it intro-\nduces a coherence\u2013first semantic substrate in which meaning is treated as a structured, evolving object\nrather than a sequence of messages. Third, it formalizes entropy\u2013bounded semantic transformation and\nprovenance\u2013anchored identity, and analyzes their theoretical properties. Fourth, it presents concrete\ninstantiations and worked examples demonstrating how discourse, revision, and discovery operate\nwithout feeds or engagement metrics. Finally, it examines scalability, governance, and implementation\nconsiderations, identifying both strengths and open challenges of the proposed approach.\n\n\n\n                                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-01-06T00:28:04Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           45\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       186199 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260106002804-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           45\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       186199 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

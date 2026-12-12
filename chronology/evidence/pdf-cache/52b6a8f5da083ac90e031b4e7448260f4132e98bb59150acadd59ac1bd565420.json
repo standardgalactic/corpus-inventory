@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "52b6a8f5da083ac90e031b4e7448260f4132e98bb59150acadd59ac1bd565420",
+  "size_bytes": 164428,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The Xylomorphic Premise: Waste Heat, Distributed Computation, and the Architecture of Post-Carbon Infrastructure",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-06T21:41:55-03",
+  "modification_date": "2026-06-06T21:41:55-03",
+  "raw_creation_date": "D:20260606214155-03'00'",
+  "raw_modification_date": "D:20260606214155-03'00'",
+  "pages": "23",
+  "first_page_text": "Flyxion                                                           The Xylomorphic Premise\n\n\n\n\n                           The Xylomorphic Premise\n                  Waste Heat, Physical Co-Computation, and the\n\n                    Architecture of Post-Carbon Infrastructure\n\n\n                                        Flyxion\n                                Independent Researcher\n\n                                        June 2026\n\n                                        Abstract\n      Contemporary infrastructure design separates computation, heating, stor-\n      age, and communication into distinct physical systems, each optimized for a\n      single output and each discarding the byproducts of the others as waste. This\n      essay argues that the dominant assumption underlying this architecture\u2014\n      that specialization is always efficient\u2014is not a physical law but a design\n      choice, and that the energy transition now underway creates the conditions\n      under which a different choice becomes both technically viable and eco-\n      nomically compelling. Drawing on the concept of xylomorphic architecture,\n      which takes the multi-functional substrate of forest systems as its organizing\n      analogy, the essay develops the proposal in two stages. The first is ther-\n      mal integration: a distributed compute network in which residential GPU\n      heater nodes co-locate computation with heat demand, using the existing\n      fiber topology as the addressing layer and treating climate as a scheduling\n      parameter. The second, more radical stage is physical co-computation: the\n      recognition that pressurized fluid loops, phase-change materials, optical\n      waveguides, and thermal diffusion layers are not merely cooling systems\n      but computational substrates in their own right, capable of performing fluid\n      optimization, matrix operations, smoothing, state storage, and spectral de-\n      composition as intrinsic features of the same physical processes that generate\n      and transport heat. In the physical co-computation architecture, the heater\n      does not merely consume computation and produce heat; computation, heat\n      transport, fluid flow, optical propagation, and thermal storage are manifes-\n      tations of the same underlying physical substrate engineered together. The\n      essay connects this proposal to the historical tradition of analog and physical\n      computing\u2014differential analyzers, hydraulic computers, optical processors,\n      neuromorphic chips\u2014and argues that the xylomorphic node represents a\n      synthesis of that tradition with building infrastructure: a thermodynamic\n      organism whose heating, sensing, communication, and computation are\n      coupled processes occurring within the same physical object.\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Xylomorphic Premise: Waste Heat, Distributed Computation, and the Architecture of Post-Carbon Infrastructure\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-06T21:41:55-03\nModDate:         2026-06-06T21:41:55-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       164428 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Xylomorphic Premise: Waste Heat, Distributed Computation, and the Architecture of Post-Carbon Infrastructure\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260606214155-03'00'\nModDate:         D:20260606214155-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       164428 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

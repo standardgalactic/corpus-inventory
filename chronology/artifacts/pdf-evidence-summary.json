@@ -1,0 +1,49 @@
+{
+  "version": "pdf-evidence-v1",
+  "source_inventory_sha256": "8f47650b13cc65859e6d2f3c1071e6e2a20cd3b9b02e8398a9d4c8004ab2baf3",
+  "candidate_paths": 525,
+  "counts": {
+    "hashed_paths": 525,
+    "new_extractions": 497,
+    "distinct_pdfs": 497,
+    "metadata_success": 496,
+    "nonempty_first_pages": 495,
+    "pdfs_with_creation_date": 496,
+    "first_page_mentions_flyxion": 492,
+    "pdf_metadata_mentions_flyxion": 29,
+    "pdfs_with_modification_date": 365
+  },
+  "coverage_by_tex_date_type": {
+    "dynamic": {
+      "documents": 366,
+      "with_candidate_pdf": 215,
+      "with_dated_candidate_pdf": 214
+    },
+    "explicit_calendar": {
+      "documents": 823,
+      "with_candidate_pdf": 224,
+      "with_dated_candidate_pdf": 224
+    },
+    "missing": {
+      "documents": 37,
+      "with_candidate_pdf": 19,
+      "with_dated_candidate_pdf": 19
+    },
+    "suppressed": {
+      "documents": 194,
+      "with_candidate_pdf": 27,
+      "with_dated_candidate_pdf": 27
+    },
+    "unparsed_expression": {
+      "documents": 10,
+      "with_candidate_pdf": 2,
+      "with_dated_candidate_pdf": 2
+    },
+    "unresolved_macro": {
+      "documents": 20,
+      "with_candidate_pdf": 9,
+      "with_dated_candidate_pdf": 9
+    }
+  },
+  "failures": []
+}

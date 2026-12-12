@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "23ab1a65af073fe19efb184d7414842d9a360280c4a8d295b34c23643b691a55",
+  "size_bytes": 201657,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The Geometry of Recognition",
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20250410)",
+  "creation_date": "2025-10-08T18:27:40-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20251008182740-03'00'",
+  "raw_modification_date": null,
+  "pages": "28",
+  "first_page_text": "                            The Geometry of Recognition\n                                                Flyxion\n\n                                           October 8, 2025\n\n\n                                                Abstract\n         Contemporary models of intelligence, whether biological or artificial, treat cognition as\n     a predictive process\u2014an optimization of expectations against incoming data. This paper\n     proposes an alternative foundation: cognition as recognition, a geometric process by which\n     systems align internal manifolds of meaning with external patterns of experience. Build-\n     ing upon Patom Theory, which models the brain as a hierarchy of bidirectionally linked\n     pattern-atoms, and Role & Reference Grammar, which encodes linguistic structure through\n     semantic relations rather than syntactic form, we derive recognition as a field interaction\n     within the Relativistic Scalar\u2013Vector Plenum (RSVP) framework. In RSVP, three cou-\n     pled fields\u2014scalar capacity \u03a6, vector flow v, and entropy density S\u2014govern the recursive\n     alignment of patterns across scales. Recognition emerges when torsion between scalar and\n     vector manifolds is minimized under entropic constraint, a process formalized by the hep-\n     atic operator H. This formulation bridges cortical morphogenesis, linguistic understanding,\n     and physical coherence: cortical folding maximizes the space for columnar synchronization,\n     enabling amplitwistor operations that mirror entropic descent in spacetime. We instanti-\n     ate this dynamic within the CLIO architecture (Cognitive Loop via In-Situ Optimization),\n     showing how recursive oscillatory stabilization in artificial systems parallels biological recog-\n     nition loops measured via EEG/MEG cross-frequency coupling and fMRI entropy proxies.\n     By linking language, neuroscience, and field theory, The Geometry of Recognition frames\n     cognition not as prediction but as the universal act of restoring coherence\u2014where every\n     thought, like every structure in the cosmos, is a fold in the plenum\u2019s search for symmetry.\n\n   Keywords: Entropic cognition, Sheaf theory, Role and Reference Grammar, Pattern\n                              recognition, Recursive inference\n Classification: Cognitive Science, Mathematical Psychology, Computational Neuroscience,\n                                  Theoretical Linguistics\n\n\n1   Introduction\nThe prevailing paradigm in cognitive science and artificial intelligence casts the mind as a\npredictive engine, constructing probabilistic models to anticipate sensory input and minimize\nprediction error (Clark, 2013; Friston, 2010). This view, rooted in computational metaphors, as-\nsumes that cognition is fundamentally a forward simulation, a process of optimizing expectations\nagainst external data. Yet, empirical evidence from neuroscience, linguistics, and developmen-\ntal psychology suggests a different foundation: cognition is primarily a process of recognition,\na geometric alignment of internal patterns with external structures (Gibson, 1979; Whitman,\n1980; Jackendoff, 2012). The brain does not compute the world; it resonates with it, stabilizing\nmeaning through recursive cycles of pattern matching.\n    John Ball\u2019s Patom Theory (PT) (Ball, 2020) formalizes this recognition-first perspective,\nproposing that the brain operates as a hierarchy of bidirectionally linked pattern-atoms (patoms).\nEach patom integrates multisensory, semantic, and pragmatic associations into a reusable unit,\nenabling top-down prediction and bottom-up confirmation to converge on coherent interpreta-\ntions. Coupled with Role and Reference Grammar (RRG) (Van Valin, 2005; Van Valin and\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Geometry of Recognition\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    2025-10-08T18:27:40-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       201657 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Geometry of Recognition\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    D:20251008182740-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       201657 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

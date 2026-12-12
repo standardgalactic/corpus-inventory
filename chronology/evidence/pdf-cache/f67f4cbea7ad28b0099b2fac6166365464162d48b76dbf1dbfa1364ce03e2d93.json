@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f67f4cbea7ad28b0099b2fac6166365464162d48b76dbf1dbfa1364ce03e2d93",
+  "size_bytes": 183708,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-01-30T05:00:59Z",
+  "modification_date": "2026-01-30T05:00:59Z",
+  "raw_creation_date": "D:20260130050059Z",
+  "raw_modification_date": "D:20260130050059Z",
+  "pages": "33",
+  "first_page_text": "                     Everlasting Redshift\n               Apparent Expansion in a Relaxing Universe\n\n                                       Flyxion\n\n                                 January 30, 2026\n\n\n                                       Abstract\n\n    Cosmological redshift is conventionally interpreted as direct evidence for the expan-\nsion of space and, at late times, for accelerated expansion driven by dark energy. This\ninterpretation relies on a sequence of inferential steps that embed strong assumptions\nabout global isotropy, large-scale homogeneity, metric evolution, and the absence of\nsignificant kinematic or evolutionary systematics. While these assumptions are often\ntreated as empirically settled, their necessity remains open to question.\n    In this essay, we examine whether cosmological observations uniquely require an ex-\npanding or accelerating metric, or whether alternative physical interpretations remain\nviable. Drawing on critiques of supernova-based acceleration claims, entropy-based\nformulations of physical ordering, and the distinction between kinematic observation\nand geometric inference, we propose a reframing of cosmological redshift. Rather than\ntreating redshift as a direct signature of metric expansion, we interpret it as a per-\nsistent ordering phenomenon arising from relaxation processes in an inhomogeneous,\nstructured universe.\n    Under this view, redshift remains everlasting without requiring global expansion,\naccelerated dynamics, or a fundamental cosmological constant. Apparent acceleration\nemerges as an effective description associated with large-scale smoothing, void dom-\ninance, and long-horizon entropy gradients, rather than as evidence for a repulsive\nenergy component.\n    This reinterpretation does not deny observational data. Instead, it questions the\nuniqueness of the expansion-based narrative and explores whether entropy, foliation,\nand observational anisotropy offer a more parsimonious and physically grounded ac-\ncount of the same phenomena.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-01-30T05:00:59Z\nModDate:         2026-01-30T05:00:59Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       183708 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260130050059Z\nModDate:         D:20260130050059Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       183708 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

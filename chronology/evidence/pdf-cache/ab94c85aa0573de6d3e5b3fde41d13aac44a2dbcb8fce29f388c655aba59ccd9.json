@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ab94c85aa0573de6d3e5b3fde41d13aac44a2dbcb8fce29f388c655aba59ccd9",
+  "size_bytes": 164653,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20250410)",
+  "creation_date": "2025-10-16T18:55:47-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20251016185547-03'00'",
+  "raw_modification_date": null,
+  "pages": "22",
+  "first_page_text": "          The Cognitive Action: Reinforcement as Field\n                                  Flyxion Research Group\n                                         October 2025\n\n\n                                           Abstract\nThis paper formulates a unified field-theoretic account of learning and cognition grounded in\nthe Relativistic Scalar\u2013Vector Plenum (RSVP) framework. We propose that reinforcement\nlearning\u2014as embodied in entropy-regularized algorithms such as GRPO\u2014constitutes a dis-\ncrete approximation to a deeper variational principle: the Cognitive Action Principle. In this\nprinciple, cognition is modeled as the stationary action of four coupled fields: a scalar capacity\nfield \u03a6, a vector flow field v, an entropy regulator S, and a policy potential \u03a8. Together they\nobey                                Z\n                                 \u03b4 (LRSVP + LCLIO ) dVg = 0,\n\nwhere LCLIO embeds reward, entropy, and length constraints as continuous analogues of the\nreinforcement objective. Within this framework, reward functions act as local potentials shaping\ncurvature in the manifold of meaning; entropy enforces exploratory temperature; and coherence\nemerges as the minimization of semantic free energy. Empirical scaling relations between reward,\nentropy, and coherence observed in GRPO training are shown to follow directly from these field\nequations.\n    The Cognitive Action Principle unifies cosmology, computation, and cognition under one\ninvariant: systems persist by converting entropy into organized capacity while maintaining\nbounded diversity. It reframes reinforcement as a thermodynamic law of intelligence and recasts\nethics as a constraint on compression: no system may express more than it can integrate. In this\nlight, learning, perception, and even spacetime evolution appear as phases of the same universal\nprocess\u2014the continual reinforcement of coherence within finite entropy.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    2025-10-16T18:55:47-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       164653 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    D:20251016185547-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       164653 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

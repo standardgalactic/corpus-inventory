@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4dc5a7db0112ab78630e7c93a2f7c83f43db60ea28d64f473fcb9e8b3973a632",
+  "size_bytes": 398486,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-23T16:00:15-03",
+  "modification_date": "2026-06-23T16:00:15-03",
+  "raw_creation_date": "D:20260623160015-03'00'",
+  "raw_modification_date": "D:20260623160015-03'00'",
+  "pages": "27",
+  "first_page_text": "      Distinction Geometry:\nProjection, Reconstruction Defect,\n and the Interface-Native Metric\n                          Mathematical Core\n\n                                  Flyxion\n                           Independent Researcher\n\n                              June 23, 2026\n\n\n                                  Abstract\n\n   We develop the mathematical core of a framework in which the primitive\nobject of inquiry is not a hidden state space but the geometry of distin-\nguishability between observable projections. Three interlocking structures\nare established. First, the reconstruction defect \u2206R (h) = d(h, R(\u03a0(h)))\nis introduced as a unified measure of irreversibility: the persistent failure\nof any map from observations back to the generating history. We prove\nthat irreversibility, in this sense, is equivalent to the non-injectivity of the\nprojection \u03a0, and that the minimum achievable reconstruction defect is\ncontrolled by the information lost under projection. Second, the distinction\nfunctional D(P, Q) = JSD(P kQ) is developed as the canonical measure of\nthe information destroyed when two observable interfaces are merged. Its\nkey properties are established: interface nativity, the entropy decomposition,\nthe gauge-orbit characterisation, and the operationally precise meaning of\nthe two entropy terms. Third, the space of observable interfaces (M, dint ) is\nshown to be a metric space that is locally Riemannian with Fisher informa-\ntion metric. Its curvature is interpreted: positive curvature corresponds to\nregions where many internal models produce nearly identical observations\n(overfitting, paradigm stability, institutional opacity); negative curvature to\nregions of rapid observational divergence (high falsifiability). These three\nstructures \u2014 reconstruction defect, distinction functional, and interface\ngeometry \u2014 form a mathematical core from which physical, cognitive, and\ninstitutional applications follow as corollaries.\n\n                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-23T16:00:15-03\nModDate:         2026-06-23T16:00:15-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       398486 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260623160015-03'00'\nModDate:         D:20260623160015-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       398486 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b4b36606b650fc0ab1f26094e733b6db253c39e1d8d6e55710ca8e9d8cbc91c8",
+  "size_bytes": 148235,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-28T15:14:34Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251228151434-00'00'",
+  "raw_modification_date": null,
+  "pages": "29",
+  "first_page_text": "             Computation as Semantic Maintenance:\n    Embodied Knowledge, Structural Capability, and the Laws of\n                         Development\n                                                 Flyxion\n\n                                          December 28, 2025\n\n\n                                                Abstract\n         This essay develops a unified theory of knowledge grounded in embodiment, coordination,\n     and irreversibility, building on the empirical laws articulated in C\u00e9sar Hidalgo\u2019s The Infinite\n     Alphabet and the Loss of Knowledge. Hidalgo argues that knowledge is non-fungible, difficult to\n     diffuse, and unevenly distributed across societies due to deep structural constraints. Here these\n     insights are elevated from empirical regularities to a coherent ontology of collective capability.\n         Knowledge is treated not as a substance that accumulates, nor as information that transfers\n     intact, but as a property of organized systems sustained through ongoing coordination among\n     people, machines, and institutions. Growth is shown to depend on architectural stabilization\n     rather than individual learning alone. Diffusion is reconceptualized as local reconstruction under\n     constraint rather than spatial transmission. Valuation is revealed to be necessarily indirect,\n     measuring the shadow cast by embodied capabilities rather than knowledge itself.\n         The essay then extends this framework by introducing an event-historical account of collec-\n     tive cognition, formalized through Spherepop semantics, and by deriving Hidalgo\u2019s laws from\n     a relational field perspective inspired by scalar, vector, and entropic dynamics. The result is a\n     theory in which economic development is understood as the maintenance of coherence in com-\n     plex systems, and knowledge loss as the default outcome when structural alignment fails. Policy\n     implications are reframed accordingly, shifting emphasis from accumulation to stewardship of\n     semantic and organizational infrastructure.\n\n\n1   Knowledge as a Property of Organized Matter\nThe persistent difficulty of growing, moving, and valuing knowledge has long tempted economists\nand policymakers to treat it as an elusive substance: a resource that behaves unlike capital, labor,\nor energy, yet is assumed to circulate, accumulate, and depreciate according to analogous principles.\nC\u00e9sar Hidalgo\u2019s The Infinite Alphabet and the Loss of Knowledge decisively rejects this intuition by\ninsisting that knowledge is not a thing at all. It is a property.\n    The analogy Hidalgo offers is precise rather than metaphorical. Temperature is not a particle\nthat flows between objects; it is a macroscopic property emerging from the kinetic organization of\nmatter. No amount of description or archival record can store temperature independently of the\nsystem that instantiates it. Likewise, knowledge is a macroscopic property of organized physical\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-28T15:14:34Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       148235 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251228151434-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       148235 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

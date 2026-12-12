@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "73bb635882505a052a901fed9bd6c9e4f5490e2c9444f244f7a3bcdfb756ff47",
+  "size_bytes": 105197,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-21T21:33:14-03",
+  "modification_date": "2026-04-21T21:33:14-03",
+  "raw_creation_date": "D:20260421213314-03'00'",
+  "raw_modification_date": "D:20260421213314-03'00'",
+  "pages": "2",
+  "first_page_text": "             PlenumHub: Typed Semantic Calculus (Stage 1)\n\n                                                 Flyxion\n\n                                             April 21, 2026\n\n\n                                                Abstract\n          This document formalizes the typed semantic calculus for PlenumHub: spheres, modali-\n      ties, typed rules, entropy budgets, merge operator and the Media-Quine closure. We provide\n      definitions, a small collection of core theorems, and proof sketches suitable for formalization.\n\n\n1    Definitions\nModalities and Spheres. Let K be a finite set of modality keys (e.g., text, audio, code,\nproof). A type signature is a finite subset T \u2286 K declaring required modalities.\n   A semantic sphere is a tuple:\n                                       \u03c3 = (I, T, M, E, S)\nwhere:\n\n    \u2022 I is an immutable identifier,\n\n    \u2022 T is the type signature,\n\n    \u2022 M : K \u2192 V \u222a {\u2205} maps modality keys to values or \u2205,\n\n    \u2022 E \u2208 R\u22650 is the semantic entropy,\n\n    \u2022 S is provenance (a finite DAG of rule applications).\n\nTyped rule. A rule r has a signature r : a \u2212\u2192   b meaning it consumes modality a and produces\n                                              r   \u000f\n\nb while incurring at most \u000fr entropy increase.\n   A rule application \u03c3 \u2212\n                        \u2192 \u03c3 0 must satisfy:\n                         r\n\n\n                    M (a) 6= \u2205,        M 0 (b) = r(M (a)),       E(\u03c3 0 ) \u2264 E(\u03c3) + \u000fr .\n\n\n2    Merge operator\nDefine a partial merge \u2295:\n\n                    \u03c3a \u2295 \u03c3b = \u03c3m      iff E(\u03c3m ) \u2264 max(E(\u03c3a ), E(\u03c3b )) + \u000fmerge .\n\nIf no such \u03c3m exists the merge is undefined (denoted \u22a5).\n\n\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-21T21:33:14-03\nModDate:         2026-04-21T21:33:14-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       105197 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260421213314-03'00'\nModDate:         D:20260421213314-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       105197 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

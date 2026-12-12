@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "62e588437a78fba9c60dda25d3594950582066db301e9fb90e3c74a7c5045307",
+  "size_bytes": 282900,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-21T21:32:48-03",
+  "modification_date": "2026-04-21T21:32:48-03",
+  "raw_creation_date": "D:20260421213248-03'00'",
+  "raw_modification_date": "D:20260421213248-03'00'",
+  "pages": "28",
+  "first_page_text": "        Constraint Closure and Entropic Decimation:\nToward a Unified Field Theory of Computation, Cognition, and\n                         Cosmology\n\n                                            Flyxion\n\n                                        April 21, 2026\n\n                                           Abstract\n\n       Contemporary models of computation and cognition are dominated by predictive\n   paradigms that optimize local consistency without guaranteeing global realizability. This\n   essay develops an alternative framework in which physical fields, cognitive processes,\n   and computational systems are understood as instances of constraint accumulation fol-\n   lowed by entropy-respecting decimation. Building on the Integral Decimation Method\n   and tensor-train representations, we reinterpret inference as a process of reconstructing\n   globally admissible configurations through sequential application of local operators and\n   nonlinear compression.\n       Within this framework, the Relativistic Scalar\u2013Vector Plenum (RSVP) theory is for-\n   malized as a field system in which a scalar field encodes constraint density, a vector field\n   encodes directional organization, and an entropy field regulates admissibility rather than\n   participating symmetrically in dynamics. The resulting action functional introduces an\n   explicit entropy floor dependent on local field intensity, producing a soft but enforceable\n   admissibility condition.\n       A computational scheme is derived by discretizing the action and applying a Trotter-\n   split decomposition into structural and admissibility gates, yielding a tensor-train evolu-\n   tion governed by sequential local updates and singular value truncation. This decimation\n   process is interpreted as an entropy-filtering mechanism that preserves globally consistent\n   structure while eliminating incoherent modes.\n       We propose a convergence conjecture stating that the resulting truncated sweep map is\n   contractive under appropriate conditions, supported empirically by stabilization of bond\n   dimension across sweeps. Categorical, information-theoretic, dynamical-systems, and\n   geometric analyses of the scheme are developed, connecting it to sheaf-theoretic gluing,\n   Landauer\u2019s principle, projected gradient flow, and manifold curvature. This establishes a\n   unifying principle: stable structure in physics, cognition, and computation arises not from\n   prediction but from constraint closure under admissibility filtering. The essay thereby\n   connects tensor-network numerics, thermodynamic field theory, and models of intelligence\n   within a single geometric and informational framework.\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-21T21:32:48-03\nModDate:         2026-04-21T21:32:48-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       282900 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260421213248-03'00'\nModDate:         D:20260421213248-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       282900 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

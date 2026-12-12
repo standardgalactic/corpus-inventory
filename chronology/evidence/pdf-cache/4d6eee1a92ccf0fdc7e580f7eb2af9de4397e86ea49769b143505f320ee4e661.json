@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4d6eee1a92ccf0fdc7e580f7eb2af9de4397e86ea49769b143505f320ee4e661",
+  "size_bytes": 112118,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-12T22:01:02-03",
+  "modification_date": "2026-07-12T22:01:02-03",
+  "raw_creation_date": "D:20260712220102-03'00'",
+  "raw_modification_date": "D:20260712220102-03'00'",
+  "pages": "8",
+  "first_page_text": "                   The Ladder and the Artifact:\n                    Publication as Projection\n\n                                        Flyxion\n                                Independent Researcher\n\n                                       July 2026\n\n\n                                        Abstract\n    A finished paper is ordinarily encountered as though it had always existed in its\nfinal form: a fixed sequence of definitions, propositions, and proofs, presented all at\nonce. The process that produced it, a long and typically disordered sequence of drafts,\nis not part of what the reader receives. This essay argues that the relationship between\na draft history and its published artifact is a specific instance of the operator taxon-\nomy developed in two companion analyses of continuation and recoverability, and that\nnaming the relationship precisely resolves an ambiguity in the usual metaphors for\nit. Publication is not well modeled as simple narrowing, since a finished paper is not\nmerely a subset of everything that was drafted, nor as an override, since the final text\nis causally shaped by the drafts rather than independent of them. It is modeled here as\na coordinate projection \u03a0 taking a drafting history to its terminal draft, which induces\nan equivalence relation identifying any two histories arriving at the same final text; a\nproperty of a drafting history is shown to survive publication exactly when it factors\nthrough \u03a0, giving an exact criterion for what an artifact preserves in place of the earlier\ninformal language of claims surviving while process is lost. Version control systems are\nexamined as a considerably less lossy member of the same family of projections, one\nthat preserves discarded material externally rather than eliminating it, while remaining\nsubject to genuinely destructive operations of its own, squashing, reference reassign-\nment, and garbage collection, that are shown not to reduce to the override case even\nthough they erase as thoroughly. The essay closes by arguing that this erasure is not\na defect of publication but constitutive of what publication is for, that the quotienting\nperformed by \u03a0 is precisely the mechanism by which a historical construction becomes\nusable as a state description, and that the tradeoff this exacts, reusability purchased at\nthe price of an unrecoverable process, is exact enough to state rather than merely to\ngesture at.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-12T22:01:02-03\nModDate:         2026-07-12T22:01:02-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       112118 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260712220102-03'00'\nModDate:         D:20260712220102-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       112118 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

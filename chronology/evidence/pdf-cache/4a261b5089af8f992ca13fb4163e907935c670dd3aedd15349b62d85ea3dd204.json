@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4a261b5089af8f992ca13fb4163e907935c670dd3aedd15349b62d85ea3dd204",
+  "size_bytes": 274476,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-27T10:16:56-04",
+  "modification_date": "2025-11-27T10:16:56-04",
+  "raw_creation_date": "D:20251127101656-04'00'",
+  "raw_modification_date": "D:20251127101656-04'00'",
+  "pages": "39",
+  "first_page_text": "The Useless Work Problem in Blockchain Economies:\nThermodynamics, Semantic Structure, and Cognitive\n                    Control\n                                        Flyxion\n                                November 27, 2025\n\n                                         Abstract\n     Blockchain and cryptocurrency systems have been widely promoted as revolution-\n ary infrastructures for finance, computation, and distributed coordination. Yet the\n overwhelming majority of deployed blockchain systems fail to produce meaningful\n civilizational work. They create no new scientific insight, no medical capacity, no epis-\n temic coherence, and no infrastructural resilience. Instead, they propagate speculative\n assets, synthetic volatility, and illusions of decentralization, attracting global talent\n into architectures that generate negligible entropy-reducing structure.\n     This paper develops a comprehensive critique of blockchain economies grounded in a\n thermodynamic and information-theoretic conception of value, together with tools from\n self-organizing neural dynamics, predictive coding, sheaf theory, generative modeling,\n distributed control, and adaptive cognitive optimization. Building on foundational work\n on irreversibility and useful work in computation (Landauer 1961; Bennett 1973), on\n the physics of self-organization and replication (Schr\u00f6dinger 1944; England 2013), on\n adaptive neural architectures and resonance-based learning (Grossberg 1976; Grossberg\n 1987; Grossberg 1990), on predictive coding and free-energy\u2013minimizing inference\n (Friston 2005; Millidge et al. 2021), on cellular sheaves and cohomology (Hansen and\n Ghrist 2018; Seely 2025), and on flow-map distillation and diffusion-type generative\n models (Sohl-Dickstein et al. 2015; Song and Ermon 2019; Tong et al. 2025), we argue\n that blockchains are not merely inefficient but structurally incapable of producing value\n as entropy-reducing, coherence-expanding work.\n     We further integrate insights from distributed algorithms and consensus theory\n (Lynch 1996; Olfati-Saber et al. 2007; Bamieh and Gayme 2012), semantic and cat-\n egorical infrastructure (Spivak 2014; Ghrist 2014), and cognitive loop optimization\n (Cheng et al. 2025). These perspectives jointly reveal why blockchain cannot serve as\n the backbone of any meaningful semantic, infrastructural, or epistemic system, and\n why redirecting talent and energy away from speculative ledger maintenance toward\n genuine problem-solving is a matter of civilizational urgency.\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-27T10:16:56-04\nModDate:         2025-11-27T10:16:56-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       274476 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251127101656-04'00'\nModDate:         D:20251127101656-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       274476 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

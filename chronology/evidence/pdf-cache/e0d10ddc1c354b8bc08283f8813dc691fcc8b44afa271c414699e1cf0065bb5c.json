@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e0d10ddc1c354b8bc08283f8813dc691fcc8b44afa271c414699e1cf0065bb5c",
+  "size_bytes": 177511,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-02-22T01:15:15Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260222011515-00'00'",
+  "raw_modification_date": null,
+  "pages": "55",
+  "first_page_text": "                        The Calculus of Commitment\n                          A Structural Theory of Computation\n\n\n                                           Flyxion\n\n                                     February 22, 2026\n\n\n                                           Abstract\n\n    This text develops Spherepop as a minimal structural calculus of merge and collapse, and\nthen uses it as a unifying lens through which classical models of computation may be understood.\nRather than beginning with the \u03bb-calculus, typed judgments, or machine architectures, we begin\nwith a primitive algebra of regions. From this foundation we reconstruct higher-order functions,\ntype structure, stack-based execution, and functional evaluation as disciplined refinements of a\nsimpler merge\u2013collapse substrate.\n    The central thesis is that computational formalisms often presented as independent tradi-\ntions can be seen as stratifications of a single structural principle: the controlled reduction\nof optionality under compositional constraint. Spherepop serves as the pedagogical base layer.\nFrom it we derive \u03bb-abstraction as region-valued transformation, type theory as invariant preser-\nvation under composition, stack-based programming as explicit sequencing of region states, and\nfunctional programming as replayable history of pure transformations.\n    The goal of the text is not to replace established theories, but to provide a structural per-\nspective that makes their common invariants visible.\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-02-22T01:15:15Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           55\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       177511 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260222011515-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           55\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       177511 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

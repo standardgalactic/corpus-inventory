@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6cab1acc3a3dbb22cbdad29f13bdb4ac70b93f64d46ee5b81e24a6b470447bf6",
+  "size_bytes": 279313,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Toward a Distributed Industrial Cloud",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2026-03-08T18:41:50-03",
+  "modification_date": "2026-03-08T18:41:50-03",
+  "raw_creation_date": "D:20260308184150-03'00'",
+  "raw_modification_date": "D:20260308184150-03'00'",
+  "pages": "100",
+  "first_page_text": "         Toward a Distributed Industrial Cloud\nPeer-to-Peer Infrastructure for Material Production, Storage, and Compute\n\n\n\n                                Flyxion\n\n                             March 8, 2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Toward a Distributed Industrial Cloud\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2026-03-08T18:41:50-03\nModDate:         2026-03-08T18:41:50-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           100\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       279313 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Toward a Distributed Industrial Cloud\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20260308184150-03'00'\nModDate:         D:20260308184150-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           100\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       279313 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

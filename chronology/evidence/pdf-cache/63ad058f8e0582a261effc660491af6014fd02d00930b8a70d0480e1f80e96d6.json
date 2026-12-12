@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "63ad058f8e0582a261effc660491af6014fd02d00930b8a70d0480e1f80e96d6",
+  "size_bytes": 322865,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-07T12:34:42Z",
+  "modification_date": "2025-12-07T12:34:42Z",
+  "raw_creation_date": "D:20251207123442Z",
+  "raw_modification_date": "D:20251207123442Z",
+  "pages": "21",
+  "first_page_text": "Surprise Minimization, Solomonoff Induction, and\n              Expected Free Energy:\n  A Formal Analysis with Curvature Dynamics,\nVariational Flow, and Minimal-Complexity Niches\n\n                                       Flyxion\n                                December 7, 2025\n\n\n                                       Abstract\n\n    Recent work by Michele Vannucci (2025) studies a theoretical AIXI-like agent in\nwhich the reward signal is replaced by the instantaneous sensory surprise. Under\nperfect Bayesian inference\u2014and the Solomonoff prior\u2014the free energy bound collapses\nto the true surprise, and thus policy optimization reduces to minimizing negative log-\nevidence. While this produces a principled link between universal induction (Hutter,\n2005; Solomonoff, 1964) and active inference (Friston, 2010; Parr and Friston, 2022), it\nalso leads to the so-called dark-room phenomenon: the agent collapses into a minimal-\ncomplexity niche, avoiding exploratory behavior.\n    This paper provides a mathematical reformulation of these ideas using variational\ncalculus, information geometry (Amari, 2016), Kolmogorov complexity (Kolmogorov,\n1965; Li and Vit\u00e1nyi, 2008), and dissipative PDE analogies. In addition, we explicitly\nformalize two conceptual claims: (i) play as simulated danger\u2014transient epistemic\nexposure that increases curvature (uncertainty) in the belief manifold; and (ii) learning\nas inoculation against surprise\u2014long-time collapse of epistemic curvature to near-zero,\nyielding an essentially dark-room equilibrium, unless counteracted by epistemic terms\nof the Expected Free Energy.\n    We prove existence and uniqueness of the continuous surprise\u2013curvature PDE, show\nuniform convergence, and derive variational first-order optimality conditions for the\nSolomonoff\u2013surprise agent. Finally, we discuss how Expected Free Energy restores\nepistemic drive by adding a term formally equivalent to controlled departure from\nlow-complexity potentials, thereby resolving the dark-room paradox at the level of the\nvariational functional.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-07T12:34:42Z\nModDate:         2025-12-07T12:34:42Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       322865 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251207123442Z\nModDate:         D:20251207123442Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       322865 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "10a3f0a45105b4d4fecc21c877ebb66bc5c306f8f61b8b32626be0bd8c04b9e9",
+  "size_bytes": 239543,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.22",
+  "creation_date": "2025-09-10T19:47:47-03",
+  "modification_date": "2025-09-10T19:47:47-03",
+  "raw_creation_date": "D:20250910194747-03'00'",
+  "raw_modification_date": "D:20250910194747-03'00'",
+  "pages": "21",
+  "first_page_text": "   [utf8]inputenc [T1]fontenc amsmath amssymb amsthm geometry graphicx\nhyperref natbib margin=1in\n\n\n\n\n                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.22\nCreationDate:    2025-09-10T19:47:47-03\nModDate:         2025-09-10T19:47:47-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       239543 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.22\nCreationDate:    D:20250910194747-03'00'\nModDate:         D:20250910194747-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       239543 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

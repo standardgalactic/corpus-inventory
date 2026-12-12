@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "81f04a5be468fb6cf39aa337e74ecb32c379ccf569077617d8fa154b97d4c135",
+  "size_bytes": 273989,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Constraints of Asymptotically Safe Quantum Gravity on Scalar-Tensor Theories and Cosmic Strings",
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-03-17T11:32:13Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260317113213-00'00'",
+  "raw_modification_date": null,
+  "pages": "58",
+  "first_page_text": "Constraints of Asymptotically Safe Quantum\n                  Gravity\n  on Scalar-Tensor Theories and Cosmic\n                  Strings\n                                    Flyxion\n\n                               March 17, 2026\n\n\n                                    Abstract\n\n  This essay examines the constraints that the asymptotic-safety paradigm im-\n  poses on two prominent classes of phenomenological models: shift-symmetric\n  Horndeski scalar-tensor theories proposed as explanations of dynamical dark\n  energy, and Abelian Higgs models capable of producing cosmic strings. Us-\n  ing the Functional Renormalization Group (FRG) as the central analytical\n  instrument, we demonstrate that the requirement of ultraviolet (UV) com-\n  pleteness through quantum scale symmetry severely restricts the viable in-\n  frared (IR) parameter space of both model classes. In the Horndeski sec-\n  tor, the cubic braiding coupling is shown to be symmetry-protected and van-\n  ishes identically at the shifted Gaussian fixed point, rendering kinetic braid-\n  ing models incapable of generating the observed dark energy density. In the\n  cosmic string sector, the Abelian Higgs model cannot accommodate sponta-\n  neous symmetry breaking at sub-Planckian scales without the introduction\n  of at least forty-two additional Dirac fermions. We place these results in the\n  broader context of the Hubble tension, the NANOGrav 15-year dataset, and\n  the conceptual architecture of the asymptotically safe landscape, arguing that\n  UV consistency acts as a structural filter that collapses the apparently large\n  space of beyond-the-Standard-Model candidates into a much smaller set of\n  genuinely viable theories.\n\n\n\n\n                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Constraints of Asymptotically Safe Quantum Gravity on Scalar-Tensor Theories and Cosmic Strings\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-03-17T11:32:13Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           58\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       273989 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Constraints of Asymptotically Safe Quantum Gravity on Scalar-Tensor Theories and Cosmic Strings\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20260317113213-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           58\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       273989 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

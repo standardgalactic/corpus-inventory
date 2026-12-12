@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "04a3ee4153cd40f6a51587fe107438c94f5c17ce1dc1278ae46d1e017b955318",
+  "size_bytes": 184168,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-06-08T17:43:40Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260608174340-00'00'",
+  "raw_modification_date": null,
+  "pages": "50",
+  "first_page_text": "                          Flow Computing\nWavefronts, Invocation, and the Logically Determined Workflow\n\n\n                                        Flyxion\n\n                                      June 2026\n\n\n       Symbols move from function to function, instantiating in the proper\n       order as their input symbols are available. Wavefronts flow from\n       expression to expression and instantiate in the proper order when their\n       inputs are complete. This coordination behavior is explicit in the logic\n       itself. The expressivity of the absent mathematician has been fully\n       restored in the expressivity of the logic.\n\n                              Karl M. Fant, Logically Determined Design, 2005\n\n\n                                        Abstract\n\n   Karl Fant\u2019s two books\u2014Logically Determined Design (2005) and Computer Sci-\n   ence Reconsidered (2007)\u2014pursue a single philosophical project from two\n   directions. The first begins in hardware: a Boolean logic expression, Fant\n   shows, is expressionally incomplete without the coordinating mathemati-\n   cian who interprets it. He proposes Null Convention Logic, in which com-\n   pleteness relationships encoded in the logic itself restore the missing co-\n   ordination so that wavefronts flow spontaneously from expression to ex-\n   pression without any external scheduler. The second generalizes this dis-\n   covery: computer science has inherited the wrong foundational concept\n   (the algorithm) from mathematics and needs instead a theory of process\n   expression\u2014a theory of how processes can be expressed so as to coordinate\n   their own realization. Together, these books define what this essay calls flow\n   computing: a paradigm in which computation is organized not as state tran-\n   sitions managed by external controllers but as the propagation of process\n   invocations through networks governed by completion relationships. Flow\n   computing is emphatically not merely computation over streams of data\u2014\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-06-08T17:43:40Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           50\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       184168 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260608174340-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           50\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       184168 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3f1e0980f31903f332b170f8d8d132e62c170f965abffc7e3a2755d11ebdff7a",
+  "size_bytes": 216604,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-27T21:04:16-03",
+  "modification_date": "2026-06-27T21:04:16-03",
+  "raw_creation_date": "D:20260627210416-03'00'",
+  "raw_modification_date": "D:20260627210416-03'00'",
+  "pages": "24",
+  "first_page_text": "           Civilizations as Hypotheses\nSimulation, Repair, and the Architecture of Admissible Futures\n\n\n                                     Flyxion\n                             Independent Researcher\n\n\n                                   June 2026\n\n                                     Abstract\n\n A civilization is not a belief to be held. It is a hypothesis to be tested: a model\n with assumptions, predictions, failure modes, and repair requirements. Contem-\n porary institutions do not treat it this way. They coordinate collective action\n through narrative\u2014assertions about what policies will produce, what values\n are at stake, and which futures are available. This coordination mechanism\n has serious structural limits. Narratives do not expose internal assumptions\n to testing. They do not allow consequence tracing. They do not distinguish\n between disagreements about facts, disagreements about values, and disagree-\n ments about mechanisms. The result is that most civic deliberation operates\n in a regime where no argument can definitively fail.\n     We propose an alternative substrate: the civic simulator. A civic simulator\n is a persistent, multi-model computational environment in which competing\n theories of social, economic, political, and technological organization are in-\n stantiated as executable models, subjected to perturbation, and compared by\n their ability to maintain navigable futures. The simulator functions simultane-\n ously as an archive, a laboratory, a teaching environment, a repair engine, and\n a governance substrate.\n     This essay describes the architecture of such a system: its physical, institu-\n tional, preference, and narrative layers; the formal stack connecting resource\n geometry to admissibility, repair, persistence, and collective choice; its model\n comparison and disagreement localization mechanism; its reachability objective;\n its repair operators; and the conditions under which it could function as civic\n infrastructure rather than entertainment. The goal is not a new simulation\n game. It is a new epistemological institution.\n\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-27T21:04:16-03\nModDate:         2026-06-27T21:04:16-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       216604 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260627210416-03'00'\nModDate:         D:20260627210416-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       216604 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}
