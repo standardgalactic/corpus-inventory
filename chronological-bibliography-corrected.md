@@ -1,6 +1,6 @@
 # Chronological Bibliography
 
-Dates represent the earliest available chronological evidence, not necessarily verified dates of composition.
+Dates represent recovered documentary evidence, not necessarily verified dates of composition. Calendar precision is preserved where available.
 
 
 ## 2023
@@ -60,7 +60,6 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2025-07-31: Let There Be Cognition: A Recursive Field Theory in Genesis
 - 2025-07-31: The Song That Doesn’t End: On Recursive Propagation in Memes, Waves, and Autocatalytic Systems
 - 2025-08-01: Semantic Infrastructure: Entropy-Respecting Computation in a Modular Universe
-- 2025-08-01: Yarncrawler in Action
 - 2025-08-01: Yarncrawler in Action: A Mathematical and Philosophical Synthesis of Semantic Computation and Skepticism
 - 2025-08-02: RSVP Theory as a Meta-Framework: Deriving UFTC-SF and SIT via Category-Theoretic Equivalence Mappings
 - 2025-08-04: Semantic Field Control: Modeling Attention Coordination in Gestural Systems
@@ -85,7 +84,6 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2025-08-28: Ledger and Junk: Opacity as the Condition of Generativity in Computational Systems
 - 2025-08-30: Autogenerative Systems and the Cohesive $\infty$-Topos of Understanding
 - 2025-08-30: Master Portfolio: Interdisciplinary Projects in Physics, Computation, and Semantics
-- 2025-08-30: The Geometry of Spherepop A Recursive Geometry of Coherence in the RSVP Framework With Applications to AGI Safety, Trust, and the Paradox of Precaution
 - 2025-08-30: The Ontology of Self-Organizing Forms: A Unified Variational Field Theory of Structure and Identity
 - 2025-08-30: User Friendliness as an Ecological Danger: The Predatory Enshittification of Digital Interfaces
 - 2025-09-01: Inflation without Expansion
@@ -112,7 +110,6 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2025-09-18: Divided We Stand: RSVP and the Limits of Coherence in AI Safety
 - 2025-09-18: Geometric Memory as Trajectory Influence on a Generative Substrate
 - 2025-09-20: Spherepop Calculus
-- 2025-09-20: Spherepop Calculus: A Formal Framework for Technological Dynamics, Resistance, and Prefiguration
 - 2025-09-21: Extrapolated Riemannian Curvature of Semantic Manifolds
 - 2025-09-22: From RSVP Field Dynamics to TAG Multi-Agent Hierarchies
 - 2025-09-22: The Role of Silence in Knowledge Systems
@@ -123,6 +120,7 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2025-09-28: Spherepop Calculus: A Geometric and Probabilistic Extension of Lambda Calculus
 - 2025-09-29: Spherepop Calculus: Internalizing Probability, Concurrency, and Geometry
 - 2025-09-29: The Moon Should Not Be a Computer
+- 2025-10: Yarncrawler in Action
 - 2025-10-01: Recursive Futarchy
 - 2025-10-03: The Decelerationist Agenda: Diversifying Education, Material Infrastructures, and Computation to Slow AGI Assimilation
 - 2025-10-08: The Geometry of Recognition
@@ -188,6 +186,7 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2025-10-25: The Care–Domestication Spectrum: Thresholds in AI-Human Evolutionary Creativity
 - 2025-10-25: The Geometry of Spherepop
 - 2025-10-25: The Geometry of Spherepop - extended version
+- 2025-10-25: The Geometry of Spherepop A Recursive Geometry of Coherence in the RSVP Framework With Applications to AGI Safety, Trust, and the Paradox of Precaution
 - 2025-10-25: The Paradox of Permeability: Trust Hysteresis in Geozotic Power Systems
 - 2025-10-25: The Recursive Singularity in Cultural Evolution: Bounded Narratives for Long-Term Coherence
 - 2025-10-25: The Semantic Singularity: When Recursive Interpretation Exceeds Dissipative Capacity
@@ -220,8 +219,8 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2025-11-01: Extending Aphantasia
 - 2025-11-01: Extending “Wordless Imageless Thought”: Modal Cognition in the Relativistic Scalar–Vector Plenum
 - 2025-11-01: Quantum SpherePop The RSVP Field in Complex Phase Space
-- 2025-11-01: Wordless Imageless Thought A Field-Theoretic Interpretation of Aphantasia, Anendophasia, and Embodied Stigmergy within the Relativistic Scalar–Vector Plenum
 - 2025-11-01: quantum-spherepop
+- 2025-11-01: Wordless Imageless Thought A Field-Theoretic Interpretation of Aphantasia, Anendophasia, and Embodied Stigmergy within the Relativistic Scalar–Vector Plenum
 - 2025-11-02: A Typology of Theoretical Failure: How Mathematical Formalism Decouples from Physical Meaning
 - 2025-11-02: Desire as Field Dynamics: The RSVP Interpretation of the Free Energy Principle
 - 2025-11-03: Polyglot Modular Computation via Sheaf Cohomology: A Monumental Categorical Treatise with Historical, Computational, and Epistemic Depth
@@ -238,31 +237,32 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2025-11-10: Entropy-Bounded Sparse Semantic Calculus (EBSSC) A Unified Framework for Geometric Semantics and Sparse Policy Control
 - 2025-11-10: Entropy-Bounded Sparse Semantic Calculus (EBSSC) A Unified Syntax and Semantics for SpherePOP and Latent Policy Selection
 - 2025-11-10: Goodhart's Law as Boundary Entropy Collapse in Spherepop: A Playcosmic Interpretation of Metric Flattening
+- 2025-11-10: goodhart-spherepop
+- 2025-11-10: playcosm-spherepop
 - 2025-11-10: PlenumHub: A Formal Semantic Compute Substrate for Modular Knowledge Systems
 - 2025-11-10: PlenumHub: A Homotopy–Coherent Substrate for Semantic Versioning, Proof-Carrying Merges, and Entropy-Laxed Knowledge Evolution
+- 2025-11-10: polanyi-spherepop
 - 2025-11-10: Policy Selection
 - 2025-11-10: Policy Selection in the Latent Action Space: A Unifying Theory of Thought, Inference, and Sparse Agency
 - 2025-11-10: Prefigurative Play as Pre-Compilable Affordance Spheres in Spherepop: A Playcosmic Formalization
+- 2025-11-10: prefigurative-spherepop
 - 2025-11-10: Proof of the Anti-Admissibility Theorem via Composed Ritual and Cryptographic Resistances in Spherepop Calculus
+- 2025-11-10: Spherepop Calculus: A Formal Framework for Technological Dynamics, Resistance, and Prefiguration
 - 2025-11-10: Sufficient Conditions for Anti-Admissibility via Composed Ritual and Cryptographic Resistances in Spherepop Pop Regimes
 - 2025-11-10: Tacit Knowledge as Cryptographic Boundary Entropy in Spherepop: A Playcosmic Formalization of Polanyi
-- 2025-11-10: goodhart-spherepop
-- 2025-11-10: playcosm-spherepop
-- 2025-11-10: polanyi-spherepop
-- 2025-11-10: prefigurative-spherepop
+- 2025-11-11: ellul-intro
 - 2025-11-11: Scalar Extraction in Platform Capitalism: A Field-Theoretic, Economic, and Algorithmic Theory of Extractive Social Networks and Their Non-Extractive Redesign
+- 2025-11-11: spherepop-derivation
 - 2025-11-11: The Playcosm Meets the Technological Society: Privilege Gates as Pop Regimes and Prefigurative Affordances as Anti-Admissible Spheres
 - 2025-11-11: The Technological Society as a Pop-Optimizing Regime: Ellul's Structural Thesis and the Playcosm Bridge
 - 2025-11-11: Toward Scalable Alignment: A Theory of Invariant Objectives Under Optimization and Scale
 - 2025-11-11: Toward Scalable Alignment: A Theory of Invariant Objectives Under Optimization and Scale (A Revolutionary Formalism for True AI Alignment)
-- 2025-11-11: ellul-intro
-- 2025-11-11: spherepop-derivation
-- 2025-11-12: Entropic Redshift Supplement
 - 2025-11-12: Entropic Redshift and the RSVP Stack: A Unified Field Ontology for Cosmology, Cognition, and Institutions
 - 2025-11-12: Entropic Redshift and the RSVP Stack: A Unified Field Ontology for Cosmos, Mind, and Society
+- 2025-11-12: Entropic Redshift Supplement
+- 2025-11-12: entropic-redshift
 - 2025-11-12: Field Ontologies of the RSVP Stack: From Scalar Smoothing to Cognitive Closure (Revised)
 - 2025-11-12: Supplementary Material: Entropic Redshift and the RSVP Stack
-- 2025-11-12: entropic-redshift
 - 2025-11-13: Global Constraints, Geometric Mass, and Evolutionary Relaxation: A Unified Historical and Theoretical Monograph
 - 2025-11-13: Memeplexes as Collectively Autocatalytic Sets of Theory-Laden Facts — with RSVP embedding, hypergraph extension, and global stability analysis
 - 2025-11-14: Axioms for a Falling Universe: The Uniqueness of the RSVP Lagrangian and the Emergence of Einstein Gravity from Entropic Flow
@@ -272,8 +272,8 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2025-11-15: Scalar Extraction in Platform Capitalism: From Social Network to Probabilistic Extraction Machine
 - 2025-11-19: CLIO: A Unified Architecture of Feeling, Cognition, and Coherence Solmsian Affective Neuroscience, RSVP Field Theory, and Recursive Inference
 - 2025-11-22: Beyond Utility: Constrained Entropy Maximization as Motivated Agency A Field-Theoretic and Philosophical Analysis within the Relativistic Scalar–Vector Plenum (RSVP)
-- 2025-11-22: POLYXAN–RSVP STARSPACE A Formal Specification for a Xanadu–RSVP Social Hyperstructure with Multi-Galaxy Semantic Dynamics and Generative Field Algorithms
 - 2025-11-22: Polyxan Starspace Specification
+- 2025-11-22: POLYXAN–RSVP STARSPACE A Formal Specification for a Xanadu–RSVP Social Hyperstructure with Multi-Galaxy Semantic Dynamics and Generative Field Algorithms
 - 2025-11-22: RSVP–Polyxan: A Unified Field Theory of Semantic Hyperstructures
 - 2025-11-22: The Categorical Structure of Alignment Representation, Motivation, and the Preservation of Normative Invariants
 - 2025-11-22: Verification and Proof Manual for the RSVP–Polyxan Architecture
@@ -320,21 +320,22 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2025-12-08: Spherepop in Haskell: Core and Parallel Variants
 - 2025-12-08: Spherepop in Python: Usage and Development Notes
 - 2025-12-08: Spherepop in Racket: A Short Tutorial
+- 2025-12-10: al-Majik Kíngdum: Sheaf of Flow-Obstructions & Local Cohérence
 - 2025-12-10: Appendices: Morlock Sheaf Theory
 - 2025-12-10: Magic Kingdom A Companion Treatise to The Life of Doctorow
 - 2025-12-10: Magic Kingdom Eloi Form of the Ancient Park Structures
 - 2025-12-10: Magic Kingdom Morlock Reconstruction of the Ancient Park Regions
 - 2025-12-10: The Category Theory of Cymatic Yogurt Computing: A Thermodynamically-Aware Resource Theory
 - 2025-12-10: The Life of Doctorow A Circular Biography Reconstructed in the Deep Green Era
-- 2025-12-10: al-Majik Kíngdum: Sheaf of Flow-Obstructions & Local Cohérence
 - 2025-12-11: Abstraction as Reduction: A Proof–Theoretic and Computational Perspective
 - 2025-12-11: Abstraction as Reduction: A Unified Account of Evaluation, Structure, and Proof
+- 2025-12-11: Abstraction as Reduction: Philosophical Version
 - 2025-12-13: A Roadmap for Implementing Utilities in Spherepop Calculus
 - 2025-12-13: Attention as a Minimal Relational Interaction in Entropy-Regulated Field Dynamics: A Derived Geometric and BV-Theoretic Formulation of RSVP
 - 2025-12-13: From Sets to Parts: Operational Mereology via Event–Sourced Semantics
 - 2025-12-13: Spherepop OS: A Deterministic Semantic Operating System Formal Specification and Architectural Rationale
-- 2025-12-13: The Autonomy of Refusal: Abstraction, Agency, and the Limits of Scalable Intelligence
 - 2025-12-13: spmerge: A Canonicalization Utility for Spherepop OS
+- 2025-12-13: The Autonomy of Refusal: Abstraction, Agency, and the Limits of Scalable Intelligence
 - 2025-12-14: Abstraction as Stabilized Replay: Memory, Equivalence, and Semantic Depth
 - 2025-12-14: Agents and Didactic Interfaces: On the Loss of Agency Under Semantic Compression
 - 2025-12-14: Agents and Didactic Interfaces: Semantic Compression, Constraint Loss, and the Conditions of Responsibility
@@ -634,10 +635,10 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2026-05-14: The Semantic State: MEMNET, Institutional Routing, and the Governance of Meaning
 - 2026-05-16: 
 - 2026-05-16: From Classifier to Inverse Engine: Gesture Recognition as Latent Embodied Semantic Reconstruction
+- 2026-05-16: kes-cheatsheet
 - 2026-05-16: Process, Projection, and Propagative Reality: Whiteheadian Occasions, RSVP Fields, and the Geometry of Recursive Stabilization
 - 2026-05-16: Silicon Cartography Constraint-First Programming for Spatial Chips
 - 2026-05-16: When the Formalism Becomes the Interface A Self-Audit of Speculative Formal Systems
-- 2026-05-16: kes-cheatsheet
 - 2026-05-17: Axioms for a Falling Universe: A Unified Field Theory of the Relativistic Scalar–Vector Plenum From Lagrangian Uniqueness to Cognitive Closure
 - 2026-05-17: Constraint Geometry Across Scales: Field-Space Autoencoders, Spin–Valley Modes, and the RSVP / CLIO / TARTAN Research Program Convergent Structure in Climate Compression, Condensed Matter Physics, and Constraint-First Field Theory
 - 2026-05-17: The Collapse of Epistemic Coherence Language Models, Synthetic Formalism, and the Industrialization of Intellectual Atmosphere
@@ -696,6 +697,7 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2026-06-07: Volume 0 Internal Consistency Document Canonical Symbols, Proof Sketches, Equivalence Briefs, and the Master Claim Formalization Flyxion Fifteen-Volume Curriculum — Pre-Publication Archive
 - 2026-06-07: When Systems Change Their Minds Distributed Agency, Institutional Attractors, and the Reconfiguration of Economic Priorities
 - 2026-06-08: 
+- 2026-06-08: admissibility-essay
 - 2026-06-08: C IVILIZATION ’ S U NDO S TACK On Markov Boundaries, Coordination Costs, and the Recurring Regression of Progress
 - 2026-06-08: Civilization's Undo Stack On Markov Boundaries, Coordination Costs, and the Recurring Regression of Progress
 - 2026-06-08: Constraint, Reachability, and Relaxation Across Biological, Cognitive, Industrial, and Cosmological Systems A Theoretical Monograph
@@ -703,7 +705,6 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2026-06-08: Persistent Anomalies and the Geometry of Ontology Revision Repair, Admissibility, and Non-Abelian Tears
 - 2026-06-08: Preference Fields on Semantic Manifolds Directional Constraints, Spectral Admissibility, and Random Geometric Graph Structure
 - 2026-06-08: Preference Fields on Semantic Manifolds: Directional Constraints, Spectral Admissibility, and Random Geometric Graph Structure
-- 2026-06-08: admissibility-essay
 - 2026-06-09: Belief Geometry and Reachability On the Correspondence Between Mixed-State Presentations, Admissibility Structures, and the Geometry of Future Accessibility
 - 2026-06-09: Frozen Processes Admissibility Structures, Trajectories, and Stable Residues: A Framework for Process-Primary Theorizing
 - 2026-06-10: Admissibility All the Way Down
@@ -719,7 +720,6 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2026-06-12: Distinguishability Geometry: Projection, Embedding, Revision, and Transport
 - 2026-06-13: Astrophysics After the Uniform Object Stratification, Burst Cycles, Reservoirs, and Reachability from Compact Stars to the Cosmic Web
 - 2026-06-13: Continuations Before Objects A Geometric Theory of Intelligent Persistence
-- 2026-06-13: Finger-Channel Invariance and the Motor Grammar of Text Entry
 - 2026-06-13: Motor Phonology and Symbolic Reachability: Keyboards, Scripts, and the Generative Minimum
 - 2026-06-13: Reality Is What Can Be Reached: Reachability, Identification, and the Limits of Abstraction
 - 2026-06-13: The Eight-Letter Keyboard: Motor Compression, Finger Identity, and Hierarchical Symbolic Access
@@ -875,8 +875,8 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2026-08-08: The Sociology of Unreachable Futures Aniara, Repair, and the Problem of Continuation
 - 2026-08-09: Interface Analysis: Stars! Planet Screen
 - 2026-08-09: Persistence Without Reachability A Reading of Aniara Through the Sociology of Unreachable Futures
-- 2026-08-09: The Smoothness Paradox From Primordial Regularity to Heat Death
 - 2026-08-09: physiome: An Admissibility- and Repair-Driven Architecture for Whole-Body Physiological Simulation
+- 2026-08-09: The Smoothness Paradox From Primordial Regularity to Heat Death
 - 2026-08-10: Microsecurity for Microprofessionals Notes Toward the Defense of Small Systems
 - 2026-08-11: Monotonic Continuation: Intelligence Across Unequal Timescales
 - 2026-08-12: Executable Monotonic Continuation Runtime Data Structures, Steering Absorption, and Benchmarking Trajectory Adequacy
@@ -895,8 +895,8 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2026-08-15: Unfinishable Games: Real-Time Structure as a Distinct Mechanism of Extraction
 - 2026-08-16: Admissible Reconstruction
 - 2026-08-16: Diagnosis Before Inference: The Initial Power Spectrum as an Admissibility Certificate in Cosmological Reconstruction
-- 2026-08-16: RSVP Cosmology Field Equations, Admissibility, and the Geometry of Distinction
 - 2026-08-16: Recency as Salience: Observable Distance as a Proxy for Relational Distance
+- 2026-08-16: RSVP Cosmology Field Equations, Admissibility, and the Geometry of Distinction
 - 2026-08-16: Structural Invariance Across Modalities
 - 2026-08-17: Cinematic Reconstruction A Framework for Video Generation, Compression, and Diagnosis via Persistent World State
 - 2026-08-17: The Compression Fallacy Why Shorter Is Not the Same as Better Understood
@@ -919,8 +919,8 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2026-08-20: Dip of the Horizon
 - 2026-08-22: Consensus Without Independence: Sycophancy, Context Reification, and Positive Feedback in Persona Ensembles
 - 2026-08-22: Depth Before Derivation: Meta-Level Modification in Orthographic and Morphological Stabilization
-- 2026-08-22: Distinction Holonomy on Marine's Salience Map
 - 2026-08-22: Distinction and Continuation Admissibility, Repair, and the Limits of Local Coherence
+- 2026-08-22: Distinction Holonomy on Marine's Salience Map
 - 2026-08-22: The Glass Meridian A Symbolic Reading of Methodological Crisis
 - 2026-08-22: The Latency of Evidence Why Facts Can Exist Before a System Becomes Capable of Knowing Them
 - 2026-08-22: Vocabulary as Moat Microsoft DOS and the Politics of Proprietary Convention
@@ -930,8 +930,8 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2026-08-23: Proof and Countermodel: An Introduction to Logic with Lean
 - 2026-08-23: The Amplitwist A Tempered Account
 - 2026-08-24: 
-- 2026-08-24: Rain on the Parade Why Wanting Affection Is Not the Same as Craving Oxytocin
 - 2026-08-24: aniara
+- 2026-08-24: Rain on the Parade Why Wanting Affection Is Not the Same as Craving Oxytocin
 - 2026-08-25: The Etiology of Progress Admissibility Across Brains, Molecules, Energy, and Institutions
 - 2026-08-25: The Verification Boundary Fluency, Expertise, and the Endogenous Construction of Epistemic Reliability
 - 2026-08-26: Before We Ban the Gene, Ban the Lawn: Visible Authorship and the Politics of Engineered Emptiness
@@ -943,7 +943,7 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2026-08-26: The Precedence of Process Intelligence as Recurring Organization
 - 2026-08-26: The Warrant Question: Three Cases of Guarded Crossing
 - 2026-08-28: A Relativistic Theory of Longevity
-- 2026-08-28: The Eight-Letter Keyboard Finger-Channel Invariance and the Motor Grammar of Text Entry
+- 2026-08-28: The Eight-Letter Keyboard: Finger-Channel Invariance and the Motor Grammar of Text Entry
 - 2026-08-28: The Operational Residue The Noncommutativity of Preservation and Action
 - 2026-08-28: Why No One Talks Backwards: Developmental Exploration, Reachability, and the Absence of Temporal Reversal as a Grammatical Operation
 - 2026-08-29: A Box of Wool and Metal Is Not a Laboratory Instrument: Wilhelm Reich's Orgone Accumulator
@@ -1164,8 +1164,8 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2026-09-27: An Automap for Essays
 - 2026-09-27: Cutaway Reader Spatial Memory, Append-Only Place, and the Navigation of a Written Corpus
 - 2026-09-27: Document Repositories
-- 2026-09-27: MEM|8 and the Possibility of a Conscious Gaia
 - 2026-09-27: Memorable Interfaces
+- 2026-09-27: MEM|8 and the Possibility of a Conscious Gaia
 - 2026-09-27: Open Threads Ledger Where the Essays Need References, Proofs, and Detail
 - 2026-09-27: The Uses of the Unfinished: Continuation, Foreclosure, and the Architecture of Commitment
 - 2026-09-27: Tract Script Do Tech Billionaires Want the World to Burn?
@@ -1215,8 +1215,8 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2026-10-04: Syntactitude and Semantic Trajectories
 - 2026-10-04: The Central Theorem (Epistemic Overlap): A Consolidated Monograph of Admissible Continuation, Local-to-Global Gluing, and Unenforced Visibility
 - 2026-10-04: The Central Theorem: Epistemic Overlap Admissible Continuation, Information, and Local-to-Global Consistency
-- 2026-10-04: What Averaging Discards: Multi-Anchor Exploration and the Limits of Its Evidence
 - 2026-10-04: What a Correlation of 0.18 Carries Pooled Cohorts and the Step From a Culture Experiment to a Population Pattern
+- 2026-10-04: What Averaging Discards: Multi-Anchor Exploration and the Limits of Its Evidence
 - 2026-10-04: What the Metric Can See Positive Controls, Dynamic Range, and the Interpretation of Null Benchmarks
 - 2026-10-04: Where Covariance Comes From Log-Scale Slopes, Raw-Scale Slopes, and the Attribution of Correlation to the Asymptomatic
 - 2026-10-04: Where the Averaging Goes Endpoint Regression, Local Velocity Fields, and the Last Euler Step
@@ -1240,8 +1240,8 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2026-10-09: The Geometry of Scope Context, Visibility, and Translation Across Formal Systems
 - 2026-10-09: The Objective as Domain: Responsibility for What a Decision Procedure Optimizes
 - 2026-10-09: Verification Without Correspondence Semantic Fidelity and the Limits of Formal Proof
-- 2026-10-09: When to Stop Looking: Sequential Inquiry and the Diligence Threshold
 - 2026-10-09: washout-corrections
+- 2026-10-09: When to Stop Looking: Sequential Inquiry and the Diligence Threshold
 - 2026-10-10: Ambiguity as a Deferred Commitment
 - 2026-10-10: Bounded Exposure and the Carrying of Open Claims: Trust, Suspicion, and the Allocation of Attention Under Uncertainty
 - 2026-10-10: Issuance Against Improvement: A Monetary Theory of Certified Built Capacity
@@ -1372,12 +1372,12 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2026-11-02: Consciousness as Constrained Continuation Worldhood, Admissibility, and the Limits of a Structural Account
 - 2026-11-02: Displaced Harm: Suffering Metrics and Their Limits
 - 2026-11-02: Easy Consciousness and Its Unpaid Premises
+- 2026-11-02: in Action: Scope, Reduction, and Admissible Replacement in Series-Parallel Networks
 - 2026-11-02: Ionized Air and Borrowed Momentum: The Biefeld-Brown Effect as a Gravitational Phenomenon
 - 2026-11-02: Nothing Shields What Isn't a Field: The Podkletnov Rotating Superconductor Claims
 - 2026-11-02: SpherePOP in Action: Scope, Reduction, and Admissible Replacement in Series-Parallel Networks
 - 2026-11-02: Spin Without a Source: Torsion Field Claims as a Gravitational Mechanism
 - 2026-11-02: What a Network Edit Licenses Reading, Constructing, and Repairing Trained Networks Through Their Parameters
-- 2026-11-02: in Action: Scope, Reduction, and Admissible Replacement in Series-Parallel Networks
 - 2026-11-03: Percolation Screening on the Cross-Boundary Shadow Graph
 - 2026-11-03: Selection Without Specification: Deadly by Default and the Limits of Its Inference
 - 2026-11-03: Self-Report and the Underdetermination of Mechanism
@@ -1479,7 +1479,6 @@ Dates represent the earliest available chronological evidence, not necessarily v
 - 2026-12-09: Intelligence as Structural Compression: Construction Cost, Reuse, and Recovery in Generated Systems
 - 2026-12-09: Recognition Without Understanding: Fragmentary Evidence and the Epistemics of Public Appraisal
 - 2026-12-11: A Catalogue of Purple People Eaters
-- 2026-12-11: Abstraction as Reduction: Philosophical Version
 - 2026-12-11: Authored Titles
 - 2026-12-11: The Accounting Traps Secretly Driving Modern Waste: Five Insights from the Catalogue of Purple People Eaters
 - 2026-12-11: The Compositional Keyboard Modal Editing and Programmable Environments
