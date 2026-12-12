@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3556c9bbee2cb0917bc9591cb3531cb02b3d0fb8b50a49b06bcbf8dbf646e4c0",
+  "size_bytes": 112234,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-23T09:09:17-03",
+  "modification_date": "2026-10-23T09:09:17-03",
+  "raw_creation_date": "D:20261023090917-03'00'",
+  "raw_modification_date": "D:20261023090917-03'00'",
+  "pages": "18",
+  "first_page_text": "      Compression Without Verification: Self-Distillation and the\n                Reshaping of Continuation Geometry\n\n                                                 Flyxion\n                                          Independent Researcher\n\n\n                                 August 2026; revised October 2026\n\n                                                 Abstract\n         A recent empirical paper shows that fine-tuning a coding model on its own unverified,\n     temperature-sampled outputs, a procedure the authors call simple self-distillation (SSD), pro-\n     duces substantial and consistent gains on competitive-programming benchmarks [1]. In a sep-\n     arate stress test, the method continues to improve performance even when training-time trun-\n     cation is removed and most sampled outputs become unusable as complete programs. The\n     authors explain this through a distinction between \u201clock\u201d positions, where the correct contin-\n     uation is nearly fixed, and \u201cfork\u201d positions, where several viable continuations compete, and\n     argue that training under one decoding policy and evaluating under another lets the model\n     sharpen locks while preserving forks. This essay accepts the paper\u2019s empirical core and takes its\n     proposed local mechanism seriously, while arguing that the gains are best understood primarily\n     as a change in continuation geometry rather than as demonstrated acquisition of new problem-\n     solving knowledge, a reading the reported experiments favor without excluding the formation\n     of new features: a redistribution of which trajectories a fixed control policy can reach without\n     destabilizing already-established distinctions. Read this way, the paper becomes an unusually\n     clean, real-model instance of several claims developed elsewhere in this research program, in-\n     cluding compression after expansion, aspect relegation, admissibility across substrates, and the\n     separation of optimization from warranted belief. The essay also identifies where the paper\u2019s\n     own controls stop short of settling the questions those claims raise, and proposes experiments\n     that would close the gap between a plausible mechanism and a demonstrated one. The essay\n     further argues, drawing on four October 2026 papers, that aggregate evaluation is itself a verifier\n     whose strength and causal pressure must be measured, that restoring a prior model state does\n     not undo consequences produced while the new one was deployed, and that the strongest extrap-\n     olation result among them depends on exactly specified intermediate states, with its label-free\n     self-distillation variant succeeding less consistently.\n\n\n1   Introduction\nA model can improve at a task without being supplied any newly verified answer to that task. This\nsentence sounds like a paradox only if capability is treated as synonymous with certified information\ncontent. Once capability is treated instead as a property of a policy acting on an already-present\nrepresentation, the result becomes an ordinary description of what can happen when a system is\nreorganized without being supplied newly verified task information. The paper under discussion\nsupplies a rare, substantial real-model improvement consistent with this kind of reorganization,\nand it is worth treating carefully both because the empirical result is strong and because the move\nfrom \u201cthe model got better\u201d to \u201cthe model learned something,\u201d which the paper\u2019s framing invites\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-23T09:09:17-03\nModDate:         2026-10-23T09:09:17-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       112234 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261023090917-03'00'\nModDate:         D:20261023090917-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       112234 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

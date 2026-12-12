@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "09557dc8d7ea054b40cb58b1396ca2fa1e1a0db9866e1e2d6098c8dc50403f56",
+  "size_bytes": 411849,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-03-22T15:54:38-03",
+  "modification_date": "2026-03-22T15:54:38-03",
+  "raw_creation_date": "D:20260322155438-03'00'",
+  "raw_modification_date": "D:20260322155438-03'00'",
+  "pages": "66",
+  "first_page_text": "                            Text as Substrate:\n On Semantic Compression and the Emergence\n       of a Universal Representational Medium\n                                       Flyxion\n\n                                  March 22, 2026\n\n\n                                       Abstract\n\n    Contemporary compression theory is grounded in the statistical structure of sig-\nnals: redundancy within waveforms, frequency-domain regularities, and inter-frame\ncorrelations are exploited to reduce bitrate while preserving fidelity. This essay\nproposes and develops a categorically distinct paradigm, in which compression is\nachieved not through signal approximation but through semantic reduction. Multi-\nmodal data is translated into structured textual representations capable of regenerating\nperceptually equivalent output via a shared generative substrate. Audio is encoded\nas lexical content augmented by prosodic and vocal metadata; video is represented\nas structured scenario descriptions composed of agents, actions, environments, and\ncamera dynamics. The result is a universal representational medium in which text\nfunctions as a compact, interpretable, and generative interface between raw sensation\nand structured meaning.\n    The theoretical development proceeds across three registers. First, an information-\ntheoretic analysis demonstrates how semantic compression redistributes entropy\nbetween the description and the generative model, recovering a generalized rate\u2013\ndistortion framework in which model expressiveness replaces channel capacity as\nthe primary resource. Second, a categorical formalization treats compression and\nreconstruction as adjoint functors between a category of multimodal signals and a\ncategory of structured textual descriptions, with natural transformations enforcing\ncross-modal coherence, fibered categories capturing hierarchical template structure,\nand sheaf conditions governing the local-to-global assembly of descriptions. Third, a\nconstructive account introduces prototype libraries, structured deviation encoding,\nand iterative multi-scale refinement as the mechanisms through which this framework\nbecomes computationally feasible.\n    This convergence of information theory, category theory, and generative modeling\nredefines compression as an interpretive act rather than a purely numerical one. Its\nimplications extend beyond storage and transmission to touch the foundations of\nrepresentation, cognition, and the ontology of media itself.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-03-22T15:54:38-03\nModDate:         2026-03-22T15:54:38-03\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           66\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       411849 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260322155438-03'00'\nModDate:         D:20260322155438-03'00'\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           66\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       411849 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

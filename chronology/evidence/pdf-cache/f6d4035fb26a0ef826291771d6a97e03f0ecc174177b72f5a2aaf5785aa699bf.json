@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f6d4035fb26a0ef826291771d6a97e03f0ecc174177b72f5a2aaf5785aa699bf",
+  "size_bytes": 31971,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.1, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.1",
+  "creation_date": "2026-10-04T18:07:54-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261004180754-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "                            fi\n                      Exact- eld trajectories                           Marginals ps\n                                                            2.0                            s = 0.0\n      2                                                                                    s = 0.3\n                                                                                           s = 0.5\n                                                                                           s = 0.8\n                                                            1.5\n      1                                                                                    s = 1.0\n\n\n\n      0                                                     1.0\nxs\n\n\n\n\n     \u22121                                                     0.5\n\n     \u22122                              sc\n                                                            0.0\n          0.0   0.2       0.4             0.6   0.8   1.0         \u22122   \u22121    0         1   2\n                                 s                                           x\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.1, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.1\nCreationDate:    2026-10-04T18:07:54-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       518.4 x 208.8 pts\nPage rot:        0\nFile size:       31971 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.1, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.1\nCreationDate:    D:20261004180754-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       518.4 x 208.8 pts\nPage rot:        0\nFile size:       31971 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "bfcc6e2450aadf332329a9ea107ff3bdf0594e399f33d4b9e1624da3bb017243",
+  "size_bytes": 142258,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-11T22:19:18-03",
+  "modification_date": "2026-08-11T22:19:18-03",
+  "raw_creation_date": "D:20260811221918-03'00'",
+  "raw_modification_date": "D:20260811221918-03'00'",
+  "pages": "9",
+  "first_page_text": "Provenance Without Ownership: A Theory of Authorship as\n                   Historical Relation\n                                             Flyxion\n                                      Independent Researcher\n\n                                                   2026\n\n\n                                                 Abstract\n         This essay separates two things that ordinary discourse about intellectual property tends to\n     fuse: rights over an expression, and truthful claims about the history that produced it. It devel-\n     ops a position under which copying, transformation, restyling, and even unattributed down-\n     stream reuse of a work are not, by themselves, injuries to the author, while the fabrication of a\n     false authorship relation is always an injury, independent of whether any of the accused party\u2019s\n     words or ideas originated with the true author. The essay states the position formally, dis-\n     tinguishes it from copyright law proper, separates copyright law from institutional risk policy\n     and from technical enforcement rules, and argues that a public, externally witnessed version-\n     control history functions less as a fence around a work than as a receipt for it. The protected\n     object, ultimately, is not the expression but the historical relation that produced it.\n\n\n1   Two intuitions that are usually fused\nOrdinary talk about intellectual property tends to collapse two distinct concerns into a single word.\nThe first concern is control: who may copy, distribute, adapt, or commercially exploit a given ex-\npression. The second concern is truth: who actually produced a given artifact, and whether later\nclaims about that artifact\u2019s origin are accurate. Copyright law, as it is practiced, is overwhelmingly\norganized around the first concern. The position developed here is organized around the second.\n     Under this position, someone may take an entire finished work, rewrite it in a different style,\ndevelop its ideas in a different direction, publish the result under a different name, and owe no\ndebt to the original author beyond the debt that already exists in the historical record. The fact\nthat the idea was introduced into the world by a particular person at a particular time is not erased\nby a later party\u2019s failure to credit them; it simply becomes a fact available to anyone who checks.\nMandatory attribution is therefore not the load-bearing value.\n     At the same time, the position is considerably stricter than copyright in the opposite direction.\nA person could use none of the original author\u2019s words, develop none of the original author\u2019s ideas,\nand still commit the central violation this essay is concerned with, by falsely attaching an existing\nname to a work that name did not produce. If someone writes an entirely independent book about\nearthquakes in Bolivia and publishes it as the work of a specific named author who did not write\nit, the wrong does not depend on any borrowed content at all. The wrong is the fabrication of a\ncausal relationship between a person and an artifact that never held.\n     The distinction can be stated compactly:\n\n                   reuse of an authentic history 6= fabrication of a false history.                       (1)\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-11T22:19:18-03\nModDate:         2026-08-11T22:19:18-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       142258 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260811221918-03'00'\nModDate:         D:20260811221918-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       142258 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

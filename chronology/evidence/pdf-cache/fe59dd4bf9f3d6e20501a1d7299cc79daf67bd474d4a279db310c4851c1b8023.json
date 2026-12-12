@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fe59dd4bf9f3d6e20501a1d7299cc79daf67bd474d4a279db310c4851c1b8023",
+  "size_bytes": 69484,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-10-27T06:20:24Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251027062024-00'00'",
+  "raw_modification_date": null,
+  "pages": "9",
+  "first_page_text": "           The Rationalist Double Standard:\n     When Catastrophic Thinking Becomes\n                                  Respectable\n\n                                          Flyxion\n\n                                      October 2025\n\n\n                                          Abstract\n\n         The discourse surrounding arti\ufb01cial intelligence (AI) risk\u2014exempli\ufb01ed by Eliezer\n\n      Yudkowsky and the \u201crationalist\u201d movement\u2014exhibits a striking asymmetry. When\n\n      individuals spiral into recursive paranoia, see patterns in chaos, or prophesy per-\n\n      sonal doom, society diagnoses them as psychotic. Yet when the same cognitive\n\n      structure is formalized in mathematical jargon and broadcast through institutions,\n\n      it becomes \u201crational foresight.\u201d This essay argues that Yudkowsky\u2019s worldview\u2014his\n\n      conviction that a superintelligent AI will annihilate humanity\u2014functions as a so-\n\n      cially sanctioned form of delusion, sustained by rhetorical authority and epistemic\n\n      privilege.\n\n\n\n1     Catastrophic Certainty Disguised as Rationality\n\nYudkowsky\u2019s central claim, that a self-improving arti\ufb01cial intelligence will inevitably kill\neveryone, is not a probabilistic hypothesis but a metaphysical conviction (Yudkowsky,\n2008, 2013). Such cognitive rigidity\u2014in which counter-evidence is preemptively discounted\u2014\nwould normally be classi\ufb01ed as delusional \ufb01xation in psychiatric terms. Yet, by embed-\nding this conviction in formal vocabulary\u2014the \u201corthogonality thesis\u201d and \u201cinstrumental\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-10-27T06:20:24Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       69484 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20251027062024-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       69484 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

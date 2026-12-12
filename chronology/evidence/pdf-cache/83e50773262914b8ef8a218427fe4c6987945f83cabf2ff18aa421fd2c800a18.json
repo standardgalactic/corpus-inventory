@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "83e50773262914b8ef8a218427fe4c6987945f83cabf2ff18aa421fd2c800a18",
+  "size_bytes": 55019,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.07.16:0801",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-07-16T08:01:42Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250716080142-00'00'",
+  "raw_modification_date": null,
+  "pages": "5",
+  "first_page_text": "    Binocular Rivalry and Recursion Is All You Need: A G\u00f6delian\n      Response to Machine Learning via the RSVP Framework\n                                               Flyxion\n\n                                              July 2025\n\n\n                                               Abstract\n          The Relativistic Scalar Vector Plenum (RSVP) framework offers a recursive, field-theoretic\n      alternative to reductionist symbolic AI and opaque black-box machine learning, addressing\n      Martin Ciupa\u2019s G\u00f6delian critique of Monica Anderson\u2019s The Red Pill of Machine Learning.\n      RSVP posits that understanding emerges from internal recursion\u2014exemplified by sensory\n      rivalry processes like blink comparison and binocular/binaural rivalry\u2014rather than tran-\n      scendent logic. The Chain of Memory (CoM) paradigm complements RSVP by encoding\n      reasoning as causally traceable latent memory trajectories, resolving Ciupa\u2019s concern about\n      epistemic blindness. Empirical support from neuroscience (e.g., binocular circuit plasticity,\n      \u201cweird shading\u201d orientation fields) and computational models (e.g., Mixture-of-Recursions)\n      aligns with RSVP\u2019s scalar (\u03a6), vector (v), and entropy (S) field dynamics. Together, RSVP\n      and CoM redefine G\u00f6delian incompleteness as a navigable topological feature, proposing a\n      recursive epistemology for cognitive science and artificial intelligence.\n\n\n1    Introduction: Machine Learning\u2019s Epistemic Crisis\nMonica Anderson\u2019s The Red Pill of Machine Learning critiques reductionist, symbolic ap-\nproaches to artificial intelligence, advocating for holistic, model-free machine learning. Martin\nCiupa responds with a G\u00f6delian caution, arguing that black-box systems, while performant,\nlack reflective understanding due to their inability to justify outputs [?]. This raises a critical\nquestion: can systems \u201cknow what they know\u201d without reflective scaffolding? The Relativis-\ntic Scalar Vector Plenum (RSVP) framework, augmented by the Chain of Memory (CoM)\nparadigm, proposes a third path, leveraging recursive field dynamics and latent causality to\nachieve understanding without external transcendence.\n\n\n2    G\u00f6del\u2019s Warning and the Inside/Outside Problem\nG\u00f6del\u2019s incompleteness theorems demonstrate that no consistent formal system can prove all\ntruths within itself or verify its own consistency. Ciupa applies this to machine learning, arguing\nthat deep learning\u2019s syntactic nature lacks semantic grounding, rendering systems epistemically\nblind [?]. Without stepping outside themselves, models face semantic closure, producing outputs\nwithout justifying their epistemic validity, a limitation evident in Chain of Thought (CoT)\napproaches that rely on post hoc narratives.\n\n\n3    RSVP as an Alternative: Recursion Without Transcendence\nThe RSVP framework models cognition as the interplay of scalar (\u03a6), vector (v), and entropy\n(S) fields:\n\n    \u2022 Scalar Field (\u03a6): Encodes salience or coherence, representing stimulus intensity.\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.07.16:0801\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-07-16T08:01:42Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       55019 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.07.16:0801\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250716080142-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       55019 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

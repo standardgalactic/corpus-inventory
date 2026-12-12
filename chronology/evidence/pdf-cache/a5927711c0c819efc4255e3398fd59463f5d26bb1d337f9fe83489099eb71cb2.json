@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a5927711c0c819efc4255e3398fd59463f5d26bb1d337f9fe83489099eb71cb2",
+  "size_bytes": 213919,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2026-02-03T20:32:05-04",
+  "modification_date": "2026-02-03T20:32:05-04",
+  "raw_creation_date": "D:20260203203205-04'00'",
+  "raw_modification_date": "D:20260203203205-04'00'",
+  "pages": "41",
+  "first_page_text": "Never Bored: Voluntary Constraint, Didactic Framing,\nand the Structural Conditions of Sustained Attention\n                                        Flyxion\n\n                                  February 3, 2026\n\n\n                                        Abstract\n\n     This essay examines a personal founding mythology: the claim of never experienc-\n  ing boredom. Rather than treating this claim as a psychological trait or anecdotal\n  curiosity, the essay reframes it as an emergent consequence of a constraint-driven ap-\n  proach to learning and attention. It argues that boredom arises not from insufficient\n  stimulation but from underconstrained option spaces in which distinctions fail to mat-\n  ter. By contrast, sustained engagement emerges when environments are structured\n  through voluntary limitation, didactic reframing, and a persistent orientation toward\n  generality and integration rather than completion. Drawing on examples from learn-\n  ing practices, developmental experience, and formal domains such as mathematics\n  and computation, the essay develops a constraint-first account of attention that treats\n  difficulty as information and limitation as generative. The mythology of never being\n  bored is thus reinterpreted as a methodological origin story: evidence that internalized\n  constraint-generation can stabilize attention over long horizons and can, by extension,\n  inform the design of cognitive, computational, and institutional systems.\n\n\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    2026-02-03T20:32:05-04\nModDate:         2026-02-03T20:32:05-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           41\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       213919 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20260203203205-04'00'\nModDate:         D:20260203203205-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           41\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       213919 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

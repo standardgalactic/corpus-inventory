@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "455bb5c91baa4ba9c53367870920b1cd6464028ae72db4305104d9d7102f89fb",
+  "size_bytes": 138448,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-25T13:32:16Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251225133216-00'00'",
+  "raw_modification_date": null,
+  "pages": "25",
+  "first_page_text": "                  Culture and Structural Power:\n    Mute Compulsion as a General Theory of Social Reproduction\n                                                   Flyxion\n\n                                           December 25, 2025\n\n\n                                                  Abstract\n\n         This paper develops a formal theory of social power centered on structural constraint, sur-\n     vival, and reproduction. Building on the concept of mute compulsion, it argues that capitalist\n     social order persists not through persuasion, legitimacy, or cultural hegemony, but through the\n     alignment of survival with participation. Culture is treated not as a primary causal driver but\n     as an adaptive coordination layer, selectively stabilized by material viability.\n         The argument is formalized using constraint fields, entropy functionals, and event-historical\n     dynamics. Structural power is modeled as the continuous pruning of admissible futures, while\n     reproduction occurs along low-entropy trajectories that coincide with ordinary survival behavior.\n     Political change is shown to be a threshold phenomenon requiring counter-structures capable of\n     temporarily decoupling survival from compliance.\n         The paper further introduces extraction fields to model attention-based platforms, demon-\n     strating how advertising saturation constitutes a stable equilibrium of asymmetric value transfer\n     that degrades cultural coherence while remaining structurally profitable. Universality is rede-\n     fined as structural invariance across constraint fields, explaining the strategic efficacy of material\n     demands over identity-fragmented claims.\n         By integrating materialist social theory with a field-theoretic and event-historical framework,\n     the paper generalizes class analysis beyond political economy, offering a unified account of\n     durability, resistance, and the conditions under which alternative futures become materially\n     viable.\n\n\n1   Introduction\nThis essay develops a structural account of social power centered on the concept of mute compulsion:\nthe idea that systems may secure compliance not by persuasion, coercion, or legitimacy, but by\norganizing the conditions of survival themselves. The immediate object of analysis is capitalist\nsociety, but the argument generalizes beyond political economy to any system whose reproduction\nis coupled to agents\u2019 material viability.\n    Against theories that locate social order primarily in culture, discourse, or ideology, the ap-\nproach developed here treats culture as an adaptive medium rather than a sovereign driver. Social\nstructures persist when the actions required to reproduce them coincide with the actions required\nto remain alive within them.\n\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-25T13:32:16Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       138448 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251225133216-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       138448 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

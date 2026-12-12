@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "499f9c3454a81c8537c19a026195cdfbad006075a84d4c4e9c6be4b3594d7d3d",
+  "size_bytes": 59517,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Amplitwist Cascades: Recursive Epistemic Geometry in Cultural-Semantic Evolution",
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with Beamer class",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-07-02T22:55:33Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250702225533-00'00'",
+  "raw_modification_date": null,
+  "pages": "10",
+  "first_page_text": "Amplitwist Cascades: Recursive Epistemic Geometry in Cultural-Semantic\n                               Evolution\n\n                                Flyxion\n\n\n                               July 2025\n\n\n\n\n                                                                         1/1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Amplitwist Cascades: Recursive Epistemic Geometry in Cultural-Semantic Evolution\nAuthor:          Flyxion\nCreator:         LaTeX with Beamer class\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-07-02T22:55:33Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       59517 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Amplitwist Cascades: Recursive Epistemic Geometry in Cultural-Semantic Evolution\nAuthor:          Flyxion\nCreator:         LaTeX with Beamer class\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250702225533-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       59517 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

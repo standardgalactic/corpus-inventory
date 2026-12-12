@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f5488b350d8cec696e1fc4661e984873c71e0e83f6bac4bc08c9b3a65d539290",
+  "size_bytes": 251550,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-21T21:16:46-03",
+  "modification_date": "2026-09-21T21:16:46-03",
+  "raw_creation_date": "D:20260921211646-03'00'",
+  "raw_modification_date": "D:20260921211646-03'00'",
+  "pages": "21",
+  "first_page_text": "                     The Geometry of Cellular Possibility\nTwo Admissibilities: Lineage Restriction, Multimodal Witness, and the History of the\n                                      Reachable\n\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                          September 2026\n\n                                              Abstract\n       Two recent papers are ordinarily read as independent contributions to developmental biology\n  and to cell-state profiling, respectively. Jokhai et al. (2026) report that anterior and posterior\n  neural ectoderm (aNE and pNE) arise in parallel during mouse gastrulation and are already\n  lineage-restricted, in the sense that they resist experimentally imposed fates their chromatin\n  landscape does not already foreshadow [1]. Ma and Qu, reporting on Zhang et al.\u2019s Rama-\n  nOmics platform, describe a multimodal method that pairs label-free Raman chemical imaging\n  with spatial transcriptomics in order to characterize senescent cells, an identity that no single\n  molecular marker or observational modality has previously been able to pin down with confi-\n  dence [2, 3]. The present essay argues, at greater length and with a more explicit mathematical\n  apparatus than either source requires for its own purposes, that the two results share a common\n  underlying structure: that of a reachable-state space whose geometry changes with accumu-\n  lated history, indexed by a specified family of interventions, and whose boundary is only ever\n  partially disclosed by any single observational projection. Neither paper proposes the formal-\n  ism developed below, and neither is treated here as evidence for a theory it was not designed\n  to test; the formalism is offered as an interpretive scaffold that the two results, taken jointly,\n  make unusually natural to construct. The central distinction drawn throughout is between two\n  contractions that are easily conflated in ordinary usage: development contracts a system\u2019s own\n  reachable futures relative to a given intervention family, a dynamical or ontic form of admissibil-\n  ity, whereas multimodal observation contracts an observer\u2019s hypotheses about a system\u2019s present\n  state, an epistemic form of admissibility governed by an entirely different mathematical object.\n  Read together, the two papers motivate a shift in vocabulary and in formal apparatus from the\n  notion of a cell type, which specifies a position, to that of a continuation type, which specifies a\n  set of admissible trajectories conditioned on an accumulated history and an intervention family,\n  together with a corresponding shift from asking what a single observational channel discloses to\n  asking what remains once several independent witnesses have been reconciled with one another.\n\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-21T21:16:46-03\nModDate:         2026-09-21T21:16:46-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       251550 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260921211646-03'00'\nModDate:         D:20260921211646-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       251550 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

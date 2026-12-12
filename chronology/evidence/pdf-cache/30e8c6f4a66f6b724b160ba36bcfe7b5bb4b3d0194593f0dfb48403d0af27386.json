@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "30e8c6f4a66f6b724b160ba36bcfe7b5bb4b3d0194593f0dfb48403d0af27386",
+  "size_bytes": 2184711,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "(anonymous)",
+  "author": "(anonymous)",
+  "subject": "(unspecified)",
+  "creator": "Adobe Acrobat 8.0",
+  "producer": "Adobe Acrobat 8.0",
+  "creation_date": "2002-01-11T02:42:36-02",
+  "modification_date": "2002-01-11T02:57:21-02",
+  "raw_creation_date": "D:20020111024236-02'00'",
+  "raw_modification_date": "D:20020111025721-02'00'",
+  "pages": "81",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           (anonymous)\nSubject:         (unspecified)\nAuthor:          (anonymous)\nCreator:         Adobe Acrobat 8.0\nProducer:        Adobe Acrobat 8.0\nCreationDate:    2002-01-11T02:42:36-02\nModDate:         2002-01-11T02:57:21-02\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            AcroForm\nJavaScript:      no\nPages:           81\nEncrypted:       no\nPage size:       1084.24 x 813.18 pts\nPage rot:        0\nFile size:       2184711 bytes\nOptimized:       yes\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           (anonymous)\nSubject:         (unspecified)\nAuthor:          (anonymous)\nCreator:         Adobe Acrobat 8.0\nProducer:        Adobe Acrobat 8.0\nCreationDate:    D:20020111024236-02'00'\nModDate:         D:20020111025721-02'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            AcroForm\nJavaScript:      no\nPages:           81\nEncrypted:       no\nPage size:       1084.24 x 813.18 pts\nPage rot:        0\nFile size:       2184711 bytes\nOptimized:       yes\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

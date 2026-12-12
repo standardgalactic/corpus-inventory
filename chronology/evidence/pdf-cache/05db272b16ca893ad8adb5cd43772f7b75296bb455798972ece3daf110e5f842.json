@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "05db272b16ca893ad8adb5cd43772f7b75296bb455798972ece3daf110e5f842",
+  "size_bytes": 739024,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-16T16:17:52-04",
+  "modification_date": "2026-11-16T16:17:52-04",
+  "raw_creation_date": "D:20261116161752-04'00'",
+  "raw_modification_date": "D:20261116161752-04'00'",
+  "pages": "114",
+  "first_page_text": " Artificial Organs and Transhuman Trajectories\nPhysiological Redesign, Engineered Skin, and the Habitat-Carrying\n                              Body\n\n\n                              Flyxion\n                        Independent Researcher\n\n\n                          November 2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-16T16:17:52-04\nModDate:         2026-11-16T16:17:52-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           114\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       739024 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261116161752-04'00'\nModDate:         D:20261116161752-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           114\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       739024 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "727a65530c02e8bfc2feaef0983bde9bfbe73a8eb3c65d9ca4dbccbb05017f1d",
+  "size_bytes": 347665,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-03-21T12:19:23Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260321121923-00'00'",
+  "raw_modification_date": null,
+  "pages": "70",
+  "first_page_text": "     Against Indiscriminate Visibility:\nOn the Structural Risks of Virality, Publicity,\n              and Exposure\n                                   Flyxion\n\n                              March 21, 2026\n\n\n                                    Abstract\n\n     Contemporary digital culture treats visibility as an intrinsic good and vi-\n  rality as a desirable objective. This essay argues that indiscriminate expo-\n  sure is structurally unstable and often counterproductive. Increasing visi-\n  bility expands not only opportunity, but also adversarial surface area, inter-\n  pretive distortion, and reputational fragility. Without institutional backing,\n  legal protection, or social insulation, individuals who seek rapid publicity\n  may expose themselves to asymmetric harms that are difficult or impossible\n  to defend against. The analysis proceeds by examining the asymmetry be-\n  tween rumor and truth, the incentives of local and institutional actors, and\n  the mismatch between exposure and resilience. These informal observations\n  are subsequently formalized within the scalar\u2013vector\u2013entropy framework of\n  the Relativistic Scalar\u2013Vector Plenum (RSVP), culminating in a variational\n  principle, a no-go theorem for safe virality, and a set of design implications\n  for systems that must manage visibility under entropic constraints.\n\n\n\n\n                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-03-21T12:19:23Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           70\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       347665 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260321121923-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           70\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       347665 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b813b2c98794310c709d76b349d58b2ad6071107a43e106bee74c14a80ad7886",
+  "size_bytes": 402269,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-08-25T21:35:07Z",
+  "modification_date": "2026-08-25T21:35:07Z",
+  "raw_creation_date": "D:20260825213507Z",
+  "raw_modification_date": "D:20260825213507Z",
+  "pages": "31",
+  "first_page_text": "     Spherepop OS: A Deterministic Semantic Operating System\n                       Formal Specification and Architectural Rationale\n\n                                                Flyxion\n\n                                           August 25, 2026\n\n\n                                                Abstract\n          Spherepop OS is a semantic operating system whose primary abstraction is not the process,\n     file, or thread, but a deterministic, append-only relational event substrate. The system is\n     designed to support collaborative, time-aware, and introspectable computation by enforcing\n     strict causal ordering, replayability, and separation between authoritative state transitions and\n     derived views. This document presents a formal specification of Spherepop OS, together with\n     the rationale for each architectural choice, and establishes that the kernel\u2019s six event types\n     reduce to four causal primitives (Pop, Refuse, Bind, Collapse) plus a small set of structural\n     composition rules, with one event type shown to fall genuinely outside the causal basis. Building\n     on this reduction, the specification extends the kernel with a full complement of Linux-inspired\n     operating-system responsibilities \u2014 process management, scheduling, a syscall boundary, a\n     virtual object namespace, loadable modules, and capability-based permissions \u2014 each given as\n     a proven or explicitly flagged-as-conditional composition over the causal basis, rather than as\n     an architectural aspiration stated only in prose. Particular emphasis is placed on determinism,\n     observational purity, the treatment of geometry and metadata as non-causal, and the precise\n     conditions under which multiple observers\u2019 divergent renderings of shared state remain free of\n     contradiction. The resulting system occupies an intermediate position between an operating\n     system kernel, a distributed database, and a semantic field theory of computation.\n\n\n1    Motivation and Design Goals\nContemporary operating systems are historically organized around mutable global state, imperative\ncontrol flow, and opaque side effects. While these designs have proven effective for single-user,\nsingle-machine computation, they exhibit deep structural limitations when extended to collaborative,\ndistributed, or semantically rich environments. In particular, traditional systems struggle to provide\nstrong guarantees of determinism, introspectability, and time-consistent reasoning.\n    Spherepop OS is motivated by the following design goals:\n\n G1. Deterministic Replay: Any system state must be reproducible exactly from an authoritative\n     log.\n\n G2. Total Causal Order: All state transitions must admit a global, unambiguous ordering.\n\n G3. View\u2013Cause Separation: Observations, visualizations, and speculative reasoning must not\n     interfere with authoritative state.\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-08-25T21:35:07Z\nModDate:         2026-08-25T21:35:07Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           31\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       402269 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260825213507Z\nModDate:         D:20260825213507Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           31\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       402269 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

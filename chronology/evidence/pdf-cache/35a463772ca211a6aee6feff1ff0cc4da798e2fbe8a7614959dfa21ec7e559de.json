@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "35a463772ca211a6aee6feff1ff0cc4da798e2fbe8a7614959dfa21ec7e559de",
+  "size_bytes": 174978,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-10T15:54:34-03",
+  "modification_date": "2026-10-10T15:54:34-03",
+  "raw_creation_date": "D:20261010155434-03'00'",
+  "raw_modification_date": "D:20261010155434-03'00'",
+  "pages": "11",
+  "first_page_text": "                     Ambiguity as a Deferred Commitment\n                                             Flyxion\n                                      Independent Researcher\n\n                                            October 2026\n\n\n                                               Abstract\n          A situation that admits several continuations can be left open in two quite different\n      ways. It can be left open by design, with the alternatives retained, a trigger for choosing\n      among them, and a rule for choosing, or it can be left open by default, because nothing\n      in the situation settles which continuation holds and nothing is done about it. This essay\n      calls the first deferral and the second underspecification, states four conditions under which\n      a deferral is genuine, and develops a decision-theoretic account of when deferral is worth\n      its cost. The value of deferral is the value of information under the standard assumptions\n      that the original options persist, that information is free, and that it can be ignored; it\n      is shown to be nonnegative, to be monotone in the informativeness of the signal, and to\n      vanish exactly when every option that is optimal under the prior remains optimal under\n      the posterior, which is a weaker requirement than that the information never change the\n      choice, since ties permit a change of choice without a gain. Net of maintenance cost, lapse\n      of options, and the benefit of committing early, deferral is preferred when its option value\n      exceeds those costs. Reversible commitment is shown to be a cheaper substitute for deferral\n      under an explicit condition. A deferral without a stated resolution rule is shown not to\n      be a decision procedure: it collapses to a default only when a deadline and a default are\n      imposed from outside. A formulation in terms of an append-only log represents a deferral\n      as a tracked set of pending alternatives, and cases from design, parsing, programming, and\n      environmental decision-making are compared against the four conditions.\n\n\n1   Introduction\nOrdinary language has a single word for several different situations in which a matter is left\nunsettled. A sentence is ambiguous when it has more than one reading, a design is ambiguous\nwhen it can be developed in more than one direction, a negotiator speaks ambiguously when\nthe terms of an agreement are phrased so that each party can read them favourably, and a\nforecast is ambiguous when the probabilities themselves are not known. The word covers cases\nin which the openness is an accident, cases in which it is a tactic, and cases in which it is a\nconsidered way of postponing a decision until it can be made well. The distinction between\nthese is what makes the subject worth theoretical treatment, because the first is a defect to be\nrepaired, the second is a move in a game, and the third is an operation with a value that can\nbe calculated and a price that can be paid.\n    The thesis of this essay is that the third case, deferral, is distinguishable from the first,\nunderspecification, by a short list of structural conditions, and that when those conditions hold\nthe worth of deferral has a precise form. It is the value of the information that will arrive before\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-10T15:54:34-03\nModDate:         2026-10-10T15:54:34-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       174978 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261010155434-03'00'\nModDate:         D:20261010155434-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       174978 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

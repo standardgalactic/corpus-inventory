@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d9043e3d2e133d13fc23e33306b6215b75c87c4f405fcee11ee149aafca2a6e9",
+  "size_bytes": 102759,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-11-01T13:46:30Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251101134630-00'00'",
+  "raw_modification_date": null,
+  "pages": "13",
+  "first_page_text": "              Wordless Imageless Thought\nA Field-Theoretic Interpretation of Aphantasia, Anendophasia,\nand Embodied Stigmergy within the Relativistic Scalar\u2013Vector\n                           Plenum\n\n                                            Flyxion\n\n                                     November 1, 2025\n\n                                            Abstract\n\n      This monograph develops a rigorous field-theoretic model of cognition in the absence\n      of phenomenological imagery or inner speech, integrating aphantasia, anendophasia,\n      Arnie Cox\u2019s Mimetic Hypothesis and Mimetic Motor Imagery (MMI), oscillatory neu-\n      rodynamics, and environmental stigmergy within the Relativistic Scalar\u2013Vector Plenum\n      (RSVP). We formalize cognition on a compact Riemannian manifold \ufffdwith metric g\u00b5\u03bd ,\n      where scalar potential \u03a6 (semantic intensity), vector flow \u2291 (directed cognitive cur-\n      rents), and entropy density S (configurational complexity) evolve by coupled PDEs.\n      Visual/auditory imagination are treated as mimetic projection layers\u2014\u03c0V , \u03c0A \u2014whose\n      suppression (aphantasia/anendophasia) preserves semantic computation via direct en-\n      tropic descent. We introduce amplitwistor modes for midbrain-gated synchronization,\n      TARTAN (Trajectory-Aware Recursive Tiling with Annotated Noise) for multiscale\n      entropy geometry, and CLIO (Cognitive Loop via In-Situ Optimization) for adaptive\n      gain control. We prove an H-theorem analog, give local well-posedness, present fal-\n      sifiable predictions (e.g., diagramming interventions equalize spatial task performance\n      with d < 0.1; CLIO gain \u03baCLIO negatively correlates with VVIQ score, r < \u22120.5), and\n      derive coupled internal\u2013external field equations for stigmergic memory. We conclude\n      with implications for neurodiversity, AI design, and philosophy of mind. Figures (TikZ)\n      schematize manifold decompositions, loops, and bifurcations.\n\n\n\nContents\n1   Introduction                                                                                2\n\n2   Historical, Empirical, and Theoretical Context                                              2\n    2.1 From Imagery Debates to Aphantasia . . . . . . . . . . . . . . . . . . . .              2\n    2.2 Cox\u2019s Mimetic Hypothesis and MMI . . . . . . . . . . . . . . . . . . . . .              3\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-11-01T13:46:30Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       102759 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251101134630-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       102759 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

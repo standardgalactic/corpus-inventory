@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b129f451f00b747c827fb60352c99d54566a5cba6aca9b361b438725fb93b983",
+  "size_bytes": 25204,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:51-03",
+  "modification_date": "2026-08-29T14:07:51-03",
+  "raw_creation_date": "D:20260829140751-03'00'",
+  "raw_modification_date": "D:20260829140751-03'00'",
+  "pages": "3",
+  "first_page_text": " Preorders Are Not a Product: The Perendev Magnetic Motor and\n                   the Financing-First Pattern\n                                                Flyxion\n                                         Independent Researcher\n\n\n\n                                                 Abstract\n         The Perendev magnetic motor, promoted by Mike Brady\u2019s company of the same name from\n     the mid-2000s, claimed to use a specific arrangement of permanent magnets to produce continu-\n     ous rotation and net usable power with no external energy input, and was marketed internation-\n     ally through licensing agreements and direct unit preorders before any independently verified\n     working unit had been demonstrated. This paper argues that the device fails on the same\n     permanent-magnet energy conservation grounds addressed elsewhere in this series, and treats\n     the case additionally as an example of a financing structure, licensing and preorder revenue col-\n     lected ahead of independent product verification, that generates a strong incentive to maintain\n     a claim regardless of whether the underlying device works, independent of the inventor\u2019s original\n     intentions.\n\n\n1   Introduction\nMike Brady\u2019s Perendev company claimed, from around 2005 onward, to have developed a magnetic\nmotor generating rotational output from a fixed arrangement of static permanent magnets on\na rotor and housing, requiring no external power source once started, and pursued a business\nmodel of selling regional licensing rights and taking direct preorders for motor units marketed for\napplications including home power generation and electric vehicle propulsion. No independently\nverified working unit was ever delivered to a customer or demonstrated under conditions ruling\nout an external power source, and Brady was later convicted, in a German court in 2011, of fraud\nrelated to the collection of funds for undelivered motors.\n\n\n2   The Physics Objection Restated\nAs with the Yildiz Motor addressed elsewhere in this series, a rotor driven solely by the interaction\nof static permanent magnets does no net work over a closed rotational cycle, because the magnetic\nfield of an unpowered permanent magnet is fixed and conservative in the relevant sense; any energy\na passing magnet appears to supply during one part of a rotor\u2019s cycle must be returned, less\ndissipative losses, during another part of the same cycle, a consequence of energy conservation\napplied to a magnetostatic field with no external power replenishing it. The claimed design, magnets\narranged asymmetrically or shielded at specific points in the rotation to allegedly prevent the usual\nretarding force from balancing the driving force, describes an engineering approach to timing a\nconservative force\u2019s application, not a mechanism that evades the conservation law itself, and no\npublished account of the Perendev design specifies a shielding or timing mechanism that has been\nshown, independently of the inventor\u2019s own claims, to produce net output exceeding input under\ncontrolled measurement.\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:51-03\nModDate:         2026-08-29T14:07:51-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       25204 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140751-03'00'\nModDate:         D:20260829140751-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       25204 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

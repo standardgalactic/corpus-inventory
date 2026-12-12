@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2f0af23a7ceda1d97b88e13d8d0002d269847801c6ea56cd8bb355102d113ba9",
+  "size_bytes": 997304,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3",
+  "creation_date": "2023-11-26T15:38:18-04",
+  "modification_date": null,
+  "raw_creation_date": "D:20231126153818-04'00'",
+  "raw_modification_date": null,
+  "pages": "481",
+  "first_page_text": "Grokking\nSpherepop\n\n\nBy Flyxion\nGPT, November 2023\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    2023-11-26T15:38:18-04\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           481\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       997304 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    D:20231126153818-04'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           481\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       997304 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

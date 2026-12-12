@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c1abcc1669d26d95f1350d0d43c9905ace6415b7c6ddbc21a1bef12bbc3cdd43",
+  "size_bytes": 219982,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-12T08:03:38-03",
+  "modification_date": "2026-08-12T08:03:38-03",
+  "raw_creation_date": "D:20260812080338-03'00'",
+  "raw_modification_date": "D:20260812080338-03'00'",
+  "pages": "27",
+  "first_page_text": "                               The North Setpoint\n                 Why Grievance Survives the Reduction of Suffering\n\n                                           Flyxion\n                                    Independent Researcher\n\n                                         August 2026\n\n\n                                             Abstract\n    This essay develops a theory of grievance under conditions of sustained improvement. Stan-\ndard hedonic-adaptation accounts explain how changes in circumstance can be followed by a\nreturn toward an affective baseline. The argument developed here concerns a different phe-\nnomenon: as conditions improve, the reference frame against which discrepancies are evaluated\nmay itself migrate. Severe harms can become rarer while increasingly small departures from an\nadapted norm acquire greater relative salience. I call this process grievance-scale renormalization\nand use the term North Setpoint for the moving evaluative reference around which it occurs.\n    The resulting model distinguishes absolute hedonic condition from relative discrepancy,\ngrievance from suffering, and the formation of a grievance from its eventual expression. It also\nseparates several mechanisms that can otherwise appear identical from the outside: migration of\nthe reference point, contraction of the experienced range, reallocation of attention as catastrophic\nproblems disappear, and changes in the social threshold for expressing dissatisfaction. The\nreference point itself is further decomposed into components drawn from personal history,\nsocial comparison, and imagined counterfactual possibility, and a distinction is introduced\nbetween movement that is epistemically and normatively warranted and movement that merely\ndescribes what a distorted or captured comparison process happens to produce. Consequently,\nthe frequency or intensity of observable complaint cannot be treated as a monotonic proxy for\nthe amount of absolute suffering in a person or population.\n    David Pearce\u2019s proposal for information-sensitive gradients of bliss provides the limiting case.\nIf negative valence were abolished while fine-grained discrimination among better and worse\nstates remained, would grievance disappear with suffering, or would evaluative discrepancy\nsimply migrate northward into an entirely positive hedonic range? The essay argues for the\nlatter possibility while rejecting the reactionary inference that increasingly fine grievances are\ntherefore trivial, decadent, or illegitimate. A civilization may become increasingly sensitive to\ncorrectable discrepancies precisely because catastrophic suffering has receded. The deeper design\nproblem is therefore not necessarily to abolish discrimination, dissatisfaction, or information\nabout what could be better, but to separate their informational function from the agony through\nwhich biological systems have historically made such information difficult to ignore. The essay\ncloses by showing that a grievance can, in principle, retain this informational function even\nas its phenomenological cost is driven toward zero, giving the recurring formulation keep the\ninformation, lose the agony a precise, operational sense rather than only a memorable one.\n\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-12T08:03:38-03\nModDate:         2026-08-12T08:03:38-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       219982 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260812080338-03'00'\nModDate:         D:20260812080338-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       219982 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5eabefbdd3694769b6f69b7c8c4e432d2c63161f5a80ee1956c64d5ee234d3a3",
+  "size_bytes": 217293,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-10-04T18:47:32-03",
+  "modification_date": "2026-10-04T18:47:32-03",
+  "raw_creation_date": "D:20261004184732-03'00'",
+  "raw_modification_date": "D:20261004184732-03'00'",
+  "pages": "9",
+  "first_page_text": "                     Overlapping Error Bars Prove Nothing\n                          Paired Inference and the Unit of Replication\n\n                                             Flyxion\n                                      Independent Researcher\n\n                                             October 2026\n\n\n                                                Abstract\n      Two practices in the reading of benchmark tables are common enough to pass as method.\n      The first treats overlapping error bars as evidence that two methods do not differ. The\n      second treats a significance test with a very small P value as evidence that one method\n      is better than the other. Both rest on a misidentification of what the interval or the test\n      is about. The first confuses the uncertainty of each estimate with the uncertainty of their\n      difference, which can be far smaller when the methods are evaluated on the same items.\n      The second confuses the population over which the test varies, usually the test items, with\n      the population over which a claim about a method must hold, which includes training runs.\n      This essay derives what the overlap rule actually tests, shows that its effective size collapses\n      as the correlation between methods grows, and shows that a paired test over test items\n      has a variance floor set by training-run variability that no number of test items removes.\n      Simulations with 200 shared scenes and with up to 20,000 test items illustrate each result.\n      A recent perturbation-modeling paper that tests models against baselines with comparisons\n      paired by perturbation is used as a worked example of what a correctly paired design does\n      and does not cover. The conclusions concern inference and do not evaluate any particular\n      benchmark.\n\n\n1    Two rules of thumb\nA table lists a score for each of several methods, each with an interval. A reader checks whether\nthe intervals of two methods overlap. If they do, the reader concludes that the methods are not\ndistinguishable, and the difference in the point estimates is attributed to noise. In the opposite\nsituation, a paper reports that a new method beats a baseline with P < 10\u221210 , and the reader\nconcludes that the new method is better.\n    Both inferences are reasonable in some designs and badly wrong in others, and the designs\nin which they fail are the common ones in machine learning evaluation, where methods are\nscored on the same test items. This essay explains why, using quantities that can be computed\nexactly.\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-10-04T18:47:32-03\nModDate:         2026-10-04T18:47:32-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       217293 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261004184732-03'00'\nModDate:         D:20261004184732-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       217293 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

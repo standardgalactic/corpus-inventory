@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "49791c76a1fc06db4790899875b1bad2678a55e2a7c3c2ee9fe1d2403dbb91d2",
+  "size_bytes": 170215,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-10T21:30:52Z",
+  "modification_date": "2025-12-10T21:30:52Z",
+  "raw_creation_date": "D:20251210213052Z",
+  "raw_modification_date": "D:20251210213052Z",
+  "pages": "2",
+  "first_page_text": " Fragment M (c. 400,000): al-Qi al-Muawwa \u2014 The Warp-Slice\n\n\n\nFragment M (c. 400,000): al-Qi al-Muawwa \u2014 The Warp-Slice\n   [...upper stratum flaked entirely...]\n   Lower faint layer:\n\n      U_{\u00b7}         U_{\u00b7+1}\n              but arrow-points missing; glyphs tilt inward unnaturally,\n              perhaps intentional compression of causal flow...\n\n      ^{(1)}(U_i)    ^{(1)}(U_j)\n           margin note: \"sb\" or \"\u2019b\" (difficult) half-scratched.\n\n   Syslog shard:\n\n      mk/rot... mk/rot(circ?)\n      % lines here overwritten by a blunt gouge: |||||||\n\n      loglvl=af...\n      \u2019aff?\n      uncertain, phonetic smear into resin.\n\n   Unusual bracket:\n\n        \u2014\u2014\u2014\n           inner bar broken; seems to denote a parade-flow sheaf,\n           but symbol   occurs nowhere else in corpus.\n\n   Below this:\n\n      dwn... dwnh...\n      vowel lost; could be invocation formula.\n\n   A near-invisible trace:\n\n      H^1(U_\u00b7, *) = ...\n      equals-sign faded into bare fiber-strands...\n      only a trailing dot remains, flickering like a burned seed.\n\n   Right margin scorched:\n\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-10T21:30:52Z\nModDate:         2025-12-10T21:30:52Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       170215 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251210213052Z\nModDate:         D:20251210213052Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       170215 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

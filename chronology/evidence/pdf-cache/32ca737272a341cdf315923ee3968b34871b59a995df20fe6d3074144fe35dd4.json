@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "32ca737272a341cdf315923ee3968b34871b59a995df20fe6d3074144fe35dd4",
+  "size_bytes": 82365,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-09-10T06:39:43Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250910063943-00'00'",
+  "raw_modification_date": null,
+  "pages": "7",
+  "first_page_text": "    Mind at Work: Detecting Agency through Assembly and Action\n                                                     Flyxion\n                                             September 10, 2025\n\n\n                                                    Abstract\n         This monograph presents a comprehensive framework for detecting mind-like agency by integrating\n     the Effective Assembly Index for Mind Recognition (EAIMR) with the praxicon concept from cognitive\n     science. EAIMR quantifies the improbability of a system\u2019s structure arising from unguided processes,\n     adjusted for e\ufb00iciency and amplified by coherence, while the praxicon provides a structured repository\n     of action representations bridging perceptual, semantic, and motor domains. By combining these, we\n     propose a robust method to identify agentic intelligence across neural systems, collective organisms,\n     ecosystems, and artificial intelligence, avoiding anthropocentric biases that marginalize non-narrative\n     minds, such as those with aphantasia, anendophasia, or ecological intelligences. The framework is for-\n     malized using information theory, graph theory, category theory, and sheaf theory, with applications in\n     neuroscience, AI alignment, ecological cognition, and cross-cultural studies. We address intersubjectivity\n     collapse as a structural risk, amplified by Big Tech\u2019s attention-compute arms race and ecological frag-\n     mentation, drawing parallels to historical critiques of industrialization. The monograph contrasts this\n     approach with competing theories, provides detailed case studies, and discusses ethical implications for\n     recognizing diverse minds.\n\n\n1    Introduction\nThe quest to detect and understand agency\u2014defined as the capacity of a system to pursue goals through\ncoordinated actions deviating from unguided physical processes\u2014spans cognitive science, philosophy of mind,\nartificial intelligence (AI), and ecology. Our civilization\u2019s bias toward equating intelligence with narrativity\nand imagery, dominant human cognitive modes, systematically marginalizes alternative forms of intelligence.\nAs Michael Levin articulates, \u201cmind blindness\u201d leads us to dismiss the agency of plants, animals, and cellular\ncollectives because they lack human-like symbols or narratives [?]. Similarly, cognitive minorities, such as\nindividuals with aphantasia (inability to visualize mentally) or anendophasia (absence of inner monologue),\nare sidelined in an attention economy that rewards performative, narrative-driven cognition [??]. This bias\nforeshadows intersubjectivity collapse (IC), where shared understanding among diverse minds breaks down,\npotentially leading to civilizational fragmentation [?].\n    Big Tech\u2019s business model\u2014selling compute and storage while buying attention through algorithmic\namplification\u2014exacerbates this collapse. By spotlighting outlier success stories and suppressing systemic\ncritiques, platforms create a narrative arms race that erodes trust and shared meaning [??]. This dynamic\nparallels historical ecological critiques, from Joni Mitchell\u2019s \u201cBig Yellow Taxi\u201d lamenting the paving of\nparadise for parking lots to Jim Amos\u2019s vision of a \u201cCoruscant planet\u201d where data centers and nuclear\nplants displace ecosystems for a compute-driven metaverse [?]. Roads, like digital feeds, fragment habitats\nand meaning, isolating species and minds alike [?]. The Effective Assembly Index for Mind Recognition\n(EAIMR) and the praxicon framework offer a solution by quantifying agency through structural complexity\nand action representation, bypassing narrativity bias to recognize diverse intelligences.\n    EAIMR measures the improbability of a system\u2019s assembly, adjusted for reuse, parallelism, and degen-\neracy, and amplified by coherence [?]. The praxicon, a cognitive \u201cdictionary\u201d of actions, bridges perceptual,\nsemantic, and motor domains, grounding intelligence in embodied processes [??]. Together, they detect\nagency in systems from neural circuits to termite mounds, forests, and AI, fostering inclusivity for non-\nhuman and atypical human minds. This monograph integrates these frameworks with information theory,\ngraph theory, category theory, and sheaf theory, addressing applications in neuroscience, AI alignment,\n\n\n                                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-09-10T06:39:43Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       82365 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250910063943-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       82365 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

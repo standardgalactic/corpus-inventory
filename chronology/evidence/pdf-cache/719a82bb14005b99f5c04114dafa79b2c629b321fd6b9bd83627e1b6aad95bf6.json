@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "719a82bb14005b99f5c04114dafa79b2c629b321fd6b9bd83627e1b6aad95bf6",
+  "size_bytes": 233549,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-09T02:25:31Z",
+  "modification_date": "2026-08-09T02:25:31Z",
+  "raw_creation_date": "D:20260809022531Z",
+  "raw_modification_date": "D:20260809022531Z",
+  "pages": "24",
+  "first_page_text": "         physiome: An Admissibility- and Repair-Driven\n                         Architecture\n            for Whole-Body Physiological Simulation\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                             August 2026\n\n\n                                                Abstract\n          We describe the design and initial implementation of physiome, a whole-body physio-\n      logical simulator written in Rust with a pure functional core. Rather than encoding home-\n      ostasis as a fixed system of coupled differential equations, physiome treats each physio-\n      logical variable as governed by an admissibility boundary, a range of values the rest of the\n      organism will accept as valid, and models correction as the dispatch of repair operators\n      against detected violations of that boundary. Subsystems are advanced on independent\n      clocks rather than a single global timestep, reflecting the genuine multiplicity of physio-\n      logical timescales. We present the current architecture and its design rationale, a formal\n      treatment of admissibility and repair dispatch as a rewrite system with an accompanying\n      complexity analysis, a comparison against HumMod\u2019s published schema grounded di-\n      rectly in that schema\u2019s own specification of its numerical integration and calculation-order\n      model, a seventeen-subsystem implementation, worked infection and renal-perfusion sce-\n      narios, three substantive bugs surfaced during development and scenario expansion, a\n      three-level roadmap toward a fuller organ-system specification, and a closing discussion\n      arguing, with appropriate restraint, that the engine\u2019s detect-rank-dispatch-reassess loop is\n      a reasonable description of physiological regulation generally rather than an artifact of this\n      codebase. The central claim is architectural rather than empirical: separating a domain-\n      independent repair engine from a declarative library of subsystem-specific operators and\n      boundaries keeps the model\u2019s growth additive, at the cost of requiring careful attention\n      to how repair operators are dispatched and how subsystems are scheduled relative to one\n      another, two areas in which our own early implementation contained real errors.\n\n\n1   Introduction and Motivation\nWhole-body physiological simulators in the tradition of HumMod represent the human or-\nganism as a large network of coupled differential equations, each variable\u2019s rate of change\nwritten as an explicit function of the others. This approach has produced simulators of con-\nsiderable clinical fidelity, but it ties the correctness of the model to the correctness of a very\nlarge, tightly coupled system of equations, and it offers no natural place to express the idea that\na variable can simply be out of range independent of the particular equation that produced that\nstate. physiome starts from a different primitive. Instead of asking what differential equation\ngoverns a variable\u2019s evolution, it asks what range of values the rest of the organism is willing\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-09T02:25:31Z\nModDate:         2026-08-09T02:25:31Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       233549 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260809022531Z\nModDate:         D:20260809022531Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       233549 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

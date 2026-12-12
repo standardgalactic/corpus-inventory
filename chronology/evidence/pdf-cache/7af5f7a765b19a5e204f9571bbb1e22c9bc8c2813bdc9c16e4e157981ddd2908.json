@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7af5f7a765b19a5e204f9571bbb1e22c9bc8c2813bdc9c16e4e157981ddd2908",
+  "size_bytes": 551107,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-25T03:20:48-03",
+  "modification_date": "2026-10-25T03:20:48-03",
+  "raw_creation_date": "D:20261025032048-03'00'",
+  "raw_modification_date": "D:20261025032048-03'00'",
+  "pages": "30",
+  "first_page_text": "                          Regularity Without Invariance:\n         The Limits of the Interhemispheric Monsoon Dipole\n                                            Flyxion\n                                     Independent Researcher\n\n                                            October 2026\n\n\n                                               Abstract\n\n     The global monsoon is commonly understood through the interhemispheric redistribution of\n     seasonal heating and tropical precipitation. Orbital precession favours alternating monsoon\n     intensification between hemispheres, producing a persistent climatic dipole. A 450,000-\n     year South American speleothem record presented by Olson et al. (2026), compared with\n     Asian monsoon records, confirms this dominant opposition while identifying ten intervals of\n     anomalous interhemispheric synchronicity. During several warm or warming intervals, both\n     monsoons weakened for periods lasting up to several millennia, challenging the sufficiency\n     of a displacement-only account in which a weakening northern monsoon is accompanied by\n     southern intensification. This essay examines the physical and explanatory significance of\n     these events. It distinguishes the conservation of atmospheric moisture and energy from\n     the nonconservation of regional rainfall, develops a common-mode and difference-mode\n     representation of monsoon variability, and considers whether synchronous anomalies reflect\n     common forcing, state-dependent coupling, or nonlinear dynamical transitions. It argues that\n     the evidence establishes the conditional character of the interhemispheric dipole without yet\n     demonstrating a bifurcation or a distinct climatic attractor. The resulting framework clarifies\n     how persistent climatic regularities may remain predictive within established boundary\n     conditions while failing under their reorganization.\n\n\n1    Introduction: The Regularity and Its Exceptions\nThe interhemispheric monsoon dipole refers to the tendency of Northern and Southern Hemi-\nsphere summer monsoons to vary in opposing phases, principally in response to orbital changes\nin seasonal solar radiation. This opposition is a persistent feature of the palaeoclimate record,\nbut it is neither a conservation law nor an invariant relationship. Its expression depends on the\noceanic, atmospheric, and cryospheric conditions under which orbital forcing operates.\n    For most of the past 450,000 years the Asian and South American summer monsoons have\nvaried in approximately opposite phases. When the Asian monsoon was strong, the South\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-25T03:20:48-03\nModDate:         2026-10-25T03:20:48-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           30\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       551107 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261025032048-03'00'\nModDate:         D:20261025032048-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           30\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       551107 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

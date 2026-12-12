@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "bb2c6b9774489950be245988c6ee2b6aefb41ef2c5ec1a9cc8c91a8439fa2e2c",
+  "size_bytes": 23792,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.10.8, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.10.8",
+  "creation_date": "2026-09-20T13:19:36Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260920131936Z",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "                   2.2                      actual LRt                                         0.350                  calibrated t\n\n\n\n\n                                                                P(machine | feature present)\n                   2.0                      believed LRt                                       0.325                  reader's t\nlikelihood ratio\n\n\n                   1.8                                                                         0.300\n                   1.6                                                                         0.275\n                   1.4                                                                         0.250\n                   1.2                                                                         0.225\n                   1.0                                                                         0.200\n                         0   10     20         30          40                                          0   10     20      30         40\n                                  round t                                                                       round t\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.10.8, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.10.8\nCreationDate:    2026-09-20T13:19:36Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       475.2 x 187.2 pts\nPage rot:        0\nFile size:       23792 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.10.8, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.10.8\nCreationDate:    D:20260920131936Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       475.2 x 187.2 pts\nPage rot:        0\nFile size:       23792 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

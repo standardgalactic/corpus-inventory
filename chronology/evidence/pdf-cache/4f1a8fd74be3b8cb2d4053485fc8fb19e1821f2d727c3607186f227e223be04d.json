@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4f1a8fd74be3b8cb2d4053485fc8fb19e1821f2d727c3607186f227e223be04d",
+  "size_bytes": 238847,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3",
+  "creation_date": "2023-08-12T19:34:49-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20230812193449-03'00'",
+  "raw_modification_date": null,
+  "pages": "139",
+  "first_page_text": "Substrate Independent Thinking\nHypothesis\nGPT-4\nChatGPT may produce inaccurate\ninformation about people, places,\nor facts.\n ChatGPT August 3 Version\n\nSummarize: IV. Conclusions Where\ndoes the overall case for or\nagainst LLM consciousness stand?\nWhere current LLMs such as the\nGPT systems are concerned: I\nthink none of the reasons for\ndenying consciousness in these\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    2023-08-12T19:34:49-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           139\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       238847 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    D:20230812193449-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           139\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       238847 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

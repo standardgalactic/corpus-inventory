@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d4237e56df584af0c497af7df75468447d891ea98e0a7f841d3e5043af668f87",
+  "size_bytes": 239894,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-05T07:36:22-04",
+  "modification_date": "2026-11-05T07:36:22-04",
+  "raw_creation_date": "D:20261105073622-04'00'",
+  "raw_modification_date": "D:20261105073622-04'00'",
+  "pages": "21",
+  "first_page_text": "Concurrent Engagement and the Enclosed Application\n                                      Flyxion\n                            Independent Researcher\n\n                                 November 2026\n\n\n                                      Abstract\n\n      Discussions of the Internet as a cognitive environment often move from the\n   documented costs of task switching and interruption to the conclusion that digi-\n   tal environments as such fragment thought. This essay argues that evidence of\n   switching costs underdetermines interface design: the same findings can motivate\n   notification suppression, better support for resumption, or restrictions on the\n   contexts a user may hold, and further premises are needed to choose among them.\n   It distinguishes three practices grouped under the word concurrency (preserving\n   inactive contexts, alternating between active tasks, and processing simultaneous\n   media) and four properties that need not coincide: control, initiation, relevance,\n   and resource competition. The studies reviewed here do not discriminate ad-\n   equately among these arrangements. The essay also considers how circulating\n   descriptions of attention may shape self-report. The design position defended\n   combines evidence about attentional costs with a normative commitment to the\n   user\u2019s authority over the purposes of their work: interfaces should make switch-\n   ing deliberate, preserve unfinished work, reduce unsolicited demands, and allow\n   protected concentration. The essay does not claim that particular concurrent\n   arrangements improve comprehension or performance.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-05T07:36:22-04\nModDate:         2026-11-05T07:36:22-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       239894 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261105073622-04'00'\nModDate:         D:20261105073622-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       239894 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

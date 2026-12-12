@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "96b92e393337f59dfcdeee382f4334bc601f4f67d9379b77952b9e01b900f208",
+  "size_bytes": 45162,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-16T18:30:31-03",
+  "modification_date": "2026-10-16T18:30:31-03",
+  "raw_creation_date": "D:20261016183031-03'00'",
+  "raw_modification_date": "D:20261016183031-03'00'",
+  "pages": "8",
+  "first_page_text": "                           From Corpus to Argument:\n            Classification, Evidence Retrieval, and Obligated Composition\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                            October 2026\n\n\n                                                Abstract\n     A corpus-based writing system must distinguish organizing existing material from propos-\n     ing and developing a new argument. This essay specifies a staged architecture in which\n     classification organizes a corpus, retrieval assembles source passages, recombination pro-\n     poses an argumentative connection, and Yarnwinder develops the proposal under recorded\n     obligations. Four independent organizations describe subject matter, discovered similar-\n     ity, processes, and the task-relative roles of passages, and the roles are treated as operations\n     applied at retrieval time and not as owners of passages. Successive prompts to one local\n     language model propose connections, examine their premises, recover qualifications and\n     identify discriminating cases, each receiving the outputs before it. A coordinating stage\n     determines whether a proposal is ready for drafting, requires further evidence, or remains\n     unresolved. Acceptance concerns accurate source interpretation, an explicit connection,\n     adequate treatment of objections, and an inventory of open claims. The essay also records\n     what a review of earlier implementations found, namely that the architecture is more sub-\n     stantial than the evidence that the code worked, and it lists the specific defects to repair.\n     Entropy and embedding similarity remain descriptive diagnostics. The architecture is a\n     design specification and not a report of demonstrated performance.\n\n\n1   The Separation of Operations\nA writing system can produce fluent prose while concealing the difference between a source\nclaim and a conjecture introduced during composition. The present design makes that differ-\nence persistent. Classification describes existing material. Retrieval selects passages relevant\nto a task. Recombination proposes a relation among selected works. Composition develops\nthat relation into an argument whose premises and limitations remain available for examina-\ntion.\n   The output of each operation becomes an input to the next, but no operation inherits ev-\nidential authority merely by occupying a later position. A passage does not become reliable\nbecause it belongs to a cluster, and a proposed connection does not become established be-\ncause it has been expanded into several sections.\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-16T18:30:31-03\nModDate:         2026-10-16T18:30:31-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       45162 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261016183031-03'00'\nModDate:         D:20261016183031-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       45162 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

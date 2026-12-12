@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "78692e701a1bdc4021f3f75b32d726efabfaf1562fb1632185ab5d7dc5c3fd60",
+  "size_bytes": 26863,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:06:52-03",
+  "modification_date": "2026-08-29T14:06:52-03",
+  "raw_creation_date": "D:20260829140652-03'00'",
+  "raw_modification_date": "D:20260829140652-03'00'",
+  "pages": "3",
+  "first_page_text": "    Recharging One Battery With Another Is Not a New Category:\n               John Bedini\u2019s Motor-Generator Claims\n                                                Flyxion\n                                         Independent Researcher\n\n\n\n                                                 Abstract\n         John Bedini\u2019s motor-generator devices, promoted from the 1980s onward and widely repli-\n     cated within hobbyist \u201dfree energy\u201d communities, claim to use pulsed switching circuits to charge\n     a secondary battery using less energy than the secondary battery ends up storing, sometimes\n     framed as harvesting ambient or radiant energy through a specific pulse-timing technique. This\n     paper argues that the apparent over-unity result in these devices consistently traces to a mea-\n     surement error common across the genre, comparing a primary battery\u2019s coarse voltage-based\n     discharge estimate to a secondary battery\u2019s charge as measured by a different and more favor-\n     able method, and that no independently instrumented, full energy-balance test of a Bedini-type\n     circuit has demonstrated output energy exceeding input energy once both are measured by the\n     same calorimetric or integrated-current standard.\n\n\n1   Introduction\nJohn Bedini\u2019s various device designs, generally comprising a motor driven by pulsed current from\none battery while a switching circuit directs induced pulses to charge a second battery, have circu-\nlated widely in hobbyist electronics and \u201dfree energy\u201d communities since the 1980s, with builders\nreporting that the secondary battery appears to charge to a higher stored energy than the mea-\nsured drain on the primary battery would predict, a result interpreted by Bedini and supporters as\nevidence of energy drawn from an unconventional source, variously described in terms of radiant\nenergy, back-EMF recovery beyond conventional expectation, or other non-standard mechanisms.\n\n\n2   The Measurement Substitution at the Center of the Claim\nThe apparent over-unity result in nearly every documented Bedini-style replication traces to com-\nparing two different, non-equivalent measurements: the primary battery\u2019s energy consumption\nestimated from voltage sag under load, a method that systematically underestimates actual energy\ndelivered for batteries under pulsed rather than steady discharge, against the secondary battery\u2019s\ncharge state estimated from open-circuit voltage recovery after charging, a method that can sub-\nstantially overestimate stored energy because a battery\u2019s terminal voltage recovers considerably\nbefore its actual charge state has caught up, particularly after being charged by short, high-current\npulses of the kind these circuits produce. When both batteries\u2019 energy content is instead measured\nby the same standard, either full calorimetric measurement of heat dissipated during a complete,\ncontrolled discharge to a fixed cutoff voltage, or integrated current over time under equivalent load\nconditions, the apparent excess consistently disappears, a result confirmed in several independent\nteardown analyses conducted by electrical engineers specifically to identify where the measurement\ndiscrepancy originates.\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:06:52-03\nModDate:         2026-08-29T14:06:52-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26863 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140652-03'00'\nModDate:         D:20260829140652-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26863 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

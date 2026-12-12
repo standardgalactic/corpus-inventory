@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7bd7661cc1a2cbc7495aa9113624fecd611acdf0cc99c7771ff8d68633a40104",
+  "size_bytes": 152770,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-09T00:27:48-03",
+  "modification_date": "2026-10-09T00:27:48-03",
+  "raw_creation_date": "D:20261009002748-03'00'",
+  "raw_modification_date": "D:20261009002748-03'00'",
+  "pages": "17",
+  "first_page_text": "                       The Domain and Its Establishment:\n             Information Acquisition and the Boundary of\n                                           Responsibility\n\n                                               Flyxion\n                                        Independent Researcher\n\n                                               October 2026\n\n\n                                                   Abstract\n\n        The principle that an agent should be judged by what it knew when it acted is sound, and\n        unqualified it converts ignorance into protection. The qualification concerning acquisition\n        is what prevents informational boundedness from becoming an excuse for ignorance: an\n        agent is answerable for the information it used, and also for the information it could and\n        should have obtained. Starting from the distinction between action and fruit in Bhagavad\n        Gita 2.47, the essay treats the decision domain as partly the product of prior decisions. It\n        separates what an agent possessed from what it could reasonably have acquired, distin-\n        guishes the feasible, the economically advantageous, and the normatively admissible, and\n        keeps an economic loss difference apart from a normative violation measure, neither of\n        which is culpability. A decision\u2019s historical justification is held fixed while later assessments\n        of it may change. The central claim is that responsibility attaches to the admissible use\n        and acquisition of information within an agent\u2019s operational domain, and that an agent,\n        and the institutions around it, may be answerable for how that domain was established,\n        maintained, or deliberately restricted.\n\n\n\n1   The problem\n\nA familiar defense against outcome bias runs as follows. A decision should be judged by\nthe information available when it was made, and not by facts that surfaced afterward. The\nprinciple is sound and the formal version is easy to state: if Ft is the information available at\ntime t, then a decision is evaluated as a function of Ft , and any appeal to events outside Ft is\nan error of hindsight. A function is defined on its domain, it can only respond to arguments\ninside that domain, and it would be incoherent to fault it for failing to respond to anything\nelse.\n\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-09T00:27:48-03\nModDate:         2026-10-09T00:27:48-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       152770 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261009002748-03'00'\nModDate:         D:20261009002748-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       152770 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

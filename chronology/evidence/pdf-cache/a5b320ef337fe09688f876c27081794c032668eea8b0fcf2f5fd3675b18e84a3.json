@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a5b320ef337fe09688f876c27081794c032668eea8b0fcf2f5fd3675b18e84a3",
+  "size_bytes": 28667,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:08:16-03",
+  "modification_date": "2026-08-29T14:08:16-03",
+  "raw_creation_date": "D:20260829140816-03'00'",
+  "raw_modification_date": "D:20260829140816-03'00'",
+  "pages": "3",
+  "first_page_text": "A Press Release Is Not a Weapon: Tesla\u2019s Teleforce and the Seized\n                   Papers That Were Not Lost\n                                                 Flyxion\n                                          Independent Researcher\n\n\n\n                                                  Abstract\n          Nikola Tesla announced in a 1937 press statement a concept he called \u201dteleforce,\u201d a proposed\n      particle beam weapon capable of destroying aircraft and armies at a distance, describing it in\n      general terms without technical specification, and following Tesla\u2019s 1943 death, his papers were\n      examined by the Office of Alien Property under wartime custodial procedures applicable to\n      any deceased non-citizen\u2019s estate containing potentially sensitive material, an entirely ordinary\n      legal process that has since been recast in popular retellings as a deliberate suppression of a\n      completed, functioning weapon design. This paper argues that Tesla\u2019s own teleforce descrip-\n      tion remained at the level of general concept and public statement throughout his life with no\n      surviving detailed technical design, prototype, or working demonstration, that his papers were\n      subsequently returned to his family and are now held at the Nikola Tesla Museum in Belgrade,\n      where they have been available for scholarly examination for decades and contain no completed\n      teleforce weapon design contradicting the \u201dpapers were seized and never returned\u201d version of\n      the suppression narrative, and that no nation, including the wartime and postwar United States\n      government with every incentive and resource to develop any genuinely viable weapon concept\n      Tesla had actually specified, has ever fielded a particle beam weapon resembling teleforce, con-\n      sistent with the concept never having advanced beyond Tesla\u2019s own general public description.\n\n\n1   Introduction\nIn a 1937 statement to the press, later expanded in a subsequent unpublished technical paper,\nNikola Tesla described a concept for a directed energy weapon, which he called teleforce and which\nwas popularly nicknamed a \u201ddeath ray,\u201d proposing that a stream of charged particles or projectiles,\naccelerated to high velocity using a specific but not fully specified apparatus, could destroy aircraft\nor troops at ranges of hundreds of miles, a concept Tesla promoted publicly in his final years without\nsecuring funding or building a working prototype before his death in January 1943, after which his\npapers and effects were examined by the wartime Office of Alien Property, a standard custodial\nprocedure applied to the estates of deceased non-citizens that could potentially contain material\nrelevant to national security, given Tesla\u2019s standing as an immigrant with a substantial body of\nunpublished technical work.\n\n\n2   What Tesla\u2019s Own Surviving Description Actually Specifies\nTesla\u2019s available published and unpublished writing on teleforce describes the general concept and\nintended effect in considerable rhetorical detail but does not include a complete, buildable tech-\nnical specification of the kind that would distinguish a genuinely developed weapon design from\nan inventor\u2019s promotional concept description, a distinction Tesla\u2019s own contemporaries and later\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:08:16-03\nModDate:         2026-08-29T14:08:16-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28667 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140816-03'00'\nModDate:         D:20260829140816-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28667 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

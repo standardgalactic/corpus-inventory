@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a5540313c2aea0c7e6d6a55932d447db82e8d44d24aaef8f294dc8aff570a8ef",
+  "size_bytes": 149343,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-13T12:41:11Z",
+  "modification_date": "2025-12-13T12:41:11Z",
+  "raw_creation_date": "D:20251213124111Z",
+  "raw_modification_date": "D:20251213124111Z",
+  "pages": "5",
+  "first_page_text": "      A Roadmap for Implementing Utilities in Spherepop Calculus\n                                               Flyxion\n\n                                         December 13, 2025\n\n\n\n1     Purpose\nThis document presents a conservative, implementation-oriented roadmap for building user-facing\nutilities atop the Spherepop OS kernel. The focus is not on feature completeness but on preserving\nthe core invariants: deterministic replay, total causal order, ABI stability, and strict separation\nbetween authoritative semantics and derived views.\n    Utilities are treated as structured consumers and producers of events and views, not as stateful\nprograms with implicit side effects.\n\n\n2     Design Constraints\nAll utilities must satisfy the following constraints.\n\n2.1    Authoritative Discipline\nUtilities may not mutate kernel state directly. All authoritative changes must be expressed as\nproposed events submitted to the arbiter. Utilities may generate speculative overlays, but these\noverlays must remain explicitly non-authoritative.\n\n2.2    Replay Compatibility\nUtilities must not rely on hidden state, ambient context, or execution timing. Given the same event\nlog prefix and the same utility invocation, the resulting proposals or views must be identical.\n\n2.3    ABI Respect\nUtilities interact with the kernel through stable ABI-defined event layouts. No utility may assume\nundocumented padding, ordering, or reinterpretation of event structures.\n\n2.4    View Non-Interference\nUtilities that produce views (diffs, JSON renderings, summaries) must not feed information back\ninto kernel decisions. Views may be dropped or recomputed without semantic consequence.\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-13T12:41:11Z\nModDate:         2025-12-13T12:41:11Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       149343 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251213124111Z\nModDate:         D:20251213124111Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       149343 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1e9b5bd8650a2aca253c66312d3612fe4af06320932fbaea896b9a1f3e2b4c9f",
+  "size_bytes": 450189,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-25T09:25:29-04",
+  "modification_date": "2026-11-25T09:25:29-04",
+  "raw_creation_date": "D:20261125092529-04'00'",
+  "raw_modification_date": "D:20261125092529-04'00'",
+  "pages": "34",
+  "first_page_text": "            The Spherepop Development Protocol:\n      A Formal Specification for History-Preserving Software\n                           Engineering\n\n                                            Flyxion\n                                     Independent Researcher\n\n                          Specification version 0.1, November 2026\n\n\n                                              Abstract\n\n     Generative systems have lowered the cost of producing candidate software artifacts much\n     faster than the cost of deciding which candidates deserve to remain in a project. This\n     specification defines a protocol that separates the construction of a proposed change from its\n     acceptance into an authoritative history. Every change is enclosed in a development sphere,\n     a region of provisional computation bound to an explicit specification, whose results are\n     committed only when a finite certificate is accepted under registered checking procedures and\n     an authorization is held against the current head. The protocol adapts the six Spherepop\n     operations to development work, states non-entailment results separating generation, test\n     success, agreement, contribution and authority, and specifies evidence binding, typed\n     refusals, nested composition, a maintenance budget, governance amendment and a threat\n     model. A worked example is supplied with a reproducible fixture. The document specifies\n     a prospective protocol. A limited executable reference implementation exercises selected\n     historical and commitment semantics, and its existence does not establish conformance with\n     the complete specification or the effectiveness of the proposed methodology.\n\n\n\n\nKeywords: software engineering, event histories, specification, verification, maintenance,\nprovenance, portability\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-25T09:25:29-04\nModDate:         2026-11-25T09:25:29-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       450189 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261125092529-04'00'\nModDate:         D:20261125092529-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       450189 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

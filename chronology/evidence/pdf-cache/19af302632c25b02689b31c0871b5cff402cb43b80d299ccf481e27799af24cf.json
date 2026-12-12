@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "19af302632c25b02689b31c0871b5cff402cb43b80d299ccf481e27799af24cf",
+  "size_bytes": 328376,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Axioms for a Falling Universe",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-17T11:18:11-03",
+  "modification_date": "2026-05-17T11:18:11-03",
+  "raw_creation_date": "D:20260517111811-03'00'",
+  "raw_modification_date": "D:20260517111811-03'00'",
+  "pages": "28",
+  "first_page_text": "       Axioms for a Falling Universe:\nA Unified Field Theory of the Relativistic Scalar\u2013Vector\n                                   Plenum\n       From Lagrangian Uniqueness to Cognitive Closure\n\n\n\n\n                                    Flyxion\n                           Independent Researcher\n                                   May 2026\n\n\n\n\n                                   Abstract\n\n We present a comprehensive and unified treatment of the Relativistic Scalar\u2013\n Vector Plenum (RSVP), an effective field theory of a continuous medium whose\n three coupled fields \u2014 the scalar potential \u03a6, the lamphrodyne flow velocity\n v, and the configurational entropy density S \u2014 generate gravitational binding,\n cosmic redshift, cognitive dynamics, semantic compression, and institutional\n closure as multiscale coarse-grainings of a single variational principle.\n    The paper proceeds in four integrated movements. First, we derive the\n unique RSVP Lagrangian from seven kinematic and dynamical axioms by the\n logic of effective field theory for continuous media, demonstrating that the\n divergence constraint and the coupling structure are fixed up to higher-order\n corrections by locality, rotational invariance, stability, and the constitutive\n identification of gravity with entropic descent. Second, we establish the\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Axioms for a Falling Universe\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-17T11:18:11-03\nModDate:         2026-05-17T11:18:11-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       328376 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Axioms for a Falling Universe\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260517111811-03'00'\nModDate:         D:20260517111811-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       328376 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

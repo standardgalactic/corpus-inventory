@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "dea85a1a496906e2a1d1d0c431962ee560935ab19df0789cc77a047abe9efc47",
+  "size_bytes": 65501,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.10.13:1140",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-10-13T11:40:20Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251013114020-00'00'",
+  "raw_modification_date": null,
+  "pages": "6",
+  "first_page_text": "     Risk Compensation and Entropy: Curvature, Cognition, and\n             Collective Homeostasis in RSVP Theory\n                                                   Flyxion\n                                             October 13, 2025\n\n\nRisk Compensation and Entropy: Adaptive Feedback in the RSVP\nFramework\nAdaptive systems, whether biological, cognitive, or societal, exhibit a remarkable capacity to balance order\nand uncertainty through risk compensation\u2014a behavioral tendency where agents offset safety improvements\nby increasing risk-taking to maintain a preferred level of challenge [??]. In the Relativistic Scalar\u2013Vector\nPlenum (RSVP) framework, this phenomenon is reframed as a feedback mechanism within the entropy\ncorridor, a bounded range of informational volatility that sustains learning without collapse. Just as physical\nsystems regulate temperature or pressure, social systems calibrate perceived entropy to maintain tension\nbetween stability and exploration. For instance, the introduction of anti-lock brakes reduces perceived\ndriving risk, prompting faster speeds or tighter maneuvers, restoring the driver\u2019s sense of challenge. Similarly,\nexcessive societal regulation can suppress novelty, leading to compensatory behaviors like rumor proliferation\nor rebellion that restore informational flux. Risk compensation thus appears as the behavioral signature of\nentropy conservation within cognitive and social manifolds, aligning individual and collective dynamics with\nthe curvature principles of RSVP.\n\n1. The Principle of Risk Homeostasis\nRisk homeostasis posits that agents adjust their behavior to maintain a preferred level of perceived risk,\ncountering safety improvements with increased exposure to uncertainty [?]. In technological contexts, seat-\nbelts lead to faster driving, and AI safety protocols may foster over-reliance, introducing emergent opacity.\nInstitutionally, stringent censorship often amplifies underground narratives, as suppressed discourse seeks\nalternative channels. In RSVP, this reflects a rebalancing of entropy flux: when the rate of entropy pro-\nduction S\u0307 falls below the corridor\u2019s lower bound, agents seek new gradients to restore adaptability; when it\nexceeds tolerance, stabilizing mechanisms like laws or norms dissipate excess uncertainty. Formally, let R(t)\ndenote perceived risk and Ropt the preferred reference level. The adjustment dynamics are given by:\n\n                                          R\u0307 = \u2212\u03ba(R \u2212 Ropt ) + \u03be(t),\n\nwhere \u03ba is the psychological feedback gain and \u03be(t) represents exogenous shocks. The system equilibrates\nwhen:\n                                              d\n                                                (R + \u03bbS) = 0,\n                                             dt\nwhere \u03bb scales perceived entropy against risk tolerance, aligning with findings in behavioral economics [?].\nThe stability of social order hinges on maintaining R(t) within a window that fosters curiosity without\ninducing panic.\n\n2. The Overton Window as Cognitive Entropy Band\nThe Overton window, defined as the range of socially acceptable ideas, serves as the memetic analogue of\nthe risk homeostasis band. Its width corresponds to the allowable variance of civic entropy, Scivic , which\n\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.10.13:1140\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-10-13T11:40:20Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       65501 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.10.13:1140\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20251013114020-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       65501 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

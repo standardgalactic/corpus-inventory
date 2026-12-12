@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d2324bdddfbe2790694fc7a902a6069caed828e42aa4fa95995227141ee1309e",
+  "size_bytes": 14005664,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": null,
+  "producer": null,
+  "creation_date": null,
+  "modification_date": null,
+  "raw_creation_date": null,
+  "raw_modification_date": null,
+  "pages": "14",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Custom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       1376 x 768 pts\nPage rot:        0\nFile size:       14005664 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Custom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       1376 x 768 pts\nPage rot:        0\nFile size:       14005664 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

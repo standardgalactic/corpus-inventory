@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "bb3e480a9556de9d99ac175a321e025c00212289671c322375fe67222ac78845",
+  "size_bytes": 274101,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-02T12:50:12-04",
+  "modification_date": "2026-11-02T12:50:12-04",
+  "raw_creation_date": "D:20261102125012-04'00'",
+  "raw_modification_date": "D:20261102125012-04'00'",
+  "pages": "29",
+  "first_page_text": "         Displaced Harm: Suffering Metrics and Their Limits\n                                           Flyxion\n                                    Independent Researcher\n\n                                         November 2026\n\n\n                                             Abstract\n         A recent working paper argues that an AI system optimized against objectives that\n     include both deaths and suffering can improve its recorded mortality performance by dis-\n     placing harm toward suffering, which is continuous, private, and hard to measure, and it\n     proposes that manipulation-resistant suffering metrics, enforced as rigorously as mortality\n     metrics, would reduce this displacement. This essay accepts the diagnosis and examines\n     the institutional conditions under which the proposed mitigation could work. The displace-\n     ment argument contains two distinct claims, one about how the objective weighs the harms\n     and one about what the system and its overseers can observe, and they call for different re-\n     sponses. Measurement, moreover, does not settle the question that matters most, because\n     accurate measurement of suffering and genuine reduction of suffering still do not exhaust\n     the grounds on which an intervention is evaluated. Consent, coercion, injury, dependency,\n     and the standing of affected persons to refuse remain at issue even when suffering declines.\n     A second part examines the authors\u2019 wider published arguments individually and consid-\n     ers how accumulating considerations, favorable or unfavorable, can make a position look\n     stronger or weaker than its structure warrants. The essay draws on C. S. Lewis on pain\n     as a signal and on the difference between individual burdens and aggregate descriptions,\n     on David Pearce\u2019s hedonic set point thesis and his argument about non-human animals,\n     and on the literature on Goodhart\u2019s law, and it concludes that measurement should be\n     paired with limits on permissible interventions, independent measurement, and means of\n     challenge, refusal, and exit.\n\n\n1    Introduction\nThe working paper by Miller, Veldran, Leighton, and Yampolskiy, posted in October 2026,\nadvances a claim that is easy to state and difficult to dismiss (Miller et al., 2026). When an\nartificial system is optimized against objectives that include both deaths and suffering, the two\nharms can trade against one another. If deaths are more readily recorded and audited than\nsuffering, optimization pressure can concentrate on mortality, and the remainder of the harm\ncan move into the form that is least visible. Recorded deaths can fall while unmeasured suf-\nfering rises through non-lethal control, restriction, and deprivation. The authors propose that\nsuffering metrics resistant to manipulation, backed by enforcement as rigorous as that applied\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-02T12:50:12-04\nModDate:         2026-11-02T12:50:12-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       274101 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261102125012-04'00'\nModDate:         D:20261102125012-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       274101 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0f87597e01d2e95d7aadc8d293b42cf6b310bea1c14df2aa94c7ee995a37a794",
+  "size_bytes": 214092,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-10T04:35:22-04",
+  "modification_date": "2025-11-10T04:35:22-04",
+  "raw_creation_date": "D:20251110043522-04'00'",
+  "raw_modification_date": "D:20251110043522-04'00'",
+  "pages": "12",
+  "first_page_text": "Policy Selection in the Latent Action Space: A Unifying Theory of\n              Thought, Inference, and Sparse Agency\n                                                 Flyxion\n                                         Independent Researcher\n                                            X: @galactromeda\n\n                                          November 10, 2025\n\n\n                                                Abstract\n          All cognitive processes are formalized as sparse Bayesian policy selection within a la-\n      tent action space. Commencing with the foundational conceptualization of thought as\n      Bayesian inference over policies, the exposition progresses through sparsity constraints, varia-\n      tional approximations, equivalence to active inference via expected free energy minimization,\n      integration with control-as-inference paradigms, neurobiological implementations, epistemic\u2013\n      pragmatic trade-offs, and broader implications for cognition and psychopathology. A concrete\n      instantiation is provided within the Relativistic Scalar\u2013Vector Plenum (RSVP) dynamical\n      substrate, deriving exact LASSO thresholds for policy activation and demonstrating phase\n      transitions in cognitive agency. Extensions cover nonlinear atom interference (binding),\n      temporal recursion (working memory), cognitive criticality, and thermodynamic computa-\n      tion. The synthesis demonstrates that perception, reasoning, planning, imagination, and\n      decision-making constitute a singular computational principle: the constrained selection of\n      latent policies under uncertainty, optimized through free-energy minimization with enforced\n      parsimony. Twenty-seven falsifiable predictions and five experimental protocols are presented.\n\n\n1 Policy Selection in the Latent Action Space: Foundational\n  Theory\nCognitive activity, in its entirety, may be construed as the selection of a policy\u2014a mapping from\nstates to actions\u2014within a space that encompasses both external motor outputs and internal\nlatent operations. A policy \u03c0 \u2208 \u03a0 defines a trajectory of transitions, whether manifest in overt\nbehavior or confined to internal simulations such as conceptual chaining, memory retrieval, or\nattentional reallocation.\n    Under conditions of uncertainty, policy selection adheres to Bayesian principles, conditioned\non observational history o1:T :\n\n                                       \u03c0 \u2217 = arg max P (\u03c0 | o1:T ),\n                                                  \u03c0\u2208\u03a0\n    where the posterior P (\u03c0 | o1:T ) \u221d P (o1:T | \u03c0)P (\u03c0). Here, P (\u03c0) encodes prior inductive biases,\nhabits, or structural constraints, while P (o1:T | \u03c0) evaluates the policy\u2019s capacity to predict or\nexplain observations, including counterfactual outcomes derived from internal rollouts.\n    This formulation posits that thought is not a distinct computational module but inference\nover latent causes (policies) in a generative model of the world. Reasoning emerges as policy\ntransitions in abstract state spaces; imagination as unexecuted rollouts; perception as policy\nselection that aligns generative predictions with sensory input.\n    The space of possible policies is super-exponentially large, rendering dense inference compu-\ntationally prohibitive. Biological and artificial cognition thus operates under sparsity, approxi-\nmating the posterior with minimal support:\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-10T04:35:22-04\nModDate:         2025-11-10T04:35:22-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       214092 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251110043522-04'00'\nModDate:         D:20251110043522-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       214092 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

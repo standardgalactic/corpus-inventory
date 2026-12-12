@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a7a0eff29d767863be6385c2097fb536cd0749d114f41cc801d0f9bd9c615840",
+  "size_bytes": 90746,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-10T14:14:23Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251210141423-00'00'",
+  "raw_modification_date": null,
+  "pages": "13",
+  "first_page_text": "  The Category Theory of Cymatic Yogurt Computing:\n    A Thermodynamically-Aware Resource Theory\n                                           Flyxion\n                                    December 10, 2025\n\n\n                                           Abstract\n\n         Cymatic Yogurt Computing (CYC) is a speculative but mathematically concrete\n     bio-stochastic computing paradigm in which vibrated microbial cultures serve as com-\n     putational media. Patterns on yogurt cultures, shaped by cymatic excitation and trans-\n     ferred through sieving operations, embody information processing under explicit ther-\n     modynamic constraints. In this essay we develop a categorical and resource-theoretic\n     formalism for CYC. We define a category of culture states, equip it with a symmetric\n     monoidal and comonoidal structure, introduce entropy and Fisher information as func-\n     torial scalar invariants, and show how closed monoidal structure enables higher-order\n     \u201ccontrol cultures\u201d that implement learning-like adaptation. The resulting framework\n     clarifies how bio-stochastic substrates can be rigorously modeled as thermodynamically-\n     aware resource theories and connects naturally to broader work on scalar\u2013vector field\n     theories and semantic infrastructure.\n\n\nContents\n1 Introduction: The Need for Categorical Rigor in Bio-Stochastic Systems                       1\n  1.1 The computational crisis and the digital bottleneck . . . . . . . . . . . . . .          1\n  1.2 Introducing Cymatic Yogurt Computing (CYC) . . . . . . . . . . . . . . . .               2\n  1.3 Thesis: CYC as a thermodynamically-aware resource theory . . . . . . . . .               2\n\n2 Objects and Foundations: The Category of Culture States C                                    3\n  2.1 Culture states as computational sheaves . . . . . . . . . . . . . . . . . . . .          3\n  2.2 Entropy and Fisher information as scalar functionals . . . . . . . . . . . . .           4\n\n3 Morphisms: The Core Sieving Step                                                             4\n  3.1 Sieve transfer as a composite morphism . . . . . . . . . . . . . . . . . . . . .         4\n  3.2 Filtration: coarse-graining as semantic compression . . . . . . . . . . . . . .          5\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-10T14:14:23Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       90746 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251210141423-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       90746 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

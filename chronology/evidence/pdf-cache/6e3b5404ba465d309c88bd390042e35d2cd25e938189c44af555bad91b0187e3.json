@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6e3b5404ba465d309c88bd390042e35d2cd25e938189c44af555bad91b0187e3",
+  "size_bytes": 43945,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-05-07T23:55:49Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250507235549-00'00'",
+  "raw_modification_date": null,
+  "pages": "3",
+  "first_page_text": "        Loss Functions: The Chokepoint of\n              Machine Intelligence\n     Why All Learning Flows Through This Single-Point Failure\n                                      Abstract\n\n         Loss functions are the silent arbiters of machine learning, compressing\n     all data, features, and model decisions into a single scalar judgment. This\n     chokepoint shapes intelligence itself, yet remains underexplored. We argue\n     that hand-designed losses encode human biases and blind spots, leading to\n     brittle, misaligned models. Through evolutionary algorithms, we propose a\n     framework to explore the loss function space, discovering robust, adaptive\n     criteria that redefine what intelligence means. This whitepaper presents the\n     chokepoint hypothesis, its failure modes, and a call to evolve beyond human\n     intuition.\n\n\n\n1 The Chokepoint Hypothesis\nIn machine learning, all roads lead to the loss function. Raw data, feature extrac-\ntion, and model architecture converge into a single scalar that dictates training.\nThis chokepoint is the operating system kernel of ML, where gradients originate\nand intelligence is shaped.\n\n    Raw Data               Feature Extraction               Model Architecture\n\n\n\n\n                             Loss Function\n\n\n\n\n                        Single Scalar Judgment\n\nThis compression is both power and peril. The loss function determines what\nthe model prioritizes, but a poorly chosen loss can cripple even the most sophis-\nticated architecture [? ].\n\n\n2 Analogies for Impact\nThe loss function\u2019s role is best understood through vivid analogies:\n   \u2022 Judge\u2019s Gavel: Like a trial where evidence (data) is weighed, the loss deliv-\n     ers the verdict. A corrupt judge (flawed loss) renders the trial meaningless,\n     leading to unjust outcomes.\n\n\n                                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-05-07T23:55:49Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       43945 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250507235549-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       43945 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

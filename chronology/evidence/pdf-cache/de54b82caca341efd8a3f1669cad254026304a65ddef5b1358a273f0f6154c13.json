@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "de54b82caca341efd8a3f1669cad254026304a65ddef5b1358a273f0f6154c13",
+  "size_bytes": 30654,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.2",
+  "creation_date": "2026-10-24T11:59:06-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261024115906-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "          1.0                                aligned\n                                             orthogonal\n          0.8                                antiphase\n\n          0.6\nscore S\n\n\n\n\n          0.4\n\n\n          0.2\n                   1/8\n\n          0.0\n\n                10\u22121           100           101\n                         scale \u03bb = \u2016q\u2016/\u2016\u03c8\u2016\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    2026-10-24T11:59:06-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       388.8 x 208.8 pts\nPage rot:        0\nFile size:       30654 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    D:20261024115906-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       388.8 x 208.8 pts\nPage rot:        0\nFile size:       30654 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

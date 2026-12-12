@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "52448ffd04155f83b1c7d4226f12969469289f5f3cb9340acd52dd2caa037c45",
+  "size_bytes": 91818,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-24T22:20:16-03",
+  "modification_date": "2026-09-24T22:20:16-03",
+  "raw_creation_date": "D:20260924222016-03'00'",
+  "raw_modification_date": "D:20260924222016-03'00'",
+  "pages": "7",
+  "first_page_text": "                                  The Comparison Table\n                  Boundaries, Estimates, and the Revision of a Benchmark\n\n                                             Flyxion\n                                      Independent Researcher\n\n                                           September 2026\n\n\n                                                Abstract\n          A comparison table makes machines commensurable that were built on different physics,\n      measured at different boundaries, and run on different problems. It does this by choosing\n      a metric, a reference task, a boundary for each quantity, and a rule for filling cells that\n      the original sources left empty. This essay examines one such table in two versions: the\n      arXiv preprint and the published Nature Electronics article describing a spintronic Ising\n      machine built on voltage-controlled MRAM. In the preprint, every entry in the headline\n      column of \u201csolutions per second per watt\u201d can be reproduced exactly from two other columns,\n      per-spin update time and system power, through a formula that contains no solution quality\n      at all. In the published version the metric is replaced by time-to-solution on a dense Max-cut\n      benchmark, the machine\u2019s own figure rises almost eightfold, and its claimed advantage over\n      competitors contracts from as much as 3.6 \u00d7 107 to at most 1.8 \u00d7 104 . The revision is\n      a substantial improvement, and it retains one assumption, that iterations-to-solution are\n      independent of platform, which the paper\u2019s own data show to hold only under a condition the\n      table does not report. The device result survives both tables. What the two versions show\n      together is that a comparison table is not a measurement but a construction, and that the\n      construction can move by up to three orders of magnitude without any machine changing.\n\n\n1   The Table as a Genre\nMost results in hardware papers are measurements of one system. The comparison table is a\ndifferent kind of object. It places a new machine beside machines its authors did not build,\ndescribed in papers they did not write, and it reports a single figure of merit for each, so that\nthe new machine can be ranked. Every cell in such a table has a provenance: measured by\nthe authors, reported by another group, projected from a design, extrapolated from a different\noperating point, or estimated from an assumption. The final row, where the ranking lives,\ntypically combines cells of several provenances into one number per column, and the headline\nratio is then computed across columns.\n    The genre deserves attention because its outputs travel. \u201cOutperforms state-of-the-art\nplatforms by a factor of 60 to 18,000\u201d is the kind of sentence that enters abstracts, press releases,\nand citing papers, while the column definitions and footnotes that condition it stay behind. The\nquestion is not whether such tables are legitimate. They are, and a field without them could not\ncompare anything. The question is what a table has to do to make its machines comparable, and\nwhat is left in the number after it has done it.\n    The paper examined here [1] is unusually useful for this purpose because it exists in two\nversions. An earlier version, posted to arXiv [2], contains a comparison table built on one metric\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-24T22:20:16-03\nModDate:         2026-09-24T22:20:16-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       91818 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260924222016-03'00'\nModDate:         D:20260924222016-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       91818 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

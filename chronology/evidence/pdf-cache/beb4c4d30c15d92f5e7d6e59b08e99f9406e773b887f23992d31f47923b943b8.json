@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "beb4c4d30c15d92f5e7d6e59b08e99f9406e773b887f23992d31f47923b943b8",
+  "size_bytes": 99179,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-07-13T17:42:28Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250713174228-00'00'",
+  "raw_modification_date": null,
+  "pages": "16",
+  "first_page_text": "Emergent Structures and Control in Neural and Cosmic Systems:\n A Uni\ufb01ed Field-Theoretic Approach via RSVP and TARTAN\n                                                    Flyxion\n\n                                                 July 13, 2025\n\n\n                                                    Abstract\n           This paper presents a uni\ufb01ed \ufb01eld-theoretic framework for understanding emergent structures\n       and control mechanisms in neural, cosmic, and arti\ufb01cial intelligence systems through the Relativistic\n       Scalar Vector Plenum (RSVP) and its recursive extension, Trajectory-Aware Recursive Tiling with\n       Annotated Noise (TARTAN). Building on established research in cortical organization, parameter-\n       ef\ufb01cient deep learning, and modern control theory for complex systems, we propose that emergent\n       structures arise from coupled scalar (\u03a6), vector (\u20d7v ), and entropy (S) \ufb01eld dynamics. In cosmol-\n       ogy, this manifests as Expyrotic reintegration of cosmic microwave background (CMB) information\n       over Poincar\u00e9 recurrence timescales. In neuroscience, cortical columns are reinterpreted as dynamic\n       amplitwist operators enabling universal function approximation. In arti\ufb01cial intelligence, control-\n       theoretic models address alignment challenges through sparse, structure-aware interventions. Our\n       framework integrates thermodynamic principles with information geometry, offering a mathemati-\n       cally rigorous foundation for emergent intelligence across scales. Computational validation demon-\n       strates convergence properties and empirical testability through CMB analysis, neural recordings,\n       and AI behavior monitoring.\n           Keywords: emergent structures, \ufb01eld theory, cortical columns, AI alignment, control theory,\n       thermodynamics, sparsity\n\n\n1     Introduction\n1.1    Motivation and Context\nThe emergence of complex structures represents a fundamental challenge spanning cosmology, neuro-\nscience, and arti\ufb01cial intelligence. Despite decades of research, we lack a uni\ufb01ed theoretical framework\nexplaining how order arises from apparent randomness across these domains. In cosmology, in\ufb02ationary\nmodels [8, 14] explain cosmic homogeneity but require \ufb01ne-tuned initial conditions. In neuroscience,\ncortical columns exhibit clear anatomical organization [16, 11] yet their functional roles remain debated\n[10]. In arti\ufb01cial intelligence, deep neural networks achieve remarkable performance but face critical\nchallenges in parameter ef\ufb01ciency [7] and alignment [18, 1]. Recent advances in control theory for com-\nplex systems [6, 15] and network controllability [4] suggest new pathways for understanding emergent\nphenomena. Meanwhile, developments in thermodynamic computing [12, 5] and information geometry\n[2] provide mathematical tools for bridging physical and computational perspectives.\n\n1.2    Theoretical Framework Overview\nThis paper introduces the Relativistic Scalar Vector Plenum (RSVP) framework, extended by Trajectory-\nAware Recursive Tiling with Annotated Noise (TARTAN), to model emergent structures and control\nmechanisms across neural, cosmic, and arti\ufb01cial systems. RSVP posits that scalar (\u03a6), vector (\u20d7v ), and\nentropy (S) \ufb01elds evolve over four-dimensional spacetime (R4 ), governed by coupled partial differential\nequations that incorporate:\n      \u2022 Thermodynamic consistency through entropy-driven relaxation\n\n                                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-07-13T17:42:28Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       99179 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250713174228-00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       99179 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

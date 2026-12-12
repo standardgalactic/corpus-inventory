@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4544ddc0a31c98e7361548e8034e5cafe424fc605eb6b04ae05f1b3b3c215c44",
+  "size_bytes": 71055,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.09.12:1213",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-09-12T12:13:27Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250912121327-00'00'",
+  "raw_modification_date": null,
+  "pages": "6",
+  "first_page_text": " Memory as Generative Influence: Unifying Cognition,\n Cosmology, and Spectroscopy Through Autoregressive\n                      Dynamics\n                                            Flyxion\n\n                                       September 2025\n\n\nAbstract                                               such as primordial density perturbations\u2014\n                                                       shapes the evolution of structures like galax-\nThis paper advances the thesis that mem-               ies. Similarly, in spectroscopy, the \u201dmem-\nory is not a system of episodic storage but            ory\u201d of thermodynamic states influences ob-\nrather a process of generative influence, where        servable line strengths and continuum shapes.\npast states exert weighted, continuous ef-             However, these disparate fields share a com-\nfects on future configurations without requir-         mon challenge: reconciling apparent discrete-\ning discrete retrieval.    Drawing on cogni-           ness (episodic events, halo spins, spectral lines)\ntive science, cosmology, and spectroscopy, we          with underlying continuity (temporal depen-\ndemonstrate that non-Markovian autoregres-             dencies, entropy flows, ionization equilibria).\nsion provides a unifying framework for un-\nderstanding these domains.         Anchored in\n                                                       1.2   Description\nthe Rapid Serial Visual Presentation (RSVP)\nparadigm reinterpreted cosmologically, Baren-          This introduction frames memory as a uni-\nholtz\u2019s autoregressive cognition (2025), and Ce-       versal problem transcending domains, posit-\ncilia Payne-Gaposchkin\u2019s thermodynamic spec-           ing that traditional modal models fail to cap-\ntroscopy (1925), we argue that cognition,              ture the generative nature of influence. We de-\ngalaxy formation, and spectral features all ex-        scribe how cognitive buffers, cosmological spin\nemplify history-dependent dynamics. Con-               parameters, and spectroscopic equilibria can\ntributions include a novel entropic damp-              be reinterpreted as autoregressive processes,\ning model for little red dots (LRDs), discrim-         where the past informs the future through\ninative predictions against standard \u039bCDM              weighted potentials rather than static records.\nmodels, and extensions to cognitive pathol-\nogy and enhancement. Predictions encom-\npass halo-spin decoupling, filament entropy            1.3   Explanation\nalignment, and spectral-entropy correlations,          The stakes are high: in cognition, misconcep-\ntestable with JWST and neuroimaging.                   tualizing memory leads to ineffective interven-\n                                                       tions for pathologies like amnesia; in cosmol-\n                                                       ogy, it obscures dynamical pathways to com-\n1     Introduction: Memory as a                        pact galaxies; in spectroscopy, it overlooks\n      Universal Problem                                entropy-driven signatures. By unifying these\n                                                       through non-Markovian dynamics, we explain\n                                                       emergent phenomena like working-memory\n1.1   Background\n                                                       span, LRD compactness, and Balmer breaks as\nThe concept of memory has permeated in-                outcomes of generative continuity.\ntellectual inquiry since antiquity, serving as\na cornerstone for understanding human cog-             1.4   Mathematical Formalisms\nnition, historical narratives, and even physi-\ncal systems. In cognitive psychology, mem-             Consider a general non-Markovian process\nory has traditionally been viewed through the          where the state xt depends on the history:\nlens of storage and retrieval, akin to a library\n                                                                 xt = f (xt\u22121 , xt\u22122 , . . . ; \u03b8) + \u03f5t ,   (1)\nwhere information is cataloged and accessed as\nneeded. This metaphor extends to cosmology,            where f is a function encoding weighted influ-\nwhere the \u201dmemory\u201d of initial conditions\u2014              ences, \u03b8 parameters, and \u03f5t noise. In contrast\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.09.12:1213\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-09-12T12:13:27Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       71055 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.09.12:1213\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250912121327-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       71055 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

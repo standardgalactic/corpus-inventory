@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5daffb9bf0a8aecddc5e75022e3bab202f1286b7f376a23c1181325439fa67f5",
+  "size_bytes": 96079,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Mathematical Foundations of Prioritizing Shoggoths: A Formal Framework for Distributed Semantic Attention",
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-07-28T00:12:31Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250728001231-00'00'",
+  "raw_modification_date": null,
+  "pages": "14",
+  "first_page_text": "   Mathematical Foundations of Prioritizing\nShoggoths: A Formal Framework for Distributed\n              Semantic Attention\n\n                                        Flyxion\n\n                                     July 27, 2025\n\n                                         Abstract\n\n         This essay presents a comprehensive mathematical framework for Prioritizing\n     Shoggoths, recursive, distributed attention mechanisms that scan multimodal data\n     (text\u2013audio\u2013images\u20133D models) for relevance to evolving priority vectors. Inte-\n     grating the original Relativistic Scalar Vector Plenum (RSVP) theory, formalized\n     through an OWL ontology, Basic Formal Ontology (BFO), sheaf theory, category\n     theory, Karl Fant's NULL Convention Logic (NCL), and the Ontological Poly-\n     compiler and Yarncrawler Framework metaphors, Shoggoths operate as clockless,\n     concurrent agents. Enhanced with photogrammetry, OCR/ASR correction, 3D\n     anchoring, and error memory, the framework supports semantic reconstruction\n     and real-world error detection for applications in anomaly detection, code synthe-\n     sis, robotics, and AR/VR. It leverages category-theoretic functors, BFO ground-\n     ing, sheaf logic, RSVP \ufb01elds, NCL asynchrony, and an ergodic edge network\n     scheduler. Innovative implications span neurosymbolic AI, ethical AI, quantum-\n     inspired computing, and bio-inspired systems, with comparisons to traditional\n     algorithms, Fant's model, and biological systems. Appendices provide formal def-\n     initions, RSVP equations, OWL encodings, and prototype code.\n\n\n1   Introduction\nThe rapid evolution of arti\ufb01cial intelligence (AI) demands computational paradigms\nthat transcend traditional sequential architectures to address distributed, relevance-\naware, and ethically bounded systems capable of processing complex, multimodal\ndata\u2013text, audio, images, and 3D models. Prioritizing Shoggoths are recursive, semi-\nautonomous agents designed to scan data sources\u2013text, audio, images, and 3D models\u2013\nfor alignment with dynamic priority vectors, inspired by the Shoggoth metaphor: a\ncomplex, adaptive entity with layered attention mechanisms. This framework uni-\n\ufb01es the original Relativistic Scalar Vector Plenum (RSVP) theory, formalized through\nan OWL ontology de\ufb01ning scalar, vector, and entropy \ufb01elds; Basic Formal Ontology\n(BFO) for structured grounding; sheaf and category theory for mathematical rigor;\nand Karl Fant's NULL Convention Logic (NCL) for clockless concurrency (Fant, 2005,\n2007). Enhanced with photogrammetry, OCR/ASR correction, 3D anchoring, and a\nglobal error ledger, Shoggoths support applications like AR/VR and robotics. The\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Mathematical Foundations of Prioritizing Shoggoths: A Formal Framework for Distributed Semantic Attention\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-07-28T00:12:31Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       96079 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Mathematical Foundations of Prioritizing Shoggoths: A Formal Framework for Distributed Semantic Attention\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250728001231-00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       96079 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

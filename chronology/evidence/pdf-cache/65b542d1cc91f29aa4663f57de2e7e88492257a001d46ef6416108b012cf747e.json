@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "65b542d1cc91f29aa4663f57de2e7e88492257a001d46ef6416108b012cf747e",
+  "size_bytes": 196024,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-01T09:44:33-03",
+  "modification_date": "2026-07-01T09:44:33-03",
+  "raw_creation_date": "D:20260701094433-03'00'",
+  "raw_modification_date": "D:20260701094433-03'00'",
+  "pages": "25",
+  "first_page_text": "                    Containers Before Contents\nBoundary Dynamics, Selective Permeability, and the Mathematics of Inside\n\n                                          Flyxion\n\n\n                                          Abstract\n Most accounts of identity and persistence begin with distinctions: a system is identified\n with a partition between what belongs to it and what does not, and questions of\n survival are framed as questions about whether that partition is preserved. This paper\n argues that the partition is not the right primitive. A boundary is not a distinction\n with crossing rules; it is the ongoing activity by which a distinction continues to be\n produced. From this claim \u2014 the Boundary Primacy Theorem \u2014 the paper develops a\n formal account of containment as a maintained process rather than a static structure,\n anchored by a demarcation criterion that prevents the framework from degenerating\n into a relabeling of persistence itself. Containment failure is shown to admit at least\n four structurally distinct modes: absence of any identifiable maintenance process,\n maintenance that is identifiable but causally inert, maintenance that is causally effective\n but insufficient, and maintenance that becomes, in part, a source of the destabilization\n it was meant to resist. A further case \u2014 typified by the relationship between a tumor\n and its host \u2014 shows that containment cannot in general be evaluated as a property of\n a single system, forcing a relational extension in which containment status depends on\n a system\u2019s effect on the maintenance dynamics of whatever it is embedded within. The\n resulting picture treats containers not as isolated objects but as positions within graphs\n of mutual maintenance, destabilization, and dependency, with autonomy emerging as\n a limiting regime rather than a category. The framework is applied uniformly to cells,\n languages, states, and corporations, using a single repeated diagnostic question rather\n than four independent case studies.\n The paper\u2019s central formal move is a distinction between two relations that nested\n systems are ordinarily treated as one: a constitutive relation, specifying what a system\n is made of, and an interaction relation, specifying what it merely affects or is affected by.\n Separating these resolves a case that would otherwise stand as a counterexample to the\n whole framework \u2014 a tumor satisfies every criterion for containment in isolation while\n functioning, relationally, as an attack on its host \u2014 and yields a refinement-invariant\n dependency ratio, a criterion for when reciprocally dependent systems should be\n treated as fusing into a single higher-order container, and a diagnostic procedure that\n locates collapse by elimination across the full taxonomy of failure modes. The paper\u2019s\n deepest claim, established only once this machinery is in place, is that containment is\n not ultimately a property of isolated systems at all, but a property of positions within\n ecologies of mutual maintenance, destabilization, and dependency.\n\n\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-01T09:44:33-03\nModDate:         2026-07-01T09:44:33-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       196024 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260701094433-03'00'\nModDate:         D:20260701094433-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       196024 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "eac4382a3834baf751351e5e09913d0c885bc285c5bdd80d5906afe656558c3e",
+  "size_bytes": 178365,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-21T16:45:10-04",
+  "modification_date": "2025-12-21T16:45:10-04",
+  "raw_creation_date": "D:20251221164510-04'00'",
+  "raw_modification_date": "D:20251221164510-04'00'",
+  "pages": "8",
+  "first_page_text": "      Mechanistic Interpretability as Causal Reverse Engineering\n                                                  Flyxion\n\n                                             December 2025\n\n\n                                                 Abstract\n\n         Recent advances in mechanistic interpretability have revealed rich internal structure within\n     large neural networks, yet disagreement remains about what it means to truly understand a\n     model. This essay synthesizes a causal paradigm for mechanistic interpretability articulated\n     in recent work by Atticus Geiger. The central claim is that interpretability becomes scientific\n     only when grounded in causal reasoning: interventions, counterfactuals, and causal abstractions.\n     We trace a progression from descriptive inspection to causal tracing and finally to algorithmic\n     abstraction, arguing that the goal of mechanistic interpretability is not visualization or intuition\n     but the rigorous reverse engineering of the algorithms neural networks implement.\n\n\n1    Introduction\nThe remarkable performance of modern neural networks has intensified interest in understanding how\nsuch systems produce their behavior. While early work in interpretability focused on visualization,\nfeature attribution, and inspection of internal activations, it has become increasingly clear that\nobservation alone cannot ground claims about mechanism. Correlation does not imply computation,\nand activation patterns, however suggestive, do not by themselves explain why a model behaves as\nit does.\n    Mechanistic interpretability aims to move beyond surface-level explanation by identifying the\ninternal processes that generate model behavior. However, the term mechanistic itself has been used\nin multiple, often conflicting, ways. This ambiguity has hindered progress by conflating sociological\nmotives, technical access, and epistemic standards.\n    This essay presents a unified causal account of mechanistic interpretability, centered on the idea\nthat to understand a neural network is to understand how interventions on its internal variables\nalter its behavior. On this view, mechanistic understanding is fundamentally counterfactual: it\nconcerns what would happen if the system were different, not merely what is observed when it runs\nnormally.\n\n\n2    What Does \u201cMechanistic\u201d Mean?\nDiscussions of mechanistic interpretability often oscillate between cultural and technical definitions.\nCultural definitions focus on who performs the research or why it is performed, ranging from narrow\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-21T16:45:10-04\nModDate:         2025-12-21T16:45:10-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       178365 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251221164510-04'00'\nModDate:         D:20251221164510-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       178365 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

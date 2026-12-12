@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2b028b6c378002beb48059c8ce03ec915c67ab4867b23644d1670cad070cdbd9",
+  "size_bytes": 252686,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-01-31T20:41:20Z",
+  "modification_date": "2026-01-31T20:41:20Z",
+  "raw_creation_date": "D:20260131204120Z",
+  "raw_modification_date": "D:20260131204120Z",
+  "pages": "29",
+  "first_page_text": "                            The Logic of Redundancy\n                                            Flyxion\n\n                                      January 31, 2026\n\n\n                                            Abstract\n\n    This essay examines the emergence of human redundancy as a structural condition of\ncontemporary metric-driven systems rather than as a temporary consequence of technological\ndisruption. Departing from futurist approaches that emphasize prediction and anticipation, the\nanalysis adopts a forensic stance, reconstructing how automation, compression-based governance,\nand simulation-centered decision systems have already reshaped the conditions of legitimacy\nwithin modern institutions.\n    Redundancy is treated not primarily as unemployment or displacement, but as exclusion from\njustification: a situation in which individuals may comply with normative demands of effort, skill,\nand adaptability while remaining unable to secure material stability or social belonging in terms\nthe system itself recognizes as valid. The essay argues that contemporary systems erode their\nown legitimacy by collapsing human value into forms legible to optimization while discarding\njudgment, trust, and long-horizon stewardship as inefficiencies.\n    Drawing on concepts from information theory, political economy, and the philosophy of\ntechnology, the essay analyzes lossy compression as a mode of governance, the non-adiabatic\nacceleration of social systems, the replacement of vetting with surveillance, and the misclassifi-\ncation of human action as functionally specifiable. It further examines how credentialization,\nasset-service economies, performative labor, and world-model simulations operate as moral alibis\nthat recode exclusion as inevitability rather than choice.\n    The central claim is that systems which no longer require human judgment to function\nnevertheless depend on symbolic human inclusion to legitimate themselves, producing a politically\nunstable configuration. A system that cannot justify the continued presence of humans within it,\nthe essay concludes, cannot justify its own authority over them.\n\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-01-31T20:41:20Z\nModDate:         2026-01-31T20:41:20Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       252686 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260131204120Z\nModDate:         D:20260131204120Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       252686 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

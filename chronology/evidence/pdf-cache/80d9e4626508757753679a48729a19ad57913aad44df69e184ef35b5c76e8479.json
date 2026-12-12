@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "80d9e4626508757753679a48729a19ad57913aad44df69e184ef35b5c76e8479",
+  "size_bytes": 152653,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-18T08:40:26-03",
+  "modification_date": "2026-09-18T08:40:26-03",
+  "raw_creation_date": "D:20260918084026-03'00'",
+  "raw_modification_date": "D:20260918084026-03'00'",
+  "pages": "7",
+  "first_page_text": "Conditioned Emptiness: Realized Use as the Correct Denominator\n                    for Embodied Burden\n                                                   Flyxion\n\n                                        Independent Researcher\n\n                                             September 2026\n\n                                                  Abstract\n         An asset can be efficient by every operational measure and still be waste if almost no one uses\n     it, but binary vacancy statistics and per-area intensity metrics both hold capacity fixed in the\n     denominator and so cannot register underuse within occupied or leased stock. This paper defines\n     realized use as capacity-equivalent service hours, U (K, \u03c4 ), rather than a binary occupied/vacant\n     flag, and a use-normalized intensity, Irealized = Mtotal /U , temporally and dimensionally consis-\n     tent with the burden accounting of a companion paper, Manufactured Necessity. It keeps three\n     conclusions separate that a single ratio tends to collapse: underutilization, avoidable burden,\n     and withheld capability, and it treats a large Irealized as a diagnosis rather than a verdict, follow-\n     ing it with an explicit comparison among prospective interventions, restored use, consolidation,\n     or conversion, since the lowest-burden response is not always to fill the asset back up. Two\n     worked examples are used: residential units held out of active use in New York and London,\n     and office towers whose occupied stock runs at markedly less than full design attendance.\n\n\n1   Introduction\nAn efficient, well-run, nearly empty building is waste in a sense a vacancy rate and a per-square-foot\nintensity metric both miss, since both hold capacity fixed in the denominator. This paper\u2019s task is to\nput realized use in the denominator instead, correctly, and to keep the resulting diagnosis separate\nfrom the separate question of what to do about it. Section 3 defines realized use as a capacity-\nequivalent quantity rather than a binary one. Section 4 puts the numerator on a single, temporally\nconsistent basis. Section 5 states what a large Irealized does and does not establish. Section 6\ncompares prospective interventions rather than assuming restored occupancy is the answer. Section\n7 extends the system boundary past the asset itself. Sections 8 and 9 apply the apparatus to\nresidential and office worked examples, and Section 10 checks whether the conclusions survive\nreasonable changes in assumption.\n\n\n2   Inherited Apparatus\nThis paper adopts, without rederiving, the apparatus of Manufactured Necessity: capital is dis-\ncretionary relative to a stated service q and substitute A; burden is expressed on a declared basis\nS0 as a scalar M with a residual R for components that do not reduce to that basis; and a case\nis manufactured necessity when a large avoided burden coincides with negligible capability loss,\n\u2206C \u2264 \u03b5. What follows concerns capital that already exists, so the question is not whether to build\nbut how a given regime of use compares with prospective alternatives to it.\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-18T08:40:26-03\nModDate:         2026-09-18T08:40:26-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       152653 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260918084026-03'00'\nModDate:         D:20260918084026-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       152653 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

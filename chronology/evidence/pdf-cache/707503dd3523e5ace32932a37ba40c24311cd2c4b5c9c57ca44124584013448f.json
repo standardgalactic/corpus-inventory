@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "707503dd3523e5ace32932a37ba40c24311cd2c4b5c9c57ca44124584013448f",
+  "size_bytes": 24436,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T10:07:08-03",
+  "modification_date": "2026-08-29T10:07:08-03",
+  "raw_creation_date": "D:20260829100708-03'00'",
+  "raw_modification_date": "D:20260829100708-03'00'",
+  "pages": "2",
+  "first_page_text": "Gravity Has No Off Switch: A Survey of Patent-Office Antigravity\n                            Claims\n                                                   Flyxion\n                                           Independent Researcher\n\n\n                                                   Abstract\n          Patent offices across multiple jurisdictions have, over the past century, granted patents for\n      devices described as gravity shielding, gravity generating, or antigravity propulsion apparatus,\n      despite the patent examination process not requiring proof that a described invention actually\n      works. This paper surveys the general pattern common to these filings, argues that patent grant\n      is being systematically misread as a form of scientific validation it was never designed to provide,\n      and situates the recurring vagueness of these patents\u2019 operative mechanism sections against an\n      entropic account of gravity in which no coherent local mechanism for the claimed effect could\n      exist regardless of how the patent\u2019s language is arranged.\n\n\n1   Introduction\nA recurring category of claim in antigravity discourse involves pointing to a granted patent, often\nfiled decades earlier, as evidence that some agency with technical expertise has certified the un-\nderlying device as workable. Patents for gravity shielding devices, gravity wave generators, and\ninertia-reduction apparatus have indeed been granted in the United States, the United Kingdom,\nand elsewhere, and the existence of these documents is frequently treated as more significant than\nit actually is.\n\n\n2   What Patent Examination Actually Certifies\nPatent examiners assess novelty, non-obviousness, and whether the application adequately describes\nthe invention for a person skilled in the relevant art to construct it, called enablement. They do not,\nas a matter of practice or of law, verify that the described device functions as claimed. A patent\nfor a perpetual motion machine can be, and periodically has been, refused specifically on physical-\nimpossibility grounds where the impossibility is well established and elementary, but examiners\nlack both the mandate and the resources to independently test every claimed mechanism against\ncurrent physical theory, and a sufficiently vague or sufficiently novel-sounding claim, particularly\none invoking exotic or poorly understood phenomena, can pass examination without anyone at the\npatent office confirming the device does anything at all beyond existing as a described object. A\ngranted patent, in short, certifies that an application was filed and processed correctly. It does not\ncertify that the invention works.\n\n\n3   The Recurring Structure of These Filings\nAntigravity patents share a characteristic structure: a detailed, often genuinely careful description\nof the physical apparatus, its materials, its dimensions, and its assembly, paired with a compara-\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T10:07:08-03\nModDate:         2026-08-29T10:07:08-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       24436 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829100708-03'00'\nModDate:         D:20260829100708-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       24436 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

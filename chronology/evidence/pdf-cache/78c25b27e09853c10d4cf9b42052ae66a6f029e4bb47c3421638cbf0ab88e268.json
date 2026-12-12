@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "78c25b27e09853c10d4cf9b42052ae66a6f029e4bb47c3421638cbf0ab88e268",
+  "size_bytes": 967609,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)",
+  "creation_date": "2024-03-17T16:12:09-03",
+  "modification_date": "2024-03-17T12:12:48-07",
+  "raw_creation_date": "D:20240317161209-03'00'",
+  "raw_modification_date": "D:20240317121248-07'00'",
+  "pages": "282",
+  "first_page_text": "FINITE and INFINITE GAMES\nA Vision of Life as Play and\nPossibility\nJAMES P. CARSE\n\n\n\n\nCopyright \u00a9 1986 by James P. Carse\nAll rights reserved. No part of this book\nmay be reproduced or transmitted in any\nform or by any means, electronic or\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    2024-03-17T16:12:09-03\nModDate:         2024-03-17T12:12:48-07\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           282\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       967609 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    D:20240317161209-03'00'\nModDate:         D:20240317121248-07'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           282\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       967609 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

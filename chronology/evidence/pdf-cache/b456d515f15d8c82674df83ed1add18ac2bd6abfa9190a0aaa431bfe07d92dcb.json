@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b456d515f15d8c82674df83ed1add18ac2bd6abfa9190a0aaa431bfe07d92dcb",
+  "size_bytes": 129034,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-14T14:01:57Z",
+  "modification_date": "2025-12-14T14:01:57Z",
+  "raw_creation_date": "D:20251214140157Z",
+  "raw_modification_date": "D:20251214140157Z",
+  "pages": "15",
+  "first_page_text": "                Intelligence as Structural Compression:\n          A Theory of Mind Recognition via Effective Assembly\n                                                 Flyxion\n\n                                          December 14, 2025\n\n\n                                                Abstract\n         We propose that intelligence is best understood not as problem-solving behavior, symbolic\n     manipulation, or rational optimization, but as structural compression under constraint. Classical\n     information theory captures statistical compression but remains insensitive to construction his-\n     tory, reuse, robustness, and semantic integration. To address this gap, we introduce the Effective\n     Assembly Index for Mind Recognition (EAIMR), a structural measure that quantifies irreducible\n     assembly depth discounted by reuse, parallelism, and degeneracy, and amplified by coherence.\n     We show that intelligence corresponds to a dynamical regime characterized by sustained, in-\n     ternally driven growth in effective assemblywhat we term compression that learns to compress\n     itself and argue that this regime can be operationally distinguished from mere complexity across\n     biological, artificial, and chemical substrates.\n\n\n1    Introduction\nWhat distinguishes minds from mere mechanisms? Traditional answers appeal to outward behavior\nturing1950, rational problem solving newell1972, internal symbolic representations fodor1975, or\nformal optimization over rewards hutter2005. While each framework captures important aspects\nof cognition, all presuppose a privileged ontologyagents, symbols, goals, or environmentsthat limits\ntheir generality.\n    Across biology, machine learning, and complex physical systems, a deeper regularity appears.\nSystems regarded as intelligent are those that achieve high degrees of organization while avoiding\ncombinatorial explosion. They reuse components, stabilize abstractions, and remain robust under\nperturbation. They compress structure without collapsing into triviality.\n    This paper advances the thesis that intelligence is not a substance or faculty, but a compression\nregime. Minds are distinguished not by what they compute, but by how efficiently they assemble,\nreuse, and stabilize structure over time. Intelligence, on this view, is compression that survives\ncontact with reality.\n    To formalize this intuition, we introduce a quantitative framework grounded in assembly the-\nory. The central construct is the Effective Assembly Index for Mind Recognition (EAIMR), which\nprovides a substrate-neutral, non-behavioral criterion for identifying mind-like systems.\n    Importantly, EAIMR is not a behavioral test, a definition of rationality, or a theory of con-\nsciousness. It does not assume goals, rewards, symbolic representations, or subjective experience.\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-14T14:01:57Z\nModDate:         2025-12-14T14:01:57Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       129034 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251214140157Z\nModDate:         D:20251214140157Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       129034 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

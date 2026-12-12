@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5cd6e9ab4c4319803adbcc98e393e3508a322c2a2ba017d87af11dfe0252ce1e",
+  "size_bytes": 266718,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-10T15:54:36-03",
+  "modification_date": "2026-10-10T15:54:36-03",
+  "raw_creation_date": "D:20261010155436-03'00'",
+  "raw_modification_date": "D:20261010155436-03'00'",
+  "pages": "27",
+  "first_page_text": "                  Issuance Against Improvement:\n            A Monetary Theory of Certified Built Capacity\n\n                                              Flyxion\n                                      Independent Researcher\n\n                                          October 2026\n\n\n                                             Abstract\n     This essay develops a monetary and credit architecture in which financial claims originate\n     from certified, location-indexed physical improvements to the built environment and not\n     from the market price of real estate. A first formulation takes the form of a currency, the\n     Built Capacity Unit, issued against certified quantities of lawful built capacity. The essay\n     formalizes that formulation, separates it into three ideas (an issuance rule, a code-based\n     verification ontology, and a spatial topology), and follows each through the objections that\n     formalization raises. The analysis moves through four stages: property-backed money,\n     capacity-backed money, transformation-backed credit, and an attestation-based collateral\n     architecture. The first stage is the familiar mortgage-backed regime. The second fails for\n     want of a numeraire, because it cannot say who bears the destruction of backing, and\n     because it lets legislative zoning act as a source of issuance. The third replaces the stock\n     of capacity by the attested transformation as the primitive object, and issues amortizing\n     credit against replacement-cost increments. The fourth observes that what survives is bet-\n     ter described as underwriting information than as monetary backing, and that it can be\n     built with no new currency at all. The resulting design is distinguished from blockchain\n     systems by the problem it addresses, warrant for records and not agreement about records.\n     Location, on this account, belongs in the provenance of a financial claim and not in the\n     denomination of money, and building codes can determine whether a transformation is\n     admissible collateral without determining how much money an economy should possess.\n     The essay also argues that rule-based issuance is not discretion-free issuance, since dis-\n     cretion migrates upstream into the definition, measurement, and certification of eligible\n     transformations, and it sets out a nested hierarchy of institutional systems of which only\n     the weakest need be established for the core idea to hold.\n\n\n1   The Idea and Its Three Components\n\nThe idea developed here begins from the observation that a building joins three things which\nmonetary theory ordinarily treats separately: a location, a durable physical capital good, and\na bundle of legally defined obligations that determine what the capital good is permitted to be.\nFrom this a first formulation develops a currency unit, provisionally the Built Capacity Unit,\nissued against standardized quantities of certified lawful built capacity. A parcel has a legally\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-10T15:54:36-03\nModDate:         2026-10-10T15:54:36-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       266718 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261010155436-03'00'\nModDate:         D:20261010155436-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       266718 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

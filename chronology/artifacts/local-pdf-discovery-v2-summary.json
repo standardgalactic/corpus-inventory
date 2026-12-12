@@ -1,0 +1,15 @@
+{
+  "version": "local-pdf-discovery-v2",
+  "counts": {
+    "local_pdf_paths": 2913,
+    "documents": 1508,
+    "previously_matched_documents": 503,
+    "matched_documents": 1234,
+    "documents_with_additional_candidates": 906,
+    "additional_relationships": 2805,
+    "newly_matched_documents": 731
+  },
+  "distinct_normalized_pdf_names": 2011,
+  "distinct_additional_candidate_paths": 1135,
+  "distinct_total_candidate_paths": 1551
+}

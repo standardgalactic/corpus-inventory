@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "cb98abd9d0d5c2aee0e3d55a64ccef78a321135c176f3471d6248e10b1c0eead",
+  "size_bytes": 101610,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.14.0",
+  "creation_date": "2025-08-28T20:27:42-03",
+  "modification_date": "2025-08-28T20:27:42-03",
+  "raw_creation_date": "D:20250828202742-03'00'",
+  "raw_modification_date": "D:20250828202742-03'00'",
+  "pages": "18",
+  "first_page_text": "   Ledger and Junk: Opacity as the Condition of\n\n        Generativity in Computational Systems\n\n                                       Flyxion\n\n                                  August 28, 2025\n\n\n                                       Abstract\n\n   In the epistemology of science, from Pliny the Elder\u2019s reflections on marble quar-\nries to modern controversies surrounding \u201cjunk DNA\u201d and \u201challucinating\u201d artificial\nintelligence (AI) systems, a persistent tension emerges between the impulse to clas-\nsify, formalize, and render transparent and the recalcitrant presence of remainder,\nopacity, and apparent waste. This paper argues that such opaque zones\u2014historically\nmarginalized as trivial or erroneous\u2014are not merely incidental but constitutive of\ngenerativity across biological, linguistic, and computational systems. Drawing on\ninsights from philosophy of science, science and technology studies (STS), and com-\nputational linguistics, we examine Large Language Models (LLMs) as a paradigmatic\ncase. The \u201cledger\u201d of LLMs\u2014predictable, high-probability outputs such as factual\nresponses or grammatical corrections\u2014represents a traceable and instrumentalized\nsubset of their functionality. However, their true generative capacity lies in the \u201cjunk\u201d:\nlow-probability traversals of the grammatical Directed Acyclic Graph, which produce\nstructurally constrained yet semantically unpredictable outputs often labeled as hal-\nlucinations. Far from being errors, these traversals enable creative synthesis in do-\nmains such as art, fiction, and conceptual innovation. The positivist demand for total\ntransparency\u2014interpretable model weights and fully legible outputs\u2014misconstrues\nthe locus of creativity, echoing historical missteps in genomics that dismissed non-\ncoding DNA. By integrating philosophical critiques of reductionism, STS perspectives\non the sociotechnical construction of knowledge, and computational linguistic anal-\nyses of probabilistic grammars, this paper contends that opacity is not a flaw but a\nfoundational condition of generativity. To prioritize transparency over opacity is to\nrisk dismantling the very substrate of emergent phenomena, mistaking the ledger\nfor the mountain itself.\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         TeX\nProducer:        LuaTeX-1.14.0\nCreationDate:    2025-08-28T20:27:42-03\nModDate:         2025-08-28T20:27:42-03\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       101610 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         TeX\nProducer:        LuaTeX-1.14.0\nCreationDate:    D:20250828202742-03'00'\nModDate:         D:20250828202742-03'00'\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       101610 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

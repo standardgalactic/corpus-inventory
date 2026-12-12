@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "10f9473d2aee233164b326bcf93e7e9fcad463a1ff852cf8722eec3c5c086c96",
+  "size_bytes": 1234867,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3",
+  "creation_date": "2022-04-14T09:09:32-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20220414090932-03'00'",
+  "raw_modification_date": null,
+  "pages": "124",
+  "first_page_text": "Probabilistic Models of Cognition\nby Noah D. Goodman, Joshua B. Tenenbaum & The ProbMods Contributors\n\n\nStandard Galactic Version\n\n\n\n\nThis book explores the probabilistic approach to cognitive science, which models learning and reasoning as inference in complex probabilistic models.\nWe examine how a broad range of empirical phenomena, including intuitive physics, concept learning, causal reasoning, social cognition, and language\nunderstanding, can be modeled using probabilistic programs (using the WebPPL language).\n\n\n\n\nContributors\nThis book is an open source project. We welcome content contributions (via GitHub)!\nThe ProbMods Contibutors are:\nNoah D. Goodman (editor)\nJoshua B. Tenenbaum\nDaphna Buchsbaum\nJoshua Hartshorne\nRobert Hawkins\nTimothy J. O\u2019Donnell\nMichael Henry Tessler\n\nCitation\nN. D. Goodman, J. B. Tenenbaum, and The ProbMods Contributors (2016). Probabilistic Models of Cognition (2nd ed.). Retrieved 2022-4-\n14 from https://probmods.org/\n[bibtex]\n\n\nAcknowledgments\nWe are grateful for crucial technical assitance from: Andreas Stuhlm\u00fcller, Tomer Ullman, John McCoy, Long Ouyang, Julius Cheng.\nThe construction and ongoing support of this tutorial are made possible by grants from the Office of Naval Research, the James S. McDonnell\nFoundation, the Stanford VPOL, and the Center for Brains, Minds, and Machines (funded by NSF STC award CCF-1231216).\n\n\nPrevious edition\nThe first edition of this book used the probabilistic programming language Church and can be found here.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    2022-04-14T09:09:32-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           124\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1234867 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    D:20220414090932-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           124\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1234867 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

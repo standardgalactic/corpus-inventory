@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "261081f8ebbd982145bd719eff1aa82e41eda68f6fe037e114c6cd05acd3748f",
+  "size_bytes": 90991,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Admissibility All the Way Down",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-10T18:17:19-03",
+  "modification_date": "2026-06-10T18:17:19-03",
+  "raw_creation_date": "D:20260610181719-03'00'",
+  "raw_modification_date": "D:20260610181719-03'00'",
+  "pages": "17",
+  "first_page_text": "           Admissibility All the Way Down\n   Functional Programming and the Geometry of Reachable Programs\n                           Flyxion     \u2014     Working Essay\nAn interpretation of Simon Payton Jones, \u201cFunctional Programming, Thinking in Types,\n                         Useless Languages\u201d (2025 interview)\n\n\n\n\n                  When the limestone of imperative programming has worn away, the granite of\n                  functional programming will be revealed underneath.\n\n                                                                      Simon Payton Jones\n\n\n\n\n                  Reality is Reachability. Keep the branches open.\n\n                                                         Flyxion, The Admissibility Program\n\n\n\n\n1. Framing the Encounter\n\nSimon Payton Jones has spent over four decades making one bet: that programming\nwith values rather than mutation reveals something more fundamental about\ncomputation than the accident of how our hardware happened to be built. In a\nlong 2025 interview covering functional programming, type systems, the future of\nHaskell, and the implications of large language models, he offers a set of claims that\nare, from the perspective of the Admissibility Program, recognisable in unexpected\ndepth.\n   This essay is not a review of the interview. It is an attempt to read Payton Jones\u2019s\naccount through the conceptual vocabulary of the Admissibility Program \u2014 the\nresearch framework developed under the name Flyxion \u2014 in order to see what\neach illuminates in the other. The central claim I will develop is this: functional\nprogramming, as Payton Jones describes it, is the engineering discipline of explicitly\nmanaging admissibility structure. Type systems are admissibility geometries.\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Admissibility All the Way Down\nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-10T18:17:19-03\nModDate:         2026-06-10T18:17:19-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       90991 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Admissibility All the Way Down\nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260610181719-03'00'\nModDate:         D:20260610181719-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       90991 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

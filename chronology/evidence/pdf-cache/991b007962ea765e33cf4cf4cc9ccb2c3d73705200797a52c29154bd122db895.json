@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "991b007962ea765e33cf4cf4cc9ccb2c3d73705200797a52c29154bd122db895",
+  "size_bytes": 212689,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-30T17:58:57-03",
+  "modification_date": "2026-09-30T17:58:57-03",
+  "raw_creation_date": "D:20260930175857-03'00'",
+  "raw_modification_date": "D:20260930175857-03'00'",
+  "pages": "6",
+  "first_page_text": "                          Three Pages and One Name\n\n                                             Flyxion\n                                     Independent Researcher\n\n\n                                      30 September 2026\n\n\n                                            Abstract\n\n     Three separately maintained pages each discuss a figure known by one name. Each\n     page is internally coherent, every pair of pages is compatible, and the three cannot all\n     be right. No page is at fault and no editor of any page can see the problem. This case\n     study builds that situation from placeholder parts, shows exactly what page-by-page\n     checking reports (nothing), and shows what a record of scoped identification claims\n     reports instead: the region of the account where the three cannot be jointly satisfied,\n     the cycle that produces it, and three ordinary acts that change it. The case is schematic.\n     The pages, the aspects of the account and the senses of the name are all placeholders, and\n     nothing here describes any actual page, tradition, text or translation. Whether a real\n     family of pages exhibits such an obstruction is a separate question, requiring research\n     into primary sources, and is not addressed. The formal statements used are proved in\n     the monograph Adversaria: A Specification for a Public Claim Graph, Chapter 8, and\n     the original case is its Chapter 19.\n\n\n\n1    A failure that has no owner\n\nReference works are written in modules. A page treats one topic, one tradition or one\nlanguage edition, and its authors check it against the sources they know. The checking is\ncareful, and it is local. Nobody is assigned to check the collection.\nSuppose three such pages each discuss a figure under a common name, and each says\nsomething about how its figure relates to the figure on another page. The first says its\nfigure is the same as the second\u2019s. The second says its figure is the same as the third\u2019s. The\nthird says its figure is not the same as the first\u2019s. Each statement may be well sourced on\nits own page. Read any two pages together and they fit. Read all three and they cannot\nbe right at once: if the first is the second and the second is the third, then the first is the\nthird, and the third\u2019s denial fails.\nThis has a peculiar structure. No page contradicts another. No reviewer comparing two\npages finds an inconsistency. No edit to a single page would repair it without overriding\nwhat that page\u2019s authors sourced. The problem is a property of the collection, and the\neditorial process has no object for the collection to be a property of.\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-30T17:58:57-03\nModDate:         2026-09-30T17:58:57-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       212689 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260930175857-03'00'\nModDate:         D:20260930175857-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       212689 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

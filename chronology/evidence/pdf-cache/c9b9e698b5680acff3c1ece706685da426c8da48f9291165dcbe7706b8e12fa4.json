@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c9b9e698b5680acff3c1ece706685da426c8da48f9291165dcbe7706b8e12fa4",
+  "size_bytes": 166876,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-06T19:55:19-03",
+  "modification_date": "2026-10-06T19:55:19-03",
+  "raw_creation_date": "D:20261006195519-03'00'",
+  "raw_modification_date": "D:20261006195519-03'00'",
+  "pages": "7",
+  "first_page_text": "                 What a Boundary Leaves Undetermined:\n                Realizability and Residue for Marked Sheets\n                                                Flyxion\n                                        Independent Researcher\n\n                                            October 2026\n\n\n                                               Abstract\n          A flat sheet is mapped into space by a length-preserving map, and only the restriction of\n      that map to a marked part of the sheet is recorded. Two questions arise. Which recordings\n      can arise from some length-preserving map? And, given a recording, how much of the rest\n      of the map does it fix? The first has a necessary and sufficient answer in terms of one\n      inequality between pairs of marked points, which is decidable for polygonal markings. For\n      the second, the set of positions an unmarked point can take is a closed convex region cut\n      out by distance inequalities. Its interior measures robust freedom through a concave slack\n      function; its dimension is either 0 or 3, with nothing between; in a worked example with\n      three faces at a cube corner it shrinks to a single point as the gaps between the faces close;\n      and for several unmarked points the joint region is strictly smaller than the product of the\n      individual regions, so the freedoms are coupled. The first result rests on two cited theorems\n      of analysis, and the rest is elementary given it.\n\n\n1   The question\nTake a flat sheet and a map from it into three-dimensional space that preserves lengths of paths,\nso that the sheet may be bent, creased and crumpled but not stretched or torn. Suppose that\nonly the restriction of the map to some marked squares is recorded: where each square ends up,\nand in what orientation. Call that restriction the exterior. Two things are then worth knowing.\nThe first is whether a given exterior can occur at all. The second is how much of the remaining\nmap, the interior, an exterior determines. The general principle that governs the second is\nelementary: a quantity is determined by a record exactly when it takes one value on all maps\nwith that record. What the sheet adds is a concrete description of which quantities those are.\n\n\n2   Setting\nDefinition 1 (Marking problem). Let \u03a3 \u2282 R2 be compact and convex with nonempty interior.\nA marking is a compact set A = A1 \u222a \u00b7 \u00b7 \u00b7 \u222a Ak \u2282 \u03a3 with the Ai pairwise disjoint, together with\na target \u03c4 : A \u2192 R3 whose restriction to each Ai preserves distances. A path isometry is a\ncontinuous f : \u03a3 \u2192 R3 such that f \u25e6 \u03b3 has the same length as \u03b3 for every rectifiable path \u03b3 in\n\u03a3. For \u03b4 \u2265 0, a \u03b4-realization of \u03c4 is a path isometry with |f \u2212 \u03c4 | \u2264 \u03b4 on A; a 0-realization is a\nrealization. The exterior map is E(f ) = f |A .\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-06T19:55:19-03\nModDate:         2026-10-06T19:55:19-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       166876 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261006195519-03'00'\nModDate:         D:20261006195519-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       166876 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

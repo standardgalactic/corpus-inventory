@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "04904b79683bb6d5c49438629032392f057dc008020c0527d1730773cdf9d0f1",
+  "size_bytes": 998252,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": "Jru",
+  "subject": null,
+  "creator": "Microsoft\u00ae Word 2010",
+  "producer": "Microsoft\u00ae Word 2010",
+  "creation_date": "2013-12-05T01:56:49-08",
+  "modification_date": "2013-12-05T01:56:49-08",
+  "raw_creation_date": "D:20131205015649-08'00'",
+  "raw_modification_date": "D:20131205015649-08'00'",
+  "pages": "50",
+  "first_page_text": "                                   Unix and Shell Programming\n\n\n\n1. What will be output of following command:\n\n$ echo \"The process id is\" $$$$\n\na) The process id is $$\nb) The process id is $<pid>$<pid>\nc) The process id is <pid><pid>\nd) The process id is $$$$\nView Answer\nAnswer:c\n\n2. What would be the current working directory at the end of the following command sequence?\n\n $ pwd\n /home/user1/proj\n $ cd src\n $ cd generic\n $ cd .\n $ pwd\n\na) /home/user1/proj\nb) /home/user1/proj/src\nc) /home/user1\nd) /home/user1/proj/src/generic\nView Answer\n\nAnswer:d\n\n3. How do you print the lines between 5 and 10, both inclusive\na) cat filename | head | tail -6\nb) cat filename | head | tail -5\nc) cat filename | tail +5 | head\nd) cat filename | tail -5 | head -10\nView Answer\n\nAnswer:a\n\n4. Create a new file \u201cnew.txt\u201d that is a concatenation of \u201cfile1.txt\u201d and \u201cfile2.txt\u201d\na) cp file.txt file2.txt new.txt\nb) cat file1.txt file2.txt > new.txt\nc) mv file[12].txt new.txt\nd) ls file1.txt file2.txt | new.txt\nView Answer\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Jru\nCreator:         Microsoft\u00ae Word 2010\nProducer:        Microsoft\u00ae Word 2010\nCreationDate:    2013-12-05T01:56:49-08\nModDate:         2013-12-05T01:56:49-08\nCustom Metadata: no\nMetadata Stream: no\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           50\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       998252 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Jru\nCreator:         Microsoft\u00ae Word 2010\nProducer:        Microsoft\u00ae Word 2010\nCreationDate:    D:20131205015649-08'00'\nModDate:         D:20131205015649-08'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           50\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       998252 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

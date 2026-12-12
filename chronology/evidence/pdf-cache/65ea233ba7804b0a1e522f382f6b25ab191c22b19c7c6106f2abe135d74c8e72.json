@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "65ea233ba7804b0a1e522f382f6b25ab191c22b19c7c6106f2abe135d74c8e72",
+  "size_bytes": 703693,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Orthodromic Infrastructure Blueprint",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-18T15:12:25-03",
+  "modification_date": "2026-07-18T15:12:25-03",
+  "raw_creation_date": "D:20260718151225-03'00'",
+  "raw_modification_date": "D:20260718151225-03'00'",
+  "pages": "410",
+  "first_page_text": "Orthodromic Infrastructure Blueprint\n  A Long-Term Architectural Specification\n          for Civil Convergence\n\n\n                   Flyxion\n             Independent Researcher\n\n\n                 July 18, 2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Orthodromic Infrastructure Blueprint\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-18T15:12:25-03\nModDate:         2026-07-18T15:12:25-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           410\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       703693 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Orthodromic Infrastructure Blueprint\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260718151225-03'00'\nModDate:         D:20260718151225-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           410\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       703693 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b2770da3b717b9b250c3900c2105a765142ae9865762a1428a60166f78355759",
+  "size_bytes": 13989649,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Causal Inference and Discovery in Python",
+  "author": "Aleksander Molak & Ajit Jaokar",
+  "subject": null,
+  "creator": "calibre 7.4.0",
+  "producer": "calibre 7.4.0",
+  "creation_date": "2024-11-12T22:40:16Z",
+  "modification_date": "2024-11-12T22:40:16Z",
+  "raw_creation_date": "D:20241112224016+00'00'",
+  "raw_modification_date": "D:20241112224016+00'00'",
+  "pages": "791",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Causal Inference and Discovery in Python\nAuthor:          Aleksander Molak & Ajit Jaokar\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    2024-11-12T22:40:16Z\nModDate:         2024-11-12T22:40:16Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           791\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       13989649 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Causal Inference and Discovery in Python\nAuthor:          Aleksander Molak & Ajit Jaokar\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    D:20241112224016+00'00'\nModDate:         D:20241112224016+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           791\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       13989649 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

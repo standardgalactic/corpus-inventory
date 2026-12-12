@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b3fa45868d0c9204585d7300173fa04916634406b7844f043dfdccb93a3fde87",
+  "size_bytes": 5432748,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Matters Computational",
+  "author": "Joerg Arndt",
+  "subject": "Algorithms",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.10",
+  "creation_date": "2010-09-07T17:44:19+02",
+  "modification_date": "2010-09-07T17:44:19+02",
+  "raw_creation_date": "D:20100907174419+02'00'",
+  "raw_modification_date": "D:20100907174419+02'00'",
+  "pages": "978",
+  "first_page_text": "Matters Computational\nIdeas, Algorithms, Source Code\n\n\n\n\n           Jo\u0308rg Arndt\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Matters Computational\nSubject:         Algorithms\nKeywords:        ideas, algorithms, source code\nAuthor:          Joerg Arndt\nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.10\nCreationDate:    2010-09-07T17:44:19+02\nModDate:         2010-09-07T17:44:19+02\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           978\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       5432748 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Matters Computational\nSubject:         Algorithms\nKeywords:        ideas, algorithms, source code\nAuthor:          Joerg Arndt\nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.10\nCreationDate:    D:20100907174419+02'00'\nModDate:         D:20100907174419+02'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           978\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       5432748 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "936dadadb57a218914fb9ec3e87a87202ff365ed8fca9888bf7d3b8270d85f60",
+  "size_bytes": 2407510,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Computer Power and Human Reason: From Judgment to Calculation",
+  "author": "Joseph Weizenbaum",
+  "subject": null,
+  "creator": "calibre 7.4.0",
+  "producer": "calibre 7.4.0",
+  "creation_date": "2025-02-09T19:20:56Z",
+  "modification_date": "2025-02-09T19:20:56Z",
+  "raw_creation_date": "D:20250209192056+00'00'",
+  "raw_modification_date": "D:20250209192056+00'00'",
+  "pages": "289",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Computer Power and Human Reason: From Judgment to Calculation\nAuthor:          Joseph Weizenbaum\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    2025-02-09T19:20:56Z\nModDate:         2025-02-09T19:20:56Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           289\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       2407510 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Computer Power and Human Reason: From Judgment to Calculation\nAuthor:          Joseph Weizenbaum\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    D:20250209192056+00'00'\nModDate:         D:20250209192056+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           289\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       2407510 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

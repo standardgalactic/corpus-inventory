@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3effdbcd3b13fdad635913890c11f437eb3761a17a3dd80598c6c1dc42d8a294",
+  "size_bytes": 20744,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.2",
+  "creation_date": "2026-10-24T11:59:13-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261024115913-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "                        0.8\n                                  dim V/N\n                                  simulated fraction of noise energy\nnoise energy retained\n\n\n\n                        0.6\n\n\n\n                        0.4\n\n\n\n                        0.2\n\n\n\n                        0.0\n                              0             20          40           60            80   100\n                                             dimension of trace span dim V (N = 128)\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    2026-10-24T11:59:13-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       388.8 x 208.8 pts\nPage rot:        0\nFile size:       20744 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    D:20261024115913-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       388.8 x 208.8 pts\nPage rot:        0\nFile size:       20744 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

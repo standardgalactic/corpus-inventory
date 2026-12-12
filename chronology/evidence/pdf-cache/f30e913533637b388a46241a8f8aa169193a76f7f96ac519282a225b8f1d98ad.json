@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f30e913533637b388a46241a8f8aa169193a76f7f96ac519282a225b8f1d98ad",
+  "size_bytes": 1905460,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Algebra, A Computational Introduction",
+  "author": "John Scherk",
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "xdvipdfmx (0.7.8)",
+  "creation_date": "2010-05-24T08:28:28-04",
+  "modification_date": null,
+  "raw_creation_date": "D:20100524082828-04'00'",
+  "raw_modification_date": null,
+  "pages": "419",
+  "first_page_text": "Algebra\nA Computational Introduction\n\n\n\nJohn Scherk\n\n\n\n\nUniversity of Toronto\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Algebra, A Computational Introduction\nAuthor:          John Scherk\nCreator:         LaTeX with hyperref package\nProducer:        xdvipdfmx (0.7.8)\nCreationDate:    2010-05-24T08:28:28-04\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           419\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1905460 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Algebra, A Computational Introduction\nAuthor:          John Scherk\nCreator:         LaTeX with hyperref package\nProducer:        xdvipdfmx (0.7.8)\nCreationDate:    D:20100524082828-04'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           419\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1905460 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

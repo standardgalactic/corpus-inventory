@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "00f2c3d2099325de9f51abed56ce77f963e8669705ea8d9701de2dba3df3f721",
+  "size_bytes": 64929,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-25T20:50:16-03",
+  "modification_date": "2026-08-25T20:50:16-03",
+  "raw_creation_date": "D:20260825205016-03'00'",
+  "raw_modification_date": "D:20260825205016-03'00'",
+  "pages": "5",
+  "first_page_text": "Interlude: Scope and Drop as\nContinuation Closure\n\n    Opening Question\n\n    When a value leaves scope, what exactly ends: the name, access to the\n    value, the value\u2019s identity, or the resources whose future it controlled?\n\n\n\n\n1. The smallest visible boundary\n\nBegin with the smallest case there is: a nested block around an ordinary\nlocal variable.\n\n{\n    let message = String::from(\"temporary\");\n    println!(\"{message}\");\n}\n// message is no longer reachable\n\n\n    Scope is the region within which a binding can participate in subsequent\ncomputation. Once the closing brace is passed, message cannot be read,\nmoved, borrowed, or mutated through that name again, no matter what the\nprogram goes on to do. It is worth being precise about what has not hap-\npened here. The binding has not been mutated; nothing about message\u2019s\nvalue changed. It has not been moved; no other name received its authority.\nIt has simply stopped being reachable, because the lexical region in which\nits name was meaningful has ended.\n\n                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-25T20:50:16-03\nModDate:         2026-08-25T20:50:16-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       64929 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260825205016-03'00'\nModDate:         D:20260825205016-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       64929 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

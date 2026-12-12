@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1c65749d9d18a176682cb07cd832f80d6cf59b21ecbaab5ef759755c15a406f0",
+  "size_bytes": 302835,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Project Map: Flyxion Research Program",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-10T18:17:09-03",
+  "modification_date": "2026-06-10T18:17:09-03",
+  "raw_creation_date": "D:20260610181709-03'00'",
+  "raw_modification_date": "D:20260610181709-03'00'",
+  "pages": "66",
+  "first_page_text": "     Project Map and Intellectual\n             Architecture\n            of the Flyxion Research Program\n\n                              Working Draft\n          The Admissibility Program: From Practice and Intuition\n          to Cosmology, Cognition, Computation, and Civilisation\n\n\n\n                                   Flyxion\n                          Independent Researcher\n                                June 10, 2026\n\n                                   Abstract\n\nThis document maps the intellectual architecture of the Flyxion research pro-\ngram as it stands at the time of writing. The program spans cosmological field\ntheory, formal ontology, cognitive architecture, memory theory, process-native\ncomputation, and civilisational geometry. Despite their apparent diversity,\nthese projects share a common organising principle: the claim that every do-\nmain of inquiry is fundamentally concerned with the maintenance, loss, restora-\ntion, and navigation of admissible transformations. This organising principle is\ncalled the Admissibility Program. The document is organised in three parts.\nPart I traces the origins of the program from direct practical engagement with\nconstruction, repair, and physical restoration through the convergence of core\nintuitions into formal frameworks. Part II presents the current architecture as a\nfive-layer structure: practice and embodied knowledge, core intuitions, theo-\nretical frameworks, formalization programs, and domain applications. Part III\nsurveys the major open problems whose resolution would most significantly\nadvance the program. An appendix provides a framework-by-framework refer-\nence guide following a common template.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Project Map: Flyxion Research Program\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-10T18:17:09-03\nModDate:         2026-06-10T18:17:09-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           66\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       302835 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Project Map: Flyxion Research Program\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260610181709-03'00'\nModDate:         D:20260610181709-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           66\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       302835 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ce8140e97b4ba0754f6b35e2d053c33f4c8341a14484989e31384f7d79a845e8",
+  "size_bytes": 318827,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-03-30T16:58:38-03",
+  "modification_date": "2026-03-30T16:58:38-03",
+  "raw_creation_date": "D:20260330165838-03'00'",
+  "raw_modification_date": "D:20260330165838-03'00'",
+  "pages": "38",
+  "first_page_text": "                         Plenum Amplitudes\n Deriving Amplituhedra, Associahedra, Cosmohedra, and Waterhedra\n                 from RSVP, KES, and Spherepop\n\n                                       Flyxion\n\n                             Independent Researcher\n                                   March 30, 2026\n\n\n                                       Abstract\n    We demonstrate that the family of positive geometries introduced by Arkani-Hamed\nand collaborators\u2014the associahedron, the amplituhedron, the cosmohedron, and the\nrecently conjectured waterhedra\u2014arise naturally and necessarily from three indepen-\ndently motivated theoretical frameworks: the Relativistic Scalar-Vector Plenum (RSVP),\nthe Kinetic-Event Synthesis (KES), and the Spherepop event calculus. The argument pro-\nceeds in two stages. First, we establish precise derivations: the RSVP scalar constraint-\ndensity field \u03a6 generates the associahedron as a constraint polytope; the KES possibility\nspace \u2126t and event history Ht jointly define a canonical differential form on kine-\nmatic space; the Spherepop log functor extends the cosmohedron\u2019s face poset to an\nordered categorical structure; and the RSVP velocity field restricted to one spatial di-\nmension generates the waterhedra. Second, and more fundamentally, we establish a\nduality between two modes of replacing spacetime. Arkani-Hamed replaces it with a\nstatic positive geometry whose boundaries encode all physical consistency conditions;\nRSVP/KES/Spherepop replace it with irreversible constraint dynamics whose histories\ndefine all physical structure. These are not the same constraint\u2014positivity governs\nallowed configurations while irreversibility governs allowed transitions\u2014but they are\ndual: the positive geometry is an object and the history category is its morphism struc-\nture. The central result of this paper, Theorem 0.42, establishes an equivalence between\nconstraint-driven history systems and positive geometries, showing that positive ge-\nometries are the invariant objects of irreversible constraint dynamics: the geometry is\nnot assumed but derived as the closure of admissible histories. The most consequential\nimplication is that scattering amplitudes are the zero-entropy limit of a more general\nentropy-weighted history measure, with the full RSVP thermodynamic theory pro-\nviding the deformation parameter. The unifying principle is that combinatorics is the\nresidue of irreversibility: when spacetime and its metric are absent, what remains in\nany history-first ontology is precisely the positivity and boundary stratification that\ncharacterises these geometric objects.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-03-30T16:58:38-03\nModDate:         2026-03-30T16:58:38-03\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       318827 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260330165838-03'00'\nModDate:         D:20260330165838-03'00'\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       318827 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

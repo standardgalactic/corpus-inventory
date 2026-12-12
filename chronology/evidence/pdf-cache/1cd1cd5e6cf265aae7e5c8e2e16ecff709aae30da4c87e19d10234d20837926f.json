@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1cd1cd5e6cf265aae7e5c8e2e16ecff709aae30da4c87e19d10234d20837926f",
+  "size_bytes": 651148,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-26T03:06:49-04",
+  "modification_date": "2026-11-26T03:06:49-04",
+  "raw_creation_date": "D:20261126030649-04'00'",
+  "raw_modification_date": "D:20261126030649-04'00'",
+  "pages": "34",
+  "first_page_text": "                       The Ecology of Neoteny\n Protected Time, Developmental Freedom, and the Architecture of\n                                         Care\n\n                                       Flyxion\n\n                                  November 2026\n\n\n                                       Abstract\n\n     Human beings remain open to learning for an unusually long time, and\n     that openness is paid for by other people. This monograph examines how\n     a civilisation can sustain prolonged intellectual and emotional development\n     without turning the dependency it requires into an instrument of surveillance,\n     extraction, or obedience. It distinguishes the preservation of exploratory\n     plasticity from infantilisation and from the appropriation of others\u2019 productive\n     time, and it treats protected time as the scarce resource through which\n     development is distributed. It argues that exceptional achievement observed\n     under exceptional conditions cannot by itself justify reserving those conditions\n     for a few, that institutions should be judged by which futures they remove\n     and which they create, and that a sanctuary for inquiry must limit the\n     consequences of provisional thought as well as its material costs. Formal\n     results are confined to places where the quantities can be defined, including\n     the value of uninterrupted time, the costs of dispersed support, the diffusion\n     of rewards, and the stability of adaptive rules; a small simulation does not\n     support the density correction it tests. It further separates the capacity to\n     communicate from the capacity to observe, and the justification of collecting\n     information from the warrant for inferences drawn from it and the authority to\n     act on them. It closes by considering how an account of this kind, and anyone\n     advancing it without institutional shelter, remains exposed to suppression and\n     absorption.\n\n\n\nKeywords: neoteny; developmental ecology; protected time; care; institutions;\ncognitive sanctuary; exploration; steady-state economics\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-26T03:06:49-04\nModDate:         2026-11-26T03:06:49-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       651148 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261126030649-04'00'\nModDate:         D:20261126030649-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       651148 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a899554740ca145143518e2aad16eac776f2a02f28c9e189e734b64c5643b858",
+  "size_bytes": 163038,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-19T13:11:13-03",
+  "modification_date": "2026-04-19T13:11:13-03",
+  "raw_creation_date": "D:20260419131113-03'00'",
+  "raw_modification_date": "D:20260419131113-03'00'",
+  "pages": "19",
+  "first_page_text": "         The Extraction Attractor\n           Structural Convergence Across War Economy,\n           Platform Labor, and Cognitive Infrastructure\n\n                                       Flyxion\n                              Independent Researcher\n                                     April 2026\n\n\n\n\n           The real product of austerity is not fiscal balance.\n           It is the stabilization of a social order.\n                               Clara E. Mattei, The Capital Order (2022)\n\n\n\n\n                                      Abstract\n\nAcross domains as apparently distinct as weapons procurement, freelance labor\nplatforms, social media identity systems, and AI tooling, a common behavioral\nsignature recurs: systems that begin by generating value for participants gradually\nreorganize around the control of access to participation itself. This essay argues that\nthis convergence is not coincidental, nor is it the product of central coordination.\nIt is the signature of a shared attractor in a competitive environment governed by a\nsmall set of structural pressures \u2014 the monetization of access, the amplification of\nuncertainty, and the conversion of participation into extractable revenue streams.\nDrawing on Clara Mattei\u2019s analysis of austerity as social stabilization, Cory Doc-\ntorow\u2019s account of platform enshittification, and field-theoretic concepts from the\nRSVP framework, the essay proposes that once a platform or institution crosses a\nthreshold of scale and dependency, it undergoes a phase transition from value pro-\nduction to access control. The implications for cognitive infrastructure, including\nAI systems, are considered.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-19T13:11:13-03\nModDate:         2026-04-19T13:11:13-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       163038 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260419131113-03'00'\nModDate:         D:20260419131113-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       163038 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

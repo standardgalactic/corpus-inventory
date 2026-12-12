@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3a3862ccb5a32bc2026d5fb259211b10f45860b583b872bed71fe77e0bbe9ff3",
+  "size_bytes": 289011,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-20T22:02:13-04",
+  "modification_date": "2026-11-20T22:02:13-04",
+  "raw_creation_date": "D:20261120220213-04'00'",
+  "raw_modification_date": "D:20261120220213-04'00'",
+  "pages": "16",
+  "first_page_text": "      Compressed Records and the Queries They Can Answer:\n       Forwarding Tables, Deadline Counters and Event Lists\n\n                                               Flyxion\n                                        Independent Researcher\n\n                                           November 2026\n\n\n                                               Abstract\n\n     Systems with limited memory, bandwidth and trust keep compressed records of what they\n     observe and answer later questions from the records alone. Whether a record is adequate\n     depends on which questions will be asked, which observations can occur, and how the answers\n     will be checked, and claims of adequacy that omit these are routinely over-broad. This essay\n     states the adequacy condition as sufficiency of a representation for a family of queries, with\n     an exact form (every query factors through the representation) and an approximate form (a\n     stated tolerance), and gives two executable tools: a search for a refuting pair of observations\n     and a check of a proposed factoring function. The formulation is applied to forwarding tables,\n     deadline counters on a wrapping clock, threshold-crossing event lists of synthetic signals, a\n     recorded arrhythmia excerpt, a second recording with two simultaneous channels, a noise-\n     stress database with annotated beats and graded real noise, and manipulations designed\n     against the detectors. Exact results include a characterization of when residues of a wrapping\n     clock decide validity and a bound on reclamation work for safe expiry. Measured results show\n     that aggregation preserves lookup but not lookup after withdrawal, that event lists reproduce\n     interval statistics at about one two-hundredth of the storage until in-band noise pollutes them\n     silently, that timing between channels is a far more sensitive carrier of evidence than timing\n     within one, and that a ramp spreads a delay below the rate a level detector can see. The\n     conclusion distinguishes sufficiency of a record from the reliability of the evidence it holds,\n     and gives a reporting standard for claims of either.\n\n\n\nKeywords: representation sufficiency; query families; forwarding tables; deadline counters;\nevent lists; timing evidence; noise robustness; adversarial manipulation\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-20T22:02:13-04\nModDate:         2026-11-20T22:02:13-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       289011 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261120220213-04'00'\nModDate:         D:20261120220213-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       289011 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a0e0c91945e80e6691055b56fb36e7f1b0aafd5a30f8003184b29b43ac3051d4",
+  "size_bytes": 28390,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:33-03",
+  "modification_date": "2026-08-29T14:07:33-03",
+  "raw_creation_date": "D:20260829140733-03'00'",
+  "raw_modification_date": "D:20260829140733-03'00'",
+  "pages": "3",
+  "first_page_text": "A Self-Assessment: Lightweight Skeletons, Mercury Batteries, Solar\n                Slingshots, and Magnetic Floors\n                                                 Flyxion\n                                         Independent Researcher\n\n\n\n                                                 Abstract\n         This paper closes the present series with a self-directed audit rather than a survey of a\n     third party\u2019s claim, applying the same evidentiary standard used throughout to four proposals\n     circulated informally within the author\u2019s own broader speculative program: replacing human\n     bone with lightweight metal incorporating hydrogen or helium gas cells to reduce body weight;\n     establishing a battery manufacturing base on the premise of abundant mercury supply; using\n     a heat-shielded close solar approach as a gravitational slingshot to reach the outer planets and\n     other stars more quickly; and propelling a craft\u2019s internal compartments using electromagnets\n     repelled by magnets embedded in the floor. Each proposal is evaluated on its own physical\n     merits, with credit given where the underlying physics is genuinely sound and clear identification\n     of where it is not.\n\n\n1   Introduction\nA series built around auditing other people\u2019s antigravity, over-unity, and free-energy proposals\nowes its own speculative program the same treatment, and four proposals recur in that program\nwith enough regularity to warrant the same evidentiary standard applied to Podkletnov, the Em-\nDrive, and the rest of this series: a lightweight metal skeleton incorporating buoyant gas cells, a\nmercury-based battery manufacturing base, a close solar approach used as a gravitational sling-\nshot toward the outer solar system and beyond, and an internal magnetic propulsion scheme using\nfloor-embedded magnets. They are addressed here in ascending order of how well they survive the\naudit.\n\n\n2   The Magnetic Floor Propulsion Scheme\nThe proposal that a craft\u2019s internal compartments, or the craft itself, could be propelled by electro-\nmagnets aboard the craft repelling against magnets embedded in the craft\u2019s own floor is the proposal\nin this set that most directly reproduces the closed-system momentum objection addressed at length\nelsewhere in this series regarding the Dean Drive and the Perendev motor: if the floor magnets are\npart of the same craft as the propelled object, the interaction is entirely internal, and Newton\u2019s\nthird law guarantees the forces on the craft and on the propelled mass are equal and opposite,\nsumming to zero net motion of the craft\u2019s own center of mass regardless of how the magnets are ar-\nranged or timed. The scheme does have a genuine and useful application, however, once its scope is\ncorrected: moving objects or personnel within a stationary or already-moving craft, a maglev-style\ninternal transport system, is an entirely conventional and well precedented application of electro-\nmagnetic repulsion, and the proposal\u2019s magnetic-floor mechanism is better understood as a design\nfor internal cargo or crew movement than as a propulsion source for the craft as a whole.\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:33-03\nModDate:         2026-08-29T14:07:33-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28390 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140733-03'00'\nModDate:         D:20260829140733-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28390 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "22c199d36ad320d6fec3daa689931dfa0984aae9a8ee9c7dec01aefcd9199a99",
+  "size_bytes": 4794754,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": null,
+  "producer": "jsPDF 2.3.1",
+  "creation_date": "2024-07-29T10:18:36-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20240729101836-03'00'",
+  "raw_modification_date": null,
+  "pages": "7",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Producer:        jsPDF 2.3.1\nCreationDate:    2024-07-29T10:18:36-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       4794754 bytes\nOptimized:       no\nPDF version:     1.3\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Producer:        jsPDF 2.3.1\nCreationDate:    D:20240729101836-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       4794754 bytes\nOptimized:       no\nPDF version:     1.3\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

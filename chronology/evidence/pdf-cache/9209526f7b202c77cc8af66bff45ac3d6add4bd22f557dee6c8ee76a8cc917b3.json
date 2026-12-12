@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9209526f7b202c77cc8af66bff45ac3d6add4bd22f557dee6c8ee76a8cc917b3",
+  "size_bytes": 343524,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-28T15:07:08-03",
+  "modification_date": "2026-10-28T15:07:08-03",
+  "raw_creation_date": "D:20261028150708-03'00'",
+  "raw_modification_date": "D:20261028150708-03'00'",
+  "pages": "25",
+  "first_page_text": "   Common Decency and the Segmented Self:\nLiberal Doubling, Reciprocity, and the Limits of a\n               Conservative Left\n                                      Flyxion\n                           Independent Researcher\n\n                                  October 2026\n\n\n                                      Abstract\n\n  Jean-Claude Mich\u00e9a argues that economic liberalism and cultural liberalism are\n  two expressions of a single philosophical project, and that the second prepares\n  individuals for the first by dissolving the inherited obligations that would other-\n  wise resist the extension of the price form. The argument has recently reached\n  a wide English-language audience through a long, informal video lecture whose\n  treatment of Mich\u00e9a mixes his anthropological claims with the lecturer\u2019s own\n  polemical vocabulary. This essay separates those layers and examines each in\n  turn, drawing on sociology, moral and social psychology, political theory, and\n  literary theory. It distinguishes three propositions that the doubling thesis\n  tends to run together: that capitalism can accommodate cultural reform, that\n  it can commodify the identities and relationships associated with reform, and\n  that cultural reform is causally necessary to capitalist expansion. The first two\n  are well supported. The third is not established by the lecture, and the sym-\n  metry of the market\u2019s treatment of tradition and emancipation weighs against\n  it, although that symmetry leaves open historically specific causal relations,\n  which require case-by-case study. What survives is a general claim about rep-\n  resentations that come to substitute for the objects they describe, a mechanism\n  that links Orwell\u2019s prefabricated phrases, Hacking\u2019s looping classifications, and\n  the market projection of relationships onto prices. The essay states a formal\n  criterion of viable continuation, with an explicit time horizon, a threshold of\n\n                                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-28T15:07:08-03\nModDate:         2026-10-28T15:07:08-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       343524 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261028150708-03'00'\nModDate:         D:20261028150708-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       343524 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

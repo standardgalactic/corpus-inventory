@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1748e6c48bb01128af690fc67d08274f1b1cf7146a76b4173bddadadb9032ae8",
+  "size_bytes": 31869,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2026.09.01:1126",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-09-01T11:26:09Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260901112609-00'00'",
+  "raw_modification_date": null,
+  "pages": "15",
+  "first_page_text": "            SPROLL 08\n\n    When Are They Equal?\n\n\n\n\n           The Sproll Curriculum\nCycle I: Pops \u2014 Things, Differences, and Counting\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2026.09.01:1126\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-09-01T11:26:09Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       31869 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2026.09.01:1126\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20260901112609-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       31869 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

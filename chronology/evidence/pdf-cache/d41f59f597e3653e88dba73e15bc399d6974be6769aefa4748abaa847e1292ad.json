@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d41f59f597e3653e88dba73e15bc399d6974be6769aefa4748abaa847e1292ad",
+  "size_bytes": 364765,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-11T14:10:31-03",
+  "modification_date": "2026-10-11T14:10:31-03",
+  "raw_creation_date": "D:20261011141031-03'00'",
+  "raw_modification_date": "D:20261011141031-03'00'",
+  "pages": "40",
+  "first_page_text": "                          Continuous Microsurgery\n                   The Ethics of Never Putting the Knife Down\n\n\n                                       Flyxion\n                                Independent Researcher\n\n                                       October 2026\n\n\n                                          Abstract\n\nMedical ethics ordinarily evaluates an intervention: whether it is indicated, whether the\npatient consented, whether its expected benefit exceeds its expected harm. That unit of\nanalysis suits episodic medicine, in which a treatment has a beginning and an end. It\nsuits poorly a hypothetical regime, called here continuous microsurgery, in which small,\nfrequent, individually low-risk interventions maintain the body indefinitely and no endpoint\nis presumed. The regime is considered in its longevity form, in which survival is extended\nnot by a single cure for aging but by progressively replacing the body\u2019s dependence on\nits original anatomical configuration, through a distributed auxiliary organ, an alternative\nmetabolic interface, continuous skeletal adjustment, and autonomous tissue repair. The\nthesis is that such a regime is not ethically distinctive because it subjects the body to\nperpetual modification, but because an indefinite sequence of beneficial interventions can\ntransform the conditions under which later interventions are chosen, so that the ethical unit\nof analysis is the trajectory and not the intervention. The essay develops this claim with a\nlongitudinal decision model and a set of propositions with proofs. Each of the four proposed\nsystems imposes a quantitative constraint: redundancy in a distributed organ extends\nunmaintained viability only logarithmically and is bounded by common-cause failure, an\nadult metabolic interface can be caught in a trap in which light use worsens balance because\nit accelerates atrophy of native clearance, skeletal adjustment is limited by the least tolerant\ntissue and returns more slowly than it advances, and repair agents have a damage floor\nbelow which they do net harm. A rule that depends only on the current physiological\nstate cannot enforce a constraint that distinguishes histories ending in the same state. The\naccumulated probability of a complication is coupled to the life gained, so it cannot by\nitself count against a life-extending regime, and the comparison class is fixed by competing\nrisks. The option to discontinue has a price, the expected capped regret of the patient\u2019s\nlater self, whose price per unit of lock-in is greatest for the first increments. Dependence\nratchets when institutional state accumulates, and a criterion based on falling per-step risk\ncan authorize steps whose cumulative net value is negative. In a damage-balance model of\nlongevity by reconstruction, and conditional on a use-dependent atrophy mechanism that\nis assumed and not established, atrophy of the body\u2019s own repair raises the maintenance\nload needed to hold a damage level and shortens the grace period after support is lost,\nand together with institutional lock-in this defines horizons after which first the loss of the\npresent supplier, and later any unsupported survival, can no longer be survived, and these\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-11T14:10:31-03\nModDate:         2026-10-11T14:10:31-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           40\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       364765 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261011141031-03'00'\nModDate:         D:20261011141031-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           40\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       364765 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

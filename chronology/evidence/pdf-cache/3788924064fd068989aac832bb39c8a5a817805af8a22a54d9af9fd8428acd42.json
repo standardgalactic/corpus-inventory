@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3788924064fd068989aac832bb39c8a5a817805af8a22a54d9af9fd8428acd42",
+  "size_bytes": 122299,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20210609)",
+  "creation_date": "2025-09-22T18:53:26-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20250922185326-02'00'",
+  "raw_modification_date": null,
+  "pages": "18",
+  "first_page_text": " From RSVP Field Dynamics to TAG Multi-Agent\n                 Hierarchies\n                                      Flyxion\n\n                              September 22, 2025\n\n\n                                     Abstract\n          Hierarchical organization is fundamental to intelligent behavior in\n      both biological and artificial systems, yet current approaches to multi-\n      agent reinforcement learning (MARL) struggle with scalability and sta-\n      bility. Recent work on TAG introduces a decentralized framework for\n      constructing arbitrarily deep agent hierarchies via the LevelEnv ab-\n      straction, but lacks a unifying theoretical foundation. In this paper we\n      embed TAG within the Relativistic Scalar\u2013Vector Plenum (RSVP),\n      a field-theoretic framework where scalar density (\u03a6), vector flow (v),\n      and entropy flux (S) jointly govern system dynamics. We show that\n      LevelEnv corresponds to a boundary compression of RSVP fields, es-\n      tablishing TAG as a concrete instantiation of RSVP dynamics. This\n      embedding yields new predictive laws: (i) conservation principles un-\n      der symmetry, (ii) entropy production as a bound on stability, (iii) a\n      depth\u2013compression scaling law for hierarchy e\ufb00iciency, and (iv) inter-\n      face tightness as a transfer criterion. Each law translates into empirical\n      protocols for MARL benchmarks, enabling falsifiable tests that go be-\n      yond notational generalization. By linking MARL to thermodynamic\n      and categorical perspectives, our work advances both the design of scal-\n      able multi-agent systems and the development of RSVP as a predictive\n      unifying theory.\n\n\n1    Introduction\nModern research confronts a dual scaling problem. On one hand, inter-\ndisciplinary scaling arises because progress on complex questions\u2014such\nas intelligence, coordination, and emergence\u2014requires integrating insights\nfrom physics, computer science, neuroscience, mathematics, and philoso-\nphy. Each field develops its own models, languages, and benchmarks, and\nthe combinatorial explosion of cross-disciplinary dependencies makes syn-\nthesis increasingly intractable. On the other hand, intra-subject scaling\nmanifests within each discipline itself: specialized subfields proliferate, pro-\nducing exponentially growing parameter spaces, technical vocabularies, and\ninternal models that resist unification. As a result, researchers often master\n\n                                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20210609)\nCreationDate:    2025-09-22T18:53:26-02\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       122299 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20210609)\nCreationDate:    D:20250922185326-02'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       122299 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

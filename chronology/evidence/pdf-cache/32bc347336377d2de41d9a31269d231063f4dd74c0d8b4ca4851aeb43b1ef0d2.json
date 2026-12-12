@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "32bc347336377d2de41d9a31269d231063f4dd74c0d8b4ca4851aeb43b1ef0d2",
+  "size_bytes": 26480,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-06-12T13:10:27Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250612131027-00'00'",
+  "raw_modification_date": null,
+  "pages": "3",
+  "first_page_text": "    Vertical Inversion of Suburban Infrastructure:\n Ecological Reclamation via Rooftop Transit Systems\n\n\n                                       June 2025\n\n                                           Abstract\n         Contemporary suburban landscapes, dominated by car-centric infrastructure,\n     contribute to ecological degradation through impermeable surfaces and fragmented\n     habitats. This paper proposes the Cattail Republic, a novel urban design frame-\n     work that inverts traditional suburban planning by elevating mobility to reinforced\n     rooftop thoroughfares, restoring ground-level ecosystems, and integrating biolog-\n     ically inspired infrastructure. Key components include living roofs, cattail-based\n     wetland buffers, multi-legged stilt-walking vehicles for maintenance, and ribbon-\n     clad colossi for temporary structural repair. Through parametric modeling, ecolog-\n     ical engineering, and bioinspired robotics, this framework offers a scalable model\n     for ecotopian urbanism. A pilot retrofit of a 9-block suburban grid is outlined,\n     with research opportunities in architecture, ecological engineering, robotics, and\n     material science.\n\n\n1    Background\nSuburban sprawl, characterized by extensive road networks and parking lots, has led\nto significant environmental challenges, including increased stormwater runoff, urban\nheat islands, and loss of biodiversity [? ]. Recent urban design paradigms advocate for\necological integration and reduced automobile dependency [? ]. The Cattail Republic\nreimagines suburban infrastructure by vertically reorganizing urban functions: elevating\ntransit to rooftops, restoring ground-level ecosystems, and introducing liminal wetland\nzones for ecological and social mediation. Inspired by the historical concept of Potemkin\nfacades, this framework creates a living fiction that prioritizes ecological vitality over\naesthetic deception.\n\n\n2    Methodology\nThe proposed methodology combines architectural design, ecological engineering, and\nbioinspired robotics to implement the Cattail Republic framework.\n\n2.1 Rooftop Transit Plane\n\u2022 Structural Reinforcement: Rooftops are elevated to a standardized transit plane using\n  lightweight materials (e.g., carbon-fiber trusses, bio-epoxy composites). Parametric\n  modeling in Rhino/Grasshopper ensures structural integrity under dynamic loads.\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-06-12T13:10:27Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       26480 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250612131027-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       26480 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ccad8291f48ea4906fa0d4723e8913254bd6c6dd076cece11bab39cf49630574",
+  "size_bytes": 418301,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-16T18:30:41-03",
+  "modification_date": "2026-10-16T18:30:41-03",
+  "raw_creation_date": "D:20261016183041-03'00'",
+  "raw_modification_date": "D:20261016183041-03'00'",
+  "pages": "52",
+  "first_page_text": "The Publication Decision in the Calculus of Constructions:\n    Rebound Effects, Gamed Proxies, and a Hypothesis That Remains Unproved\n\n                                           Flyxion\n                                    Independent Researcher\n\n                                           October 2026\n\n\n                                              Abstract\n     Two recent essays describe a procedure for drawing sources from a large corpus, propos-\n     ing an argument from them, and developing the argument under recorded obligations.\n     The question of whether to publish them was debated informally in a third essay, which\n     left the matter open. The present essay formalizes the question. It states the hypothesis\n     H that publishing the two essays is warranted, develops a dependent type theory in the\n     style of the calculus of inductive constructions together with a small process algebra in the\n     style of SpherePOP, and proves a sequence of lemmas and theorems about the rebound\n     effect named for Jevons, about proxies that are gamed in the manner described by Good-\n     hart, about the counting of combinations, about the case for analyzing even unlikely risks,\n     about dependence on a provider that hosts the author\u2019s identity and repositories, about\n     the meaning of a contribution count, about the independence of the hypothesis from the\n     stated axioms, and about the self-endorsing sentences of L\u00f6b. None of these results proves\n     H. None of them proves the negation of H. The essay proves instead that H is equivalent,\n     under its own axioms, to a conjunction of three editorial conditions, each of which is an\n     atomic proposition the axioms do not decide, and it states this fact in every section so\n     that no reader mistakes the formal apparatus for a verdict. The formal development has\n     not been mechanically checked, and every theorem in the accompanying proof-assistant\n     listing is closed with the command Admitted. The satire, to the extent that there is any,\n     consists of the apparatus being larger than the conclusion it supports.\n\n\n1   The Hypothesis and Its Obstacles\nTwo essays exist in draft. The first, on the recombination of a corpus of several hundred essays\ninto briefs for new ones, counts the unordered pairs and triples of the corpus, specifies a short\ngenerator that samples them, and argues that the count measures the corpus\u2019s capacity for\njuxtaposition and not its capacity to yield essays. The second specifies the pipeline around the\ngenerator: four independent organizations of the corpus, a staged sequence of role prompts to\none local model, a coordinating decision on readiness, and composition accepted by a ledger\nof obligations and not by a score. Neither essay reports a measured result. The generator\u2019s\ncall to the local model has not been exercised in the environment where it was written, and\nthe worked example is an editorial one.\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-16T18:30:41-03\nModDate:         2026-10-16T18:30:41-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           52\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       418301 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261016183041-03'00'\nModDate:         D:20261016183041-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           52\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       418301 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

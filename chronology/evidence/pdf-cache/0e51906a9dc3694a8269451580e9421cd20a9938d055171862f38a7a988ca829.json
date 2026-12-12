@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0e51906a9dc3694a8269451580e9421cd20a9938d055171862f38a7a988ca829",
+  "size_bytes": 198651,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-30T17:59:25-03",
+  "modification_date": "2026-09-30T17:59:25-03",
+  "raw_creation_date": "D:20260930175925-03'00'",
+  "raw_modification_date": "D:20260930175925-03'00'",
+  "pages": "8",
+  "first_page_text": "                               The Consensus Engine\n\n                                            Flyxion\n                                     Independent Researcher\n\n\n                                      30 September 2026\n\n\n                                            Abstract\n\n     The Consensus Engine stores a sentence if and only if more than half of the respondents\n     who answered say that it is true. It stores nothing else, which its Office of Settled\n     Questions regards as its chief economy. This report follows the Engine through its\n     first fourteen years and its ten standing committees, and records what each committee\n     decided and what the decisions left behind. The Engine, the Office, the committees,\n     the sentences and every number other than plain arithmetic are invented, and nothing\n     here describes any real system or person. The failures that accumulate are nonetheless\n     of four familiar kinds, concerning units, scope, negation and scalar status, and the last\n     section restates them in the terms of the monograph Adversaria: A Specification for a\n     Public Claim Graph. The thesis, which the Engine confirmed at its own expense, is that\n     a system which stores only what a majority says is true will eventually store nothing it\n     can explain.\n\n\n\n1    The principle of storage\n\nThe founding document of the Engine is one paragraph long and is reproduced here in full.\n\u201cA sentence is entered in the Engine if more than half of those who answer agree that it\nis true. It is then Settled. A sentence that fails this test is not entered. Nothing else is\nentered.\u201d\nThe merits of the arrangement were stated at the opening ceremony. The record of each\nsentence is a string and a tally, two fields, so that the Engine has no schema to maintain.\nThere is no need to store reasons, since a sentence that most people believe has, by that fact,\nreasons enough. There is no need to store the limits of a sentence, since a sentence Settled\nis Settled. And there is no need to store falsehoods at all, since they are precisely what is\nnot Settled. Visitors to the Office were told that the Engine had the smallest footprint of\nany knowledge system in existence, which was true, and that it never contradicted itself,\nwhich was not checked.\nThe Office\u2019s glossary defines \u201cSettled\u201d as follows: that someone has accepted the sentence;\nthat the sentence follows from what is already known; and that most respondents agree. A\npoll on which of the three senses was intended closed at 34, 33 and 33, and the glossary\nentry was amended to read \u201cSettled: see above.\u201d\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-30T17:59:25-03\nModDate:         2026-09-30T17:59:25-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       198651 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260930175925-03'00'\nModDate:         D:20260930175925-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       198651 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

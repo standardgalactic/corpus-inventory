@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f4965ab5b62a80de971f8eb9effb6d17a93bda27821033e48c38523247b33b91",
+  "size_bytes": 28530,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.2",
+  "creation_date": "2026-10-04T16:31:49-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261004163149-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "Enterobacteriaceae richness (rank score             Pooled R=0.19; within-cohort R about 0                                         True null; cohort share of variance 0.3\n                                           4\n                                                                                                                             0.4\n\n\n\n\n                                                                                                 naive test rejection rate\n                                           2\n                                                                                                                             0.3\n\n\n                                           0                                                                                 0.2\n\n\n                                          \u22122                                                                                 0.1\n\n\n                                                                                                                             0.0\n                                               \u22123    \u22122      \u22121      0      1         2      3                                     4 cohorts                  9 cohorts\n                                                           S. copri (rank score)\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    2026-10-04T16:31:49-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       518.4 x 201.6 pts\nPage rot:        0\nFile size:       28530 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    D:20261004163149-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       518.4 x 201.6 pts\nPage rot:        0\nFile size:       28530 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

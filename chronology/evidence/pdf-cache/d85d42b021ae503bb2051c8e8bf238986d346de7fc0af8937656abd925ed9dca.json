@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d85d42b021ae503bb2051c8e8bf238986d346de7fc0af8937656abd925ed9dca",
+  "size_bytes": 237495,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-30T16:51:24-03",
+  "modification_date": "2026-09-30T16:51:24-03",
+  "raw_creation_date": "D:20260930165124-03'00'",
+  "raw_modification_date": "D:20260930165124-03'00'",
+  "pages": "10",
+  "first_page_text": "                               No Scalar, No Problem\n\n\n\n                                             Flyxion\n                                      Independent Researcher\n\n                                      30 September 2026\n\n\n                                             Abstract\n      A record of argued claims can attach to each claim a vector of separate status compo-\n      nents, such as the kinds of evidence, the number of independent replication families, the\n      strength of causal identi\u001ccation, coverage and the number of unresolved defeaters. Co-\n      ordinatewise dominance is then a preorder on statuses, and it is not total. We state the\n      elementary order theory that follows and draw the consequences for scalar summaries.\n      A monotone scalar always exists; for every incomparable pair there are monotone scalars\n      that order it in each direction; and a scalar represents dominance exactly when domi-\n      nance is total. A weighted sum settles an incomparable pair in a way that depends on\n      the weights, and can fail to select a claim that nothing dominates. The set of undom-\n      inated claims (the frontier) is nonempty and covers every claim, and it is exactly the\n      set of claims that some monotone scalar ranks \u001crst, a statement we prove as a small\n      extension of the source. Finally, statuses depend on the evaluation policy, so the status\n      of a claim is indexed by policies, and robust dominance across a family of policies is\n      again a preorder with no more comparabilities than any single policy. All results are\n      \u001cnite and elementary. The results on the preorder, the scalar theorem, weights, the\n      frontier and indexed status are those of Chapter 12 of the monograph Adversaria: A\n      Speci\u001ccation for a Public Claim Graph, restated with proofs; the maximizer theorem\n      and two sharpenings are marked as extensions.\n\n\n1    Scope of the note\n\nThe speci\u001ccation of a public claim graph refuses to de\u001cne a score of standing for a claim. The\nprose case for that refusal is made elsewhere. This note is the theorem-forward companion: it\nstates the de\u001cnitions, proves each result in full, marks what is classical and what is speci\u001cc to\nthe status vector, and says what is not shown. Nothing here depends on the argumentation\nsemantics beyond the fact that a status is computed from labels under a policy; Section 2\nisolates exactly what is used.\n\nThe results, in the order they are proved:\n\n(R1) Dominance on status vectors is a preorder, and it has incomparable pairs (Section 2).\n(R2) Scalar inadequacy: monotone scalars exist, every incomparable pair can be ordered\n      either way by a monotone scalar, and a scalar represents dominance if and only if\n      dominance is total (Section 3).\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-30T16:51:24-03\nModDate:         2026-09-30T16:51:24-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       237495 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260930165124-03'00'\nModDate:         D:20260930165124-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       237495 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

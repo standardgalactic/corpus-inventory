@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "421bbef3561403cfbe677317e5c9f3c8ac2bf2c7585917887ca03c04c64c2cae",
+  "size_bytes": 179070,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-09T00:28:07-03",
+  "modification_date": "2026-10-09T00:28:07-03",
+  "raw_creation_date": "D:20261009002807-03'00'",
+  "raw_modification_date": "D:20261009002807-03'00'",
+  "pages": "20",
+  "first_page_text": "                    Deliberate Ignorance and the Law:\n    Where Philosophical and Doctrinal Willful Blindness\n                                            Diverge\n\n                                           Flyxion\n                                    Independent Researcher\n\n                                           October 2026\n\n\n                                               Abstract\n\n     Willful blindness in the criminal law and deliberate ignorance in a philosophical account\n     of responsibility are not the same concept, and treating them as interchangeable obscures\n     what each can do. This paper sets the doctrine as stated by the United States Supreme\n     Court in Global-Tech Appliances v. SEB and by the Supreme Court of Canada in Sansregret,\n     Jorgensen, and Briscoe against a framework in which responsibility attaches to the admissi-\n     ble acquisition of information. It distinguishes three layers that discussions of the subject\n     tend to run together: philosophical responsibility for the establishment of an informational\n     domain, the legal knowledge requirements that substitute willful blindness for knowledge,\n     and the evidentiary standards by which a deliberate avoidance is proved. It shows that the\n     subjective suspicion required by the doctrine and the evidential indication on which the\n     philosophical account relies are logically independent, so that neither implies the other, and\n     that the law\u2019s exclusion of negligence corresponds to a division of labor between doctrines\n     that the philosophical account unifies. It formalizes the difference among recklessness,\n     negligence, and willful blindness through the two stages of a decision, analyzes the partial\n     or sham inquiry that Canadian and American cases treat differently, and considers orga-\n     nizations, where the philosophical notion of institutional ignorance without individual\n     blindness meets statutory rules of attribution. Authorities are marked according to whether\n     their text was read directly or only through secondary sources, and the paper offers no\n     legal advice.\n\n\n\n1   Introduction\n\nThe phrase willful blindness is used in at least three ways, and the differences among them\nare easy to lose. It names a philosophical failure, that of an agent who arranges not to learn\nwhat the agent suspects would be unwelcome. It names a legal device, a rule that substitutes\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-09T00:28:07-03\nModDate:         2026-10-09T00:28:07-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       179070 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261009002807-03'00'\nModDate:         D:20261009002807-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       179070 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

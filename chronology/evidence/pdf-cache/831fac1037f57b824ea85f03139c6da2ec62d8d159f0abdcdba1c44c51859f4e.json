@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "831fac1037f57b824ea85f03139c6da2ec62d8d159f0abdcdba1c44c51859f4e",
+  "size_bytes": 76106,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-11-02T14:33:29-04",
+  "modification_date": "2026-11-02T14:33:29-04",
+  "raw_creation_date": "D:20261102143329-04'00'",
+  "raw_modification_date": "D:20261102143329-04'00'",
+  "pages": "3",
+  "first_page_text": "A Feasibility Study Is Not a Discovery: Boeing\u2019s GRASP Program\n              and the Antigravity Rumor It Generated\n                                                     Flyxion\n                                              Independent Researcher\n\n\n\n                                                     Abstract\n          Reports in 2002 that Boeing\u2019s Phantom Works division had a research effort, popularly referred\n      to as GRASP, to investigate gravity modification circulated widely as evidence that a major aerospace\n      contractor had found a credible path to gravity control propulsion. This paper argues that the available\n      public record supports a considerably more modest reading. The acronym named a briefing document,\n      Gravity Research for Advanced Space Propulsion, that proposed monitoring the claims of Podkletnov\n      and conducting low-cost experiments, and a company statement quoted at the time said that no steps\n      had been taken beyond that point. The persistence of the antigravity reading owes to the gap between\n      what a large company\u2019s internal exploratory briefing actually is and what public reporting on leaked or\n      rumored internal programs tends to imply. The paper is limited to what the public record shows; it cannot\n      establish what Boeing did not do in private, and it says so.\n\n\n1    Introduction\nTrade press reporting in the summer of 2002, most notably by Nick Cook in Jane\u2019s Defence Weekly, de-\nscribed a Boeing document referred to as GRASP, said to be investigating gravity modification technologies\nincluding some of the claims surveyed elsewhere in this series, above all Podkletnov\u2019s rotating superconduc-\ntor work [1]. The briefing obtained by the magazine stated that if gravity modification is real it would alter\nthe entire aerospace business, and the reporting recorded that the head of the Phantom Works at the time\nacknowledged the company\u2019s interest in the work. The reporting, and much of the subsequent circulation of\nit, framed the existence of this document as evidence that a serious aerospace engineering organization con-\nsidered gravity control technically credible, and by implication as third-party validation of the underlying\nantigravity claims themselves.\n\n\n2    What Large Engineering Organizations Actually Do With Speculative\n     Claims\nAerospace and defense contractors of Boeing\u2019s size maintain technology-scouting functions whose explicit\npurpose is to review emerging and even speculative claims across a wide range of fields, precisely so that a\ngenuine breakthrough is not missed and so that competitors cannot claim exclusive awareness of a promising\nlead. The overwhelming majority of what such a function reviews does not pan out, and a review being\nconducted is evidence only that the claim was judged worth a bounded, low-cost look, not that the claim\nwas judged likely to be true. Public reporting on internal corporate research efforts, especially when sourced\nfrom limited leaked documentation or from statements by researchers eager for their work to be taken\nseriously, systematically overstates the significance of a company having looked at something relative to a\ncompany having found something.\n\n\n                                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-11-02T14:33:29-04\nModDate:         2026-11-02T14:33:29-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       76106 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261102143329-04'00'\nModDate:         D:20261102143329-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       76106 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

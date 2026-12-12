@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "dfd2482e921511e0f814dfd3d3a1868d3ddd587f41b22ae28a6e782e62b9c4ad",
+  "size_bytes": 225020,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-10T15:54:42-03",
+  "modification_date": "2026-10-10T15:54:42-03",
+  "raw_creation_date": "D:20261010155442-03'00'",
+  "raw_modification_date": "D:20261010155442-03'00'",
+  "pages": "20",
+  "first_page_text": "                              Retraction Is an Operation\n                                             Flyxion\n                                      Independent Researcher\n\n                                            October 2026\n\n\n                                               Abstract\n         Correction, deletion, withdrawal, and revocation are usually treated as informal variants\n     of a single act of taking something back. This essay treats them as distinct operations\n     on a history and asks what each does to three independent properties: what is presently\n     authoritative, what remains recoverable, and what remains auditable. The organizing result\n     is that these properties come apart. Preserving a commitment to an entry preserves neither\n     its content nor its former authority, and each of the four operations moves the three properties\n     differently. The central theorem is conditional and elementary once the semantics are fixed:\n     if the history is append-only, every retraction is an entry, and the authority rule respects\n     withdrawal, then a retracted claim leaves the authoritative set while every earlier state\n     remains replayable. The essay then identifies the cases in which these conditions fail, namely\n     dependence between claims, demands for erasure, and unannounced rewriting, and shows\n     that controlled loss of content can be separated from undetectable alteration of history.\n\n\n1   Motivation and Scope\nWords for taking something back are used interchangeably in ordinary speech and in institu-\ntional practice, although the acts they name have different consequences. A journal retraction\ncommonly leaves the article accessible with a notice attached, so the article remains citable as\na fact about the literature while ceasing to be authoritative as a finding. A force-pushed repos-\nitory replaces one sequence of commits with another, so that a clone made earlier and a clone\nmade later no longer describe the same history. A redacted record keeps its place in a file while\nwithholding what it said, and a revoked credential stops being accepted for future use while\nleaving open whether anything done under it earlier should still be trusted. A withdrawn public\nstatement may remain in circulation, be removed from its original venue, or be superseded by\na new statement, and each of these affects those who relied on it differently. In all five cases\na single verb covers operations that differ in what they leave authoritative, what they leave\nrecoverable, and what they leave a later reader able to check.\n    This essay adopts the history-primary view, on which the state of a system is a fold over an\nappend-only record and is not itself the thing that is stored. On that view an operation that\npurports to remove something is not a deletion from the world but an operation defined on the\nrecord, either as an addition to it, as a change in how its entries are stored, or as a change\nto the entries themselves. The three possibilities can be told apart by a precise invariant, the\nsequence of commitments to the entries, and each has characteristic consequences for authority,\nfor replay, and for audit.\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-10T15:54:42-03\nModDate:         2026-10-10T15:54:42-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       225020 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261010155442-03'00'\nModDate:         D:20261010155442-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       225020 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

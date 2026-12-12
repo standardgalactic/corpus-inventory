@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "11e92424aa161252231eb5f5d92afd236d351b6196378c611db14f8c02224c1c",
+  "size_bytes": 145943,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-11-24T08:40:05Z",
+  "modification_date": "2025-11-24T08:40:05Z",
+  "raw_creation_date": "D:20251124084005Z",
+  "raw_modification_date": "D:20251124084005Z",
+  "pages": "8",
+  "first_page_text": "                                 Never Predict Noise:\n                       Manifold-Aligned Prediction as Generative Inference\n\n                                                Flyxion\n\n                                           November 2025\n\n\nAbstract\nGenerative and cognitive systems succeed when they exploit the fact that empirical reality occupies\na highly structured, low-dimensional manifold embedded in a much higher-dimensional observation\nspace. They fail when they attempt to model unstructured, full-dimensional noise. This paper\ndevelops a unified mathematical theory of manifold-aligned generative inference, drawing on: (i)\ngeometric learning and manifold theory, (ii) generative modelling and active inference, (iii) variational\nanalysis of semantic potentials, and (iv) category-theoretic models of cognitive loops. We introduce\na rigorous account of why \u201cnever predict noise is a structural requirement, not a heuristic, and we\nshow that generative flows must remain tangent to a learned manifold. We additionally introduce\na new theoretical construction in which CLIO functors\u2014cognitive loop operators\u2014are realized as\nMorse flows on semantic manifolds and, more generally, on Whitney-stratified spaces. The result\nis a two-level architecture: a geometric-semantic manifold capturing lawful structure, and a Morse-\ntheoretic update mechanism capturing cognition, attention, and predictive control. We connect this\nframework to recent empirical findings on Just image Transformers (JiT), which demonstrate that\ndirectly predicting clean data\u2014rather than noise\u2014enables apparently under-capacity networks to\noperate effectively in extremely high-dimensional spaces.\n\n1    Introduction                                         Equivalently, a generative model must never pre-\n                                                          dict noise: it must avoid learning vector fields\nModern generative systems\u2014from diffusion mod-             with substantial support in the normal bundle of\nels and flow-matching networks to biological per-         the data manifold.\nceptual systems and cognitive controllers\u2014 oper-            We formalize this idea in a unified frame-\nate in settings where the ambient dimension is            work we call Manifold-Aligned Generative Infer-\nenormous. Images, sensory fields, multimodal to-          ence (MAGI), which:\nkens, and internal states live in Rn with n ranging\nfrom 104 to 109 . Yet empirical evidence across            (i) models data as a (possibly stratified) seman-\nphysics, perception, and machine learning sup-                 tic manifold M ,\nports the manifold hypothesis: natural data con-          (ii) restricts generative flows to tangent direc-\ncentrate on a low-dimensional, smooth, curved                  tions Tx M ,\nmanifold\n                                                          (iii) describes cognitive loops as gradient flows of\n         M \u2282 Rn ,       dim M = d \u001c n.          (1)             a semantic potential,\n  Noise, by contrast, generically lives in the or- (iv) enforces global coherence via sheaf-theoretic\nthogonal complement Nx M at each x \u2208 M and              gluing conditions.\nhas no semantic or geometric structure. The cen-\ntral thesis of this paper is that:                    We show that CLIO update operators\u2014\n                                                   cognitive loops of the form perception \u2192 model\n     Generative models succeed when                \u2192 prediction \u2192 action\u2014can be realized as Morse\n     their update dynamics remain tan-             flows on M , and more generally on Whitney-\n     gent to M , and they fail when                stratified spaces. These flows naturally imple-\n     they attempt to model structure in            ment attention, model selection, category forma-\n     Nx M .                                        tion, and mode collapse as geometric phenomena.\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-11-24T08:40:05Z\nModDate:         2025-11-24T08:40:05Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       145943 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251124084005Z\nModDate:         D:20251124084005Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       145943 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

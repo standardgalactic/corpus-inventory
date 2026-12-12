@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8c518b18c19496ba15a9f2cdf5d78eb2b87d57503bd2f16b3d562bd45f907850",
+  "size_bytes": 249313,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-10-04T18:47:33-03",
+  "modification_date": "2026-10-04T18:47:33-03",
+  "raw_creation_date": "D:20261004184733-03'00'",
+  "raw_modification_date": "D:20261004184733-03'00'",
+  "pages": "8",
+  "first_page_text": "                             A Proof of the Wrong Thing\n             What a Verified Derivation Certifies and What It Leaves Open\n\n                                             Flyxion\n                                      Independent Researcher\n\n                                            October 2026\n\n\n                                               Abstract\n     Automated derivation and verification are being proposed as a way to establish mathematical\n     results in wireless communications. A derivation that passes a symbolic or numerical check\n     certifies a conditional statement: the conclusion follows from the stated model. Whether the\n     conclusion answers the question a system designer asks depends on three further links that\n     no checker of the derivation supplies: that the stated model is the one intended, that the\n     quantity derived is the one that matters, and that the regime in which the result holds is\n     the regime of use. This essay makes each link concrete with computations. A Crame\u0301r\u2013Rao\n     bound derived correctly under a known path gain is more optimistic than the unknown-gain\n     bound by a factor that depends on an arbitrary choice of array index origin, a factor that\n     equals one-quarter in the far-field limit and one when the index origin is moved to the array\n     centre. A correct bound is not an attainable error, and the maximum-likelihood estimator\n     in a simple example exceeds it by more than two orders of magnitude below a threshold\n     signal-to-noise ratio. A capacity expression that is exact for independent Rayleigh fading\n     overstates the capacity of a correlated channel by up to 4.9 bit/s/Hz in a four-by-four\n     example. Finally, the arithmetic of reporting the best of several runs and the sampling\n     error of failure-mode percentages computed from a small number of failures are worked out.\n     The target is the inference from \u201cverified\u201d to \u201ctrue of the system,\u201d not the verification itself,\n     which is valuable for exactly what it certifies.\n\n\n1    A certificate has a domain\nA recent Perspective on formal mathematical reasoning for wireless communications (Zhao\net al., 2026) proposes three layers: verification of established results, derivation of new ones,\nand discovery. Its case study asks language-model agents to derive Crame\u0301r\u2013Rao bounds (CRBs)\nfor sensing problems, using a symbolic engine, and checks the output against reference formulas\nand by numerical substitution. The Perspective is explicit about two things that matter here.\nFirst, the case study is scoped: it \u201cis not to test whether an LLM can formulate an ISAC\nsensing problem from scratch,\u201d and instead evaluates whether agents \u201ccan execute and verify\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-10-04T18:47:33-03\nModDate:         2026-10-04T18:47:33-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       249313 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261004184733-03'00'\nModDate:         D:20261004184733-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       249313 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

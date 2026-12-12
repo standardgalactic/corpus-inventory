@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "cfeea191460f0e3565ce1abd27cba03956e7532bf229319d0ccae1524c9a92cc",
+  "size_bytes": 191183,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The Eight-Letter Keyboard",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-28T06:12:31-03",
+  "modification_date": "2026-08-28T06:12:31-03",
+  "raw_creation_date": "D:20260828061231-03'00'",
+  "raw_modification_date": "D:20260828061231-03'00'",
+  "pages": "15",
+  "first_page_text": "                      The Eight-Letter Keyboard\n             Finger-Channel Invariance and the Motor Grammar of Text Entry\n\n                                                Flyxion\n                                        Independent Researcher\n\n                                           August 28, 2026\n\n\n                                                Abstract\n\n         The conventional account of touch typing treats a keyboard as a field of individually memo-\n     rized key locations. This essay proposes a different decomposition. Skilled QWERTY typing is\n     organized first by eight primary finger channels, then by a small set of directional and lateral\n     states within each channel. The resulting object is called the Eight-Letter Keyboard: not because\n     it can emit only eight characters, but because eight non-thumb fingers provide its primary\n     addressing structure. Each ordinary finger owns an upper, home, and lower position; each\n     index finger additionally forks inward to a second column; thumbs and modifiers form shared\n     or peripheral channels. Two physical experiments expose this hidden organization. A drawn\n     hand map removes the plastic grid and rewrites QWERTY as finger territories. A MIDI-controller\n     variant maps the same territories to repeated pitch patterns in the two hands, making the motor\n     skeleton musically transposable. Historical piano-key writing devices, including David Edward\n     Hughes\u2019s printing telegraph and Giuseppe Ravizza\u2019s Cembalo scrivano, show that musical and\n     textual keyboards once occupied a shared design space. Modern swipe keyboards add a decisive\n     comparison: a gesture need not identify a symbol by itself when a downstream decoder can\n     repair an underdetermined trace using lexical and language priors. Text entry can therefore be\n     analyzed by where it places disambiguation\u2014in the gesture, in the surface, or in the decoder.\n     The Eight-Letter Keyboard is presented not as a finished replacement for QWERTY, but as an\n     instrument for studying which parts of typing competence survive changes of substrate.\n\n\nContents\n\n1 Introduction: the keyboard beneath the keyboard                                                        3\n\n2 A divided historical lineage                                                                           4\n  2.1 When a keyboard did not yet imply QWERTY . . . . . . . . . . . . . . . . . . . . .                 4\n  2.2 Convergence and its consequences . . . . . . . . . . . . . . . . . . . . . . . . . . .             4\n\n3 QWERTY redescribed as eight primary channels                                                           5\n  3.1 From coordinates to ownership . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            5\n  3.2 The index fork and shared channels . . . . . . . . . . . . . . . . . . . . . . . . . . .           6\n  3.3 Motor knowledge without a complete visual map . . . . . . . . . . . . . . . . . . .                6\n\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Eight-Letter Keyboard\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-28T06:12:31-03\nModDate:         2026-08-28T06:12:31-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       191183 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Eight-Letter Keyboard\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260828061231-03'00'\nModDate:         D:20260828061231-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       191183 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

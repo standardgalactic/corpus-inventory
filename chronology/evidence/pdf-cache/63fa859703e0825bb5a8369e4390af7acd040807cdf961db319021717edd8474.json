@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "63fa859703e0825bb5a8369e4390af7acd040807cdf961db319021717edd8474",
+  "size_bytes": 309228,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-28T15:09:25-03",
+  "modification_date": "2026-10-28T15:09:25-03",
+  "raw_creation_date": "D:20261028150925-03'00'",
+  "raw_modification_date": "D:20261028150925-03'00'",
+  "pages": "24",
+  "first_page_text": "                           Adversarial Epistemic Closure\n Independent Criticism, Correlated Error, and the Conditions of Theoretical Revision\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                           October 2026\n\n\n                                              Abstract\n     The availability of criticism does not guarantee the possibility of correction. A research\n     system can generate large quantities of feedback while remaining closed to evidence that\n     would require its foundational assumptions to change, and a comparatively isolated researcher\n     can sustain a productive correction process if the surrounding system supplies independent\n     tests, explicit failure conditions, and a way of absorbing negative results. This paper\n     develops a formal account of the difference between criticism as an available activity and\n     correction as an institutional capability. It separates feedback from information relative to\n     a stated hypothesis space, shows that the number of reviews does not fix their incremental\n     evidentiary contribution and that, when reviews are mediated by a shared source, review\n     volume cannot lower the error probability below a floor set by that source, and decomposes\n     correctability into three properties: adversarial accessibility, adversarial discriminability,\n     and adversarial responsiveness. Responsiveness is defined as a graded, stratified quantity\n     rather than a universal condition. The paper distinguishes revision reachability from\n     revision realization, separates legitimate dependence on a shared background framework\n     from vicious justificatory circularity in the adjudication of objections, proves that circular\n     adjudication makes revision unreachable for the challenges it targets, and shows that no\n     self-governed standard can guarantee correction across a sufficiently broad class of errors.\n     It then states how the account differs from belief-revision theory, Bayesian updating, and\n     social epistemology, presents a pair of processes that coincide on conventional measures\n     of criticism and differ on the proposed ones together with a preregistrable retrospective\n     protocol for testing whether the difference matters, and closes by stating what observations\n     would count against its own claims.\n\n\n1    Introduction\nResearch communities describe themselves as self-correcting, and the description is usually\noffered as an explanation of why error does not persist. The explanation presupposes that\ncriticism, once available, converts into correction. That presupposition is rarely examined, and\nit is false in general [10]. Criticism is an activity. It can be performed in abundance, received\nwith courtesy, answered at length, and archived in public, while the claims under criticism\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-28T15:09:25-03\nModDate:         2026-10-28T15:09:25-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       309228 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261028150925-03'00'\nModDate:         D:20261028150925-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       309228 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

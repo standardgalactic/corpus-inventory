@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7cf384e35a1b9b90f3dcaffab84e9328bd014b58fa721ca22676214c5f6270cb",
+  "size_bytes": 118489,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-04T09:12:28-03",
+  "modification_date": "2026-09-04T09:12:28-03",
+  "raw_creation_date": "D:20260904091228-03'00'",
+  "raw_modification_date": "D:20260904091228-03'00'",
+  "pages": "8",
+  "first_page_text": "                       Contract Law as an Admissibility Regime\n    Formation, breach, and remedy read through continuation rather than snapshot validity\n\n                                                         Flyxion\n                                                Independent Researcher\n\n                                                  September 4, 2026\n\n\n                                                         Abstract\n               Classical contract doctrine is usually taught in two stages. First comes formation: offer,\n           acceptance, and consideration establish whether a contract exists. Only afterward come breach\n           and remedy. That sequence is pedagogically convenient, but it obscures the deeper structure\n           of the field. The better reading is that formation rules are an admissibility gate on the creation\n           of binding obligation; material breach marks an inadmissible attempted continuation of that\n           obligation; and remedies are repair operators that specify how the legal relationship can still go\n           on once performance has failed. Expectation damages, in particular, are not best understood as\n           merely downstream bookkeeping. They preserve the future the contract licensed. By contrast,\n           reliance, restitution, and rescission preserve different invariants, and some doctrinal zones \u2014\n           especially rescission for fraud or mutual mistake \u2014 expose the limits of the repair framing by\n           aiming to unwind the transaction as though the original transition should never have counted.\n           Read this way, contract law sits naturally beside the admissibility-centered picture developed in\n           Contradiction and Continuation, while still retaining the doctrinal details that make contract law\n           a legal practice rather than a metaphor.\n\n\n1        Introduction\nThe black-letter common law of contract begins with formation. The Restatement (Second) of\nContracts defines a contract as a promise or set of promises for the breach of which the law gives a\nremedy, or whose performance the law recognizes as a duty. It then states, in \u00a7\u00a717, 22, 24, and 71,\nthat formation ordinarily requires a bargain, mutual assent, an offer and acceptance structure, and\nconsideration.1 In the usual presentation, those elements answer the primary question: is there a\nvalid contract? Breach and remedy enter only once that question has already been settled.\n     That ordering is not false. A court often must decide whether any enforceable obligation formed\nbefore it can decide the legal consequences of nonperformance. But the ordering can be misleading\nif treated as conceptually basic. Contract law is not really organized around a static yes-or-no object\ncalled \u201cvalidity,\u201d with all later doctrine merely appended to it. It is organized around a regulated\ntransition from no duty to duty, then around the legal conditions under which that relation can continue\ndespite deviation, and finally around the modes of repair available when continuation in kind fails.\n     1\n         Restatement (Second) of Contracts \u00a7\u00a71, 17, 22, 24, 71 (Am. L. Inst. 1981).\n\n\n\n\n                                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-04T09:12:28-03\nModDate:         2026-09-04T09:12:28-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       118489 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260904091228-03'00'\nModDate:         D:20260904091228-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       118489 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

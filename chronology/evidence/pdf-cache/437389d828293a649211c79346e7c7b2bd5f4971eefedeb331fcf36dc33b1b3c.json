@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "437389d828293a649211c79346e7c7b2bd5f4971eefedeb331fcf36dc33b1b3c",
+  "size_bytes": 175104,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Silicon Cartography Constraint-First Programming for Spatial Chips",
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-05-16T13:18:07Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260516131807-00'00'",
+  "raw_modification_date": null,
+  "pages": "36",
+  "first_page_text": "                       Silicon Cartography\n            Constraint-First Programming for Spatial Chips\n\n\n                                     Flyxion\n                             Independent Researcher\n\n\n                                    May 2026\n\n                                     Abstract\nContemporary compilation assumes a computational substrate that is abundant,\nuniform, and energetically indifferent. This assumption fails for a growing class\nof spatial chips: multi-core mesh architectures, neuromorphic arrays, FPGAs, and\nlow-power embedded systems in which energy, memory locality, routing topol-\nogy, and inter-node communication are the dominant engineering parameters. We\nintroduce Silicon Cartography, a constraint-first programming discipline and corre-\nsponding compiler architecture that begins not with a program but with an in-\nterrogation of the machine. The hardware is modeled as a constrained spatial\ncomputer\u2014a metrized graph H = (N, E, A, M, C, \u03a6) encoding nodes, communica-\ntion edges, instruction algebras, memory geometry, hard constraints, and physical\ncost functionals. A program is then a mapping problem: factor a desired compu-\ntation into locally self-contained kernels, place those kernels onto the discovered\nhardware geometry, route communication, and schedule wake/sleep behavior so\nthat only necessary physical transitions occur.\n\nWe develop this framework across five interrelated dimensions. First, we estab-\nlish the formal structure of the hardware graph and its compilation functor, in-\ncluding feasibility, optimality, and compositionality results. Second, we develop\na taxonomy of fractal procedural chip topologies\u2014fractal island meshes, tree-of-\nmeshes, Hilbert-curve chips, Sierpinski compute fabrics, dragon-curve pipelines,\nand Apollonian heterogeneous fabrics\u2014each with characteristic locality proper-\nties and programming disciplines. Third, we analyze the communication manifold\nstructure of spatial chips through graph Laplacians, spectral connectivity, and syn-\nchronization sheaves, connecting deadlock detection to \u010cech cohomology obstruc-\ntion classes. Fourth, we introduce a procedural topology language that separates\nhardware description from compilation policy, enabling systematic design-space\nexploration. Fifth, we develop a visualization framework that represents the six in-\nteracting dimensions of spatial chip behavior\u2014topology, activity, energy, commu-\nnication, memory, and time\u2014through activity heatmaps, event wave propagation,\ncausal braid diagrams, multiscale semantic zooming, and energy landscape terrain\nmaps. Finally, we ground the energy-minimality criterion in thermodynamic com-\nputation theory, connecting Moore\u2019s principle that every unnecessary transistor\ntransition is waste to Landauer\u2019s fundamental bound on the thermodynamic cost\nof logically irreversible operations.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Silicon Cartography Constraint-First Programming for Spatial Chips\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-05-16T13:18:07Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           36\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       175104 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Silicon Cartography Constraint-First Programming for Spatial Chips\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260516131807-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           36\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       175104 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

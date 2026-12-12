@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "cecc16270e1309ef934af9e31095586abee0d3343cb809b8d7256820a0e4d6d4",
+  "size_bytes": 144190,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-25T00:31:51-03",
+  "modification_date": "2026-06-25T00:31:51-03",
+  "raw_creation_date": "D:20260625003151-03'00'",
+  "raw_modification_date": "D:20260625003151-03'00'",
+  "pages": "25",
+  "first_page_text": "                 Erasure Is Deformation\nRepair-Repertoire Reduction and the Geometry of Memory Loss\n\n                                     Flyxion\n                              Independent Researcher\n\n\n                                   June 25, 2026\n\n\n\n                                     Abstract\n\n   Memory is conventionally modelled as stored information. This paper pro-\n   poses a different account: memory is repair capacity, and forgetting is the\n   geometric deformation that results when repair operators are removed. We\n   formalise erasure as reduction of a repair repertoire \u211b0 \u2192 \u211b\ud835\udc61 \u2286 \u211b0 and\n   study its consequences for the observer-relative admissibility manifold \ud835\udc9c(\u211b).\n   The Admissibility Contraction Theorem establishes that \ud835\udc9c\ud835\udc61 \u2286 \ud835\udc9c0 with strict\n   inclusion whenever distinctions are lost. The Erasure Deformation The-\n   orem introduces the pullback deformation tensor \ud835\udc38\ud835\udc61 = \ud835\udf04\ud835\udc61\u2217 \ud835\udc540 \u2212 \ud835\udc54\ud835\udc61 , where\n   \ud835\udf04\ud835\udc61 \u2236 Rest(\u211b\ud835\udc61 ) \u21aa Rest(\u211b0 ) is the inclusion of surviving repair domains,\n   and proves that |\ud835\udc38\ud835\udc61 | \u2192 \u221e along sequences approaching the irrestorability\n   boundary. Erasure therefore generates geometric singularities, not merely\n                                                                        destroy\n   information gaps. The hysteresis functional \ud835\udc3b(\ud835\udc51) = \ud835\udc36\ud835\udc45restore (\ud835\udc51) \u2212 \ud835\udc36\ud835\udc45        (\ud835\udc51)\n   characterises irreversibility: \ud835\udc3b(\ud835\udc51) = \u221e is equivalent to permanent forget-\n   ting. Topological memory is defined via the homology groups \ud835\udc3b\u2217 (\ud835\udc9c\ud835\udc61 );\n   component fragmentation, hole creation, and homology collapse correspond\n   to distinct modes of memory loss. Applications are developed for neural\n   injury, archive destruction, language death, institutional collapse, and sci-\n   entific knowledge loss. The paper is a sequel to Observability Is Restorability\n   [1], extending that framework from the question of what is observable to\n   the question of what happens when observability itself degrades.\n\n\n\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-25T00:31:51-03\nModDate:         2026-06-25T00:31:51-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       144190 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260625003151-03'00'\nModDate:         D:20260625003151-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       144190 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

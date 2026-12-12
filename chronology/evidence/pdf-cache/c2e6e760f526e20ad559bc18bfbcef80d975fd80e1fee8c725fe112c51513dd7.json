@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c2e6e760f526e20ad559bc18bfbcef80d975fd80e1fee8c725fe112c51513dd7",
+  "size_bytes": 735138,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-29T06:47:17-04",
+  "modification_date": "2026-11-29T06:47:17-04",
+  "raw_creation_date": "D:20261129064717-04'00'",
+  "raw_modification_date": "D:20261129064717-04'00'",
+  "pages": "12",
+  "first_page_text": "              Geometry as an Executable Specification:\n          Procedural Construction of Articulated and Static\n                        Objects in Blender\n                                            Flyxion\n                                     Independent Researcher\n\n                                        November 2026\n\n\n\n                                           Abstract\n     A three-dimensional model is usually kept as the result of its construction, a collection\n     of vertices, faces and transforms from which the reasons for their placement have\n     largely disappeared. This essay examines the alternative in which the primary\n     artifact is a program that builds the object, states the conditions under which its\n     parameters describe an object at all, and tests what it has built. The starting point\n     is a repository of twelve Python scripts that generate animated scenic mechanisms\n     in Blender without interactive modeling, among them cams, folding screens, an\n     expanding ring, an iris, intermittent drives and straight-line linkages. All twelve were\n     executed for this study with their final render step removed. Their structure suggests\n     a formal description in which a generator maps parameters and configurations to\n     scenes, and in which a static object is the case with a single configuration. The\n     description is then applied to four new generators for a bookcase, a spiral staircase,\n     a geodesic dome and a hollow vessel. Writing further geometry proves comparatively\n     easy. Establishing that it is correct is harder, and the essay separates assertions\n     that restate a construction from tests that could contradict it. A deliberately\n     introduced defect, a single raised shelf, passed an initial set of volume, extent and\n     interpenetration tests, and was detected only after the intended property was stated.\n     The inquiry then follows the construction outward. Three bookcases composed\n     into a room pass their own tests while standing in the wrong places, which only\n     requirements stated for the room detect. A labelled image export from twenty-four\n     room variants is compared with ray casting, and the comparison exposes an error in\n     the export that neither output revealed alone. An existing family of seeded object\n     generators is examined at the boundary where an engine-independent description\n     becomes a Blender file. Passing any of these tests establishes the tested property\n     and nothing about manufacture, load, safety or usefulness for training a model.\n\n\nKeywords: procedural modeling; Blender; mechanical linkages; parametric design; geometric\nverification; composition; synthetic data; constructive specification\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-29T06:47:17-04\nModDate:         2026-11-29T06:47:17-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       735138 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261129064717-04'00'\nModDate:         D:20261129064717-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       735138 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "aa28dd8249f7c3b9384f4c796aecf5b2a5e17ca7880b0bac06901f059c1e04d2",
+  "size_bytes": 587141,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-25T10:58:09-03",
+  "modification_date": "2026-07-25T10:58:09-03",
+  "raw_creation_date": "D:20260725105809-03'00'",
+  "raw_modification_date": "D:20260725105809-03'00'",
+  "pages": "114",
+  "first_page_text": "              The Contraction of the Possible\n Enshittification, Artificial Scarcity, and the Manufacture of Replaceability\n\n                                         Flyxion\n\n                                           2026\n\n\n                                         Abstract\n    Cory Doctorow\u2019s theory of enshittification describes a recurrent trajectory in which\ndigital platforms first subsidize value for users in order to acquire and retain them, sub-\nsequently redirect value toward business customers once users have become difficult to\ndislodge, and finally extract value from both groups after each has become dependent\nupon the platform as an intermediary. This essay interprets that trajectory as an instance\nof a more general structural process: the contraction of the possible. Concentrated plat-\nforms acquire power not merely by determining prices, wages, rankings, recommendations,\nor access to audiences, but by progressively altering the set of alternatives against which\nthose arrangements can meaningfully be evaluated. An alternative may continue to exist\nformally while becoming economically, socially, or institutionally unreachable. Exit there-\nfore cannot be identified with the mere existence of an exit operation, preference cannot be\ninferred straightforwardly from choices made within an endogenously constrained choice set,\nand competition cannot be measured simply by counting nominal alternatives whose use\nwould require abandoning accumulated relationships, reputations, audiences, histories, or\nlivelihoods. Enshittification, on this account, is not merely deterioration under monopoly.\nIt is deterioration accompanied by the progressive removal of the counterfactual discipline\nthat would ordinarily make deterioration costly to the institution producing it.\n    The argument extends this analysis from consumers to creative workers. Platform\nopacity produces an extreme asymmetry of legibility in which workers and creators expose\nincreasingly detailed information about their preferences, effort, audiences, responsiveness,\neconomic circumstances, and reservation thresholds while the mechanisms governing rank-\ning, compensation, and distribution remain inaccessible to them. Attempts to infer those\nmechanisms generate what Doctorow calls deliberately induced superstition: participants\nconstruct causal explanations from local observations while acting within an environment\nwhose hidden decision function may itself change in response to their behaviour. Excep-\ntional successes then perform a second institutional function. Doctorow\u2019s \u201cgiant teddy\nbear gambit\u201d converts rare winners into advertisements for the process that selected them,\nallowing possibility to substitute for probability and survivorship to masquerade as evi-\ndence of merit. Combined with vocational awe and an abundant reserve of people willing\nto create despite poor expected remuneration, this structure permits platforms to capture\nvalue generated not only by labour but by the intrinsic importance that workers attach to\nthe activity itself.\n    The essay argues further that contemporary artificial intelligence enters this process\nafter a consequential transformation has already occurred. Digital platforms increasingly\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-25T10:58:09-03\nModDate:         2026-07-25T10:58:09-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           114\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       587141 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260725105809-03'00'\nModDate:         D:20260725105809-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           114\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       587141 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

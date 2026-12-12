@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "57285f0e1e998f39cac173a8f322287bba7dc7ea4074043659cc4ac7b7db6342",
+  "size_bytes": 1098033,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0",
+  "producer": "Skia/PDF m120; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)",
+  "creation_date": "2023-12-16T15:20:05Z",
+  "modification_date": "2023-12-16T07:21:02-08",
+  "raw_creation_date": "D:20231216152005+00'00'",
+  "raw_modification_date": "D:20231216072102-08'00'",
+  "pages": "13",
+  "first_page_text": "                   English                                                     New Course\n\n\n\n\nCourse\n\nDiscover the Power of Null Wave Algebra for Advanced\nMathematical Solutions\n\nIntroduction\nNull Wave Algebra is a fictional or hypothetical concept, as there is no\nwidely recognized mathematical field or theory by this name in the\nstandard mathematical curriculum or research literature. Dive into the\nsea of numbers and let the tide of understanding wash away the\nconfusion, making sure you surf the waves of this enigmatic topic with\nconfidence and curiosity.\n\n\n\n\n Modify              Actions\n\n\n\n\nExpert Live Chat\n\n\n\n     NWAE Null Wave Algebra Expert\n               Hello there! I'm here to help you navigate the world of\n               Null Wave Algebra. Feel free to ask me any questions or for\n               further explanations as you work through the learning\n               guide. Your feedback is important, so don't hesitate to let\n               me know how I can improve the guide to better suit your\n               learning needs. Let's dive into the fascinating world of Null\n               Wave Algebra together!\n\n\n          Type your message\u2026\n\n\n\n                                                                   11\nLessons\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0\nProducer:        Skia/PDF m120; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    2023-12-16T15:20:05Z\nModDate:         2023-12-16T07:21:02-08\nCustom Metadata: no\nMetadata Stream: no\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1098033 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0\nProducer:        Skia/PDF m120; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    D:20231216152005+00'00'\nModDate:         D:20231216072102-08'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1098033 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

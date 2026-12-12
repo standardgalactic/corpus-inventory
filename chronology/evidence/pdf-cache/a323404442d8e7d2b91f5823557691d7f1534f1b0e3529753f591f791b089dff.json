@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a323404442d8e7d2b91f5823557691d7f1534f1b0e3529753f591f791b089dff",
+  "size_bytes": 27156,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:05-03",
+  "modification_date": "2026-08-29T14:07:05-03",
+  "raw_creation_date": "D:20260829140705-03'00'",
+  "raw_modification_date": "D:20260829140705-03'00'",
+  "pages": "3",
+  "first_page_text": "    Same Inventor, Same Substitution: Bruce DePalma\u2019s N-Machine\n                       Homopolar Generator\n                                                 Flyxion\n                                         Independent Researcher\n\n\n\n                                                 Abstract\n          Bruce DePalma, in addition to the spinning-ball gravity experiments addressed elsewhere\n      in this series, promoted from the late 1970s a homopolar generator design he called the N-\n      machine, claiming that a specific configuration of a magnetized rotating conductor and unusual\n      brush arrangement produced electrical output exceeding the mechanical energy required to spin\n      it. This paper argues that DePalma\u2019s N-machine efficiency claims trace to the same category\n      of mechanical-input-versus-electrical-input measurement substitution addressed in the Tewari\n      Space Power Generator entry elsewhere in this series, that homopolar generators have well un-\n      derstood and entirely conventional efficiency characteristics independent of DePalma\u2019s specific\n      claimed innovation, and that no independent, peer-reviewed replication using calibrated me-\n      chanical torque instrumentation has confirmed the claimed over-unity output in the decades\n      since the design was first promoted.\n\n\n1    Introduction\nBruce DePalma, following his spinning-ball gravity experiments discussed separately in this series,\npromoted from the late 1970s a homopolar generator design, a rotating magnetized disc or cylinder\nwith brush contacts drawing current radially, which he called the N-machine, claiming that specific\nmagnet and brush configurations allowed the device to produce electrical output exceeding the\nmechanical power required to maintain its rotation, framing this as related to his broader theoretical\nclaims about rotation representing an unrecognized form of energy.\n\n\n2    Homopolar Generators Are Conventional but Have Documented Quirks\nThe homopolar generator is a genuinely old and well understood class of electrical machine, first\ndemonstrated by Faraday, that produces direct current through the motion of a conductor across\na magnetic field without the alternating polarity reversal of conventional generators, and is known\nin conventional electrical engineering for a specific quirk relevant to this claim: a homopolar gener-\nator\u2019s magnetic drag torque, the resistance a rotor feels as current is drawn, can be comparatively\nsmall relative to a conventional generator\u2019s for certain geometries and load conditions, a real,\nentirely conventional property that has occasionally been mistaken, by researchers not fully ac-\ncounting for it, as evidence the device is not obeying the usual electromechanical energy balance,\nwhen a complete accounting of internal resistive losses, brush contact losses, which are typically\nsubstantial in homopolar designs due to the sliding brush contacts, and the true total mechanical\ninput restores the expected balance.\n\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:05-03\nModDate:         2026-08-29T14:07:05-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27156 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140705-03'00'\nModDate:         D:20260829140705-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27156 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

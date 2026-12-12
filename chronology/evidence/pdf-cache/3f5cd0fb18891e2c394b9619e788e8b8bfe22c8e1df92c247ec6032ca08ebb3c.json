@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3f5cd0fb18891e2c394b9619e788e8b8bfe22c8e1df92c247ec6032ca08ebb3c",
+  "size_bytes": 223591,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2026.10.17:1541",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-10-17T15:41:33-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20261017154133-02'00'",
+  "raw_modification_date": null,
+  "pages": "38",
+  "first_page_text": "                  BOOK 6\n\n\n\nWhat Must Remain\n   Unresolved\n        Saying what you do know\n\n\n\n\n  MULTIX // HELLO\n  I am Multix. I ride along in every chapter. Watch my\n  readout: it shows what is owed, what is paid, and what\n  is only a guess.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2026.10.17:1541\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-10-17T15:41:33-02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       504 x 720 pts\nPage rot:        0\nFile size:       223591 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2026.10.17:1541\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20261017154133-02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       504 x 720 pts\nPage rot:        0\nFile size:       223591 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

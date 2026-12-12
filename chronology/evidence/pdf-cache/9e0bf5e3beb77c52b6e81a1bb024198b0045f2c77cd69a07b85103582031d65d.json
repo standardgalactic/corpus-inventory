@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9e0bf5e3beb77c52b6e81a1bb024198b0045f2c77cd69a07b85103582031d65d",
+  "size_bytes": 499630,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Everything Is a Clipboard",
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-05-25T12:13:19Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260525121319-00'00'",
+  "raw_modification_date": null,
+  "pages": "170",
+  "first_page_text": "Everything Is a Clipboard\n\n         Recursive State, Functional Essays,\n          and the Computational Geometry\n               of Externalized Cognition\n\n\n\n\n                         Flyxion\n                 Independent Researcher\n\n\n\n                            2026\n\n\n\n\n       A theoretical monograph in the intersections of\n       theoretical computer science, cognitive science,\n  philosophy of computation, and dynamical systems theory\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Everything Is a Clipboard\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-05-25T12:13:19Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           170\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       499630 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Everything Is a Clipboard\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20260525121319-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           170\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       499630 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

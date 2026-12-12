@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7a6c089d7c563ca84aa90dd0185f9e50f3b46ec122d175357d3c59044c0b8079",
+  "size_bytes": 212502,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-11-22T06:46:00Z",
+  "modification_date": "2025-11-22T06:46:00Z",
+  "raw_creation_date": "D:20251122064600Z",
+  "raw_modification_date": "D:20251122064600Z",
+  "pages": "49",
+  "first_page_text": "The Categorical Structure of Alignment:\n Representation, Motivation, and the\n Preservation of Normative Invariants\n                                      Flyxion\n\n                                 November 2025\n\n\n                                      Abstract\n\n   This essay develops a unified theory of alignment grounded in category theory,\nsemantic merge operators, RSVP field dynamics, and institutional governance. PartI\nshows that Schmidhubers optimism about spontaneous AI benevolence rests on a\ncategory error: mistaking the universal properties of representational colimits for\nuniversal properties of action. PartII constructs a formal alignment architecture\nin which semantic colimits of human moral concepts are preserved under a colimit-\npreserving functor to the action category, stabilized by RSVP dynamical fields. PartIII\ndevelops empirical and formal verification tools\u2014interpretability, adversarial testing,\nhomotopical diagnostics, and sheaf-theoretic criteria\u2014to assess whether a system\npreserves the required invariants. PartIV shows how these structures must be embedded\nwithin institutions, governance, and multi-agent environments. The result is a theory\nof alignment as the preservation of universal structure across representation, dynamics,\nand action, and across technical and societal domains.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-11-22T06:46:00Z\nModDate:         2025-11-22T06:46:00Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           49\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       212502 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251122064600Z\nModDate:         D:20251122064600Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           49\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       212502 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

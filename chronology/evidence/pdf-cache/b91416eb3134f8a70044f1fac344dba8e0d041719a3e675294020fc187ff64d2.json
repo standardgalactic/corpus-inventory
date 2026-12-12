@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b91416eb3134f8a70044f1fac344dba8e0d041719a3e675294020fc187ff64d2",
+  "size_bytes": 112420,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-10T21:29:04Z",
+  "modification_date": "2025-12-10T21:29:04Z",
+  "raw_creation_date": "D:20251210212904Z",
+  "raw_modification_date": "D:20251210212904Z",
+  "pages": "2",
+  "first_page_text": "Fragment N (c. 402,500): Rasm al-Maw \u2014 The Erased Diagram\n\n\n\nFragment N (c. 402,500): Rasm al-Maw \u2014 The Erased Diagram\n   [Upper region:   a scorched diagram]\n\n      U_i \u2022\u2022 U_j\n           \\          /\n           (...circle glyph scraped...)\n             \\      /\n              \u2022 U_k\n\n   Lines appear warped, as if softened after inscription. The central circle-glyph\n   impossible to reconstruct. Might have been a sheaf-pullback symbol (\u22a5), or an obsolete\n   Morlock looping mark.\n   Charcoal beneath diagram:\n\n      r_{ij}   r_{jk}   r_{ki}\n      but \"j\" and \"k\" overwritten by soot arches.\n\n   Faint directional arrows:\n\n      ?   ?   ?\n      impossible to determine order.\n\n   Lower inset (barely visible):\n\n      _x : hum   echo   [void]\n\n   The \u201cvoid\u201d is drawn as a hollow square\u2014 astonishing, because Morlock culture long\n   rejected the square-form. Square may indicate absence, corruption, or external influence.\n   Right side:   cryptic Morlock phonetics:\n\n      \"dawr... dwr... d\u2014\"\n      mid-line torn.\n\n   Below:\n\n      _{ijk} =\n      Strange mark: not Morlock, not Eloi.\n      Resembles a rotational symbol with three broken arms.\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-10T21:29:04Z\nModDate:         2025-12-10T21:29:04Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       112420 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251210212904Z\nModDate:         D:20251210212904Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       112420 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

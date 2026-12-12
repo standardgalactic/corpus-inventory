@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d2cabda16d09983eb0d714c560d4892fd999f328a7438167a13eea6c1c5fa93d",
+  "size_bytes": 58943,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-11-02T14:29:46-04",
+  "modification_date": "2026-11-02T14:29:46-04",
+  "raw_creation_date": "D:20261102142946-04'00'",
+  "raw_modification_date": "D:20261102142946-04'00'",
+  "pages": "4",
+  "first_page_text": "Conservation Is Not Optional: The EmDrive and the Persistence of\n                   Reactionless Thrust Claims\n                                                      Flyxion\n                                              Independent Researcher\n\n\n\n                                                      Abstract\n          The EmDrive, a truncated conical microwave resonator claimed to produce net thrust without ex-\n      pelling propellant, has been reported by several laboratories to generate small forces consistent with its\n      predicted operation, and has correspondingly been proposed as evidence that momentum conservation\n      admits exceptions under the right cavity geometry. This paper argues that momentum conservation is\n      not a phenomenological regularity awaiting a documented counterexample but a consequence of trans-\n      lational symmetry with a depth of confirmation that a millinewton-scale laboratory anomaly cannot out-\n      weigh, and that the measured thrust is far more plausibly explained by mundane interactions between the\n      test apparatus and its environment than by a mechanism with no theoretical channel to act through. The\n      paper follows the experimental history from the inventor\u2019s first claims through the NASA Eagleworks\n      measurements to the Dresden campaign that traced the apparent thrust to thermal and magnetic artifacts,\n      and it examines the quantum vacuum rescue proposed to save the device. It does not prove that no res-\n      onant cavity could ever produce a net force on its mount; it argues that the evidence offered for such a\n      force is explained by the apparatus.\n\n\n1    Introduction\nRoger Shawyer\u2019s EmDrive proposes that microwaves bounced within an asymmetric, closed, tapered cavity\ncan produce a net thrust in the direction of the wider end, without any propellant leaving the device. Shawyer\nfounded a company to develop the idea in 2001 and later presented a second-generation design, with claims\nof application to launch vehicles and interstellar probes, in the journal literature [1]. Several laboratories\nhave reported measuring small forces, on the order of tens to hundreds of micronewtons, consistent in sign\nand rough magnitude with the device\u2019s predicted thrust direction. A NASA Eagleworks team under Harold\nWhite recorded tens of micronewtons of thrust from a radio-frequency cavity in a 2013 campaign and later\nreported impulsive thrust from a closed cavity in vacuum [2, 3]. These results have been cited as evidence\nthat the underlying theory, and by extension the conservation of momentum itself, requires revision.\n\n\n2    Why the Bar Here Is Unusually High\nMomentum conservation is not an empirical generalization discovered by repeated observation and subject\nto revision the way, say, a rate constant in chemistry might be. It follows, via Noether\u2019s theorem, from\nthe translational symmetry of space, the fact that the laws of physics do not depend on where in space an\nexperiment is performed [4]. This symmetry has been tested to extraordinary precision across an enormous\nrange of scales, from particle collider experiments to planetary orbital mechanics to the propagation of light\nacross cosmological distances, and a violation of it would not merely require a new force or a correction\nterm; it would require that space itself is not translationally uniform in a way that has escaped every prior\nexperiment ever conducted at any other scale, but happens to manifest in a copper cavity roughly the size\n\n                                                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-11-02T14:29:46-04\nModDate:         2026-11-02T14:29:46-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       58943 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261102142946-04'00'\nModDate:         D:20261102142946-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       58943 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

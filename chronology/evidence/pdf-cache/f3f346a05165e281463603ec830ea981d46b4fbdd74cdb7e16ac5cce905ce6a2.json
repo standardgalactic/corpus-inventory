@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f3f346a05165e281463603ec830ea981d46b4fbdd74cdb7e16ac5cce905ce6a2",
+  "size_bytes": 302915,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-12-06T06:41:30-04",
+  "modification_date": "2026-12-06T06:41:30-04",
+  "raw_creation_date": "D:20261206064130-04'00'",
+  "raw_modification_date": "D:20261206064130-04'00'",
+  "pages": "16",
+  "first_page_text": " Provenance and Projection in Generative and Sensing Systems\n                                            Flyxion\n                                     Independent Researcher\n\n                                          December 2026\n\n\n                                              Abstract\n     When generating media and sensing the world both become inexpensive, the scarce resource\n     moves to the structures that record, interpret, authenticate and authorize information. This\n     essay distinguishes a retained record, its machine-readable form and the projections that\n     answer particular questions, and shows that no later interpreter can recover a distinction\n     that a retained projection has eliminated. The distinction is applied to a deterministic\n     film pipeline, to generated music and the concealment of guessed decisions in generated\n     output, to stock imagery, to an auditory and spatial interface in which directories are rooms,\n     and to imaging systems that no longer resemble cameras. Determinism, reproducibility,\n     derivational necessity and correctness are argued to be four distinct properties. Governance\n     is analysed as a separation of sensing, interpretation, retention, deletion, transmission and\n     authorization, and a contestability condition is proposed: the persistence of a consequential\n     judgement should be accompanied by the persistence of an adequate means of contesting\n     it. Privacy-preserving deletion must not become a mechanism of evidentiary insulation.\n     Forecasts of the displacement of screens are treated as conditional.\n\n\n\n\nKeywords: provenance, projection, generative media, ambient sensing, auditory interfaces,\ncomputational imaging, governance of records\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-12-06T06:41:30-04\nModDate:         2026-12-06T06:41:30-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       302915 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261206064130-04'00'\nModDate:         D:20261206064130-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       302915 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

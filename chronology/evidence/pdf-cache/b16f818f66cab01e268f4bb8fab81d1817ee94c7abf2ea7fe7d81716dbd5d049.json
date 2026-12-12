@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b16f818f66cab01e268f4bb8fab81d1817ee94c7abf2ea7fe7d81716dbd5d049",
+  "size_bytes": 125631,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-24T15:39:13-03",
+  "modification_date": "2026-10-24T15:39:13-03",
+  "raw_creation_date": "D:20261024153913-03'00'",
+  "raw_modification_date": "D:20261024153913-03'00'",
+  "pages": "16",
+  "first_page_text": "             Authorization and Its Remainder\n                                        Flyxion\n                                 Independent Researcher\n\n                                    October 2026\n\n\n                                         Abstract\n\nJason Hickel\u2019s argument, as presented in a long-form interview with Miriam Fran\u00e7ois,\nlocates the central failure of contemporary economies in the separation between produc-\ntive capacity and collective authority over its use. This essay accepts that diagnosis as a\nserious one and then asks what it leaves unspecified. Democratizing the control of pro-\nduction answers the question of who may authorize an allocation. It does not answer\nwho evaluates the result, who adjudicates among constituencies whose interests diverge,\nwho may require correction after the fact, or what prevents the institution that acts from\nalso certifying that it acted well. These functions form the remainder of authorization,\nand the part of the remainder that concerns judging results cannot legitimately inherit\nits standing from the decision it judges. The essay separates five institutional functions,\nstates a simple result about self-certification, and examines the interview\u2019s treatments\nof workplace democracy, China, social democracy and degrowth in that light. It then\nextends the argument in three directions. First, drawing on Nietzsche\u2019s account of the\ncontest and of ressentiment, it argues that the concentration of deference, and not only\nof ownership, provokes levelling responses at every scale, and that levelling destroys the\nevaluative function by removing the observers who differ from the group. Second, it\nargues that distance is a principal generator of the gap between those who decide and\nthose who are affected, so that production organized locally, with information moving\nand matter staying, narrows the gap. Third, it argues that a society which removed the\nconcept of garbage, by building objects that can be disassembled, that carry records of\ntheir composition, and that are produced in factories open to inspection, would provide\nevaluation with a channel to outcomes that the producer does not control. The essay does\nnot claim that the interview\u2019s empirical assertions are false, and it does not establish that\nany alternative arrangement would perform better. Its claim is narrower: the argument\nas given does not support the confidence with which its institutional conclusion is stated,\nand several institutional features that would support it are identifiable.\n\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-24T15:39:13-03\nModDate:         2026-10-24T15:39:13-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       125631 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261024153913-03'00'\nModDate:         D:20261024153913-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       125631 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

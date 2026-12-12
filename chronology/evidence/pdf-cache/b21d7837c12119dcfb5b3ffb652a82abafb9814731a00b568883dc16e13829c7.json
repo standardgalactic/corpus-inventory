@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b21d7837c12119dcfb5b3ffb652a82abafb9814731a00b568883dc16e13829c7",
+  "size_bytes": 18767,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-13T14:54:20Z",
+  "modification_date": "2026-09-13T14:54:20Z",
+  "raw_creation_date": "D:20260913145420Z",
+  "raw_modification_date": "D:20260913145420Z",
+  "pages": "1",
+  "first_page_text": "               The Emergency That Requires a Product Launch\n\n                                                 Flyxion\n\n                                            September 2026\n\n\nThe danger is described in the gravest terms available. Existential risk. A hinge in history. A technology\nthat could end the species if handled by the wrong party. Having established the stakes, the party making\nthis case then explains what must happen next: it must be allowed to build faster, raise more, and ship\nsooner than anyone slower or more cautious, because the alternative is letting someone less careful get\nthere first.\n\nNotice the direction the argument runs. It does not conclude \"therefore this should be slowed down\nuntil the danger is understood,\" which is what every other domain concludes when someone credibly\ndescribes a catastrophic risk. It concludes \"therefore this specific party should be given more resources,\nless oversight, and a shorter runway to market,\" which is the one conclusion that happens to also serve\nthe party\u2019s ordinary commercial interest, dressed now in the urgency of the emergency it just finished\ndescribing. A fire department that used the danger of fire to argue for exclusive control of the water\nsupply, on the grounds that only it could be trusted with the hoses, would be understood immediately as\nrunning a different kind of operation than the one on the letterhead.\n\nThe self-authorization is the mechanism, not a side effect of it. Describing something as an emergency\nis supposed to trigger caution, review, external checks, precisely because emergencies are when errors\nare least recoverable. Here the description triggers the opposite: acceleration, granted by the describer to\nitself, on the strength of its own account of the stakes. No outside party audited the danger and concluded\nacceleration was the answer. The party facing the danger did, and it happens to be the same party whose\nvaluation depends on the acceleration being approved. This would be a conflict of interest serious enough\nto disqualify a juror, an auditor, or a judge from ruling on their own case. In this genre it is the entire\nargument, restated at every funding round as though repetition were the same thing as an independent\ncheck that never arrived.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-13T14:54:20Z\nModDate:         2026-09-13T14:54:20Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       18767 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260913145420Z\nModDate:         D:20260913145420Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       18767 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

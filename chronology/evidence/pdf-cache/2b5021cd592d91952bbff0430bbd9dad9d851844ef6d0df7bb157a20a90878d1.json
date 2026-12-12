@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2b5021cd592d91952bbff0430bbd9dad9d851844ef6d0df7bb157a20a90878d1",
+  "size_bytes": 42724,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.12.11:0137",
+  "producer": "xdvipdfmx (20150315)",
+  "creation_date": "2025-12-11T01:37:13Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251211013713-00'00'",
+  "raw_modification_date": null,
+  "pages": "5",
+  "first_page_text": "                       Magic Kingdom\n             Eloi Form of the Ancient Park Structures\n\n                                        Toru-9\n\n                             Circulation Year 14,772\n\n\n                                       Abstract\n\n   This text presents the ancient park as a system of flows. Each chamber, path, and\nthreshold is treated as a transformation that carries visitors from one state to another.\nThe structures do not stand as objects; they arise as continuities in motion. The\npatterns discovered in the surviving remnants reveal the geometry by which the parks\nshaped perception.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.12.11:0137\nProducer:        xdvipdfmx (20150315)\nCreationDate:    2025-12-11T01:37:13Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       42724 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.12.11:0137\nProducer:        xdvipdfmx (20150315)\nCreationDate:    D:20251211013713-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       42724 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

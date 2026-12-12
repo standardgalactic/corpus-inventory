@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "28ade63025970441c1e0c0853f54da0b49ee20db71e9a8c3596c1def8cf63545",
+  "size_bytes": 356907,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Intelligence as Perspectival Convergence",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-01T09:44:51-03",
+  "modification_date": "2026-07-01T09:44:51-03",
+  "raw_creation_date": "D:20260701094451-03'00'",
+  "raw_modification_date": "D:20260701094451-03'00'",
+  "pages": "94",
+  "first_page_text": "Intelligence as Perspectival\n        Convergence\n\n            Flyxion\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Intelligence as Perspectival Convergence\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-01T09:44:51-03\nModDate:         2026-07-01T09:44:51-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           94\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       356907 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Intelligence as Perspectival Convergence\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260701094451-03'00'\nModDate:         D:20260701094451-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           94\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       356907 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

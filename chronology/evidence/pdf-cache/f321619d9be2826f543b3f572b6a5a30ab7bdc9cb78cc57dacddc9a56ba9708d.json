@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f321619d9be2826f543b3f572b6a5a30ab7bdc9cb78cc57dacddc9a56ba9708d",
+  "size_bytes": 58806,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-04T09:12:31-03",
+  "modification_date": "2026-09-04T09:12:31-03",
+  "raw_creation_date": "D:20260904091231-03'00'",
+  "raw_modification_date": "D:20260904091231-03'00'",
+  "pages": "7",
+  "first_page_text": "              Affinity Maturation as an Admissibility Filter\n          Clonal selection, apoptotic repair, and the continuity of immune memory\n\n                                                    Flyxion\n                                           Independent Researcher\n\n                                             September 4, 2026\n\n\n                                                    Abstract\n          Adaptive immunity is usually narrated as a search problem. In the standard story, clonal\n      diversity supplies variants, antigen selects the fitter ones, and germinal centers iteratively optimize\n      antibody affinity. That account is real and indispensable, but it backgrounds an equally real\n      structure already present in the field\u2019s own mechanisms: before affinity can be maximized,\n      lymphocyte variants must first be admissible for further participation. Building on Jerne\u2019s 1955\n      natural-selection theory of antibody formation, Burnet\u2019s 1957 clonal selection theory, and the\n      later cellular account of somatic hypermutation and germinal-center selection, this essay argues\n      that affinity is best understood as a ranking internal to a stricter filter. Central and peripheral\n      tolerance establish the initial gate. Dark-zone/light-zone cycling then tests whether mutated\n      B-cell variants remain foldable, non-self-reactive, antigen-competitive, and able to secure T\n      follicular helper help. Most cells die by apoptosis, not because the system failed to search, but\n      because deletion is part of the mechanism that keeps future responses coherent. On this reading,\n      immunological memory is not simply a cache of past winners. It is a structured continuation\n      ledger: the retained set of past-admissible lineages available for re-entry into later responses,\n      sometimes productively and sometimes path-dependently, as in immune imprinting.\n\n\n1    The anchor: from Jerne and Burnet to the germinal center\nThe anchor here is not \u201cimmunity\u201d in general but a specific lineage of argument and mechanism:\nJerne\u2019s 1955 proposal that antibodies are not instructed into existence by antigen, Burnet\u2019s 1957\nclonal selection theory, and the now-standard cellular account of affinity maturation in germinal\ncenters. That lineage matters because it displaced an older instructive picture with a selective one.\nThe field\u2019s great achievement was to show that adaptive immunity does not manufacture specificity\nfrom scratch after antigen arrives. It begins with a pre-existing repertoire, then differentially expands\nand preserves the clones that survive selection.\n    Once somatic hypermutation and germinal-center anatomy were clarified, the story became\neven more persuasive. B cells proliferate in the dark zone, mutate their immunoglobulin variable-\nregion genes through activation-induced cytidine deaminase, move to the light zone, acquire antigen\ndisplayed by follicular dendritic cells, present processed peptide on major histocompatibility complex\nclass II, compete for limited T follicular helper (Tfh) help, and then either die, differentiate, or cycle\nback for another round. Victora, Nussenzweig, and others helped make the cyclic architecture vivid:\nthe germinal center is not merely a place where affinity increases, but a spatially organized testing\nregime in which mutation and selection are iterated.\n\n                                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-04T09:12:31-03\nModDate:         2026-09-04T09:12:31-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       58806 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260904091231-03'00'\nModDate:         D:20260904091231-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       58806 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

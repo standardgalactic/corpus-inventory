@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "60299d5fdd5155ba09bfbae26cac097c4b3e40739683e8b62e4359c905f15d4e",
+  "size_bytes": 240143,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Pre-Registration Package: Testable Predictions from the Salience-Centered Paradigm",
+  "author": "Flyxion",
+  "subject": "Pre-registration; Signal Processing; Auditory Perception; Associative Memory",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-05-19T18:47:58Z",
+  "modification_date": "2026-05-19T18:47:58Z",
+  "raw_creation_date": "D:20260519184758Z",
+  "raw_modification_date": "D:20260519184758Z",
+  "pages": "22",
+  "first_page_text": "                              Pre-Registration Package:\n               Testable Predictions Derived from the\n             Salience-Centered Paradigm (Levels I\u2013III)\n    Signal Processing \u00b7 Auditory Perception \u00b7 Associative Memory Architecture\n\n\n                  Author:      Flyxion (independent researcher)\n           Components:         Marine Salience Algorithm; HCF1 Compression; MEM|8\n                   Scope:      Six falsifiable predictions (Sets A, B, C)\n            Suitable for:      OSF, AsPredicted, Registered Reports tracks\n                     Date:     May 2026\n\n\n\n\nScope of this document. This package concerns only the empirically tractable claims within Levels I\u2013III of\nthe Salience-Centered Paradigm (signal processing, compression architecture, associative memory). Level IV\nclaims (consciousness, authenticity loss, and related constructs) are not pre-registered here; they require prior\noperationalization before experimental design is possible. The goal of this document is not to validate the\nbroader paradigm but to derive risky, testable predictions from it \u2014 predictions whose failure would carry\ngenuine evidential weight.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Pre-Registration Package: Testable Predictions from the Salience-Centered Paradigm\nSubject:         Pre-registration; Signal Processing; Auditory Perception; Associative Memory\nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-05-19T18:47:58Z\nModDate:         2026-05-19T18:47:58Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       240143 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Pre-Registration Package: Testable Predictions from the Salience-Centered Paradigm\nSubject:         Pre-registration; Signal Processing; Auditory Perception; Associative Memory\nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260519184758Z\nModDate:         D:20260519184758Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       240143 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

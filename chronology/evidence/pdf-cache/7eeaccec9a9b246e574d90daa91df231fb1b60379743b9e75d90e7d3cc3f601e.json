@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7eeaccec9a9b246e574d90daa91df231fb1b60379743b9e75d90e7d3cc3f601e",
+  "size_bytes": 196463,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-30T17:58:53-03",
+  "modification_date": "2026-09-30T17:58:53-03",
+  "raw_creation_date": "D:20260930175853-03'00'",
+  "raw_modification_date": "D:20260930175853-03'00'",
+  "pages": "7",
+  "first_page_text": "                               Null Results as Claims\n\n                                             Flyxion\n                                     Independent Researcher\n\n\n                                      30 September 2026\n\n                                            Abstract\n     A failed search for an effect is not a demonstration that the effect is absent, and a\n     record that stores \u201cno effect found\u201d as the negation of \u201ceffect\u201d has already mistaken\n     one for the other. This essay separates four things that are commonly called a null\n     result: a null detection, a bounded effect, an opposite effect, and a failed replication.\n     Each is a different claim, resting on a different kind of design and warrant, and each can\n     support a different conclusion. The essay works one invented example through all four\n     and then states what follows for a shared record: a null detection opposes nothing by\n     itself, a bounded effect supports the negation directly, an opposite effect supports it by\n     entailment, and a failed replication adds to a count without being evidence for any claim.\n     It also states a property that is easy to overlook, that the rules of evaluation contain\n     no built-in preference for positive claims, so that any asymmetry a reader sees comes\n     from what has been recorded. The formal statements are proved in the monograph\n     Adversaria: A Specification for a Public Claim Graph.\n\n\n1    The habit of reading \u201cno\u201d as \u201cnot\u201d\n\nShared records lean toward positive assertions, because their sources do. Papers announce\nfindings, and a study that finds nothing is harder to publish, harder to summarize and\neasier to forget. When a negative result does enter a record, it usually enters in whatever\nshape the record has for negation. In a store of statements, that shape is typically a flipped\nvalue or a deprecation: the claim that an effect exists is replaced by, or opposed to, a claim\nthat it does not.\nThat shape conflates situations that methodologists have long kept apart. A study fails\nto reject a null hypothesis. It might be underpowered, it might have measured the wrong\nthing, it might have been a fair test of a small effect, or it might have been a fair test of a\nlarge one. The right reading differs in each case. A record that turns every such outcome\ninto \u201ceffect: no\u201d either overstates what was learned or, worse, sets the result against claims\nit does not actually bear on and leaves a reader to assume that the matter was tested and\nsettled.\nThe argument of this essay is that null results should be stored as what they are, which is\nseveral different kinds of claim. Doing so is not an extra burden on top of a fair record. It\nis what makes a fair record possible.\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-30T17:58:53-03\nModDate:         2026-09-30T17:58:53-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       196463 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260930175853-03'00'\nModDate:         D:20260930175853-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       196463 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

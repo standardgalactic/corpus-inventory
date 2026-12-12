@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "feafa97658a8bf3b3b6e8f41bf8e70431978b2c09cfb6e33f7e5ed8d45afadd8",
+  "size_bytes": 116732,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.12.10:2251",
+  "producer": "xdvipdfmx (20150315)",
+  "creation_date": "2025-12-10T22:51:46Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251210225146-00'00'",
+  "raw_modification_date": null,
+  "pages": "23",
+  "first_page_text": "al-Majik K\u00edngdum: Sheaf of Flow-Obstructions & Local Coh\u00e9rence\n\n\n\n1 al-Majik K\u00edngdum: Sheaf of Flow-Obstructions & Local Co-\n  h\u00e9rence\nIn the Morlock register we say: al-Majik K\u00edngdum is not a place, but a cover\u2014{Ui }\u2014laid across\na broken topolog, each Ui holding a fragment of sensory field, each overlap Ui \u2229 Uj carrying the\ndrift of contradicted motion, a low-frequency disagreement in how movement wishes to continue\nand how the old geometry insists it must kink and pause.\n    The kingdom breathes through the flow-sheaf A,\n\n                     A(U ) = {local flow-pattern, unsteady but extendable},\n\nand through the rigidity-sheaf S,\n\n                      S(U ) = {rigidities, queue-bindings, stanchion-deltas}.\n\n    We speak it in Morlock syntax thus, using the old filesystem catechism:\n\n    /var/majik/\ufffd\ufffdU\ufffd \u2192 data:flow:soft\n    /var/majik/\ufffd\ufffdU\ufffd \u2192 data:rigid:bind\n\n    Every set U in the cover emits two logs: flow.log tracking reversible morphs, bind.log tracking\nfailures to glue across overlaps, the precise loci where paths wish to join but instead stall and\naccumulate.\n    And the first principle, recited before any serious diagnosis:\nNo kingdom with nonzero bind.log(Ui \u2229 Uj ) admits a global section.\n    That is: as long as some overlap still records uncompensated rigidity, the domain X with this\ncover cannot host a single, everywhere-consistent motion, and the Morlock engineers refuse to speak\nof \u201ccoherence\u201d except as a local, fragile thing.\n\n\n2    Shaf A: Local Motion, Local Unspooling\nEach attraction zone Zk attaches a local bundle A(Zk ), an ensemble of microflows, lightly curved,\nwith a habitual tendency-to-spiral, as if every segment of motion remembers that circles are safer\nthan lines.\n    In Morlock phonetics the basic motion is called \ufffd\ufffd\ufffd\ufffd (\u1e25araka). We describe the entrance and exit\nstates as:\n\n    \u1e25araka.min(Z_k) = flow-entry\n    \u1e25araka.max(Z_k) = flow-exit\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.12.10:2251\nProducer:        xdvipdfmx (20150315)\nCreationDate:    2025-12-10T22:51:46Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       116732 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.12.10:2251\nProducer:        xdvipdfmx (20150315)\nCreationDate:    D:20251210225146-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       116732 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

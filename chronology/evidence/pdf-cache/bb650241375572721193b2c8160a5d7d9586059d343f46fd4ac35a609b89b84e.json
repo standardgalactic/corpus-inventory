@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "bb650241375572721193b2c8160a5d7d9586059d343f46fd4ac35a609b89b84e",
+  "size_bytes": 16048,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.1, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.1",
+  "creation_date": "2026-11-26T03:46:41-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261126034641-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "                                               Incidence\n\n              User interface\n\nDependencies and packaging\n\n    Other application source\n\n            Analysis engine\n\n     Build and configuration\n\n                      Other\n\n         CI and automation\n\n            Documentation\n\n                       Tests\n\n               Media assets\n\n                               0   100   200      300      400   500   600\n                                                Commits\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.1, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.1\nCreationDate:    2026-11-26T03:46:41-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       720 x 432 pts\nPage rot:        0\nFile size:       16048 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.1, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.1\nCreationDate:    D:20261126034641-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       720 x 432 pts\nPage rot:        0\nFile size:       16048 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

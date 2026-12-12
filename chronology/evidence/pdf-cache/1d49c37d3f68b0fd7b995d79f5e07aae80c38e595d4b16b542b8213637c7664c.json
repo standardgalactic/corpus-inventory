@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1d49c37d3f68b0fd7b995d79f5e07aae80c38e595d4b16b542b8213637c7664c",
+  "size_bytes": 138962,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-03T23:12:03-03",
+  "modification_date": "2026-10-03T23:12:03-03",
+  "raw_creation_date": "D:20261003231203-03'00'",
+  "raw_modification_date": "D:20261003231203-03'00'",
+  "pages": "23",
+  "first_page_text": "          The Central Theorem: Epistemic Overlap\n       Admissible Continuation, Information, and Local-to-Global\n                             Consistency\n                                                 Flyxion\n\n                                              October 2026\n\n\n                                                 Abstract\n\n          This paper develops a common formal structure for several problems involving admissible\n      continuation under incomplete information. The central result, Epistemic Overlap (CT-000),\n      characterizes when a deterministic policy based only on observations can guarantee an admissible\n      action. Such a policy exists precisely when every observational equivalence class has a nonempty\n      common admissible-action set.\n          The result is elementary but useful because it separates two questions: whether each possible\n      world admits some action, and whether the information available to an agent is sufficient to\n      select an action admissible in every world compatible with that information.\n          Subsequent sections relate this structure to admissible histories, local-to-global geometric\n      models, bounded-correction models, minimal decision-relevant history, and durable adjudication.\n      These later correspondences have different logical status. Standard mathematical results, con-\n      ditional propositions, modeling assumptions, and implementation principles are distinguished\n      rather than treated as interchangeable forms of proof.\n          Stable identifiers CT-000 through CT-016 correspond to the claim registry in SPEC.md.\n\n\n1     Specification\nThe notation, claim identifiers, status terminology, and scope conventions used throughout the\npaper are defined below. Mathematical results are distinguished from statements conditional on\nmodel assumptions and from requirements pertaining to implementation.\n\n1.1    Claim identifiers\nClaims are assigned stable identifiers of the form\n\n                                     CT-000, CT-001, \u2026 , CT-016.\n\nThe identifier denotes a claim, not a particular proof, implementation, formalization, file, or revision.\nMultiple artifacts may therefore refer to the same identifier without being treated as equivalent\nevidence for it.\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-03T23:12:03-03\nModDate:         2026-10-03T23:12:03-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       138962 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261003231203-03'00'\nModDate:         D:20261003231203-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       138962 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

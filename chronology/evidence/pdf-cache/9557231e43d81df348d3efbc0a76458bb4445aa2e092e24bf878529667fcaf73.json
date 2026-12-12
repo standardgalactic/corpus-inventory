@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9557231e43d81df348d3efbc0a76458bb4445aa2e092e24bf878529667fcaf73",
+  "size_bytes": 80636,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-22T18:50:46-03",
+  "modification_date": "2026-08-22T18:50:46-03",
+  "raw_creation_date": "D:20260822185046-03'00'",
+  "raw_modification_date": "D:20260822185046-03'00'",
+  "pages": "3",
+  "first_page_text": "       Distinction Holonomy on Marine\u2019s Salience Map\n\n                                           Flyxion\n                                    Independent Researcher\n\n                                          August 2026\n\n\n                                             Abstract\n         A bounded salience map closes a singularity, but boundedness alone does not say\n     whether the map\u2019s remaining path-dependence is a defect or a feature. This essay applies\n     distinction holonomy \u2014 the question of whether a quantity transported around a closed\n     loop returns to itself \u2014 to Marine\u2019s salience recomputation across resonance cycles, and\n     derives a concrete, checkable criterion for telling the two apart. The criterion does not\n     require trusting the map\u2019s boundedness as sufficient on its own. It gives a way to confirm,\n     or falsify, that the bound produced a genuinely well-behaved invariant rather than merely\n     a suppressed symptom of the same underlying issue.\n\n\n1   What boundedness alone does not settle\nAn earlier reconstruction of Marine\u2019s salience mechanism replaced an unbounded 1/J term\nwith a bounded map, closing a singularity that had made the original salience formula di-\nverge under certain inputs. That fix answers one question \u2014 is the output finite \u2014 and\nleaves a different one open: as a candidate is reconsidered across multiple resonance cycles,\ndoes its salience assessment depend only on where it currently stands, or does it also de-\npend, irreducibly, on the specific sequence of recomputations it passed through to get there.\nBoundedness rules out infinite drift. It says nothing about whether the drift that remains,\nhowever finite, is consistent.\n    Distinction holonomy is built for exactly this question. It treats a computed quantity \u2014\nhere, a candidate\u2019s salience \u2014 as living in a fiber attached to that candidate, transported from\none resonance cycle to the next by a connection: the recomputation rule itself. Holonomy\nasks what happens when that transport is carried around a closed loop \u2014 the candidate\nreconsidered under a sequence of resonance framings that returns, eventually, to a starting\ncondition equivalent to where it began. If the transported value comes back unchanged, the\nloop is holonomy-trivial. If it does not, something about the path itself, not just the current\nstate, has been absorbed into the value.\n\n\n2   Setting up the fiber and the connection\nLet a candidate under Marine\u2019s consideration be c, and let its salience at resonance step k be\nsk (c), the fiber content at that step. The bounded salience map is a connection \u2207: it takes\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-22T18:50:46-03\nModDate:         2026-08-22T18:50:46-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       80636 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260822185046-03'00'\nModDate:         D:20260822185046-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       80636 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

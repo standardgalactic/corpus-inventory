@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0e293d389a419c61ae26a095217817c4e1f5d3077417a128ad0e976d401d39ed",
+  "size_bytes": 2637781,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Experience",
+  "author": null,
+  "subject": null,
+  "creator": "page2pdf-2.1",
+  "producer": "iText\u00ae 5.5.8 \u00a92000-2015 iText Group NV (AGPL-version); modified using iText\u00ae 7.1.3 \u00a92000-2018 iText Group NV (JSTOR Michigan; licensed version)",
+  "creation_date": "2016-07-31T03:26:14Z",
+  "modification_date": "2020-09-13T03:57:08Z",
+  "raw_creation_date": "D:20160731032614Z",
+  "raw_modification_date": "D:20200913035708Z",
+  "pages": "30",
+  "first_page_text": "Experience\nAuthor(s): B. A. Farrell\nSource: Mind , Apr., 1950, Vol. 59, No. 234 (Apr., 1950), pp. 170-198\nPublished by: Oxford University Press on behalf of the Mind Association\n\nStable URL: https://www.jstor.org/stable/2250659\n\nJSTOR is a not-for-profit service that helps scholars, researchers, and students discover, use, and build upon a wide\nrange of content in a trusted digital archive. We use information technology and tools to increase productivity and\nfacilitate new forms of scholarship. For more information about JSTOR, please contact support@jstor.org.\n\nYour use of the JSTOR archive indicates your acceptance of the Terms & Conditions of Use, available at\nhttps://about.jstor.org/terms\n\n\n\n\n            and Oxford University Press are collaborating with JSTOR to digitize, preserve and extend\n            access to Mind\n\n\n\n\n                                                    This content downloaded from\n                                  132.174.252.114 on Wed, 28 Feb 2024 10:12:32 +00:00\n                                            All use subject to https://about.jstor.org/terms\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Experience\nCreator:         page2pdf-2.1\nProducer:        iText\u00ae 5.5.8 \u00a92000-2015 iText Group NV (AGPL-version); modified using iText\u00ae 7.1.3 \u00a92000-2018 iText Group NV (JSTOR Michigan; licensed version)\nCreationDate:    2016-07-31T03:26:14Z\nModDate:         2020-09-13T03:57:08Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           30\nEncrypted:       no\nPage size:       595 x 882 pts\nPage rot:        0\nFile size:       2637781 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Experience\nCreator:         page2pdf-2.1\nProducer:        iText\u00ae 5.5.8 \u00a92000-2015 iText Group NV (AGPL-version); modified using iText\u00ae 7.1.3 \u00a92000-2018 iText Group NV (JSTOR Michigan; licensed version)\nCreationDate:    D:20160731032614Z\nModDate:         D:20200913035708Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           30\nEncrypted:       no\nPage size:       595 x 882 pts\nPage rot:        0\nFile size:       2637781 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "831b2b765b7e7a8afbe69338dab43b6ee9071c99ca5fe67d127cd9c87e385a69",
+  "size_bytes": 24524,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.1, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.1",
+  "creation_date": "2026-10-04T18:06:45-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261004180645-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "                            Positive control vs negative control                     DRF and its attainable ceiling (\u03b4=2)\n                      0.5   mean baseline, \u03b4=1\n                                                                               1.0\n                            technical duplicate, \u03b4=1\n                            mean baseline, \u03b4=2                                 0.8\nMSE vs ground truth\n\n                      0.4   technical duplicate, \u03b4=2\n\n                      0.3                                                      0.6\n\n\n\n\n                                                                         DRF\n                      0.2                                                      0.4\n                                                                                                       MSE, interpolated duplicate\n                      0.1                                                      0.2                     MSE, oracle ceiling\n                                                                                                       weighted, interpolated duplicate\n                                                                                                       weighted, oracle ceiling\n                      0.0                                                      0.0\n                                  101                102           103                   101              102                      103\n                                          affected genes k                                     affected genes k\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.1, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.1\nCreationDate:    2026-10-04T18:06:45-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       518.4 x 201.6 pts\nPage rot:        0\nFile size:       24524 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.1, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.1\nCreationDate:    D:20261004180645-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       518.4 x 201.6 pts\nPage rot:        0\nFile size:       24524 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "039b7ccbb20e3fae93ad6cb5141bb6baa9036958c06ec5272c6df0daa97e42e2",
+  "size_bytes": 78421,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-24T22:19:49-03",
+  "modification_date": "2026-09-24T22:19:49-03",
+  "raw_creation_date": "D:20260924221949-03'00'",
+  "raw_modification_date": "D:20260924221949-03'00'",
+  "pages": "6",
+  "first_page_text": "                                Chips That Route Chips\n          Lineage, Self-Application, and Tools That Help Make Their Successors\n\n                                             Flyxion\n                                      Independent Researcher\n\n                                           September 2026\n\n                                                  Abstract\n         A spintronic Ising machine fabricated in a 40-nanometre CMOS process is demonstrated\n     on two problems from electronic design automation, global routing and layer assignment, with\n     a coauthor from an EDA company. The scene invites a reading in which chips have begun to\n     design chips. This essay separates three kinds of self-reference that the reading runs together:\n     token self-application, in which a thing processes its own description; type self-application, in\n     which a thing solves a problem of its own kind; and lineage, in which one generation of tool\n     helps produce the artifacts from which the next generation is made. The Ising chip exhibits\n     the second and, prospectively, the third, but not the first, and at the demonstrated scale\n     the routing problem it solves is one that classical tools already solve exactly and quickly.\n     The more consequential question concerns lineage in general. Machine tools, compilers, and\n     machine-learning models all help make their successors, and their lineages behave differently:\n     flatness can be generated from imperfect plates, a compiler can transmit a property its source\n     code does not show, and a model trained on its predecessors\u2019 outputs can lose the tails of\n     its distribution. The difference is traced to whether the lineage contains a check that no\n     generation\u2019s output can satisfy by agreeing with itself. Optimization hardware for chip design\n     sits on the favorable side of that line, because its outputs are verified by criteria independent\n     of the solver. Its hazard is not drift but inheritance.\n\n\n1   A Chip Solving Chip Problems\nThe paper under discussion demonstrates its Ising machine on \u201cindustry-relevant combinatorial\noptimization problems in electronic design automation: global routing and layer assignment\u201d\n[1]. The chip that does the solving was itself fabricated in a 40-nm CMOS process, and chips\nof that kind are laid out, routed, and assigned to metal layers by the same class of tools whose\nsubproblems the Ising machine solves. One of the paper\u2019s authors is affiliated with Empyrean\nTechnology, a developer of EDA software. The picture is of a chip solving the problems that had\nto be solved to make chips, evaluated in part by people who build the tools for solving them.\n    It is easy to read this as a small instance of self-production, a technology beginning to design\nitself. The reading is worth taking apart, because what it runs together are three different\nrelations, and only one of them has large consequences.\n\n\n2   Three Kinds of Self-Reference\nDefinition 1 (Token self-application). An artifact processes its own description: a compiler\ncompiling its own source, a program printing its own text, a chip routing its own layout.\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-24T22:19:49-03\nModDate:         2026-09-24T22:19:49-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       78421 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260924221949-03'00'\nModDate:         D:20260924221949-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       78421 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

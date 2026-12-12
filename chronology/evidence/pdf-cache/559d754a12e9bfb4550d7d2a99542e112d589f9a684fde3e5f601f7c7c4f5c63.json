@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "559d754a12e9bfb4550d7d2a99542e112d589f9a684fde3e5f601f7c7c4f5c63",
+  "size_bytes": 27518,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:27-03",
+  "modification_date": "2026-08-29T14:07:27-03",
+  "raw_creation_date": "D:20260829140727-03'00'",
+  "raw_modification_date": "D:20260829140727-03'00'",
+  "pages": "3",
+  "first_page_text": "     Rotating the Electrodes Does Not Rotate the Bond Energy:\n         Philipp Kanarev\u2019s Low-Energy Water Electrolysis\n                                                Flyxion\n                                        Independent Researcher\n\n\n\n                                                Abstract\n         Philipp Kanarev, a Russian engineering academic, claimed from the 1990s that a specifically\n     configured rotating or pulsed electrolysis cell could split water into hydrogen and oxygen using\n     substantially less energy than the water molecule\u2019s known bond dissociation energy requires,\n     framing the result within his own broader, non-standard theoretical framework describing elec-\n     tron and atomic structure. This paper argues that the claimed energy input reductions trace\n     to the same category of measurement error common across the \u201dover-unity electrolysis\u201d genre\n     addressed elsewhere in this series in the Stanley Meyer entry, specifically comparing average or\n     root-mean-square voltage and current measurements inappropriate for the highly non-sinusoidal,\n     pulsed waveforms these cells use, and that Kanarev\u2019s broader theoretical framework, like other\n     total replacements for standard atomic and quantum theory addressed elsewhere in this series,\n     has not been shown to reproduce the extensively confirmed predictions of standard quantum\n     chemistry regarding molecular bond energies that any competing framework must match before\n     its novel predictions can be taken seriously.\n\n\n1   Introduction\nPhilipp Kanarev, a professor of mechanics at a Russian technical university, published extensively\nfrom the 1990s onward claiming that specially designed electrolysis cells, using pulsed direct current\nand, in some variants, rotating electrode assemblies, could dissociate water into hydrogen and\noxygen gas using energy input substantially below the approximately 286 kilojoules per mole that\nstandard thermochemistry establishes as the water molecule\u2019s dissociation enthalpy, attributing the\nresult to his own independently developed theoretical model of atomic and subatomic structure,\nwhich departs significantly from standard quantum mechanics in ways Kanarev argued permitted\nthis apparent efficiency gain.\n\n\n2   The Measurement Problem With Pulsed Electrolysis Power\nDetermining the true electrical power delivered to an electrolysis cell driven by a non-sinusoidal,\npulsed voltage and current waveform requires either direct calculation of the true root-mean-square\npower, integrating the instantaneous product of voltage and current across the actual waveform\nshape, or a power meter specifically designed to handle non-sinusoidal waveforms correctly; us-\ning a simple average-reading voltmeter and ammeter, or applying formulas valid only for steady\ndirect current or sinusoidal alternating current to a sharply pulsed waveform, can substantially\nunderestimate the true delivered electrical power, in some documented cases in the broader pulsed-\nelectrolysis literature by a factor of two or more, an error category independently identified and\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:27-03\nModDate:         2026-08-29T14:07:27-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27518 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140727-03'00'\nModDate:         D:20260829140727-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27518 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

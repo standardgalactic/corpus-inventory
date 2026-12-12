@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0cfcf3051cdc9cc8bc724b8e2a3d5b6236d06f6faeb0bd5b0bdc4cbb5066b3d1",
+  "size_bytes": 28522,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:46-03",
+  "modification_date": "2026-08-29T14:07:46-03",
+  "raw_creation_date": "D:20260829140746-03'00'",
+  "raw_modification_date": "D:20260829140746-03'00'",
+  "pages": "3",
+  "first_page_text": "    A Filed Patent Application Is a Claim, Not a Confirmation: The\n               Pais Patents on Inertial Mass Reduction\n                                                 Flyxion\n                                          Independent Researcher\n\n\n                                                  Abstract\n          Salvatore Cezar Pais, while employed as an engineer for the United States Navy, filed\n      and was granted several patents between roughly 2017 and 2021 describing a \u201dhigh frequency\n      gravitational wave generator,\u201d a \u201dcraft using an inertial mass reduction device,\u201d and a room-\n      temperature superconductor, with the inertial mass reduction patent specifically describing a\n      mechanism for locally reducing an object\u2019s effective inertial mass via a vibrating, high-energy-\n      density electromagnetic cavity. This paper argues that the Navy\u2019s own internal justification for\n      granting and prioritizing patent examination of these applications, citing competitive pressure\n      from other nations rather than internal experimental confirmation, has been publicly reported\n      and directly contradicts the popular reading of the patents as evidence of a demonstrated work-\n      ing technology, that Navy officials who reviewed the underlying claims, including in sworn\n      testimony, have described the inventions as unproven and not independently verified in any\n      operational or laboratory demonstration, and that the patent grant process, as addressed in the\n      earlier patent-office entry in this series, does not certify that a described invention functions\n      as claimed, a limitation that applies to these patents as directly as to any of the antigravity\n      patents surveyed there.\n\n\n1    Introduction\nSalvatore Cezar Pais, an engineer at what was then the Naval Air Warfare Center Aircraft Divi-\nsion, filed and was granted United States patents describing several exotic technologies, including a\n\u201dcraft using an inertial mass reduction device\u201d (granted 2018), a \u201dhigh frequency gravitational wave\ngenerator\u201d (granted 2019), and a room-temperature superconductor (granted 2019), each accompa-\nnied by patent text invoking a mix of established and speculative physics to describe mechanisms\nincluding vacuum energy manipulation, macroscopic quantum coherence effects, and localized ma-\nnipulation of what the patents describe as an object\u2019s effective inertial mass, generating substantial\npublic and media attention, particularly amid concurrent public discussion of unidentified aerial\nphenomena, as apparent evidence of an advanced, functioning Navy antigravity or exotic propulsion\nprogram.\n\n\n2    What Reporting on the Patents\u2019 Internal Navy History Has Established\nSubsequent investigative reporting, including Freedom of Information Act document releases, re-\nvealed that Pais\u2019s patent applications initially faced examiner rejection on grounds including a lack\nof enablement, meaning the application did not adequately describe how to actually build a func-\ntioning device, and that Navy officials intervened to advocate for the patents\u2019 approval specifically\nby citing the strategic value of the United States holding the patent rights should the technol-\nogy prove implementable, including internal correspondence explicitly stating that Navy leadership\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:46-03\nModDate:         2026-08-29T14:07:46-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28522 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140746-03'00'\nModDate:         D:20260829140746-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28522 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

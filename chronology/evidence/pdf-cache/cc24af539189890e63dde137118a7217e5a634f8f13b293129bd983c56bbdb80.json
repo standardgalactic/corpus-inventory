@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "cc24af539189890e63dde137118a7217e5a634f8f13b293129bd983c56bbdb80",
+  "size_bytes": 19190682,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Mathematics for the Nonmathematician",
+  "author": "Morris Kline",
+  "subject": null,
+  "creator": "calibre (4.22.0) [http://calibre-ebook.com]",
+  "producer": "calibre (4.22.0) [http://calibre-ebook.com]",
+  "creation_date": "2022-05-21T11:30:52Z",
+  "modification_date": "2022-05-21T16:30:52+05",
+  "raw_creation_date": "D:20220521113052+00'00'",
+  "raw_modification_date": "D:20220521163052+05'00'",
+  "pages": "875",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Mathematics for the Nonmathematician\nAuthor:          Morris Kline\nCreator:         calibre (4.22.0) [http://calibre-ebook.com]\nProducer:        calibre (4.22.0) [http://calibre-ebook.com]\nCreationDate:    2022-05-21T11:30:52Z\nModDate:         2022-05-21T16:30:52+05\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           875\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       19190682 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Mathematics for the Nonmathematician\nAuthor:          Morris Kline\nCreator:         calibre (4.22.0) [http://calibre-ebook.com]\nProducer:        calibre (4.22.0) [http://calibre-ebook.com]\nCreationDate:    D:20220521113052+00'00'\nModDate:         D:20220521163052+05'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           875\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       19190682 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

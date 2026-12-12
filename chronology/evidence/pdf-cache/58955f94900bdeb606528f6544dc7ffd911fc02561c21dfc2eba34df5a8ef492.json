@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "58955f94900bdeb606528f6544dc7ffd911fc02561c21dfc2eba34df5a8ef492",
+  "size_bytes": 335009,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-13T09:38:33-04",
+  "modification_date": "2026-11-13T09:38:33-04",
+  "raw_creation_date": "D:20261113093833-04'00'",
+  "raw_modification_date": "D:20261113093833-04'00'",
+  "pages": "38",
+  "first_page_text": "                                 Where Fields Meet\n      Dressing, Relational Invariance, and the Disappearance of the Manifold\n\n                                             Flyxion\n                                     Independent Researcher\n\n                                      November 13, 2026\n\n\n                                             Abstract\n      The dressing field method, developed by Jordan Fran\u00e7ois and Lucrezia Ravera, is a\n      systematic procedure for extracting invariant variables from general-relativistic gauge\n      field theories without conventional gauge fixing. A dressing field, drawn from the\n      theory\u2019s own field content, transforms so as to compensate the local symmetry, and the\n      composite variables it forms with the remaining fields are invariant by construction.\n      Ravera and Fran\u00e7ois read these composites relationally: fields co-define one another\n      through point coincidences, and physical spacetime is the network of such coincidences\n      rather than a set of independently labelled manifold points. This essay reconstructs\n      the method and its relational interpretation and then asks a further question that the\n      method raises but does not by itself settle. Invariance tells us which distinctions a\n      dressing removes. It does not tell us whether removing them was safe. The essay\n      proposes that a dressing should be evaluated as an interface: its adequacy depends on\n      whether configurations it identifies support the same admissible continuations under\n      the operations the theory declares physical, including couplings, subsystem splittings,\n      boundary data, and quantization. Under this reading the manifold \u201cdisappears\u201d in a\n      precise and limited sense, relationalism is distinguished from general covariance, resid-\n      ual \u201ctransformations of the second kind\u201d become the physically meaningful changes\n      of relational frame, and the failure of local dressings to glue into a global one ap-\n      pears as a reconstruction obstruction carried by gauge-invariant transition data. A\n      continuation-adequacy criterion is stated and a sufficient condition for it is proved.\n\n\nContents\n1   Introduction: Where Fields Meet                                                                2\n\n2   Bare Presentation and Physical Content                                                         4\n\n3   Point Coincidence and the Disappearance of the Manifold                                        6\n\n4   Relativity Is Not Yet Relationalism                                                           7\n\n5   Gauge Redundancy, Symmetry, and Physical Difference                                            8\n\n6 The Dressing Field Method                                                                       10\n\n7   Dressing as an Admissible Interface                                                           12\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-13T09:38:33-04\nModDate:         2026-11-13T09:38:33-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       335009 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261113093833-04'00'\nModDate:         D:20261113093833-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       335009 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

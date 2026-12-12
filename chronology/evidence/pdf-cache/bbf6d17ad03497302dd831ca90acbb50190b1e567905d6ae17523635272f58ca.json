@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "bbf6d17ad03497302dd831ca90acbb50190b1e567905d6ae17523635272f58ca",
+  "size_bytes": 131017,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-28T20:05:22-03",
+  "modification_date": "2026-08-28T20:05:22-03",
+  "raw_creation_date": "D:20260828200522-03'00'",
+  "raw_modification_date": "D:20260828200522-03'00'",
+  "pages": "13",
+  "first_page_text": "                 Why No One Talks Backwards:\n    Developmental Exploration, Reachability, and the Absence of\n          Temporal Reversal as a Grammatical Operation\n                                                  Flyxion\n                                          Independent Researcher\n\n\n\n                                                  Abstract\n     Natural languages recruit an enormous variety of formal operations for grammatical purposes:\n     reduplication, ablaut, consonant mutation, tone, stress shift, infixation, metathesis, subtraction,\n     and suppletion, among others. I am unaware of any attested natural language in which acous-\n     tic time-reversal of a form productively realizes a grammatical category such as tense, aspect,\n     number, negation, or evidentiality. This absence is not explained by the physical impossibility\n     of backward speech, since humans can and do learn to produce an approximation of it under\n     unusual conditions. Nor is it explained by a general claim that human phonology is limited to\n     sounds infants happen to produce during babbling, since mature speakers routinely master artic-\n     ulations well outside their own infantile repertoire. The explanation offered here instead turns on\n     a distinction between three properties that are easily conflated: physical possibility, learnability\n     once demonstrated, and developmental or cultural discoverability, meaning the likelihood that\n     a transformation will ever be generated as a candidate by the ordinary processes through which\n     languages are produced, transmitted, and reconstructed across generations. A further distinc-\n     tion, between acoustic reversal of a waveform and segmental reversal of an already-discretized\n     phonological representation, separates the transformation actually at issue from the reordering\n     operations, such as metathesis, that languages plainly do exhibit. Drawing on developmental\n     psychology, the cross-linguistic babbling literature, the empirical literature on fluent backward\n     talkers, iterated-learning experiments in cultural evolution, and a general theory of variation-\n     before-selection, the essay argues that grammatical operations are restricted to transformations\n     that fall within the reachable neighborhood of ordinary articulatory and perceptual variation,\n     and that acoustic reversal of a signal does not correspond, in general, to reversal of the articu-\n     latory gestures that produced it, so that it never appears as a naturally occurring perturbation\n     for cultural selection to act upon. A concluding section offers, as an explicitly separate and\n     more conjectural claim, a generalization of the same reachability principle: a 2026 multi-agent\n     AI coordination incident, in which isolated agents turned an ordinary shared cache into an un-\n     intended communication channel, illustrates the mirror-image case, in which a transformation\n     nobody designed nonetheless proves locally reachable and is retained.\n\n\n1   The Question, Narrowed\n\nThe question in the title admits several readings, and most of them are the wrong ones. It is\nnot a claim that human beings cannot produce reversed speech: expert backward talkers exist,\nand their skill has been studied directly [11, 12]. It is not a claim that natural phonological\ninventories are restricted to sounds that infants happen to stumble upon while babbling, since\nadult speakers routinely acquire, through instruction and practice, articulations that do not appear\nspontaneously in infant vocalization. Languages themselves already contain reversal-like operations\nat the segmental level, most notably metathesis, and language games in many cultures perform\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-28T20:05:22-03\nModDate:         2026-08-28T20:05:22-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       131017 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260828200522-03'00'\nModDate:         D:20260828200522-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       131017 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

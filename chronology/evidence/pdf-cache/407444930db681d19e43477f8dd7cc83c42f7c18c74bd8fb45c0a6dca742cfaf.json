@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "407444930db681d19e43477f8dd7cc83c42f7c18c74bd8fb45c0a6dca742cfaf",
+  "size_bytes": 200457,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-07T19:07:58-03",
+  "modification_date": "2026-09-07T19:07:58-03",
+  "raw_creation_date": "D:20260907190758-03'00'",
+  "raw_modification_date": "D:20260907190758-03'00'",
+  "pages": "24",
+  "first_page_text": "                              Structure Through Change\n              Entropy, Distinction, Repair, and the Making of Persistent Worlds\n\n                                                   Flyxion\n                                           Independent Researcher\n\n                                              September 2026\n\n\n                                                   Abstract\n      Nearly everything that gets called a thing is, on inspection, a process that has not yet stopped.\n      A river keeps no water. An organism keeps almost none of its molecules for long. A star burns\n      through its own composition as a condition of remaining a star. A conversation, a program,\n      an institution, a body of research: each survives by replacing its own material at every scale\n      while some more abstract organization carries over. This essay treats that carrying-over as the\n      object of study in its own right, rather than as an incidental feature of otherwise separate do-\n      mains. It develops a single trajectory, entropy to distinction to structure to persistence to repair\n      to continuation, and shows that this trajectory, not any one physical or computational model,\n      is what unifies a body of work spanning field theory, mereology, historical reconstruction, cog-\n      nitive architecture, semantic theory, programming-language design, biological aging, agentic\n      delegation, and institutional design. The claim is not that these domains reduce to one another.\n      It is that they answer regime-specific versions of one question: what has to remain organized\n      for something to go on being itself while nothing about it stays the same twice. The essay devel-\n      ops the trajectory in full, traces its application across a range of regimes, physical, mereological,\n      historical, cognitive, semantic, computational, biological, and institutional, without claiming\n      these categories are mutually exclusive or that the count among them is itself a finding rather\n      than an organizational choice, sketches the mathematical vocabulary the trajectory borrows\n      and extends, and closes by isolating one consequence that reorders the usual relation between\n      persistence and truth.\n\n\nContents\n\n1   The problem, stated plainly                                                                               2\n\n2   Entropy: the background condition                                                                         3\n\n3   Distinction: before there is a candidate for persistence                                                  4\n\n4   Structure as constraint, and its regimes                                                                  6\n\n5   A physical substrate for localized persistence                                                            7\n\n6   Reconstruction after loss                                                                                 9\n\n7   Repair: persistence surviving disruption                                                                  10\n\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-07T19:07:58-03\nModDate:         2026-09-07T19:07:58-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       200457 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260907190758-03'00'\nModDate:         D:20260907190758-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       200457 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

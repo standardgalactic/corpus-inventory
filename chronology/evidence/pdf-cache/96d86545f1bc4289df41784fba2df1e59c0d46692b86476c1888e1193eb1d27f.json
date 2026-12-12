@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "96d86545f1bc4289df41784fba2df1e59c0d46692b86476c1888e1193eb1d27f",
+  "size_bytes": 18241,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.1, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.1",
+  "creation_date": "2026-10-04T18:07:56-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261004180756-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "          K=1            K=4            K = 16            K = 256\n30\n\n20\n\n10\n\n0\n     \u22122    0    2   \u22122    0    2   \u22122     0      2   \u22122      0      2\n          x1             x1               x1                x1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.1, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.1\nCreationDate:    2026-10-04T18:07:56-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       518.4 x 144 pts\nPage rot:        0\nFile size:       18241 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.1, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.1\nCreationDate:    D:20261004180756-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       518.4 x 144 pts\nPage rot:        0\nFile size:       18241 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f81fdedee77caffb1e7358517a71a2d93aa937ae5ef8555522b93354da31f9e4",
+  "size_bytes": 66232,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.08.18:0252",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-08-18T02:52:55Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250818025255-00'00'",
+  "raw_modification_date": null,
+  "pages": "4",
+  "first_page_text": "   Incompleteness, Null Signals, and the Cosmological\n                        Plenum\n\n\n\n1. G\u00f6delian Incompleteness and the Limits of Formal Systems\nKurt G\u00f6del\u2019s incompleteness theorems (1931) establish a fundamental limit on formal systems:\nany system expressive enough to encode arithmetic contains true propositions that are unprov-\nable within its axioms. This is not a deficiency but a structural necessity of categoricity. By\ndefining a formal domain\u2014whether mathematical, logical, or computational\u2014one excludes the\nmetalevel conditions embedding it. Completeness within a category entails incompleteness with\nrespect to its superset, setting the philosophical foundation for this inquiry: all systems of order\nare provisional, locally coherent, and globally incomplete, requiring mechanisms to signal their\nboundaries.\n\n\n2. Null Convention Logic as Embodied Incompleteness\nKarl Fant\u2019s null convention logic (NCL), as presented in Computer Science Reconsidered (2007),\noperationalizes incompleteness at the hardware level. Unlike synchronous digital logic, which\nrelies on an external clock, NCL introduces a null state alongside binary 0 and 1, signifying readi-\nness, waiting, or incompletion. This allows circuits to self-signal their operational status without\nan external oracle. Everyday analogues include:\n   \u2022 A \u201cDo Not Disturb\u201d sign, suspending action and signaling unavailability.\n   \u2022 A learner\u2019s permit, encoding partial readiness toward full capability.\n   \u2022 An amber traffic light, indicating imminent change rather than a definitive command.\nThe null state is not an absence but a meaningful signal that prevents premature interpretation,\nembodying G\u00f6delian incompleteness in practical systems.\n\n\n3. Critiques of GOFAI and the Role of Null States\nMonica Anderson\u2019s critiques of Good Old-Fashioned Artificial Intelligence (GOFAI) highlight the\nlimitations of rule-based, symbolic systems. GOFAI assumes intelligence can be fully captured\nthrough explicit formalisms, but such systems falter when faced with ambiguity or incomplete\ninformation. Anderson advocates for sub-symbolic, data-driven approaches (e.g., neural net-\nworks) that handle uncertainty through adaptive, partial states, akin to NCL\u2019s null signals. Where\nGOFAI halts without a rule, sub-symbolic systems defer judgment, learning from incomplete data\nand mirroring the null state\u2019s role in acknowledging systemic limits.\n\n\n4. Functional Programming and Deferred Entropy\nPure functional programming employs monads to delay side-effects, preserving referential trans-\nparency until interaction with the external world is required. This parallels NCL\u2019s null state,\nmaintaining computation within a safe, incomplete zone. Ilya Prigogine\u2019s dissipative structures\nprovide a thermodynamic analogue: systems like hurricanes or economies sustain internal or-\nder by exporting entropy to their environment. In computer science, garbage collection defers\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.08.18:0252\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-08-18T02:52:55Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       66232 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.08.18:0252\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250818025255-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       66232 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

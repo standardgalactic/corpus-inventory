@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "122e68a2003879b36131ec0bc02c47bf295a9373211a06f7f7dd7a408bb116dd",
+  "size_bytes": 204714,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-19T21:40:05-03",
+  "modification_date": "2026-09-19T21:40:05-03",
+  "raw_creation_date": "D:20260919214005-03'00'",
+  "raw_modification_date": "D:20260919214005-03'00'",
+  "pages": "14",
+  "first_page_text": "                              Holocoordinate Systems:\n       Multidifference Observation, Transition Structure,\n               and Residual Growth in Enriched Atlases\n                                                 Flyxion\n                                         Independent Researcher\n\n                                            September 2026\n\n\n                                                 Abstract\n\n     A coordinate is ordinarily a number, or a vector of numbers, attached to a state. This essay\n     studies a richer object, the holocoordinate system: an atlas of perspectives in which each chart\n     carries, besides its local coordinate, a relational signature linking the state to the wider field,\n     translation maps into other perspectives, and a record of the discrepancies the chart fails to\n     explain. Four properties of such a system are formalized and shown to be logically indepen-\n     dent: multidifference completeness, the requirement that the blind spaces of the charts intersect\n     trivially, characterized through the kernel of the joint differential and quantified by a frame\n     operator; holography, the injectivity of a signature on the distinctions to be preserved; tran-\n     sition consistency, the cocycle condition on translations; and holonomy, the accumulated dis-\n     crepancy of translation around closed loops of perspectives. Quantitative bounds are given\n     for error amplification under ill-conditioned observation, for cocycle defects and holonomy\n     in terms of pairwise discrepancies, and for the decrease of residuals when a chart is en-\n     larged by a new coordinate, with a martingale limit for the growth rule. An application\n     section treats a tracer-replication instrument as a chart, deriving its blind space, the gauge\n     character of its holonomy under parameter redundancy, and criteria for transporting a fitted\n     coordinate to another perspective. The results are conditional on smooth structure that is\n     not assumed to be available for experiential data, and the essay states where that condition\n     bites.\n\n\n1   Introduction\nA coordinate chart on a manifold assigns to each point of an open set a tuple of real numbers,\nand is the basic device by which a space is made available to calculation. In applied settings\nthe device is often used with less care than in geometry. A chart is taken to have captured a\nstate when its numbers have been recorded, without asking which changes of state leave the\nnumbers unchanged, whether the numbers can be translated into those produced by another\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-19T21:40:05-03\nModDate:         2026-09-19T21:40:05-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       204714 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260919214005-03'00'\nModDate:         D:20260919214005-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       204714 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

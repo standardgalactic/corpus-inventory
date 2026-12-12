@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "cadc50c9b8d78343f1f23e629e93453fb4545f19788d5c8c33982d0244037a85",
+  "size_bytes": 132154,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-05-24T14:18:31Z",
+  "modification_date": "2026-05-24T14:18:31Z",
+  "raw_creation_date": "D:20260524141831Z",
+  "raw_modification_date": "D:20260524141831Z",
+  "pages": "22",
+  "first_page_text": "        Observable Classicalization:\nAdmissibility, Projection, and Quantum Axion\n                   Detection\n                                      Flyxion\n                                     May 2026\n\n\n                                       Abstract\n\n     Recent work on the quantum observability of axion dark matter argues that in-\n trinsically quantum features of the dark matter field are operationally undetectable\n due to mode averaging, thermal noise, and extremely weak coupling between\n dark matter and cavity observables. The resulting conclusion is that axion dark\n matter may always be treated as an effectively classical stochastic field for experi-\n mental purposes. While the mathematical derivations underlying this conclusion\n are internally rigorous, the interpretation of these results depends critically upon\n implicit assumptions concerning observability, projection, and the ontology of\n measurement.\n     This paper develops a critique of observable classicalization from the per-\n spective of the Relativistic Scalar\u2013Vector Plenum (RSVP), TARTAN, CLIO, and\n admissibility-based field frameworks. Rather than interpreting Gaussianization\n and loss of measurable nonclassicality as evidence that the underlying field behaves\n classically, the present work argues that these results instead reveal the severe pro-\n jection constraints imposed by detector topology itself. The detector is interpreted\n not as a transparent observer of an underlying field, but as a constrained admissi-\n bility operator that compresses high-dimensional recursive field dynamics into a\n narrow observable manifold.\n     Under this interpretation, weakly coupled cavity observables become exam-\n ples of projection-induced semantic compression. Observable Gaussianization\n emerges naturally as an entropy-maximizing attractor under repeated admissibility\n averaging, while deeper recursive coherence structures may persist in topological,\n relational, or higher-order invariants inaccessible to local cavity observables. The\n resulting framework distinguishes ontological classicality from observable clas-\n sicalization and reinterprets decoherence, mode averaging, and weak coupling\n as geometric properties of observer-field admissibility relations rather than direct\n evidence concerning the underlying structure of the dark matter plenum.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-05-24T14:18:31Z\nModDate:         2026-05-24T14:18:31Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       132154 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260524141831Z\nModDate:         D:20260524141831Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       132154 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "90c2fa941694cd0701e6777ba3a2ee62b756c53b935b63f380c929c1c50143c1",
+  "size_bytes": 26304,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:08:11-03",
+  "modification_date": "2026-08-29T14:08:11-03",
+  "raw_creation_date": "D:20260829140811-03'00'",
+  "raw_modification_date": "D:20260829140811-03'00'",
+  "pages": "3",
+  "first_page_text": "    Electrolysis Has a Known Price: Stanley Meyer\u2019s Water Fuel Cell\n                                                  Flyxion\n                                           Independent Researcher\n\n\n                                                  Abstract\n          Stanley Meyer claimed from the 1980s until his death in 1998 to have built a \u201dwater fuel\n      cell\u201d capable of splitting water into hydrogen and oxygen using dramatically less electrical energy\n      than conventional electrolysis requires, framed as exploiting a resonant frequency effect on water\n      molecules rather than brute-force electrical dissociation, with the resulting hydrogen intended\n      to fuel an automobile at highway speeds using only water as input. This paper argues that the\n      energy required to dissociate water into hydrogen and oxygen is fixed by the thermodynamics\n      of the water molecule\u2019s bond energy regardless of the electrical waveform used to supply it, that\n      a 1996 civil court ruling in Ohio found Meyer had committed \u201dgross and egregious fraud\u201d after\n      independent expert examination of his device found nothing beyond ordinary electrolysis, and\n      that the resonant-frequency framing describes an electrical engineering detail, how the input\n      current is shaped, that has no established relationship to the amount of energy the water-\n      splitting reaction itself thermodynamically requires.\n\n\n1    Introduction\nStanley Meyer demonstrated a device using a specially shaped set of electrodes, which he called\na \u201dwater fuel cell,\u201d claimed to split water into hydrogen and oxygen gas using pulsed, resonant\nelectrical waveforms at a fraction of the energy required by conventional electrolysis, sufficient\nin Meyer\u2019s claims to power an automobile engine running on the resulting hydrogen using water\nas the sole fuel input, refilled at ordinary intervals. Meyer promoted the technology through\ndemonstrations, patents, and investor solicitations for roughly two decades, and two investors, in a\n1996 Ohio civil suit, obtained a ruling that Meyer had committed fraud in his representations of the\ndevice\u2019s capabilities, following expert testimony that examined the device and found it operating\nthrough ordinary electrolysis with no evidence of the claimed extraordinary efficiency.\n\n\n2    The Thermodynamic Floor the Claim Would Need to Cross\nSplitting a water molecule into hydrogen and oxygen gas requires an amount of energy fixed by\nthe molecule\u2019s bond enthalpy, approximately 286 kilojoules per mole of water under standard\nconditions, a quantity that is a property of the water molecule itself and is entirely independent\nof the electrical waveform, frequency, or pulse pattern used to deliver the energy required to break\nthose bonds; conventional electrolysis already operates close to this thermodynamic minimum for\nwell-designed systems, with most of the efficiency losses in real electrolyzers coming from electrode\noverpotential and resistive losses in the electrolyte rather than from any inherent inefficiency in\nhow the input electrical energy is shaped over time. Claims that a specific resonant frequency\ncan substantially reduce the energy required below this thermodynamic floor amount to a claim\nthat water\u2019s bond energy itself becomes negotiable depending on how quickly the applied voltage\noscillates, a proposition with no basis in molecular chemistry and no mechanism by which an\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:08:11-03\nModDate:         2026-08-29T14:08:11-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26304 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140811-03'00'\nModDate:         D:20260829140811-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26304 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

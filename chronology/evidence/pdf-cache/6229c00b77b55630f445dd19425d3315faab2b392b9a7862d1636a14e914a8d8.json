@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6229c00b77b55630f445dd19425d3315faab2b392b9a7862d1636a14e914a8d8",
+  "size_bytes": 166534,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-27T06:30:15-03",
+  "modification_date": "2026-10-27T06:30:15-03",
+  "raw_creation_date": "D:20261027063015-03'00'",
+  "raw_modification_date": "D:20261027063015-03'00'",
+  "pages": "15",
+  "first_page_text": "                     Unauthorized Futures:\n    Possibility, Demonstration, and the Limits of Retroactive\n                          Vindication\n                                           Flyxion\n                                    Independent Researcher\n\n                                           October 2026\n\n\n                                              Abstract\n\n     Charlie Warzel\u2019s October 2026 commentary on the Elizabeth Holmes documentary\n     You Can See Everything, read alongside the Tesla Roadster unveiling and the present\n     artificial intelligence boom, describes a culture in which claims about technologies that\n     do not yet exist are treated as grounds for present commitments. This essay isolates\n     the epistemic structure of that culture. It argues that three propositions are routinely\n     collapsed: that a technology is possible, that it is reachable from present conditions, and\n     that it is sustainable once reached. Each of these is a separate claim requiring separate\n     evidence, and none of them settles the further question of whether a particular present\n     action is authorized. The essay develops a staged account of how a claim acquires\n     standing to govern a decision, shows formally that later success cannot retroactively\n     supply the ex ante epistemic warrant that an earlier authorization lacked, and shows that\n     unbounded promises of eventual arrival cannot be refuted by any finite run of failures.\n     It then examines the incentive structure that rewards overstatement when the penalty\n     for small exaggerations is negligible, the heterogeneity of the artificial intelligence field\n     as a source of equivocation, and the neglected problem of maintenance. The argument\n     is not directed against speculation, which is indispensable to research and finance, but\n     against the conversion of speculation into authority without the evidence appropriate to\n     the commitment requested.\n\n\n1   Introduction\nA commentary broadcast by Charlie Warzel on the Galaxy Brain program of The Atlantic\nplaces three events within a single frame. The first is a public demonstration by Tesla of a\nprototype Roadster that climbed a partial loop, hung inverted, and returned to the ground\nusing compressed air thrusters. The second is the release of a documentary about Elizabeth\nHolmes, the convicted founder of Theranos, and her partner Billy Evans, who is shown trying\nto assemble what they call a second version of the company. The third is the condition of\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-27T06:30:15-03\nModDate:         2026-10-27T06:30:15-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       166534 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261027063015-03'00'\nModDate:         D:20261027063015-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       166534 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "97ad7ea371edcd7dad1c7ddd8f39b66f06cbd5e7a2c2b248b667ac3bd27f2cc3",
+  "size_bytes": 226202,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-11-24T12:15:34Z",
+  "modification_date": "2025-11-24T12:15:34Z",
+  "raw_creation_date": "D:20251124121534Z",
+  "raw_modification_date": "D:20251124121534Z",
+  "pages": "27",
+  "first_page_text": "                                 Never Predict Noise:\n                       Manifold-Aligned Prediction as Generative Inference\n\n                                                Flyxion\n\n                                            November 2025\n\n\nAbstract\nGenerative models succeed when they restrict their dynamics to the low-dimensional manifold that\ncaptures lawful structure in empirical data. They fail when they attempt to model high-dimensional,\nstructureless noise. This paper develops a unified account of manifold-aligned generative inference,\nintegrating differential geometry, the free-energy principle, sparse semantic coding, Morse-theoretic\ndynamics, sheaf-theoretic contextual coherence, and the CLIO architecture for cognitive loops.\nWe provide a rigorous mathematical foundation: formal manifold definitions, tangent/normal decom-\nposition theorems, Morse functions on Whitney-stratified spaces, categorical formulations of cognitive\nupdate, and variational derivations of geodesic active inference. We then show that recent empirical\nfindingsespecially the JiT results of Li and He (2025)provide strong evidence that successful generative\nmodels implicitly implement tangent-constrained flows.\nThe result is a single geometric architecture, MAGI (Manifold-Aligned Generative Inference), unifying\nsemantic geometry, cognitive dynamics, and generative modelling. We prove that aligned models must\nsatisfy a No-Noise Prediction Criterion: generative updates must have zero component in normal\ndirections to the semantic manifold. Tangent alignment is not optional but necessary for semantic\ncoherence, stability, and epistemic reliability.\nWe conclude with computational methods, empirical predictions, extended theorems, failure modes,\nand a PyTorch implementation.\n\n1    Introduction                                          unify:\n\nModern generative and cognitive systems operate              \u2022 differential and Riemannian geometry,\nin extremely high-dimensional spaces. Images ex-\nist in RH\u00d7W \u00d73 , text in vast vocabularies, sensori-         \u2022 variational inference and active inference,\nmotor spaces in continuous multimodal streams.\n                                                             \u2022 sparse semantic coding,\nYet empirical reality occupies a tiny, structured,\nlow-dimensional subset inside these enormous am-             \u2022 Morse flows and Lyapunov potentials,\nbient spaces.\n   This is the manifold hypothesis: natural data lie         \u2022 sheaf-theoretic contextual constraints,\non or near a smooth (or piecewise-smooth) sub-\nmanifold                                                     \u2022 category-theoretic formulations of cognitive\n                                                               update.\n         M \u2282 Rn ,       dim M = d \u001c n.\n                                                             We then connect this theory to empirical re-\nNoise occupies the surrounding ambient space and           sultsmost critically the recent \u201cBack to Basics\u201d\nhas no coherent structure.                                 JiT work of Li & He (2025)showing that predict-\n   A model that attempts to predict noisei.e.,             ing clean data, not noise, is both empirically su-\nto generate structure in normal directions                 perior and geometrically necessary.\nNx M necessarily hallucinates. A model that keeps\nits predictive dynamics tangent to M becomes sta-\n                                                           1.1      Contributions\nble, coherent, and semantically aligned.\n   This paper develops a comprehensive theory of            1. A rigorous framework, MAGI, for manifold-\nmanifold-constrained generative modelling. We                  aligned generative inference.\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-11-24T12:15:34Z\nModDate:         2025-11-24T12:15:34Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       226202 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251124121534Z\nModDate:         D:20251124121534Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       226202 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

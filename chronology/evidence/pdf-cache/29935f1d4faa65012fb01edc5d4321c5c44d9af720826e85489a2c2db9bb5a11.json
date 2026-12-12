@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "29935f1d4faa65012fb01edc5d4321c5c44d9af720826e85489a2c2db9bb5a11",
+  "size_bytes": 180695,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-10-14T09:36:08-03",
+  "modification_date": "2026-10-14T09:36:08-03",
+  "raw_creation_date": "D:20261014093608-03'00'",
+  "raw_modification_date": "D:20261014093608-03'00'",
+  "pages": "8",
+  "first_page_text": "           Semantic Geometry and Corrective Navigation:\n         Event Semantics, Spatial Projection, and Admissible\n                           Continuation\n                                             Flyxion\n                                      Independent Researcher\n\n                                             October 2026\n\n\n                                                Abstract\n      This document specifies a navigable information environment in which spatial position\n      expresses relationships but never establishes them. Authority is placed in an append-only\n      event ledger. A semantic graph is derived from the currently effective events, and a spatial\n      projection is derived from that graph by a reproducible layout procedure. Relevance,\n      evidential support, and admissibility of continuation are kept as three distinct relations that\n      are never merged into a single score. Corrections are first-class events that record the scope\n      and completeness of the dependency traversal that accompanied them. The specification is\n      stated as a set of independently testable invariants, so that any later experimental program\n      has a fixed definition of what the system is meant to preserve.\n\n\n1    Scope and status\nThis is a conceptual specification and a proposed design direction. It does not describe an\nimplemented system. Several earlier formulations motivate it: a principle of routing by meaning\nrather than by address, a coherence-first alternative to social media built on persistent semantic\nobjects, a distinction between routing and adjudication, and a treatment of correction as a\ngeometric property of an information structure. The dates, titles, and exact wording attributed\nto those earlier works have not been verified against the original manuscripts, and nothing in\nthis specification depends on them. Any ledger entry that cites them must carry the status\nunverified until the citation is checked. Historical verification is a separate task and is\ndeliberately excluded from this document.\n\n\n2    Central requirement\nThe specification is organized around one requirement.\n\n      Every authoritative relationship must be typed, attributable, and reconstructible\n      from an event history. Spatial proximity may express such relationships, but\n      must never establish them. Retrieval proposes candidates, adjudication determines\n      evidential status, and admissibility governs possible continuations.\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-10-14T09:36:08-03\nModDate:         2026-10-14T09:36:08-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       180695 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261014093608-03'00'\nModDate:         D:20261014093608-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       180695 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

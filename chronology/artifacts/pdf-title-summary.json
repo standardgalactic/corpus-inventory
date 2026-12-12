@@ -1,0 +1,13 @@
+{
+  "version": "pdf-title-evidence-v1",
+  "pdf_artifacts": 1588,
+  "counts": {
+    "no_standalone_author_line": 60,
+    "recovered": 1528,
+    "recovered_without_metadata": 1406,
+    "metadata_title_available": 137
+  },
+  "input_sha256": "2791dace65a4f04df9f401afe8d06094cd8a92d229d2d7c23cae8fb77a157e4f",
+  "catalogue_sha256": "dbf1319791f2c7958891397451e3ae1d260f6104612fbac5f371f93de9480d1a",
+  "output_sha256": "23f44246745baeff0e955a30ee59158c414fc141a662ca11e5795e54409e1e51"
+}

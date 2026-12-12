@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c2c2b19647b62d1c273e1747a1b03c932610173b71df59a74866f6cf639fb9a7",
+  "size_bytes": 393326,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.24",
+  "creation_date": "2026-06-03T21:53:32Z",
+  "modification_date": "2026-06-03T21:53:32Z",
+  "raw_creation_date": "D:20260603215332Z",
+  "raw_modification_date": "D:20260603215332Z",
+  "pages": "13",
+  "first_page_text": "Fast spherical Bessel functions in FlatBessels: origin and flow\n                of the current BJL approximation\n                  Implementation note for the CAMB flat Bessel routine\n\n                                             May 2026\n\n\n                                              Abstract\n         This note explains the current BJL routine for the flat spherical Bessel function j\u2113 (x).\n     It is intended as a guide to the mathematical origin of the approximations and to the\n     code flow, not just as a transcription of the Fortran. The routine is a branch-selected\n     approximation: explicit formulae are used for very low orders, asymptotic series are used in\n     the small- and large-argument limits, recurrence is retained for moderate orders near the\n     turning point, and larger orders near the peak are handled by Debye, local peak, and uniform\n     Airy approximations. The spline wrapper is mentioned only briefly, to state how its sampling\n     accuracy relates to the direct BJL accuracy.\n\n\nContents\n1 Definition, scale, and why several formulae are needed                                              2\n\n2 Current code flow                                                                                  2\n\n3 Low orders: exact identities plus Taylor safeguards                                                 3\n\n4 Deep pre-peak branch: ascending series and large-order prefactor                                    4\n\n5 Far-after-peak branch: fixed-order large-argument expansion                                         4\n\n6 Moderate-order transition: why recurrence is still used                                             5\n\n7 Large-order side formulae: Debye expansions away from the turning point                             5\n  7.1 Below the peak: exponential Debye form . . . . . . . . . . . . . . . . . . . . . . .            6\n  7.2 Above the peak: oscillatory Debye form . . . . . . . . . . . . . . . . . . . . . . .            7\n\n8 The turning point: why Airy functions appear                                                        7\n\n9 What the corrected Airy branch is correcting                                                        8\n\n10 Peak-centre polynomial: local expansion at a = \u03bd                                                   9\n\n11 Fast Airy evaluation and where its approximations enter                                           10\n\n12 Which pieces are analytic, fitted, or tuned                                                       11\n\n13 Spline wrapper and table accuracy                                                                 12\n\n14 Practical reading of the final routine                                                            12\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.24\nCreationDate:    2026-06-03T21:53:32Z\nModDate:         2026-06-03T21:53:32Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       393326 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.24\nCreationDate:    D:20260603215332Z\nModDate:         D:20260603215332Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       393326 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "72233d8aa55d77985365052acb0ab3b10b52d6fb2c7243722246f05567f3d9f7",
+  "size_bytes": 369667,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-14T19:59:32-03",
+  "modification_date": "2026-10-14T19:59:32-03",
+  "raw_creation_date": "D:20261014195932-03'00'",
+  "raw_modification_date": "D:20261014195932-03'00'",
+  "pages": "27",
+  "first_page_text": "                     Resonance Without Regulation:\n     Quantum Interpretation and Functional Inference\n               in Mitochondrial Biology\n\n                                          Flyxion\n                                  Independent Researcher\n\n\n                                       October 2026\n\n\n                                          Abstract\n\nA recent preprint reports an infrared spectral shoulder near 71.0 THz in living cells and\ntissues, proposes that it is the lower branch of a light\u2013matter hybrid excitation of lipid CH2\nvibrations in mitochondrial cristae, and reports an increase of about ten percent in measured\nATP after ten minutes of low-power illumination at 71 and 87 THz. This essay uses the\npreprint as a concrete case for a general question: what does a demonstrated response\nto an intervention license one to conclude about mechanism, function, and control? The\nanalysis separates four levels of claim (spectral observation, physical mechanism, biological\nfunction, and selective control) and labels every statement as reported, assumed, deduced,\nor proposed. Four results are developed. First, an audit of the coupled-mode model shows\nthat the stated coupling strength of 6.4 kJ mol\u22121 is not fixed by the inputs the preprint\nreports: the stated CH2 density is inconsistent with the stated bond spacing by almost\nfour orders of magnitude, an oscillator-strength consistency constraint, evaluated with\norder-of-magnitude hydrocarbon absorption values that are flagged as unsourced, implies\na collective coupling of order one terahertz rather than sixteen, and the model evaluated\nat its own stated geometry predicts tissue-dependent branch positions that differ from\nthe single reported value. Second, a formal treatment shows that one response of one\nmeasured variable to one stimulus establishes neither selectivity, independent controllability,\nnor endogenous utilization. Third, a comparison with quantum-like two-state models of\nbistable perception shows that formal equivalence of two-state Hamiltonians does not\nimply mechanistic equivalence, and that even a verified avoided crossing would establish a\nhybrid normal mode that linear response also describes classically. Fourth, counterfactual\nexperiments are developed, centred on a structurally induced shift of the resonance and\non isotopic substitution of the acyl chains, that separate a mechanism that predicts new\nobservations from one that accommodates existing ones. The analysis is not a rejection of\nquantum biology, and both the spectral measurements and the illumination result merit\nreplication.\n\n\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-14T19:59:32-03\nModDate:         2026-10-14T19:59:32-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       369667 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261014195932-03'00'\nModDate:         D:20261014195932-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       369667 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

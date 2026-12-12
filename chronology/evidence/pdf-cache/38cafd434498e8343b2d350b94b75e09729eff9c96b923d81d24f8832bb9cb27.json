@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "38cafd434498e8343b2d350b94b75e09729eff9c96b923d81d24f8832bb9cb27",
+  "size_bytes": 327272,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-13T09:38:19-04",
+  "modification_date": "2026-11-13T09:38:19-04",
+  "raw_creation_date": "D:20261113093819-04'00'",
+  "raw_modification_date": "D:20261113093819-04'00'",
+  "pages": "23",
+  "first_page_text": "Platform Control and the Political Economy of Audience Access\n                                            Flyxion\n                                     Independent Researcher\n\n                                          November 2026\n\n\n                                               Abstract\n         A page or creator that publishes on a large social platform builds a relationship with\n     followers, and the platform then determines how far each post travels while selling place-\n     ment in the same feed. This essay argues that two forms of control follow from that\n     arrangement: control over whether a producer can use a relationship already established\n     with followers, and control over whether a user\u2019s refusal persists across repeated exposures.\n     Both concern how far a recorded preference governs future delivery: who can register it,\n     which decision it enters, and how long the system gives it effect. A follow can fail to se-\n     cure delivery through ranking, and the Canadian restriction on news shows that it can fail\n     earlier, when a source\u2019s eligibility is withdrawn. The claims are structural and conditional,\n     and they concern incentives and not the intent of any firm or the quality of any product.\n     A simple auction model supplies a benchmark in which, with identical valuations, compe-\n     tition for fixed placement transfers the gross value of the placements to the platform, a\n     comparative static in which added bidders weakly raise the price of being seen and weakly\n     lower each incumbent\u2019s surplus, and a compatibility result showing that platform revenue\n     and negative buyer value can coexist when willing buyers keep arriving. Further results\n     state that, when paid selection exhibits a smaller exposure-probability gap between quality\n     classes than organic selection and the route-specific probabilities are held fixed, increasing\n     its weight narrows the pooled gap, which is a different quantity from what a reader infers\n     from one exposure, how a bid-ranked allocation can diverge from welfare when recipients\n     bear a cost that no bid reflects even if every advertiser bids its true value, why entity-level\n     hiding cannot be durable against replacement, and when an attribution-based control low-\n     ers a user\u2019s burden. Two observations summarize what the formal analysis adds: a losing\n     bidder can affect revenue because its bid can set the price a winner pays, and a recipient\n     can bear the cost of a placement without appearing in the auction. The essay closes with\n     remedies grouped by the form of control they address, and it separates what is proved,\n     what is documented, what is argued, and what remains open.\n\n\n1    Introduction: Built Audiences and Rented Access\nA page, a creator or a small business publishes on a social platform, answers questions, and\ngives people a reason to follow. A follower makes a deliberate choice, and the choice is recorded\nas a relationship between the follower and the producer. The platform then decides how far\neach post travels, and it sells placement in the same feed in which the post would appear. The\narrangement is familiar enough that its structure is easy to overlook. A relationship that the\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-13T09:38:19-04\nModDate:         2026-11-13T09:38:19-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       327272 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261113093819-04'00'\nModDate:         D:20261113093819-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       327272 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

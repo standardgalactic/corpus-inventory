@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "57c38171bfcb3c5d707fee3e3fc39ede4e2927bcb9c3bb0a2efa705f8ac240fa",
+  "size_bytes": 25666,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.10.16:1445",
+  "producer": "xdvipdfmx (20250410)",
+  "creation_date": "2025-10-16T14:45:02-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20251016144502-03'00'",
+  "raw_modification_date": null,
+  "pages": "3",
+  "first_page_text": "          A N I NTRODUCTION TO THE R ELATIVISTIC\n                  S CALAR \u2013V ECTOR P LENUM\n             A Literary Review of Its Precedents and Conceptual Lineage\n\n\n\n\nPreface\n\nThe *Relativistic Scalar\u2013Vector Plenum* (RSVP) did not arise in a vacuum, though\nit concerns itself with what that vacuum might truly mean. It belongs to a lineage\nof speculative yet mathematical projects that sought to reconcile the structure of\nthe cosmos with the logic of information. This introduction traces that lineage\u2014\nfrom nineteenth-century thermodynamics through the informational physics of\nthe twentieth century to the entropic and semantic formalisms of our own cen-\ntury. It is intended less as a genealogy of in\ufb02uence than as a record of convergent\nnecessity: the way certain questions, neglected in one generation, return in the\nnext with altered vocabulary but unchanged urgency.\n\n\n1. Precursors in Physics and Philosophy\n\nThe \ufb01rst stirrings of the RSVP framework may be heard in the long argument\nbetween geometry and thermodynamics. Where the general theory of relativity\ntreated curvature as the cause of gravitation, Ludwig Boltzmann and Josiah Willard\nGibbs had already proposed that structure and disorder coexist as dual aspects\nof the same statistical \ufb01eld. In the early twentieth century, Eddington, Jeans, and\nlater Schr\u00f6dinger began to wonder whether entropy might be the deeper universal\ninvariant\u2014a pre\ufb01guration of the modern suspicion that information, rather than\nmatter, constitutes the true substance of the world.\n  By mid-century, this intuition reappeared in Norbert Wiener\u2019s Cybernetics and\nClaude Shannon\u2019s Mathematical Theory of Communication, where signal and noise\nbecame the new metaphysical pair. Wheeler\u2019s dictum \u201cIt from Bit\u201d suggested that\nphysics itself might be an emergent narrative of informational constraints. The\nRSVP model inherits from these thinkers the conviction that order is not imposed\nbut continuously renegotiated by the gradients of meaning and entropy.\n\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.10.16:1445\nProducer:        xdvipdfmx (20250410)\nCreationDate:    2025-10-16T14:45:02-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       25666 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.10.16:1445\nProducer:        xdvipdfmx (20250410)\nCreationDate:    D:20251016144502-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       25666 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

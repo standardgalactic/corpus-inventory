@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1383283a0aefe708efaa1df247be6b60489a18bfe95461bcb5a9195dffa81962",
+  "size_bytes": 302983,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-26T07:33:50-03",
+  "modification_date": "2026-10-26T07:33:50-03",
+  "raw_creation_date": "D:20261026073350-03'00'",
+  "raw_modification_date": "D:20261026073350-03'00'",
+  "pages": "31",
+  "first_page_text": "                         The Solvency of Appearances\n    Trust, Concealed Liabilities, Debt Spirals, and the Mathematics of Selective\n                                     Repayment\n\n                                          Flyxion\n                                   Independent Researcher\n\n                                         October 2026\n\n\n                                            Abstract\n\n    A completed repayment is evidence that a payment was completed. This essay asks how\n    far that evidence can be extended to the solvency of the person or institution that made it,\n    and answers that under explicit and realistic assumptions it can be extended remarkably\n    little. The central thesis is that an individual payment can be genuine while the financial\n    structure producing it is insolvent, and that when obligations are spread across creditors\n    who cannot observe one another, selective repayment can manufacture evidence of trust-\n    worthiness while aggregate solvency deteriorates. The mechanism does not require fraud.\n    Honest intentions, authentic documents, and ordinary accounting suffice. The essay de-\n    velops the argument through a sequence of formal results: a non-identifiability theorem\n    for aggregate liabilities and assets given any finite repayment record; a selection result\n    showing that testimony about repayment is biased upward whenever satisfied creditors\n    speak more readily than unsatisfied ones; a refinancing-neutrality identity and a present-\n    value criterion separating sustainable from unsustainable debt; a collective verification\n    failure in which every participant rationally declines to check an appeal that the group\n    would profit from checking; a conservation law for losses in the sale of doubtful claims;\n    a floor on senior-tranche loss probability under a systemic factor; a spectral-radius crite-\n    rion for amplification of losses through leveraged balance sheets; the coexistence of a calm\n    and a run equilibrium in a solvent but illiquid bank; and a general projection theorem\n    for financial networks. The essay closes by arguing that the danger lies less in borrowing\n    than in the substitution of local evidence for knowledge of aggregate obligations.\n\n\n\nContents\n\n1 Introduction                                                                                     4\n\n2 Four Quantities and a Vocabulary                                                                 5\n\n3 The Invisible Ledger                                                                             7\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-26T07:33:50-03\nModDate:         2026-10-26T07:33:50-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           31\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       302983 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261026073350-03'00'\nModDate:         D:20261026073350-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           31\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       302983 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

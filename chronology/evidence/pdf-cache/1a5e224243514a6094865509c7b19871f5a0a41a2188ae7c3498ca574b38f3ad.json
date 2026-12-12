@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1a5e224243514a6094865509c7b19871f5a0a41a2188ae7c3498ca574b38f3ad",
+  "size_bytes": 150346,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-03T08:46:43-03",
+  "modification_date": "2026-09-03T08:46:43-03",
+  "raw_creation_date": "D:20260903084643-03'00'",
+  "raw_modification_date": "D:20260903084643-03'00'",
+  "pages": "10",
+  "first_page_text": " Safe Mode: Security Vocabulary and the Platforms That Execute\n                             Belief\n                                                   Flyxion\n                                           Independent Researcher\n\n\n\n                                                  Abstract\n          Contemporary technological culture repeatedly confuses the visible performance of control\n      with control itself. A computer is judged fast because it boots quickly, secure because numerous\n      services have been disabled, and private because an \u201cAI\u201d switch has been turned off. Infor-\n      mation is judged credible because it arrives through familiar people, attracts a large audience,\n      invokes technical language, or resembles a responsible warning. Social platforms intensify this\n      confusion by treating engagement as a proxy for value and by allowing inexpensive claims to\n      impose expensive verification work on their recipients. This essay argues that the comparison be-\n      tween computer malware and so-called \u201cmind viruses\u201d is more than metaphorical: both exploit\n      trusted channels, disguise their operative purpose, acquire permissions from users, reproduce\n      through existing infrastructure, and resist removal. Informational security nonetheless differs\n      from computer security in one decisive respect, namely that the human recipient participates\n      in interpretation and transmission rather than merely executing instructions. The appropriate\n      response is therefore not a universal ideological firewall but a discipline of provenance, friction,\n      bounded trust, corrigibility, and a defensible right of refusal.\n\n\n1   When the Interface Says \u201cSafe\u201d\nConsumer security guidance of the kind circulated for older operating systems provides a convenient\nstarting point, not because any particular guide deserves scrutiny, but because its structure recurs\nacross decades of consumer computing advice. Such guides typically recommend disabling unused\nservices, removing unnecessary accounts, restricting network protocols, editing configuration files\ndirectly, exposing hidden file extensions, and modifying local name-resolution files to block known\nmalicious hosts. Considered individually, several of these steps genuinely reduce an attack surface:\na service that is not running cannot be exploited through a vulnerability in that service, and an\naccount that does not exist cannot be compromised [1].\n    The difficulty lies not in the individual steps but in the inferential leap that customarily follows\nthem. A list of completed hardening actions is quietly treated as proof of a secured system, even\nthough no threat model has been specified, no adversarial testing has been performed, and no\ndistinction has been drawn between exposures that were closed and exposures that were never\nassessed. Undetected compromise is thereby treated as equivalent to the absence of compromise,\nwhich is not a security claim at all but an admission of ignorance dressed as an achievement [2].\n    This produces a substitution that recurs throughout the domains examined in this essay:\n\n                           security-associated operations 6\u21d2 verified security.\n\nA procedure can employ authentic technical vocabulary, and even manipulate the correct object,\nwhile still misunderstanding the mechanism it claims to control. One recurring instance of this\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-03T08:46:43-03\nModDate:         2026-09-03T08:46:43-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       150346 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260903084643-03'00'\nModDate:         D:20260903084643-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       150346 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

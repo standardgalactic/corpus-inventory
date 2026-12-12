@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "838c91630ca691a901580593e48d1fe3fa3237565ac27a583115ca447d62d110",
+  "size_bytes": 226160,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-12T20:09:38-03",
+  "modification_date": "2026-09-12T20:09:38-03",
+  "raw_creation_date": "D:20260912200938-03'00'",
+  "raw_modification_date": "D:20260912200938-03'00'",
+  "pages": "36",
+  "first_page_text": "                 Chemical Identity Is Not Causation\n         Molecules, Context, and the False Grammar of Bodily Explanation\n\n                                              Flyxion\n                                      Independent Researcher\n\n                                         September 2026\n\n\n                                              Abstract\n    Public explanations of food, hormones, mood, and conduct often move directly from the name\nof a molecule to a claimed bodily or behavioral effect. Glutamate is a neurotransmitter; therefore\ndietary monosodium glutamate must excite the brain. A food contains hormones; therefore it must\nreorganize the consumer\u2019s endocrine state. Cortisol participates in stress; therefore a felt state of\nstress reveals what cortisol is doing. These arguments confuse chemical identity with situated\ncausation, and often further confuse the existence of a causal contribution with its being the complete\nor governing explanation. A biological effect depends not only upon what a substance is, but upon\ndose, form, route, timing, metabolism, compartment, transport, receptor availability, regulatory\ncapacity, developmental history, expectation, and social context, and its causal role may be that\nof a necessary condition, a permissive condition, a vulnerability factor, a modulator, a trigger, a\nmediator, or merely a correlated marker. This essay reconstructs causation as a gated sequence and a\ntaxonomy of roles rather than a lexical association. Monosodium glutamate provides the principal\nchemical case; false news about a lottery ticket supplies the inverse case, in which an interpretation\ncan produce a real bodily response without the attributed external event being real; conditioned\ntaste aversion supplies a case where strong single-exposure inference is in fact warranted, clarifying\nby contrast why most single-exposure chemical attributions are not. The essay then examines the\nabsence of counterfactuals from first-person experience, expectancy effects in judgments of children\u2019s\nbehavior, self-confirming interpersonal loops, prospective, concurrent, and retrospective regulation,\nthe non-monotonic development of regulatory capacities, and the difference between identifying a\npossible hazard and ranking an actual risk. It concludes that folk chemical explanations persist partly\nbecause they perform psychological and social work: they name diffuse suffering, externalize it, and\noffer a tractable intervention. A correction must therefore replace not only a false causal proposition\nbut also the orientation that proposition supplied.\n\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-12T20:09:38-03\nModDate:         2026-09-12T20:09:38-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           36\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       226160 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260912200938-03'00'\nModDate:         D:20260912200938-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           36\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       226160 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

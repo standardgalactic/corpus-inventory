@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "47beee2c62c55e3cdf7e1ad94215d207d8fe26905ecff4dd4a247c6f94a54763",
+  "size_bytes": 126879,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-05T01:54:19Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251205015419-00'00'",
+  "raw_modification_date": null,
+  "pages": "21",
+  "first_page_text": "Cortical Columns as Amplitwistor Cascades:\nA Field-Theoretic and Geometric Account of\n     Hierarchical Neural Computation\n                                             Flyxion\n                                      December 5, 2025\n\n\n                                            Abstract\n\n         The hierarchical temporal structure of human language comprehension and the lay-\n     ered transformations of modern deep neural networks have converged upon a shared\n     empirical and mathematical landscape. Electrocorticography studies reveal that higher-\n     order cortical regions integrate linguistic information across progressively longer tempo-\n     ral windows, while deep language models exhibit layer-wise nonlinear transformations\n     that map cleanly onto these neural delays. This manuscript develops a unified theo-\n     retical explanation grounded in the geometry and dynamics of amplitwistor cascades\n     acting on coupled scalar, vector, and entropy fields. Building on prior mathematical\n     foundations for approximation [2, 7, 8], nonlinear dynamical models of large-scale brain\n     activity [3, 4], eigenmode decompositions of cortical surfaces [1, 11], and the empirical\n     alignment between neural temporal responses and deep model layer hierarchies [9], we\n     propose a continuous field-theoretic account in which cortical columns implement lo-\n     cal amplistwistor transformations whose compositions generate hierarchical semantic\n     representations. The theory integrates partial differential equation dynamics [16, 17],\n     elliptic regularity [18], semigroup methods [20], and the geometry of differentiable man-\n     ifolds [22], yielding a rigorous mathematical description of neural computation. The\n     resulting framework offers explanatory continuity across electrophysiology, deep learn-\n     ing, nonlinear dynamics, and the geometry of meaning.\n\n\n1 Introduction\nUnderstanding the computational architecture of the human cerebral cortex requires rec-\nonciling three distinct bodies of scientific evidence. The first concerns the spatiotemporal\norganization of neural activity measured through electrophysiological and functional imag-\ning techniques. Studies of large-scale neural dynamics [3, 4, 23] have demonstrated that\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-05T01:54:19Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       126879 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251205015419-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       126879 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

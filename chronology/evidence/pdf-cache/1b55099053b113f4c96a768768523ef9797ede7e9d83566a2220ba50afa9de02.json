@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1b55099053b113f4c96a768768523ef9797ede7e9d83566a2220ba50afa9de02",
+  "size_bytes": 241544,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-22T09:13:53-04",
+  "modification_date": "2026-11-22T09:13:53-04",
+  "raw_creation_date": "D:20261122091353-04'00'",
+  "raw_modification_date": "D:20261122091353-04'00'",
+  "pages": "23",
+  "first_page_text": "        Deferred Failure, Verification Cost, and\n     Organizational Competence Under Automation\n                                          Flyxion\n                               Independent Researcher\n\n                                     November 2026\n\n\n                                          Abstract\n\n     An interview with Cory Doctorow that takes the Microsoft 365 outage of Novem-\n     ber 12, 2026 and the Federal Aviation Administration ground stop of November\n     13, 2026 as its starting point advances a structural argument about automation\n     and organizational fragility that is stronger than its framing suggests. The anal-\n     ysis reads the interview by timestamp and separates five layers of claim: factual\n     premises, causal mechanisms, explanations of motive, forecasts, and prescriptions.\n     The most durable contribution is the observation that running systems outlive the\n     people who understand them, so that reductions in maintenance capacity are re-\n     warded at once and penalized late, with a conception of process knowledge as a\n     distributed capability that documentation does not capture. The argument about\n     plausible machine errors is sound when stated as a conditional claim about ver-\n     ification cost with an explicit quality constraint. The attribution of the outages\n     to layoffs is not established, since reporting identifies technical triggers, a latent\n     networking defect and a router installation, with no demonstrated staffing link.\n     The financial forecasts rest on unmeasured chains of conditions, and the political\n     program is not derived from the diagnosis. A restricted formulation of the central\n     claim is proposed, supported by a partial-internalization model of reserve elimi-\n     nation and a quality constraint on the verification-cost comparison. It is testable,\n     independent of any financial collapse, and general beyond information technology.\n\n\n\nKeywords: automation; process knowledge; verification cost; resilience; labor\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-22T09:13:53-04\nModDate:         2026-11-22T09:13:53-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       241544 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261122091353-04'00'\nModDate:         D:20261122091353-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       241544 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

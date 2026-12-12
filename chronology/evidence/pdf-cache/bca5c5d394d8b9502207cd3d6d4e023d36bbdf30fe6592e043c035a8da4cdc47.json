@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "bca5c5d394d8b9502207cd3d6d4e023d36bbdf30fe6592e043c035a8da4cdc47",
+  "size_bytes": 440366,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-23T18:23:33-03",
+  "modification_date": "2026-10-23T18:23:33-03",
+  "raw_creation_date": "D:20261023182333-03'00'",
+  "raw_modification_date": "D:20261023182333-03'00'",
+  "pages": "39",
+  "first_page_text": "         Programmable Material Organization:\n Process History, Structural Constraint, and Functional\n                     Manufacturing\n  A Research Program in the Control of Internal State During Fabrication\n\n\n                                        Flyxion\n                                 Independent Researcher\n\n                                        October 2026\n\n\n                                           Abstract\n\nAdditive and solution-based manufacturing are usually described in terms of the geometries\nthey can produce. A growing body of experimental work indicates that this description\nomits the variables that most often determine what a manufactured object does. Crys-\ntallographic continuity, molecular orientation, dislocation and precipitate gradients, pore\nconnectivity across length scales, and the chemical environment established by an apparatus\nare all properties of a fabricated state that is set by a process history and is largely invisible\nin the external shape. This essay develops a research program around that observation.\nA common state-space vocabulary is introduced for the description of fabricated material,\na process operator is defined that maps manufacturing inputs and environmental histo-\nries to final internal states, and a functional operator maps those states to measurable\nperformance under stated operating conditions. Within this vocabulary a set of struc-\ntural propositions is stated, including the non-identifiability of function from geometry,\nthe distinction between order and uniformity, the conditions under which local corrective\noperations improve a growing structure, and the diminishing returns of serial transport\noptimization. A statistical notion of task-relative sufficiency is then defined for manufac-\nturing records, which converts the question of how much process history must be retained\ninto one that experiments can answer. Seven complementary research strands, linked by\na shared vocabulary and two designated transfer tests, are then specified, each with hy-\npotheses, experimental designs, performance measures, and explicit conditions under which\nthe hypothesis would be abandoned. The program is organized around liquid-crystalline\nelastomers, hierarchically porous sorbents, metallic single crystals with engineered gradi-\nents, organic semiconductor films and crystals, and printed chemical apparatus, but is\nformulated so that the methodology, and not the particular material systems, carries the\ngenerality. Throughout, the aim is to preserve the physical differences among material\nclasses while building a shared discipline of modeling, measurement, record keeping, and\nvalidation.\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-23T18:23:33-03\nModDate:         2026-10-23T18:23:33-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       440366 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261023182333-03'00'\nModDate:         D:20261023182333-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       440366 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

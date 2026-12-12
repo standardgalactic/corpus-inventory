@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e409a07d90503f14ae22889e1fe6aca5dda78eef7709d2ed8eb21f2873528938",
+  "size_bytes": 295124,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-05T17:34:41-03",
+  "modification_date": "2026-09-05T17:34:41-03",
+  "raw_creation_date": "D:20260905173441-03'00'",
+  "raw_modification_date": "D:20260905173441-03'00'",
+  "pages": "31",
+  "first_page_text": "    Momentum Before Position: Recoverable Distinction in a\n           Physically-Embedded NAND Gate\n\n                                                 Flyxion\n                                        Independent Researcher\n\n                                             August 2026\n\n\n                                                 Abstract\n          A recent thermodynamic study of coupled quantum flux parametrons compares two\n      ways of implementing a NAND operation in a four-well potential landscape. The first\n      protocol, Controlled Erasure, treats the position of a particle in the potential as the sole\n      carrier of logical identity, and pays an inherent cost for doing so: two subpopulations\n      that must remain distinct are forced to share a landscape with a subpopulation that must\n      be merged, and the barriers each requires are in tension. The second protocol, Erasure-\n      Flip, allows one pair of logical states to become momentarily indistinguishable by position\n      while remaining distinguishable by momentum, and reconstitutes the positional distinction\n      afterward. In simulation, the result is a physically embedded partial NAND operation that\n      is substantially faster and more reliable than the tested Controlled-Erasure implementation\n      at comparable mean work. Part I of this essay reads the comparison qualitatively, as a\n      physical instance of a general claim about persistence: that a distinction\u2019s survival does\n      not require its continuous residence in one coordinate, only its recoverability under a\n      specified transformation and a specified apparatus for reconstruction. Part II makes the\n      same reading precise. It reconstructs the device\u2019s logical structure as a quotient of phase\n      space, defines continuation as a future-indexed equivalence relation rather than a present-\n      indexed one, rederives the paper\u2019s own thermodynamic bound from an explicit entropy\n      calculation localized to the irreversible subspace, separates that irreducible logical cost from\n      the finite-time and control costs the device also pays, and reads the closed control loop\u2019s\n      action on the storage subspace as a holonomy and its action on the erasure subspace as a\n      noninvertible quotient. The device is used throughout to sharpen the difference between\n      genuine erasure and mere representational migration, and to note the one respect in which\n      the momentum-based protocol\u2019s advantage is conditional rather than free.\n\n\n\nPart I. The Physical Comparison\n1    Two ways to keep a bit\nThis essay argues, through a single physical case, for a general thesis about what computation\nactually requires: that computation is not fundamentally about manipulating bits located\nsomewhere, but about maintaining recoverable distinctions within a physical system, wherever\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-05T17:34:41-03\nModDate:         2026-09-05T17:34:41-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           31\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       295124 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260905173441-03'00'\nModDate:         D:20260905173441-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           31\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       295124 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

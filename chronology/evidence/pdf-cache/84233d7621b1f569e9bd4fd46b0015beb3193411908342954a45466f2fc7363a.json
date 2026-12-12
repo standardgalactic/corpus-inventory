@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "84233d7621b1f569e9bd4fd46b0015beb3193411908342954a45466f2fc7363a",
+  "size_bytes": 481772,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-20T00:07:14-03",
+  "modification_date": "2026-09-20T00:07:14-03",
+  "raw_creation_date": "D:20260920000714-03'00'",
+  "raw_modification_date": "D:20260920000714-03'00'",
+  "pages": "24",
+  "first_page_text": "                            Arranged Conditions\n                             Two Accounts of the Same Fear\n\n                                            Flyxion\n                                    Independent Researcher\n\n                                       September 2026\n\n\n                                           Abstract\n     A recent video essay by Adam Conover argues that the belief in AI extinction risk\n     should be treated with suspicion, because it performs useful work for the organizations\n     that hold it, because its flagship incidents are human-built setups presented as machine\n     autonomy, and because it diverts public attention from present harms. This paper has\n     two parts. Part I reconstructs that argument at full strength, grants its most durable\n     point, which concerns the attribution of outcomes to systems whose conditions were\n     supplied by people, and identifies where the argument overreaches. Part II offers a\n     second account of the same material, in which risk is a property of which continuations\n     a system is permitted to enter, by whom, and with what repair available, rather than\n     a single probability attached to a machine\u2019s volition. The two accounts agree more\n     than either the doom position or the skeptical position tends to admit, and they differ\n     in what they allow one to check. Six mathematical appendices formalize the second\n     account without assigning a probability to extinction.\n\n\nA note on sources. Every factual claim about specific events (a resignation and the pub-\nlic endorsements that followed it, a swarm of agents said to have attacked a third-party\ncompany, a disputed mathematical result, a researcher\u2019s reply on biological weapons) is\nreported here as Conover presents it. None has been independently verified for this paper,\nand the argument below is written so that it does not depend on their being correct in\ndetail. Illustrations in Part II that are not drawn from the video are marked as such.\n\n\nPart I\n\nConover\u2019s Argument\n1. The Argument as Presented\n\nThe video [1] begins from a news event: an employee of an AI company resigned and stated\nthat the work of that company, and of the industry generally, could lead to human extinction.\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-20T00:07:14-03\nModDate:         2026-09-20T00:07:14-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       481772 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260920000714-03'00'\nModDate:         D:20260920000714-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       481772 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

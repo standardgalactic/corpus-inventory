@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "86a19bc589f8791d10bbfc240091e46710d9a4f251b6b39ddce1b0fe6f66b2fe",
+  "size_bytes": 24996,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.1, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.1",
+  "creation_date": "2026-10-04T18:06:36-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261004180636-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "                                 Shared scene difficulty (\u03c4 = 2)                                True method effect zero, one run each\n                 1.0         paired t test\n                             unpaired t test\n                             95% intervals do not overlap\n                                                                                          0.8\n                 0.8\nrejection rate\n\n\n\n\n                                                                         rejection rate\n                 0.6                                                                      0.6\n\n                 0.4                                                                      0.4\n                 0.2                                                                      0.2\n                 0.0\n                       0.0           0.2          0.4        0.6   0.8                           102              103           104\n                                           true difference d                                                test scenes N\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.1, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.1\nCreationDate:    2026-10-04T18:06:36-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       518.4 x 201.6 pts\nPage rot:        0\nFile size:       24996 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.1, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.1\nCreationDate:    D:20261004180636-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       518.4 x 201.6 pts\nPage rot:        0\nFile size:       24996 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

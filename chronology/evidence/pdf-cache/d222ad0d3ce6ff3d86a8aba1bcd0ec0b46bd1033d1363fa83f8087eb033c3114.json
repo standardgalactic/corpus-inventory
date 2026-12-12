@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d222ad0d3ce6ff3d86a8aba1bcd0ec0b46bd1033d1363fa83f8087eb033c3114",
+  "size_bytes": 23995,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:06:54-03",
+  "modification_date": "2026-08-29T14:06:54-03",
+  "raw_creation_date": "D:20260829140654-03'00'",
+  "raw_modification_date": "D:20260829140654-03'00'",
+  "pages": "2",
+  "first_page_text": "        Ionized Air and Borrowed Momentum: A Critique of the\n          Biefeld-Brown Effect as a Gravitational Phenomenon\n                                                  Flyxion\n                                          Independent Researcher\n\n\n\n                                                  Abstract\n         The Biefeld-Brown effect, in which an asymmetric high-voltage capacitor experiences a net\n     thrust toward its positive electrode, has been claimed since the early twentieth century as evi-\n     dence of electrical control over gravitation. This paper reviews the effect against a field-theoretic\n     and entropic account of gravity in which spacetime curvature tracks the redistribution of an or-\n     dered configuration rather than the action of a discrete force, and argues that the observed thrust\n     is fully accounted for by corona discharge and ionic wind, a conventional electrohydrodynamic\n     phenomenon with no gravitational content whatsoever. The persistence of the gravitational\n     interpretation is treated as a case study in mistaking a correlation between an apparatus\u2019s\n     orientation and its motion for a causal channel that does not exist.\n\n\n1   Introduction\nAn asymmetric capacitor charged to several tens of kilovolts will, if suspended freely, drift toward\nits sharper, more positively charged electrode. This has been observed reliably since Thomas\nTownsend Brown\u2019s experiments in the 1920s, and the observation itself is not in dispute. What is\nin dispute, and has been for a century, is the mechanism, with one camp attributing the motion\nto a direct electrical coupling to the gravitational field and a wider consensus attributing it to the\nmovement of air ionized at the sharp electrode and accelerated toward the blunt one, carrying the\napparatus along by simple momentum exchange with the surrounding atmosphere.\n    The gravitational reading survives less on evidence than on the intuitive appeal of a device that\nappears to move without a visible mechanical connection to anything pushing it, an appeal that\npredates a great deal of twentieth century engineering and has never been a reliable guide to what\nis actually happening.\n\n\n2   What Gravity Is, on the Account Assumed Here\nRather than treat gravity as a discrete attractive force transmitted between masses, the account\nadopted in this paper treats gravitational curvature as tracking the redistribution of an ordered\nconfiguration, the way entropy gradients in a coupled scalar, vector, and entropy field organize\nthe geometry a test body moves through. On this view there is no local switch that couples to\ngravitation the way a solenoid couples to a magnetic field, because gravitation is not a locally\nsourced force in the relevant sense; it is a large-scale bookkeeping of how ordered configurations are\narranged and how that arrangement constrains motion. An electrical apparatus, however cleverly\nbuilt, has no channel into that bookkeeping unless it is moving enough mass-energy to matter at\ncosmological or at least planetary scale, which a laboratory capacitor emphatically is not.\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:06:54-03\nModDate:         2026-08-29T14:06:54-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       23995 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140654-03'00'\nModDate:         D:20260829140654-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       23995 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

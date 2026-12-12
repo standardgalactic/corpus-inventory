@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d29c584194d0f896ec411402b85c1c004312468c2487d384a8c020e2da21a7c5",
+  "size_bytes": 162467,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-14T22:15:20-03",
+  "modification_date": "2026-09-14T22:15:20-03",
+  "raw_creation_date": "D:20260914221520-03'00'",
+  "raw_modification_date": "D:20260914221520-03'00'",
+  "pages": "10",
+  "first_page_text": "        Projection Before Pressure: Toward Nose-Free Eyeglasses\n                 and the Eventual Abolition of the Nose\n                    as an Optical Support Structure\n                                                  Flyxion\n                                           Independent Researcher\n\n\n                                                  Abstract\n      Conventional eyeglasses solve an optical problem by imposing a mechanical burden upon an\n      anatomically unrelated structure. The nose refracts no light, performs no image reconstruction,\n      and has no recognized role in correcting myopia, hyperopia, astigmatism, presbyopia, or higher-\n      order aberrations. Nevertheless, it has served for centuries as the principal load-bearing member\n      of personal optical systems. This arrangement should be regarded not as an inevitability but as\n      a historical convenience hardened into industrial doctrine.\n          This speculative monograph proposes a nose-free visual-correction architecture in which ex-\n      ternally supported emitters project a dynamically corrected optical field toward the eye. A\n      computational optical engine estimates ocular aberrations, head motion, pupil position, scene\n      depth, and retinal resolution requirements; it then generates a precompensated beam whose dis-\n      tortion by the eye produces an improved retinal image. A second operating regime introduces\n      a wavelength-selective, externally powered contact lens capable of receiving encoded energy\n      through the eyelid and converting it into visible retinal stimulation. This would permit limited\n      visual presentation while the eyelids remain closed.\n          The proposal is physically plausible only in restricted forms. Retinal projection is real;\n      adaptive optical correction is real; externally powered smart contact lenses are an active research\n      domain; and some wavelengths penetrate eyelid tissue more effectively than visible light. Their\n      combination, however, faces severe problems of eye safety, alignment, power delivery, thermal\n      management, retinal scanning, speckle, occlusion, accommodation, and biological variability.\n      The closed-eye mode would not simply transmit ordinary vision through the eyelid. It would\n      constitute a miniature externally powered display residing upon the eye. The resulting apparatus\n      might liberate the nose only by transferring unprecedented responsibility to the cornea.\n\n\n1   The Nasal Contingency\n\nAn optical aid should ideally modify the optical field entering the pupil. Conventional eyeglasses\naccomplish this with passive lenses positioned in front of the eyes. Because the lenses require\nmechanical support, the frame distributes its mass across the ears and nasal bridge.\n    The arrangement is effective, inexpensive, passive, and remarkably robust. It is also conceptu-\nally peculiar. The nose is recruited because it happens to occupy a convenient location between\nthe eyes, not because it possesses optical competence.\n    Let the utility of a corrective system be written as\n\n                        U = Qvision \u2212 \u03bbm Bmechanical \u2212 \u03bbs Rsafety \u2212 \u03bbc Ccomplexity ,\n\nwhere Qvision is corrected visual quality, Bmechanical is bodily burden, Rsafety is risk, and Ccomplexity\nis operational complexity.\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-14T22:15:20-03\nModDate:         2026-09-14T22:15:20-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       162467 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260914221520-03'00'\nModDate:         D:20260914221520-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       162467 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "24af31a2e14447ace78ed52e87fe2fd64395cca740a30f4fc616496f1c896a72",
+  "size_bytes": 548957,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-14T01:49:26-04",
+  "modification_date": "2025-11-14T01:49:26-04",
+  "raw_creation_date": "D:20251114014926-04'00'",
+  "raw_modification_date": "D:20251114014926-04'00'",
+  "pages": "122",
+  "first_page_text": "          RSVP Dynamics:\n    Scalar\u2013Vector\u2013Entropy Fields,\n        Observer Holography,\n  and the Architecture of Synthetic\n             Cognition\nA Unified Mathematical and Philosophical Monograph\n         Incorporating the RSVP Labs 1\u201340\n\n                      Flyxion\n                  November 14, 2025\n\n\n\nContents\n\n\n\n\n                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-14T01:49:26-04\nModDate:         2025-11-14T01:49:26-04\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           122\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       548957 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251114014926-04'00'\nModDate:         D:20251114014926-04'00'\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           122\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       548957 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

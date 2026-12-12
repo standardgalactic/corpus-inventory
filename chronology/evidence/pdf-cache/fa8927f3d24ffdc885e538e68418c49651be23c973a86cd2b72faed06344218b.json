@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fa8927f3d24ffdc885e538e68418c49651be23c973a86cd2b72faed06344218b",
+  "size_bytes": 1624599,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "FUNDAMENTALS OF MACHINE LEARNING: A SIMPLIFIED APPROACH",
+  "author": "Er. Sudhir Goswami & Dr. Nirvikar Katiyar & Dr. Pradeep Kumar & Dr. K. P. Sharma & Dr. Mamta Tiwari",
+  "subject": null,
+  "creator": "calibre 7.4.0",
+  "producer": "calibre 7.4.0",
+  "creation_date": "2025-07-04T23:19:06Z",
+  "modification_date": "2025-07-04T23:19:06Z",
+  "raw_creation_date": "D:20250704231906+00'00'",
+  "raw_modification_date": "D:20250704231906+00'00'",
+  "pages": "272",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           FUNDAMENTALS OF MACHINE LEARNING: A SIMPLIFIED APPROACH\nAuthor:          Er. Sudhir Goswami & Dr. Nirvikar Katiyar & Dr. Pradeep Kumar & Dr. K. P. Sharma & Dr. Mamta Tiwari\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    2025-07-04T23:19:06Z\nModDate:         2025-07-04T23:19:06Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           272\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1624599 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           FUNDAMENTALS OF MACHINE LEARNING: A SIMPLIFIED APPROACH\nAuthor:          Er. Sudhir Goswami & Dr. Nirvikar Katiyar & Dr. Pradeep Kumar & Dr. K. P. Sharma & Dr. Mamta Tiwari\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    D:20250704231906+00'00'\nModDate:         D:20250704231906+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           272\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1624599 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

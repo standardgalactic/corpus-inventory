@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "95f0a9fc6e586bb476e8436d019910eb98bc829f3704d9a67b56fe23786b5ce2",
+  "size_bytes": 21908,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-10T21:26:02Z",
+  "modification_date": "2025-12-10T21:26:02Z",
+  "raw_creation_date": "D:20251210212602Z",
+  "raw_modification_date": "D:20251210212602Z",
+  "pages": "1",
+  "first_page_text": "Fragment Q: al-Qmah al-Munqaiah \u2014 The Severed Value\n   /sys/bind:      U 0.mount    U 1.FAIL /sys/warn:       {01} drift...     drift...\n   \u2018\u2018qma...    qma...    la yastaw al-add f aw\u2019ihi...\u2019\u2019\n   (\u2018\u2018it rose...      it rose...     but the boundary would not stand in its own light...\u2019\u2019)\n   Below spoken lines:         three crimped curves, their tails burned away.          Possibly transition morphisms\n    {12}, {23}, {30}.\n   /sys/recover: patch ???    cached /sys/recover: r-glue attempt[1]:                   TIMEOUT /sys/recover:\n   r-glue attempt[2]: RETRY /sys/recover: r-glue attempt[3]: ABORT\n   \u2018\u2018att yanshaqq al-layl \u2019al sikkn al-maw...\u2019\u2019                (\u2018\u2018until the night splits along a folded blade...\u2019\u2019)\n   Side margin: C\u030cech cocycle scribble:           {01} + {12} + {20} = 0 ?         But \u2018\u20180\u2019\u2019 overwritten with\n   the looping-glyph .\n   Underlayer text, mostly eroded:\n   qif... qif... qif...           (stand...    hold...)       then abrupt ink-collision, as if the scribe\u2019s\n   tool fractured.\n   Syslog incision across lower strip:\n   /sys/err:    H.glue ==       /sys/crit:    section loss at U 2 /sys/panic:      sheaf-collapse.vectorized\n   Chanted line beneath rupture:\n   \u2018\u2018l yataaddad al-awt ill bi-fawq al-awt...\u2019\u2019                (\u2018\u2018a voice may define itself only above its\n   own voice.\u2019\u2019)\n   Soot inscription---almost illegible:\n   (U 0)   (U 1)    (U 2) = [void] but \u2018\u2018void\u2019\u2019 scratched into \u2018\u2018v\u00f8y\u2019\u2019, a rare hybrid orthography.\n   Final trailing sound-mark:\n   \u2018\u2018---qnnn... qnn... q---\u2019\u2019 no recognizable phoneme; perhaps decay-noise captured as the\n   last coherent state of the scribe.\n\n\n\n\n                                                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-10T21:26:02Z\nModDate:         2025-12-10T21:26:02Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       21908 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251210212602Z\nModDate:         D:20251210212602Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       21908 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

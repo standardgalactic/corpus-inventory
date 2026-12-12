@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "527146976cdddacb8a56d3547869a18fce678e409ace1426e7efce02e0ed1b69",
+  "size_bytes": 26162,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:08:25-03",
+  "modification_date": "2026-08-29T14:08:25-03",
+  "raw_creation_date": "D:20260829140825-03'00'",
+  "raw_modification_date": "D:20260829140825-03'00'",
+  "pages": "3",
+  "first_page_text": " The Demonstration That Never Left the Room: The Yildiz Motor\n                  and the Over-Unity Pattern\n                                                Flyxion\n                                        Independent Researcher\n\n\n                                                 Abstract\n         The Yildiz Motor, a permanent-magnet generator claimed by inventor Muammer Yildiz to\n     produce more electrical output than input by exploiting magnetic field interactions unaccounted\n     for by conventional electromagnetism, has been demonstrated repeatedly in closed or semi-\n     controlled settings since around 2010 without ever undergoing an independently instrumented,\n     third-party-controlled efficiency measurement of the kind that would settle the claim. This\n     paper treats the device as a case study in the broader over-unity motor genre, arguing that\n     the demonstration format consistently chosen, public but not independently instrumented, is\n     itself diagnostic, and that no magnetic field arrangement using static permanent magnets can\n     produce net energy output without an external power input, a conclusion following directly from\n     the conservation of energy applied to a system with no moving parts capable of doing net work\n     on the magnetic field configuration.\n\n\n1   Introduction\nMuammer Yildiz has demonstrated a device consisting of arrangements of permanent magnets on\na rotor and stator, claimed to spin continuously once started and to generate electrical output\nexceeding any input used to start it, in demonstrations before students, media, and occasionally\nacademic audiences at venues including Delft University of Technology in 2013. None of these\ndemonstrations has included independently supplied, calibrated instrumentation controlled by par-\nties without a stake in the outcome, measuring both electrical input and output with the rotor\naccessible for inspection, conditions any credible efficiency claim of this kind would require to be\ntaken as more than anecdotal.\n\n\n2   Why Permanent Magnets Cannot Supply Net Energy\nA permanent magnet\u2019s field represents a fixed, static configuration of aligned magnetic domains, and\ninteracting with that field, whether through another magnet\u2019s attraction or repulsion or through\nelectromagnetic induction as a magnet passes a coil, can convert energy from one form to another,\nkinetic to electrical in a generator, but cannot create energy, because the magnet\u2019s field does no\nnet work over a closed cycle; whatever energy is extracted by a coil as a magnet approaches must\nbe returned, less any dissipative losses, as that magnet recedes, a symmetry that follows directly\nfrom the magnetic field being conservative in the relevant sense for a static permanent magnet\narrangement. A rotor spinning past stator magnets and coils can convert an externally supplied\nrotational kinetic energy into electrical energy with some efficiency, always less than one hundred\npercent due to resistive and magnetic hysteresis losses, but the permanent magnets themselves\nsupply no energy of their own; they are unpowered components whose field configuration was set\nonce, at manufacture, by an external magnetizing process, and does not replenish itself.\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:08:25-03\nModDate:         2026-08-29T14:08:25-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26162 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140825-03'00'\nModDate:         D:20260829140825-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26162 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

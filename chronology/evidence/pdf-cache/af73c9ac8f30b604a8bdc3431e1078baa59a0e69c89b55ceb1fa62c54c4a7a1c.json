@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "af73c9ac8f30b604a8bdc3431e1078baa59a0e69c89b55ceb1fa62c54c4a7a1c",
+  "size_bytes": 95789,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-01-30T23:46:35Z",
+  "modification_date": "2026-01-30T23:46:35Z",
+  "raw_creation_date": "D:20260130234635Z",
+  "raw_modification_date": "D:20260130234635Z",
+  "pages": "16",
+  "first_page_text": "Merit Without Mercy: Functional Reduction, Organizational\n      Blindness, and the End of Human Justification\n                                             Flyxion\n\n                                       January 30, 2026\n\n\n                                            Abstract\n\n    This essay examines the failure of meritocracy under conditions of large-scale optimization,\nautomation, and attention-driven economic organization. It argues that meritocracy has shifted\nfrom a principle of justice to a system of justification, one that renders human exclusion morally\nintelligible once participation becomes economically unnecessary. As institutions scale, individ-\nuals are reduced to financial abstractionscost centers, productivity variables, and engagement\nunitsproducing organizational blindness, engineered turnover, and the systematic erosion of\nexpertise and responsibility.\n    The analysis shows how artificial intelligence completes rather than initiates this process\nby automating coordination, evaluation, and communication, thereby shrinking the category of\neconomically necessary human labor. Selection pressures decouple from social value as platform\nownership, attention extraction, and advertising-based revenue models reward control over bot-\ntlenecks rather than contribution to collective well-being. Essential forms of workcare, mainte-\nnance, teaching, repair, and stewardshipbecome structurally invisible despite their foundational\nrole in sustaining society.\n    The essay further demonstrates how meritocratic narratives moralize luck in domains such\nas property ownership, inheritance, and financialization, transforming contingent advantage into\ndeserved status while legitimizing exclusion. Welfare systems, reskilling rhetoric, and appeals to\nfairness function not as remedies but as disciplinary mechanisms that individualize structural\nredundancy.\n    Taken together, these dynamics point to a legitimacy crisis rather than a cyclical economic\ndisruption. When belonging is contingent on continuous proof of economic worth, and when\nsuch proof is no longer broadly possible, justification collapses. The essay concludes that a social\norder organized around functional reduction cannot indefinitely sustain human membership, and\nthat merit without mercy culminates not in fairness, but in exclusion that can no longer explain\nitself.\n\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-01-30T23:46:35Z\nModDate:         2026-01-30T23:46:35Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       95789 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260130234635Z\nModDate:         D:20260130234635Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       95789 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

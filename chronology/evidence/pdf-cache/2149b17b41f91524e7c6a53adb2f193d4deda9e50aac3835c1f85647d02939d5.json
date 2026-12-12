@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2149b17b41f91524e7c6a53adb2f193d4deda9e50aac3835c1f85647d02939d5",
+  "size_bytes": 252303,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-04T19:57:18-04",
+  "modification_date": "2026-11-04T19:57:18-04",
+  "raw_creation_date": "D:20261104195718-04'00'",
+  "raw_modification_date": "D:20261104195718-04'00'",
+  "pages": "39",
+  "first_page_text": "                              Emotional Differentiation\n         Categorization, Prediction, and the Formation of Conscious Feeling\n\n                                               Flyxion\n\n                                         November 4, 2026\n\n\n                                               Abstract\n          Bodily signals do not arrive already divided into anger, fear, hunger, attraction,\n      exhaustion, or grief. Similar physiological changes participate in many different experi-\n      ences, while instances assigned to the same emotional category can differ substantially\n      in physiology, expression, and action. This essay argues that the brain resolves this\n      variability by using prior experience, present context, interoceptive condition, sensory\n      evidence, and anticipated consequence to construct a workable interpretation of the\n      organism\u2019s state. This interpretation is predictive because it prepares the organism for\n      what is likely to happen next; categorical because it treats variable instances as relevantly\n      similar; and allostatic because its governing function is the prospective regulation of\n      bodily need. Emotional differentiation is the acquisition of distinctions precise enough\n      to separate affective conditions that would otherwise remain undifferentiated, sufficient\n      to guide action and not maximal in fineness. Conscious feeling, on this account, is not a\n      transparent reading of the body but an organized regulatory achievement, one that can\n      clarify experience, distort it, or require revision.\n\n\nIntroduction\nThe essay that follows treats emotion as a problem of differentiation rather than detection.\nIt does not argue that emotions are illusions, that bodies are irrelevant to feeling, or that any\ninterpretation of a bodily state is as good as any other. It argues instead that the nervous\nsystem does not begin with fully formed emotions waiting to be found. It begins with\nchanging bodily conditions, ambiguous sensory signals, a history of prior categorizations,\nand predictions about what the present condition portends. Emotion is what results when\nthese materials are organized into a category precise enough to guide action while keeping\nthe organism\u2019s regulatory budget viable.\n    Two commitments run through the argument. The first is that categorization is not a\ndecorative label applied after a feeling is already complete, nor an arbitrary social or linguistic\nimposition on raw sensation. It is a biologically constrained operation through which an\norganism differentiates its condition, interprets its significance, and narrows the field of\navailable continuations. The second is an evidential discipline. Contemporary neuroscience\nsupports strong claims about predictive regulation, distributed signal routing, interoception,\nand the developmental acquisition of categories. It does not, by itself, establish the stronger\ninterpretive claims this essay will sometimes venture (about admissibility, about which\ndistinctions ought to count as constitutive of feeling, about consciousness itself). Where the\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-04T19:57:18-04\nModDate:         2026-11-04T19:57:18-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       252303 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261104195718-04'00'\nModDate:         D:20261104195718-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       252303 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

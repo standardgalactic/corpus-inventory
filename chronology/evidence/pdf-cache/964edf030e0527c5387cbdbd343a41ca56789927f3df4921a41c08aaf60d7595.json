@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "964edf030e0527c5387cbdbd343a41ca56789927f3df4921a41c08aaf60d7595",
+  "size_bytes": 3234459,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)",
+  "creation_date": "2023-12-12T08:12:55-04",
+  "modification_date": "2023-12-12T04:14:23-08",
+  "raw_creation_date": "D:20231212081255-04'00'",
+  "raw_modification_date": "D:20231212041423-08'00'",
+  "pages": "1437",
+  "first_page_text": "THE HANDOVER\nHOW WE GAVE CONTROL\nOF OUR LIVES TO\nCORPORATIONS, STATES\nAND AIS\nDAVID RUNCIMAN\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    2023-12-12T08:12:55-04\nModDate:         2023-12-12T04:14:23-08\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1437\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       3234459 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    D:20231212081255-04'00'\nModDate:         D:20231212041423-08'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1437\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       3234459 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

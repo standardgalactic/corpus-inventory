@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "aabba6d2f68a4c1255ad58484de983e5118a8819049a8764b71cf51c7e1a181f",
+  "size_bytes": 29026,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:28-03",
+  "modification_date": "2026-08-29T14:07:28-03",
+  "raw_creation_date": "D:20260829140728-03'00'",
+  "raw_modification_date": "D:20260829140728-03'00'",
+  "pages": "3",
+  "first_page_text": "    A Fireball Has a Trajectory: The Kecksburg Incident and the\n                Satellite That Was Due That Night\n                                                Flyxion\n                                         Independent Researcher\n\n\n                                                 Abstract\n         On December 9, 1965, a bright fireball was witnessed across several American states and\n     Canadian provinces before an object reportedly came down near Kecksburg, Pennsylvania,\n     where local accounts describe a military presence retrieving a metallic, acorn-shaped object\n     from the woods, an event that has since been promoted as evidence of a recovered extrater-\n     restrial craft with advanced, possibly gravity-related propulsion. This paper argues that the\n     fireball\u2019s independently tracked trajectory and timing are consistent with, and were noted at\n     the time by astronomers to likely represent, the reentry of debris from the Soviet Kosmos 96\n     satellite, launched days earlier and due for reentry on the same date, that the \u201dacorn-shaped\u201d\n     object description independently matches previously described but at-the-time-secret American\n     reentry vehicle and heat shield test designs unrelated to any extraterrestrial craft, and that no\n     physical material, verified photograph, or independently examined artifact from the Kecksburg\n     retrieval has ever been produced for independent scientific analysis despite extensive subsequent\n     investigation, including a Freedom of Information Act lawsuit that recovered military records\n     addressing the incident without confirming the extraterrestrial interpretation.\n\n\n1   Introduction\nA bright fireball crossed the sky over several U.S. states and parts of Canada on the evening of\nDecember 9, 1965, witnessed by thousands, with local residents near Kecksburg, Pennsylvania re-\nporting that an object came down in nearby woods, followed by the arrival of military and civil\ndefense personnel who reportedly cordoned off the area and removed an object described by some\nwitnesses as large, metallic, and acorn or bell shaped, an event that received brief contemporary\nnews coverage before fading from wider public attention until being revived and extensively pro-\nmoted from the 1990s onward as a likely UFO crash retrieval, including some later promotional\ntreatments specifically speculating about advanced, gravity-defying propulsion technology aboard\nthe object.\n\n\n2   The Astronomical and Orbital Context Available at the Time\nThe Soviet Union had launched the Kosmos 96 satellite on November 23, 1965, and the satellite\u2019s\norbit was known, from routine tracking by American and other space-monitoring programs of the\nperiod, to be decaying toward reentry in early December 1965, with December 9 falling within the\nindependently calculated reentry window; astronomers and satellite trackers at the time, including\nat Canada\u2019s National Research Council, specifically noted the fireball\u2019s observed trajectory and\ntiming as consistent with a Kosmos 96 reentry, a mundane and independently corroborated expla-\nnation available and discussed in contemporary records well before the incident\u2019s later revival as a\nUFO crash narrative.\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:28-03\nModDate:         2026-08-29T14:07:28-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       29026 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140728-03'00'\nModDate:         D:20260829140728-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       29026 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

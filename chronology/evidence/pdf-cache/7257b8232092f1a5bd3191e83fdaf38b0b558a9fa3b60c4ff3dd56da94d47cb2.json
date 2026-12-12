@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7257b8232092f1a5bd3191e83fdaf38b0b558a9fa3b60c4ff3dd56da94d47cb2",
+  "size_bytes": 152432,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-12-03T17:01:59-04",
+  "modification_date": null,
+  "raw_creation_date": "D:20261203170159-04'00'",
+  "raw_modification_date": null,
+  "pages": "20",
+  "first_page_text": "         Computational Asymmetry and the Physical Limits of\n                      Cryptographic Inversion\n                                               Flyxion\n                                        Independent Researcher\n\n                                             December 2026\n\n\n                                                 Abstract\n         Public-key cryptography depends on computational asymmetries: operations that are e\ufb00i-\n     ciently executable under one set of informational conditions but computationally inaccessible\n     under another. Lattice-based cryptography realizes such asymmetries through the geometry\n     of discrete additive structures, the introduction of controlled stochastic perturbations, and the\n     computational di\ufb00iculty of recovering concealed algebraic relationships. This essay develops\n     the mathematical foundations of these constructions, beginning with lattice geometry and noisy\n     linear systems before introducing discrete Gaussian measures, reciprocal lattices, Fourier dual-\n     ity, and multiscale transformations. Throughout, a four-level distinction is maintained between\n     mathematical existence, finite computational representation, algorithmic realizability, and phys-\n     ical executability, since a great deal of confusion in both cryptographic exposition and cryptan-\n     alytic claims arises from treating these levels as interchangeable. Particular attention is given to\n     the relationship between algebraic structure and cryptographic vulnerability, to the possibility\n     that structures introduced to facilitate legitimate computation may also facilitate adversarial\n     inference, and to the conditions under which an elegant mathematical transformation does, or\n     does not, translate into an executable procedure under a realistic resource budget. The essay\n     closes by arguing that the central question of lattice cryptography, surveyed at a theoretical\n     level in [5], is not whether concealed relationships exist, but whether they can be converted into\n     executable procedures within an accounting that includes time, memory, numerical precision,\n     energy, communication, and, where relevant, quantum hardware.\n\n\nKeywords: lattice cryptography, learning with errors, Gaussian measures, Fourier duality, com-\nputational complexity, representation theory, quantum algorithms, numerical precision\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-12-03T17:01:59-04\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       152432 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20261203170159-04'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       152432 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

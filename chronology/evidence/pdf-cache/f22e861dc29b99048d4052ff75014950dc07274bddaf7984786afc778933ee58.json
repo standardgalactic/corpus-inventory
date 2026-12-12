@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f22e861dc29b99048d4052ff75014950dc07274bddaf7984786afc778933ee58",
+  "size_bytes": 69862,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.07.16:0036",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-07-16T00:36:51Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250716003651-00'00'",
+  "raw_modification_date": null,
+  "pages": "5",
+  "first_page_text": " Against Chain of Thought: Toward Causally Faithful Oversight\n                    via Chain of Memory\n\n\n                                                   Abstract\n         Chain of Thought (CoT) prompting has emerged as a popular technique for enhancing the rea-\n     soning capabilities of large language models, yet its epistemic limitations\u2014post hoc rationalizations,\n     confabulations, and lack of causal grounding\u2014undermine its reliability for safety-critical applica-\n     tions. This essay critiques CoT\u2019s deficiencies and proposes the Chain of Memory (CoM) paradigm as\n     a memory-first, latent reasoning framework that prioritizes causal faithfulness and interpretability.\n     By modeling reasoning as structured transformations in a latent memory space, CoM offers a robust\n     alternative that addresses CoT\u2019s shortcomings, enabling faithful causal tracing and generalizable\n     cognition. We formalize CoM\u2019s architecture, discuss its empirical and practical implications, and\n     draw parallels with cognitive science to argue for its adoption as a foundational shift in AI reasoning\n     research.\n\n\n1    Introduction\nChain of Thought (CoT) prompting has gained prominence for improving the reasoning performance of\nlarge language models by encouraging explicit, step-by-step verbalization of thought processes. Despite\nits success in tasks requiring arithmetic, commonsense reasoning, and problem-solving, CoT\u2019s epistemic\nfoundations are increasingly questioned. Studies reveal that CoT traces often serve as post hoc ratio-\nnalizations, lacking causal necessity and prone to confabulation, where models generate plausible but\nincorrect explanations. These limitations pose significant challenges for safety-critical applications and\nmechanistic interpretability, where understanding the true reasoning process is paramount.\n    This essay argues that CoT is insu\ufb00icient for achieving faithful interpretability in AI systems. In-\nstead, we propose the Chain of Memory (CoM) paradigm, a memory-first approach that represents\nreasoning as structured transformations in a latent state space. Unlike CoT, which relies on token-level\nlinguistic outputs, CoM prioritizes latent memory trajectories, with language serving as an optional,\nhuman-readable projection. By grounding reasoning in causally traceable memory dynamics, CoM of-\nfers a path toward robust, interpretable, and generalizable AI cognition. The essay proceeds as follows:\nSection 2 critiques CoT\u2019s epistemic flaws; Section 3 introduces CoM\u2019s principles; Section 4 formalizes its\narchitecture; Section 5 explores empirical implications; Section 6 draws cognitive science parallels; and\nSection 7 concludes with future directions.\n\n\n2    The Epistemic Problem with Chain of Thought\nChain of Thought prompting involves instructing a language model to articulate intermediate reasoning\nsteps before producing a final answer. For example, in solving a mathematical problem, a model might\ngenerate a sequence of equations or logical deductions as text tokens. While effective in improving task\nperformance, CoT suffers from several critical limitations.\n    First, CoT traces are linguistic performances rather than causal mechanisms. Empirical studies\ndemonstrate that perturbations to CoT outputs\u2014such as altering or omitting intermediate steps\u2014often\ndo not affect the final answer, suggesting that the verbalized trace is not causally upstream of the model\u2019s\ndecision. This undermines CoT\u2019s reliability as a window into the model\u2019s reasoning process. Second,\nCoT is susceptible to confabulation, where models generate plausible but incorrect explanations to justify\ntheir outputs. For instance, a model might produce a coherent but factually inaccurate reasoning chain\ndue to biases in its training data or optimization pressures favoring fluency over truth. Finally, CoT\u2019s\nreliance on token-level outputs makes it vulnerable to adversarial obfuscation, where subtle prompt\nmanipulations lead to misleading traces.\n\n\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.07.16:0036\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-07-16T00:36:51Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       69862 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.07.16:0036\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250716003651-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       69862 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

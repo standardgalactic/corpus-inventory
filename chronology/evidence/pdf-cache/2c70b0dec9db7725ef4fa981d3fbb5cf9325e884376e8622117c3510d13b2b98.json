@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2c70b0dec9db7725ef4fa981d3fbb5cf9325e884376e8622117c3510d13b2b98",
+  "size_bytes": 1105392,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Mem8: Ecphoric Reconstruction and the Dynamics of Resonant Memory [1.2ex] A Mathematical Monograph and Idealized System Specification",
+  "author": "Flyxion, Independent Researcher",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-24T15:09:50-03",
+  "modification_date": "2026-10-24T15:09:50-03",
+  "raw_creation_date": "D:20261024150950-03'00'",
+  "raw_modification_date": "D:20261024150950-03'00'",
+  "pages": "167",
+  "first_page_text": "     Mem8: Ecphoric Reconstruction\n  and the Dynamics of Resonant Memory\nA Mathematical Monograph and Idealized System Specification\n\n\n                         Flyxion\n                  Independent Researcher\n\n                       October 2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Mem8: Ecphoric Reconstruction and the Dynamics of Resonant Memory [1.2ex] A Mathematical Monograph and Idealized System Specification\nSubject:         \nKeywords:        \nAuthor:          Flyxion, Independent Researcher\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-24T15:09:50-03\nModDate:         2026-10-24T15:09:50-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           167\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       1105392 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Mem8: Ecphoric Reconstruction and the Dynamics of Resonant Memory [1.2ex] A Mathematical Monograph and Idealized System Specification\nSubject:         \nKeywords:        \nAuthor:          Flyxion, Independent Researcher\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261024150950-03'00'\nModDate:         D:20261024150950-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           167\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       1105392 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

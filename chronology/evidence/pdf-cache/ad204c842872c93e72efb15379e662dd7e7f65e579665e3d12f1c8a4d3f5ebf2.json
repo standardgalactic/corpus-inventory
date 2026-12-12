@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ad204c842872c93e72efb15379e662dd7e7f65e579665e3d12f1c8a4d3f5ebf2",
+  "size_bytes": 207180,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-19T19:39:49-03",
+  "modification_date": "2026-10-19T19:39:49-03",
+  "raw_creation_date": "D:20261019193949-03'00'",
+  "raw_modification_date": "D:20261019193949-03'00'",
+  "pages": "10",
+  "first_page_text": "                 The Unit of Scrutiny:\n    Delegated Inscription and Workflow Authorship\n                                      Flyxion\n                               Independent Researcher\n                                      October 2026\n\n                                          Abstract\n     Jean d\u2019Aspremont has argued that academic suspicion toward machine assistance\n     in scholarly writing rests on a misplaced question. The relevant distinction, on his\n     account, lies between the delegation of inscription and the delegation of thought,\n     and the only sustainable safeguard is the self-discipline of the individual scholar.\n     This essay accepts the distinction and the diagnosis of the detection culture, and\n     then asks what happens to the proposal when the thing being produced is no\n     longer a single text. In workflows where one specification generates many texts,\n     images, or scripts, the question whether a given text thinks cannot serve as the\n     unit of scrutiny, because the thinking, where it exists, is located in the design of\n     the process and in the selection among its outputs. The essay develops this point\n     through a family of generative workflows in which one agent designs a pipeline,\n     several models perform different stages, and the volume of output exceeds any\n     possible reading by its designer. It argues that three things follow: that a count of\n     possible outputs is a count of opportunities and never a count of works; that self-\n     discipline has to be reformulated as a discipline of specification and of sampling\n     rather than of sentence-level vigilance; and that the accusation of machine use\n     and the declaration of human thought are symmetrical as substitutes for examina-\n     tion, since each can prejudge intellectual merit through a claim about provenance,\n     without being equivalent in evidential standing or institutional effect. The essay\n     does not claim that any particular output of such a workflow is valuable. It claims\n     that the question of value has to be put at the level where the choices were made.\n\n\n1    A proposal worth keeping\nIn a recent article published on V\u00f6lkerrechtsblog, d\u2019Aspremont places the current anxiety\nabout machine-generated scholarship in a long sequence of reactions to new modes of\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-19T19:39:49-03\nModDate:         2026-10-19T19:39:49-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       207180 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261019193949-03'00'\nModDate:         D:20261019193949-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       207180 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

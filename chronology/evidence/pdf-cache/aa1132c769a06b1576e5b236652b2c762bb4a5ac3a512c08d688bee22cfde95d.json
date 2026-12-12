@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "aa1132c769a06b1576e5b236652b2c762bb4a5ac3a512c08d688bee22cfde95d",
+  "size_bytes": 93488,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-23T22:49:50-03",
+  "modification_date": "2026-05-23T22:49:50-03",
+  "raw_creation_date": "D:20260523224950-03'00'",
+  "raw_modification_date": "D:20260523224950-03'00'",
+  "pages": "3",
+  "first_page_text": "                       Oblicosm:\n Constraint-Oriented Computation Through Admissibility\n         Geometry and Semantic Field Dynamics\n\n                                              Flyxion\n\n                                               2026\n\n\n                                              Abstract\n         This essay introduces Oblicosm, an experimental constraint-oriented programming lan-\n     guage developed within the governing-dynamics branch of the broader Spherepop ecosys-\n     tem. Oblicosm combines lambda calculus, admissibility geometry, recursive mesoscale sta-\n     bilization, semantic field theory, and entropy-reduction dynamics into a unified compu-\n     tational framework. Unlike conventional programming languages, which interpret com-\n     putation as symbolic state manipulation over inert memory substrates, Oblicosm models\n     computation as the recursive evolution of constrained semantic bubbles embedded within\n     dynamically evolving admissibility manifolds.\n         The language treats semantic structures not as passive symbolic objects but as localized\n     attractors whose persistence depends upon their ability to maintain coherence under recur-\n     sive transformation. Programs therefore behave less like instruction sequences and more\n     like evolving field organisms negotiating entropy, curvature, resonance, and admissibility\n     constraints across a semantic topology.\n         This essay develops the philosophical foundations, formal semantics, grammatical struc-\n     ture, admissibility dynamics, field evolution equations, recursive stabilization mechanisms,\n     and computational implications of the Oblicosm language. Particular attention is given to\n     the relationship between symbolic abstraction and geometric persistence, the role of en-\n     tropy reduction in semantic stabilization, and the reinterpretation of programming as con-\n     strained manifold evolution rather than procedural execution.\n\n\n1 Introduction\nContemporary programming languages inherit a deeply mechanistic ontology originating in\nclassical symbolic computation. Within this paradigm, computation is generally interpreted\nas the deterministic manipulation of discrete symbolic states occupying indexed memory loca-\ntions and transformed through temporally ordered instruction sequences. Objects, functions,\nvariables, and types are treated as the primary representational primitives, while meaning is\nusually considered secondary to representation itself.\n    This architecture has proven extraordinarily successful for industrial software engineering,\nbut it also imposes severe conceptual limitations. Symbolic systems typically assume that per-\nsistence is externally guaranteed by storage infrastructure rather than dynamically maintained\nthrough recursive stabilization. They further assume that semantic identity is fundamentally\ndiscrete rather than geometric, that memory is passive rather than dynamical, and that com-\nputation consists primarily of rule-governed symbolic transitions rather than the emergence\nof coherent structures inside evolving fields.\n    Oblicosm departs radically from this paradigm by treating symbolic state manipulation\nas a secondary emergent phenomenon rather than the primitive basis of computation itself.\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-23T22:49:50-03\nModDate:         2026-05-23T22:49:50-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       93488 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260523224950-03'00'\nModDate:         D:20260523224950-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       93488 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "549bc20783a0da45a569b6caf8f3442b877924b68c6c3f82028b2f96d013707b",
+  "size_bytes": 69761,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-26T20:51:57-03",
+  "modification_date": "2026-08-26T20:51:57-03",
+  "raw_creation_date": "D:20260826205157-03'00'",
+  "raw_modification_date": "D:20260826205157-03'00'",
+  "pages": "14",
+  "first_page_text": "       Before We Ban the Gene, Ban the Lawn:\nVisible Authorship and the Politics of Engineered\n                                   Emptiness\n\n                                        Flyxion\n\n\n                                        Abstract\n\n   Public concern about genetic engineering focuses on visible interventions at the\n\nmolecular level while accepting without reflection continental-scale ecological simpli-\n\nfication through ornamental turf monoculture. This essay inverts the direction of\n\necological alarm. The lawn is not nature; it is one of the most thoroughly engineered\n\nand maintained ecological states on the planet. It persists only through continuous in-\n\ntervention: mowing, watering, fertilization, herbicide application, reseeding, and legal\n\nenforcement. Yet because this engineering is distributed and normalized, it remains\n\nlargely invisible while genetically modified crops, despite their technical sophistication,\n\nare treated as unnatural intrusions. The essay argues that this asymmetry reflects\n\nnot a genuine concern about human authorship in biological systems, but a failure\n\nto recognize authorship when it is embedded in governance structures, property law,\n\nand aesthetic standards rather than in molecular construction. Before prohibiting\n\nengineered organisms, society must stop requiring engineered emptiness. Changing\n\nland-use rules to permit and encourage ecological succession would have immediate,\n\nmeasurable effects on millions of acres and would not wait for technological revolution.\n\nThe deepest problem is not that humans possess the power to modify organisms. It is\n\nthat the surrounding system makes some biological futures profitable and legible while\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-26T20:51:57-03\nModDate:         2026-08-26T20:51:57-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       69761 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260826205157-03'00'\nModDate:         D:20260826205157-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       69761 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

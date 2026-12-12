@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c1b38547b6eef27b9c58bb5d50f67114ea4aa387eebaa87f97fb1466abf508b7",
+  "size_bytes": 401661,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-03T14:44:29Z",
+  "modification_date": "2025-12-03T14:44:29Z",
+  "raw_creation_date": "D:20251203144429Z",
+  "raw_modification_date": "D:20251203144429Z",
+  "pages": "67",
+  "first_page_text": "                          Noumenal Attractors\n\n     Swedenborg, Kant, and the RSVP Field:\nA Unified Interpretation Across Cognition, Ontology,\n      Generative Systems, and the Metacrisis\n\n                                        Flyxion\n\n                                  December 3, 2025\n\n                                        Abstract\n\n     Emanuel Swedenborg (1688\u20131772) and Immanuel Kant (1724\u20131804) embody a his-\n torically unique polarity: the visionary seer whose symbolic world overflows its bound-\n aries, and the critical philosopher who reconstructs the conditions of possibility for\n ordered experience.\n     This monograph presents a unified interpretation of both figures using the Rel-\n ativistic Scalar\u2013Vector Plenum (RSVP) framework. RSVP describes cognition as a\n triplet of interacting fields (\u03a6, v, S) representing semantic potential, directional flow,\n and entropy. Swedenborg\u2019s visionary episodes correspond to high-entropy symbolic vor-\n tices, runaway semantic recursion, and loss of structural constraint. Kant, by contrast,\n becomes the single greatest historical architect of cognitive boundary conditions, de-\n veloping category structures that dampen entropy, align conceptual flows, and stabilize\n representation.\n     Interpreting the Swedenborg\u2013Kant dialectic through RSVP reveals deep continuities\n with present-day research in aphantasia, hyperphantasia, large-language-model hallu-\n cinations, recursive inference systems (CLIO), semantic merge operators, and global\n metacrisis phenomena. Their struggle prefigures modern efforts to reconcile generative\n turbulence with structural coherence.\n     This monograph reconstructs their lives, works, and intellectual legacies, reinter-\n preting both thinkers as early prototypes of generative cognition and alignment theory.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-03T14:44:29Z\nModDate:         2025-12-03T14:44:29Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           67\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       401661 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251203144429Z\nModDate:         D:20251203144429Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           67\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       401661 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

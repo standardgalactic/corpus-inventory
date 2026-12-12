@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c5324b437e094aebc66931a7455248b30ce7bf3c9dc133bdcecaf9f903015e7e",
+  "size_bytes": 73751,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-11-02T14:32:34-04",
+  "modification_date": "2026-11-02T14:32:34-04",
+  "raw_creation_date": "D:20261102143234-04'00'",
+  "raw_modification_date": "D:20261102143234-04'00'",
+  "pages": "4",
+  "first_page_text": " The Ball That Fell Faster: Bruce DePalma\u2019s Spin Experiments and\n                        the Timing Problem\n                                                       Flyxion\n                                               Independent Researcher\n\n\n                                                       Abstract\n           Bruce DePalma\u2019s reported 1970s experiments, in which a rapidly spinning steel ball launched verti-\n      cally was claimed to rise higher and fall in less time than an identical non-spinning ball launched with\n      the same initial velocity, have circulated as evidence that rotation can alter an object\u2019s inertial or grav-\n      itational mass. This paper argues that the reported result is best explained by systematic timing and\n      launch-mechanism asymmetries between the spinning and non-spinning trials rather than by any gen-\n      uine alteration of gravitational behavior, that the closest controlled tests of the underlying idea, in which\n      spinning rotors were weighed directly, found no dependence of weight on rotation, and that the pro-\n      posed mechanism, insofar as DePalma specified one, does not identify any established channel by which\n      mechanical spin angular momentum could couple to gravitational mass. The paper also places the spin\n      result beside DePalma\u2019s better known homopolar generator claims, since both rest on the same style of\n      argument. It does not offer a new measurement of a spinning ball.\n\n\n1    Introduction\nBruce DePalma, an electrical engineer trained at MIT, reported in the mid-1970s that a steel ball spun to\nhigh angular velocity and launched vertically from a spring-loaded mechanism rose noticeably higher, and\nreturned to the launch point in noticeably less time, than an otherwise identical non-spinning ball launched\nfrom the same mechanism at nominally the same speed. DePalma interpreted this as evidence that rapid spin\nreduces an object\u2019s effective gravitational mass, a claim he connected to a broader proposed theory of rota-\ntional physics distinct from standard mechanics. His 1974 monograph on the generation of a unidirectional\nforce sets out the program, and his later papers extend it to the extraction of electrical energy from space by\nmeans of a rotating magnetized conductor, the device he called the N machine [1, 2].\n    The spinning ball has a place in the antigravity literature because it is simple. It needs no vacuum\nchamber and no high voltage, and a timing result of the kind reported can be described in a sentence. It is\nthat simplicity that makes the experiment a useful test case. A simple experiment makes few demands on\nthe apparatus, and so the failure of the control that was not run, the measurement of the launch speed, is\neasy to identify.\n\n\n2    The Launch Mechanism Problem\nThe reported experiment compared a spinning ball to a non-spinning ball launched from the same spring\nmechanism, but a ball\u2019s interaction with a mechanical launcher is not spin-independent. A rapidly spinning\nball in contact with a launch cup or track experiences frictional and gyroscopic interactions during the launch\nphase itself that a non-spinning ball does not, potentially imparting a different effective launch velocity even\nwhen the spring mechanism\u2019s stored energy is nominally identical between trials. Spin couples to the surface\nit touches, and a ball released from contact while rotating can leave with a different translational speed than\n\n                                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-11-02T14:32:34-04\nModDate:         2026-11-02T14:32:34-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       73751 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261102143234-04'00'\nModDate:         D:20261102143234-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       73751 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

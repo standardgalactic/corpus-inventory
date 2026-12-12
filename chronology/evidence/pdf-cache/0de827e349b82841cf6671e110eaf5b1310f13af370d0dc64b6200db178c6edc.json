@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0de827e349b82841cf6671e110eaf5b1310f13af370d0dc64b6200db178c6edc",
+  "size_bytes": 63788,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-10-22T16:42:50-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20261022164250-02'00'",
+  "raw_modification_date": null,
+  "pages": "11",
+  "first_page_text": "                      C LOSURE U NDER P ROJECTION\n                      What a Point of View Can Determine\n\n                                      Flyxion\n                             Independent Researcher\n\n                                   October 2026\n\n\n                                     Abstract\n\nMiranker and Zuckerman\u2019s Dynamics of mental activity represents recurrent neu-\nral activity by circular set structures and transports threshold-network dynamics\ninto that representation. Under Aczel\u2019s anti-foundation axiom each node of a\nweighted network receives a set, its decoration, built from the decorations of the\nnodes it connects to together with a well-founded label recording the active in-\ncoming weights. The authors show that, for \ufb01nite graphs in which every node\nstarts an arrow, the label can be read back from the decoration, and that the volt-\nage, histogram and decoration dynamics can then be carried into one another\nat \ufb01xed weights. They go on to interpret the decoration of a single distinguished\nnode, the thema, as a primary experience on which a consciousness operator acts.\n    This essay separates three things the construction can be taken to show: that\na representation is lossless, that a projection of it is dynamically closed, and that\nthe projected object is an experience. The \ufb01rst is established under stated struc-\ntural restrictions, and what it recovers is the labeling on a \ufb01xed graph, not the\ngraph. The second is a checkable condition, \u03c0S = F\u03c0, which asks whether states\nthat look the same from the projection also look the same after the system up-\ndates. Whether it holds must be established for the network and distinguished\nnode under consideration, and the passage from a full decoration to the thema is\nmany-to-one, so the condition can fail where the representation is lossless. The\nthird requires an empirical bridge that the axioms do not supply, since the four\naxioms for consciousness operators \ufb01x a family of selection rules and nothing\nthat separates conscious from unconscious activity.\n    Treating a point of view as a projection turns the question of subjectivity into\nthe question of when the viewpoint determines its own continuation. Where\nclosure holds, the thematic level is a dynamical system in its own right and can be\nstudied in its own terms. Where it fails, any description con\ufb01ned to the viewpoint\ndepends on information the viewpoint does not contain. The same condition\napplies to any mechanism that selects which features of a system to retain, and\nit separates selection that is shown to be suf\ufb01cient for a task from selection that\nmerely happens to be.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-10-22T16:42:50-02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       63788 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20261022164250-02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       63788 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3ec2d61820ff4f6f15398da78012e2c8618d175fa58c93ad2ed8eb62931b9e7c",
+  "size_bytes": 340181,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20250410)",
+  "creation_date": "2025-10-26T20:33:15-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20251026203315-03'00'",
+  "raw_modification_date": null,
+  "pages": "62",
+  "first_page_text": " Prebiotic Cognition: The Modular Continuum of Consciousness\n       from Autocatalytic Networks to Institutional Mind\n\n\n\n                                              Abstract\n     Abstract. This essay advances a unified theory of prebiotic cognition, proposing that\n     consciousness\u2014conceived as recursive uncertainty minimization\u2014is a scale-invariant prop-\n     erty of negentropic systems. Beginning with the geochemical metabolism of the early Earth,\n     it traces the emergence of modular intelligence from collectively autocatalytic networks,\n     through the coordinated behavior of biological superorganisms, to the predictive architec-\n     tures of human institutions. Across these domains, cognition is treated as a thermodynamic\n     strategy: the stabilization of entropy through boundary formation, feedback regulation, and\n     the retention of memory. Drawing upon the frameworks of mineral evolution (Hazen), au-\n     tocatalytic set theory (Kauffman), and predictive coding (Friston), the essay formulates a\n     continuous lineage of cognitive modularity linking chemical, biological, and social organiza-\n     tion. By situating cells, colonies, and bureaucracies within a shared entropic grammar, it\n     reframes consciousness as a planetary phenomenon\u2014a recursive network of modular stations\n     of mind that spans from prebiotic chemistry to institutional intelligence.\n\n\nContents\n\n1 Introduction: From Thermodynamic Order to Cognitive Modularity                                     6\n  1.1 Background: The Energetic Problem of Consciousness . . . . . . . . . . . . . . .               6\n  1.2 From Energy Flow to Information Flow . . . . . . . . . . . . . . . . . . . . . . .             6\n  1.3 Predictive Regulation as a Universal Cognitive Principle . . . . . . . . . . . . . .           6\n  1.4 From Thermodynamics to Cognitive Modularity . . . . . . . . . . . . . . . . . .                7\n  1.5 Consciousness as Recursive Uncertainty Minimization . . . . . . . . . . . . . . .              7\n  1.6 Scope and Methodological Integration . . . . . . . . . . . . . . . . . . . . . . . .           7\n  1.7 Toward a Modular Continuum of Consciousness . . . . . . . . . . . . . . . . . . .              7\n\n2 Geochemical Foundations of Distributed Cognition                                             8\n  2.1 The Planet as a Cognitive Substrate . . . . . . . . . . . . . . . . . . . . . . . . . 8\n  2.2 Lunar Trituration and the Mineral Prehistory of Mind . . . . . . . . . . . . . . . 8\n  2.3 Collective Autocatalysis: From Chemistry to Computation . . . . . . . . . . . . . 8\n  2.4 Eigen\u2019s Hypercycle and the Information Bottleneck . . . . . . . . . . . . . . . . . 9\n  2.5 Environmental Feedback and Planetary Stigmergy . . . . . . . . . . . . . . . . . 9\n  2.6 The Transition to Encapsulation . . . . . . . . . . . . . . . . . . . . . . . . . . . 9\n  2.7 Distributed Cognition Before Life . . . . . . . . . . . . . . . . . . . . . . . . . . . 10\n  2.8 Summary and Theoretical Implications . . . . . . . . . . . . . . . . . . . . . . . . 10\n\n3 From Global Autocatalysis to Encapsulation                                                         10\n  3.1 From Open Networks to Bounded Systems . . . . . . . . . . . . . . . . . . . . . .              10\n  3.2 The Thermodynamic Necessity of Boundaries . . . . . . . . . . . . . . . . . . . .              11\n  3.3 Mineral Pores as Proto-Membranes . . . . . . . . . . . . . . . . . . . . . . . . . .           11\n  3.4 The Chemoton and the Coupling of Cycles . . . . . . . . . . . . . . . . . . . . .              11\n  3.5 Encapsulation as Predictive Constraint . . . . . . . . . . . . . . . . . . . . . . . .         12\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    2025-10-26T20:33:15-03\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           62\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       340181 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    D:20251026203315-03'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           62\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       340181 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

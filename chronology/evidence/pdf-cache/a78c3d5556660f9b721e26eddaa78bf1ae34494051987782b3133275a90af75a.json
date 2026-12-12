@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a78c3d5556660f9b721e26eddaa78bf1ae34494051987782b3133275a90af75a",
+  "size_bytes": 128534,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-25T00:31:41-03",
+  "modification_date": "2026-06-25T00:31:41-03",
+  "raw_creation_date": "D:20260625003141-03'00'",
+  "raw_modification_date": "D:20260625003141-03'00'",
+  "pages": "23",
+  "first_page_text": "               Admissibility Before Truth\n                   On the Domain of Truth Predicates\n\n                                       Flyxion\n                                Independent Researcher\n\n\n                                    June 25, 2026\n\n\n                                       Abstract\n\n     Standard epistemology treats truth as the primary predicate and asks which\n     beliefs satisfy it. This paper argues that truth is not primary but derived:\n     it is a partial predicate whose domain is determined by a prior structure,\n     the observer\u2019s admissibility manifold. We prove the Domain Restriction The-\n     orem: every well-defined truth predicate \ud835\udcaf factors through the inclusion\n     \ud835\udf04 \u2236 Rest(\u211b) \u21aa \ud835\udc9f of the restorable distinction space into the full distinction\n     space, so that dom(\ud835\udcaf ) \u2286 Rest(\u211b). Distinctions outside the admissible set\n     are not false; they are unevaluable, receiving the third value \u27c2 in a natu-\n     ral three-valued extension. The theorem is not a philosophical claim but a\n     structural consequence of the repair-theoretic framework developed in the\n     companion papers [1, 2]: truth-evaluation is itself a repair process, and can\n     only operate where repair capacity exists. Consequences are derived for\n     Bayesian inference, machine learning, legal admissibility, language acquisi-\n     tion, and the Kuhnian account of scientific revolutions. In each case, what\n     had appeared to be a domain-specific epistemic constraint is revealed to be\n     an instance of the same domain restriction. The paper is the third in a five-\n     paper program; an appendix summarises the definitions required from the\n     companion papers so that the central theorem can be read independently.\n\n\n\n\n1. The Program and This Paper\u2019s Place in It\n\nThis paper is the third in a sequence of five, each of which introduces one gen-\nuinely new layer of mathematical structure while relying on the previous layers\nrather than rebuilding them. The architecture is as follows.\n\n                                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-25T00:31:41-03\nModDate:         2026-06-25T00:31:41-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       128534 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260625003141-03'00'\nModDate:         D:20260625003141-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       128534 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

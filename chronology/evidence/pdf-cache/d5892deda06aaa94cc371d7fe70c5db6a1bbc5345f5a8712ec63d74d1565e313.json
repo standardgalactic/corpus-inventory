@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d5892deda06aaa94cc371d7fe70c5db6a1bbc5345f5a8712ec63d74d1565e313",
+  "size_bytes": 289179,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-12-01T07:10:03-04",
+  "modification_date": "2026-12-01T07:10:03-04",
+  "raw_creation_date": "D:20261201071003-04'00'",
+  "raw_modification_date": "D:20261201071003-04'00'",
+  "pages": "34",
+  "first_page_text": "        The Self-Undermining Character of Intelligence\n      Metric Optimization, Cognitive Shortcuts, and the Geometry of Learning\n\n                                               Flyxion\n                                       Independent Researcher\n\n                                          December 2026\n\n\n                                               Abstract\n\n     A capacity to find cheaper routes to desired outcomes is part of what makes organisms,\n     institutions, and computing systems effective. The same capacity creates a difficulty when-\n     ever an objective is represented by an observable criterion that omits part of what matters,\n     because a route that satisfies the criterion need not realize the objective. This essay argues\n     that the difficulty arises without teachers, rewards, or dishonest intentions, since a solitary\n     learner can progressively remove the mental operations that a self-chosen exercise was\n     meant to cultivate. The argument is developed through arithmetic practice, memorization,\n     software specification, search ranking, controlled online experiments, commercial instruc-\n     tion, scientific method, and machine learning. A formal account on finite transition graphs\n     states exactly when a measurement determines a competence, when every cost-minimizing\n     route to a measured target fails to attain that competence, why adding routes can move the\n     outcome in either direction, and why further checks improve a guarantee over all passing\n     states without necessarily improving the state actually reached. The account is extended to\n     practice that alters which transformations are later available, where a history that serves\n     the present criterion best can serve later tasks worst. A first synthetic experiment shows\n     cheapest-route selection greatly enlarging the share of passing states that lack competence,\n     and it contradicts a simple form of the conjecture that sparse connectivity favors shortcuts:\n     in the model examined, sparser graphs produced less divergence. A second lets a learner\n     construct its own procedures by search and retain them, and shows incidental regularities\n     being adopted without being named in advance, under costs and regularities chosen by the\n     design. The essay closes with a proposed human experiment, conditions under which the\n     account would fail, and a description of epistemic regulation as the continuing examination\n     of what an efficiency preserves and what it removes.\n\n\n\nKeywords: proxy optimization; Goodhart\u2019s law; learning and performance; shortcut learning;\nreward hacking; metacognition; software verification; developmental underdetermination\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-12-01T07:10:03-04\nModDate:         2026-12-01T07:10:03-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       289179 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261201071003-04'00'\nModDate:         D:20261201071003-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       289179 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

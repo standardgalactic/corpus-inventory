@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "33d419460300e9e672af293346bba4c9664508e0c7c24388dd24d4b0abb5eaeb",
+  "size_bytes": 66513,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-10T21:23:55Z",
+  "modification_date": "2025-12-10T21:23:55Z",
+  "raw_creation_date": "D:20251210212355Z",
+  "raw_modification_date": "D:20251210212355Z",
+  "pages": "3",
+  "first_page_text": "Paleographic Report on the Deep Archive Excavations\nRecovered Fragments of the Magic Kingdom Cycle and The Life of Doctorow\nPrepared by: amw ibn-Surr al-Ghfil, Archivist\u2013Excavator of the Lower Palimpsest Vaults, Under-Kelp\nInstitute of Morphic Continuity.\nSurvey Period: Cycles 14,771\u201314,779\n\n\n1. Overview of Excavation Site\nThe fragments here catalogued were recovered from the intervolsorial drift-chamber beneath the Drowned\nCanopy Reaches, where sedimentary strata of the Late Plasticocene and Early Kelpic Era had compacted\ninto a brittle lamination known as the Raqa al-Gh\u2019iba (\u201cthe Vanished Sheet\u201d).\n    The chamber\u2019s boundary profile suggested repeated thermal oscillations\u2014likely from nearby dormant\ngeothermal mass accelerators\u2014resulting in the curling, shriveling, and charring characteristic of early syn-\nthetic polymers. Many sheets fused into composite clusters, requiring solvent-microbe baths and slow desic-\ncation to separate without further loss.\n    Amid these layers were:\n\n  1. Magic Kingdom\u2013related ephemera written in formal Park-Script, but often overwritten by later\n     Morlock hand-corrections.\n  2. Leaves from The Life of Doctorow , recognizable by their stable circulation glyphs and margin\n     glosses concerning \u201cangle-softening.\u201d\n  3. Unclassifiable Morlock phonetic shards incorporating syslog incisions and sheaf-diagram stubs.\n  4. The near-illegible Fragments L, N, and Q, whose paleographic traits are unique to the Crisis\n     Period (c. 407k\u2013415k CE).\n\n\n\n2. Material Composition and Script Typology\nPaleochemical analysis revealed three principal substrates:\n\n  1. Type\u2013A Polymer Leaf Smooth, glossy, resistant to fungal dulling. Typically used for Magic King-\n     dom treatises. Exhibits predictable warping: edges contract along latitudinal fibers first.\n  2. Type\u2013B Recycled Kharr Sheet High fiber density, mottled texture. Common for doctrinal copies of\n     The Life of Doctorow. Most margin glosses on these sheets were added during the Era of Re-Circulation,\n     evident from the ventral tilt of the scribal strokes.\n  3. Type\u2013C Basement-film Stacks Fragile composite films with syslog cuts inscribed via heated stylus.\n     Identified exclusively in Morlock manuscripts. Fragments L, N, and Q derive from this medium.\n\n   Script style varies accordingly:\n\n   \u2022 Magic Kingdom sheets employ the classic Hlq Path-Form, a flowing, ribbon-like script adapted for\n     attraction-maps and circulation-logic.\n   \u2022 Doctorow sheets show the arr-Hill Hand, distinguished by its cyclic ascenders and boundary-softening\n     glyphs.\n   \u2022 Morlock fragments exhibit the Rit-Sys Bindstroke, a hybrid of phonetic curls, sheaf arrows, and utili-\n     tarian system-log notations.\n\n\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-10T21:23:55Z\nModDate:         2025-12-10T21:23:55Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       66513 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251210212355Z\nModDate:         D:20251210212355Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       66513 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "16055d0590b6984b4eafc81c95d0ee83e50e105d6193364019ea49da01be53a1",
+  "size_bytes": 353393,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2026-03-07T20:20:45-04",
+  "modification_date": "2026-03-07T20:20:45-04",
+  "raw_creation_date": "D:20260307202045-04'00'",
+  "raw_modification_date": "D:20260307202045-04'00'",
+  "pages": "78",
+  "first_page_text": "                       The Coordination Engine\n                  Civilization as an Error-Correcting System\n\n                                           Flyxion\n\n                                       March 7, 2026\n\n\n                                            Abstract\n\n   A growing body of cultural commentary argues that civilization is entering an inevitable\nphase of collapse. According to this view, the agricultural revolution initiated a long historical\nmistake: the abandonment of small egalitarian bands for large hierarchical societies that\ngenerate alienation, inequality, and systemic fragility. Modern technological civilization,\ndespite its conveniences, is portrayed as psychologically corrosive and structurally unstable.\n   This essay argues that such interpretations misunderstand the nature of civilization itself.\nCivilization is not a pathological deviation from human nature but an evolving coordination\nsystem that enables large-scale cooperation among strangers across time and space. Many\nof the problems attributed to civilization arise not from its existence but from transitional\nphases in its development. Periods of institutional instability frequently accompany major\nshifts in the technological and informational infrastructure that supports social organization.\n   What appears to some observers as civilizational decline is more plausibly interpreted as\na phase transition in the architecture of coordination. The challenge of the present moment\nis therefore not to retreat from civilization but to understand how its emerging forms of\norganization can better align with human psychological and social needs.\n\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2026-03-07T20:20:45-04\nModDate:         2026-03-07T20:20:45-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           78\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       353393 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20260307202045-04'00'\nModDate:         D:20260307202045-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           78\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       353393 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

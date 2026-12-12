@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0e4f80eddeb4ad4f2c4a8cc0eae2d2d3d0eaf431a333f499510dd02df527eb9f",
+  "size_bytes": 1127933,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The Fate of Distinguishability",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-28T19:10:43-03",
+  "modification_date": "2026-06-28T19:10:43-03",
+  "raw_creation_date": "D:20260628191043-03'00'",
+  "raw_modification_date": "D:20260628191043-03'00'",
+  "pages": "312",
+  "first_page_text": "The Fate of Distinguishability\n  A Formal Theory of Distinction Pairs\n        Under Transformation\n\n\n\n                                 Flyxion\n                         Independent Researcher\n\n\n\n\n                             F\n      X \u00d7X                                        S\n\n\n\n     distinction pairs                      fate profiles\n\n\n\n\n                           First Edition \u00b7 2026\n                Volume II of the Distinction Trilogy\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Fate of Distinguishability\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-28T19:10:43-03\nModDate:         2026-06-28T19:10:43-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           312\nEncrypted:       no\nPage size:       481.89 x 680.315 pts\nPage rot:        0\nFile size:       1127933 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Fate of Distinguishability\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260628191043-03'00'\nModDate:         D:20260628191043-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           312\nEncrypted:       no\nPage size:       481.89 x 680.315 pts\nPage rot:        0\nFile size:       1127933 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

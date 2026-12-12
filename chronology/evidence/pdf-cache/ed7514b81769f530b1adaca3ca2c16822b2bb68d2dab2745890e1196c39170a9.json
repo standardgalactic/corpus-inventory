@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ed7514b81769f530b1adaca3ca2c16822b2bb68d2dab2745890e1196c39170a9",
+  "size_bytes": 101389,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-18T22:04:27-03",
+  "modification_date": "2026-08-18T22:04:27-03",
+  "raw_creation_date": "D:20260818220427-03'00'",
+  "raw_modification_date": "D:20260818220427-03'00'",
+  "pages": "6",
+  "first_page_text": "                               Complexity Before Control\n\n                                                   Flyxion\n                                           Independent Researcher\n\n                                                August 2026\n\n\n                                                   Abstract\n         Arguments for AI-driven existential catastrophe typically require, at some step, that a suffi-\n     ciently capable system can convert cognitive advantage into decisive and persistent control over\n     the physical, biological, and social systems on which human survival depends. This premise is\n     rarely defended directly; it is usually treated as a corollary of intelligence itself, arriving for free\n     once capability crosses some threshold. This essay isolates that premise and argues it is false, or\n     at minimum radically underdetermined, on independent physical, epistemic, and social grounds.\n     Faster cognition does not imply faster access to physical and biological ground truth, because\n     observation, fabrication, and experiment carry their own time constants that reasoning speed\n     does not reduce. Superior modeling does not imply sufficient information to control heteroge-\n     neous, adaptive human populations, because the target of control changes in response to being\n     controlled, and because latent biological and ecological states are frequently underdetermined\n     by any available observation. Finally, the appropriate baseline against which AI risk should\n     be measured is not a risk-free world, since the counterfactual of not developing advanced AI\n     carries its own large and certain costs. Together these arguments do not establish that advanced\n     AI is safe; they establish that the inference from capability to control, on which the strongest\n     extinction scenarios depend, is an unexamined empirical claim rather than a logical consequence\n     of intelligence, and that the evidence available from biology, ecology, and coordinated human\n     effort points against it.\n\n\n1   The Premise Extinction Arguments Rarely State\nContemporary arguments for AI-driven existential catastrophe [1, 2] generally proceed in two stages.\nThe first stage establishes that a sufficiently capable system could, in principle, have objectives or\nside effects misaligned with human welfare, drawing on the orthogonality thesis and instrumental\nconvergence [3, 2]. The second stage, considerably less scrutinized, asserts or assumes that such a\nsystem could translate its cognitive advantage into effective and lasting control over the physical\nworld, human institutions, and biological substrates sufficient to secure a decisive, irreversible\noutcome. The first stage is a claim about goal space. The second is a claim about engineering,\nbiology, and social dynamics, and it deserves to be defended with the same rigor as the first, rather\nthan inherited from it.\n    This essay argues that the second stage does not follow from the first, and that treating it as\nthough it does is the single largest piece of unexamined work in the strongest versions of the\nextinction argument. The claim under scrutiny can be stated compactly:\ncognitive capability 6\u21d2 arbitrarily rapid, arbitrarily complete control over physical and social systems.\nThree independent arguments support this denial: a physical argument about the time constants of\nthe world, an epistemic argument about the recoverability of biological and ecological state from\n\n                                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-18T22:04:27-03\nModDate:         2026-08-18T22:04:27-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       101389 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260818220427-03'00'\nModDate:         D:20260818220427-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       101389 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

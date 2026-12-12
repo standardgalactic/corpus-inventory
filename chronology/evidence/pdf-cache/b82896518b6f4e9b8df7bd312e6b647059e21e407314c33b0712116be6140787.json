@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b82896518b6f4e9b8df7bd312e6b647059e21e407314c33b0712116be6140787",
+  "size_bytes": 181431,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-09-21T06:08:00-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20260921060800-02'00'",
+  "raw_modification_date": null,
+  "pages": "29",
+  "first_page_text": "                         Holocoordinate Systems:\n  Multidifference Observation, Transition Structure,\n          and Residual Growth in Enriched Atlases\n                                            Flyxion\n                                    Independent Researcher\n\n                                       September 2026\n\n\n                                            Abstract\n\nA coordinate is ordinarily a number, or a vector of numbers, attached to a state. This essay\nstudies a richer object, the holocoordinate system: an atlas of perspectives in which each chart\ncarries, besides its local coordinate, a relational signature linking the state to the wider field,\ntranslation maps into other perspectives, and a record of the discrepancies the chart fails to\nexplain. Four properties of such a system are formalized and shown to be logically indepen-\ndent: multidifference completeness, the requirement that the blind spaces of the charts intersect\ntrivially, characterized through the kernel of the joint differential and quantified by a frame\noperator; holography, the injectivity of a signature on the distinctions to be preserved; tran-\nsition consistency, the cocycle condition on translations; and holonomy, the accumulated dis-\ncrepancy of translation around closed loops of perspectives. Quantitative bounds are given\nfor error amplification under ill-conditioned observation, for cocycle defects and holonomy\nin terms of pairwise discrepancies, and for the decrease of residuals when a chart is en-\nlarged by a new coordinate, with a martingale limit for the growth rule. An application\nsection treats a tracer-replication instrument as a chart, deriving its blind space, the gauge\ncharacter of its holonomy under parameter redundancy, and criteria for transporting a fit-\nted coordinate to another perspective. Companion sections state, for each result, what it\nsays and does not say, give worked numerical examples, fix terms and ambiguities, and list\ncommon misreadings. A worked example treats a curvilinear quadrilateral construction, in\nwhich the relational signature is a pair of ratios along chords, and shows that it determines\nthe point exactly when the frame\u2019s coordinates form a chart. The results are conditional\non smooth structure that is not assumed to be available for experiential data, and the essay\nstates where that condition bites.\n\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-09-21T06:08:00-02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       181431 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20260921060800-02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       181431 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

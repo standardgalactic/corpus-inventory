@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3a6b4b1e330c5ea9e7f4308da1fe1dc360008bc53c14275b2c99caec55d74253",
+  "size_bytes": 25229,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T10:06:58-03",
+  "modification_date": "2026-08-29T10:06:58-03",
+  "raw_creation_date": "D:20260829100658-03'00'",
+  "raw_modification_date": "D:20260829100658-03'00'",
+  "pages": "3",
+  "first_page_text": " The Center of Mass Does Not Negotiate: The Dean Drive and the\n        Recurring Appeal of Oscillating-Mass Propulsion\n                                                Flyxion\n                                         Independent Researcher\n\n\n\n                                                 Abstract\n         The Dean Drive, patented by Norman Dean in the 1950s and periodically reinvented under\n     other names since, proposes that an arrangement of eccentrically rotating or vibrating masses\n     within a closed system can produce net unidirectional thrust without expelling any propellant.\n     This paper argues that the device belongs to a broad and recurring family of internal-mass\n     propulsion claims whose common flaw is not a subtle error in a specific gearing scheme but a\n     direct violation of the conservation of linear momentum for an isolated system, a symmetry with\n     no exception carved out for asymmetric timing, mechanical rectification, or any of the variations\n     these devices have proposed across seven decades of reinvention.\n\n\n1   Introduction\nNorman Dean\u2019s device, patented in 1959 and 1961, used a system of rotating eccentric weights cou-\npled through a mechanism intended to apply a stronger force during one phase of the rotation than\nthe opposite phase, producing, in Dean\u2019s account, a net thrust in a fixed direction relative to the\ndevice housing, with no reaction mass expelled. Dean claimed demonstrations of the device lifting\nits own weight or reducing effective weight during operation, though these demonstrations were\nnever conducted under independently controlled conditions, and no working replica has produced\nnet thrust under laboratory scrutiny since. Numerous descendants of the same basic idea, internal\nmasses moved in some cyclic, asymmetric pattern intended to produce net motion of the whole\nsystem, have appeared under different names in the decades since, including various self-described\ninertial propulsion and reactionless drive patents.\n\n\n2   Why Internal Asymmetry Cannot Do What Is Claimed\nFor a closed system with no external forces acting on it, the center of mass of the system cannot\naccelerate, regardless of how the masses within the system move relative to each other. This is\na direct consequence of Newton\u2019s third law applied to the internal forces between the system\u2019s\ncomponents: every internal force has an equal and opposite reaction internal to the same system,\nso the vector sum of all internal forces is identically zero, and the system\u2019s total momentum, and\ntherefore the motion of its center of mass, cannot change. This holds regardless of how asymmetric\nthe timing of the internal motion is, how eccentric the rotating masses are, or how cleverly the\nmechanical linkage is arranged to make one phase of the cycle look different from another to a\ncasual observer. A device that appears to move forward during one part of its cycle and only\npartially back during the other is, without exception, moving its housing relative to an internal\ncounterweight in a way that leaves the system\u2019s overall center of mass exactly where conservation of\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T10:06:58-03\nModDate:         2026-08-29T10:06:58-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       25229 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829100658-03'00'\nModDate:         D:20260829100658-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       25229 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

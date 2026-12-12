@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "04a4519516793297e0961247bd9bfc08a7089cdb96eac02c2261b47689e07fbb",
+  "size_bytes": 203661,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-17T19:26:27-04",
+  "modification_date": "2026-11-17T19:26:27-04",
+  "raw_creation_date": "D:20261117192627-04'00'",
+  "raw_modification_date": "D:20261117192627-04'00'",
+  "pages": "9",
+  "first_page_text": "Unrefusable Prompts and Assigned Credit in Consumer Software\n                                            Flyxion\n                                     Independent Researcher\n\n                                          November 2026\n\n\n                                              Abstract\n     Two interface behaviors in widely used software are usually discussed separately. The first is\n     the prompt that returns after it has been dismissed, exemplified by the Windows 11 backup\n     and OneDrive reminders, which for years offered only a postponement as the negative\n     answer. The second is the credit that a tool writes into a record without having been asked,\n     exemplified by the co-author trailer that Claude Code adds to commits and, more weakly,\n     by the default filename given to images downloaded from ChatGPT. This essay argues that\n     in both cases a default determines which account of the interaction survives it, but that\n     the two cases call for different remedies. The Windows prompt should let a person decline\n     future reminders and keep that decision once it is made. The attribution should give the\n     person a say before a byline is attached to their work, and should describe what the tool did\n     instead of naming the tool as an author. The essay reviews what is publicly documented\n     about each behavior, separates what the sources establish from what remains a user report,\n     and notes that the same software identity can appear as a co-author in one interface and\n     as a ranked developer in another through independent mechanisms. It does not establish\n     that any vendor intended these outcomes, and it records that Microsoft has begun to add a\n     permanent opt out to one of its prompts.\n\n\n\n\nKeywords: dark patterns, persistent prompts, default attribution, provenance, consent,\nauthorship, software interfaces\n\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-17T19:26:27-04\nModDate:         2026-11-17T19:26:27-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       203661 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261117192627-04'00'\nModDate:         D:20261117192627-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       203661 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

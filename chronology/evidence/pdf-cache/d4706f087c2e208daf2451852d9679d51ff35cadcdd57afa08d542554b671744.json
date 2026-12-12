@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d4706f087c2e208daf2451852d9679d51ff35cadcdd57afa08d542554b671744",
+  "size_bytes": 3221335,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "octoplect",
+  "author": "",
+  "subject": null,
+  "creator": "ocrmypdf 9.6.0+dfsg / Tesseract OCR-PDF 4.1.1",
+  "producer": "pikepdf 1.10.3+dfsg",
+  "creation_date": "2023-11-02T06:27:32Z",
+  "modification_date": "2023-11-02T09:28:38Z",
+  "raw_creation_date": "20231102062732",
+  "raw_modification_date": "20231102092838+00'00'",
+  "pages": "32",
+  "first_page_text": "NATE GUIMOND\n2023\n\n\n\n\n          bleok\u201d\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           octoplect\nAuthor:          \nCreator:         ocrmypdf 9.6.0+dfsg / Tesseract OCR-PDF 4.1.1\nProducer:        pikepdf 1.10.3+dfsg\nCreationDate:    2023-11-02T06:27:32Z\nModDate:         2023-11-02T09:28:38Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           32\nEncrypted:       no\nPage size:       538.8 x 736.8 pts\nPage rot:        0\nFile size:       3221335 bytes\nOptimized:       yes\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           octoplect\nAuthor:          \nCreator:         ocrmypdf 9.6.0+dfsg / Tesseract OCR-PDF 4.1.1\nProducer:        pikepdf 1.10.3+dfsg\nCreationDate:    20231102062732\nModDate:         20231102092838+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           32\nEncrypted:       no\nPage size:       538.8 x 736.8 pts\nPage rot:        0\nFile size:       3221335 bytes\nOptimized:       yes\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

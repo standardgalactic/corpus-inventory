@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0271d3e2eb957d78ab8182f533acec530b0dc4547b6638ef1072e6177bc7f0d0",
+  "size_bytes": 748769,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-27T13:05:44-03",
+  "modification_date": "2026-06-27T13:05:44-03",
+  "raw_creation_date": "D:20260627130544-03'00'",
+  "raw_modification_date": "D:20260627130544-03'00'",
+  "pages": "408",
+  "first_page_text": " The Economy of\n Forgotten Things\nWhy Every System Requires\n    Structured Neglect\n\n\n          Flyxion\n     Independent Research\n\n\n\n\n             2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-27T13:05:44-03\nModDate:         2026-06-27T13:05:44-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           408\nEncrypted:       no\nPage size:       432 x 648 pts\nPage rot:        0\nFile size:       748769 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260627130544-03'00'\nModDate:         D:20260627130544-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           408\nEncrypted:       no\nPage size:       432 x 648 pts\nPage rot:        0\nFile size:       748769 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

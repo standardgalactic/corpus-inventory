@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c743c3558efefe1ed611c8dbdd0d794ba8a5f087ca7baede188f968e63a81c22",
+  "size_bytes": 364108,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-28T07:15:56-03",
+  "modification_date": "2026-10-28T07:15:56-03",
+  "raw_creation_date": "D:20261028071556-03'00'",
+  "raw_modification_date": "D:20261028071556-03'00'",
+  "pages": "47",
+  "first_page_text": "                           The Sociality of Computation:\n      From Educational Systems to Persistent Digital Worlds\n                                            Flyxion\n                                     Independent Researcher\n\n                                            October 2026\n\n\n                                               Abstract\n     The conventional identification of social media with feeds, followers, profiles, and algorithmic\n     recommendation obscures a longer history of social computing. Educational systems such\n     as PLATO developed communication and community functions out of shared instructional\n     infrastructure, and contemporary platforms including Wikipedia, GitHub, YouTube, and\n     multiplayer games organize social interaction around different kinds of persistent computa-\n     tional objects. This essay proposes an object-centered and event-centered account of social\n     media, distinguishing publication, annotation, collaboration, and co-presence as overlap-\n     ping mechanisms of social organization. It examines the community courses, mnemonic\n     annotations, and following system of Memrise as a case study in how platform governance\n     can enable or foreclose emergent social functions. It then considers generative flashcards,\n     source-grounded discussion, spatial interfaces, and auditory environments as possible exten-\n     sions of social computing beyond the feed, and asks what personalized generation does to\n     the common objects on which sociality depends. The central claim is that sociality emerges\n     not from a particular interface but from the capacity of a computational environment to\n     make contributions, relationships, and shared histories mutually accessible. The essay offers\n     a minimal formal model of this claim, offered as a proposal for analysis and not as an\n     established theorem, and draws institutional consequences for the design of object-centered\n     social systems.\n\n\nContents\n\nI   The Category Error                                                                                  3\n\n1 Introduction: What Counts as Social Media                                                             4\n\n2 From Communication Channels to Shared Computational Objects                                           5\n\n3 A Minimal Structural Account of Social Media                                                          6\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-28T07:15:56-03\nModDate:         2026-10-28T07:15:56-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           47\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       364108 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261028071556-03'00'\nModDate:         D:20261028071556-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           47\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       364108 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

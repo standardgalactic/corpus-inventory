@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "37b9797045eb232e02ce79f52a4bd524a1e09f2817bcb0d9083bf9eacad1ece6",
+  "size_bytes": 292190,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-30T17:59:10-03",
+  "modification_date": "2026-09-30T17:59:10-03",
+  "raw_creation_date": "D:20260930175910-03'00'",
+  "raw_modification_date": "D:20260930175910-03'00'",
+  "pages": "9",
+  "first_page_text": "                             Mapping Two Ontologies\n\n                                             Flyxion\n                                      Independent Researcher\n\n\n                                      30 September 2026\n\n\n                                             Abstract\n\n     Two vocabularies can describe overlapping territory without either being merged into\n     the other. In the claim graph specified in the monograph Adversaria: A Specification for\n     a Public Claim Graph, the only way to say that a term of one vocabulary corresponds to\n     a term of another is a mapping claim, which is an ordinary claim with a scope, arguments\n     and objections. A finding stated in one vocabulary reaches the other only through a\n     transport warrant that has the mapping claim as a premise. This worked case follows\n     the mechanism on a small, invented example with two ontologies, three terms, four\n     units and a chain of two mappings, and checks every label by computation. The results\n     illustrated are that transport is sound, that it is exactly as defeasible as the mapping it\n     rests on, and that a chain of mappings reaches only the intersection of the scopes argued\n     separately. When the middle link is defeated on one unit, the chain is cut there and\n     nowhere else, the first half of the chain still stands, and a second, independently argued\n     mapping can restore the route on that unit without rewriting anything. The case shows\n     what the rules do. It does not show that any mapping between real vocabularies is\n     correct, and it does not argue that a single universal vocabulary is possible or needed.\n\n\n\n1    The situation\n\nSuppose two groups describe the same kind of observation. One group writes its findings\nin a vocabulary that calls a certain stretch of a night recording a rest interval. The other\ngroup, using a different vocabulary, calls something close to it a low-activity period. A third\nterm in the first vocabulary, quiet interval, is stricter than the first, and is defined by an\nadditional physiological condition. A reader who holds a finding about rest intervals wants\nto know what, if anything, it says about low-activity periods and about quiet intervals.\nThree bad answers are available. The first is to treat the words as synonyms because they\nlook alike. The second is to maintain a table of synonyms outside the discussion, so that\nthe identification is a fact nobody argued for and nobody can object to. The third is to\ninsist on one agreed vocabulary before anything can be said. The specification avoids all\nthree. This case shows the alternative in operation: each identification is a claim inside the\nargument graph, scoped to the units over which it is asserted, open to objection, and used\nby findings only through a stated warrant.\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-30T17:59:10-03\nModDate:         2026-09-30T17:59:10-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       292190 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260930175910-03'00'\nModDate:         D:20260930175910-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       292190 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "67228d4985b26adcc241cc87da6e13765d2471696995df8f1c12ca1967575d0d",
+  "size_bytes": 311502,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-20T19:47:08-03",
+  "modification_date": "2026-10-20T19:47:08-03",
+  "raw_creation_date": "D:20261020194708-03'00'",
+  "raw_modification_date": "D:20261020194708-03'00'",
+  "pages": "25",
+  "first_page_text": "Wireheading and the Conditions of a Common\n                                        World\n       Attention, Reward, and the Limits of Universal Self-Promotion\n\n                                          Flyxion\n                                  Independent Researcher\n\n                                      October 2026\n\n\n                                         Abstract\n Wireheading, in its original sense, is the direct activation of a reward mechanism in place\n of the activities through which that mechanism ordinarily operates. This essay argues that\n the concept names a structural hazard that extends well beyond pleasurable stimulation.\n The hazard arises when a signal of success becomes independently optimizable while\n the conditions that gave the signal its significance are left to deteriorate. Applied to\n contemporary institutions, the claim requires care, because pleasure, entertainment,\n publicity and digital communication are not intrinsically pathological. The relevant\n question is when the production of rewarding signals begins to displace the activities and\n relationships those signals were meant to serve. The essay develops a small formal model\n of the allocation of effort between substantive work and signal production, examines\n the thought experiment of a society in which everyone follows the advice to become\n a broadcaster, and draws attention to the maintenance labour on which every visible\n activity depends. It considers institutional cases and then hypernormalization, the\n process by which a drifted measure is stabilized through the universal reproduction of its\n form, which obstructs correction either by concealing private doubt or, where dysfunction\n is openly acknowledged, by leaving knowledge without a means of organized change. It\n states a material limit on the labour that can be allocated outside provisioning, and two\n requirements of viability, one concerning the availability of dissent, illustrated by the\n premise of Minority Report, and one concerning the diversity of modes of work. It then\n distinguishes the documentation of an activity, which can add to its value, from the\n organization of an activity around its publishability, which can distort it, and illustrates\n the distinction with two cases: recordings of ordinary domestic labour as demonstration\n data for robotic manipulation, and a class of lightweight, paper-based, string-actuated\n robots designed to make their own construction and upkeep intelligible. After addressing\n the objection from paternalism, the essay proposes a universalizability test for attention\n strategies and a set of design questions concerned with preserving the possibility of\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-20T19:47:08-03\nModDate:         2026-10-20T19:47:08-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       311502 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261020194708-03'00'\nModDate:         D:20261020194708-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       311502 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8b78ca37062b108ce7e25d81bbab0c4967f90afe1ff5f734a1b2d19b38d95f0f",
+  "size_bytes": 230706,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-30T09:39:56-03",
+  "modification_date": "2026-08-30T09:39:56-03",
+  "raw_creation_date": "D:20260830093956-03'00'",
+  "raw_modification_date": "D:20260830093956-03'00'",
+  "pages": "15",
+  "first_page_text": "   Sufficiency Under Compression: Exact Decoding,\n  Admissible Projection, and Operational Coupling in\n                   Clio and Hydra\n\n                                                 Flyxion\n                                         Independent Researcher\n\n\n                                              August 2026\n\n                                                Abstract\n         Compression is often described by how much smaller a representation becomes, as though\n     size reduction were the phenomenon of interest. This essay argues that the governing question\n     is different: which distinctions may be removed, combined, or made only indirectly computable\n     without preventing a downstream system from performing its intended operation. Three ar-\n     chitectures are examined as points on a single spectrum answering that question differently. A\n     JPEG Huffman-decoding patent replaces an exhaustive 216 -entry lookup table with a compact\n     intensional construction, and does so with exact, finitely verifiable correctness for the specific\n     decoding task it targets. Clio\u2019s projection collapses a state to an equivalence class under an\n     admissibility relation. This essay reconciles three formalizations of that construction found\n     across the wider research program, a fixed admissibility quotient, a convergent iterative estima-\n     tor of that quotient, and a superseded co-evolving variant, and shows exactly when and how\n     badly such a projection can fail using a quantitative collapse observable. It then complicates\n     the convergence result itself with a recorded case where non-convergence was diagnostic of an\n     inadmissible quotient rather than defective estimation. Hydra\u2019s transition operator combines\n     perception, relevance, and memory signals in a way that may be mere joint retrieval or may\n     be genuine operational coupling. The essay develops a non-vacuous separability test to tell the\n     two apart, applies it to Hydra\u2019s actual named layer equations to locate where coupling might\n     be hidden in shared parameters rather than top-level combination rules, and adds a categori-\n     cal gluing-obstruction diagnostic alongside a residue-field complication affecting the test\u2019s own\n     intervention protocol and a mixture-of-experts contrast case that looks coupled but tests sepa-\n     rable. The unifying formal notion throughout is F -sufficiency: a quotient retains everything a\n     declared function or function class requires, and nothing more is guaranteed. The paper closes\n     by composing the two case studies into a single pipeline, from quotient to gluing to transition,\n     and showing that repair has two structurally distinct entry points depending on which stage\u2019s\n     guarantee actually failed.\n\n\n1 Introduction: Compression versus Size Reduction\nA representation can be made smaller in many ways, and most of them are uninteresting on\ntheir own. The interesting question is not how much smaller a representation has become but\nwhich distinctions in the original object it still preserves, in what sense it preserves them, and for\nwhom. A representation that discards a distinction no downstream operation will ever need has\nlost nothing. A representation that discards a distinction some future operation silently depends\non has incurred a debt that will eventually come due, whether or not the representation\u2019s designer\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-30T09:39:56-03\nModDate:         2026-08-30T09:39:56-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       230706 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260830093956-03'00'\nModDate:         D:20260830093956-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       230706 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

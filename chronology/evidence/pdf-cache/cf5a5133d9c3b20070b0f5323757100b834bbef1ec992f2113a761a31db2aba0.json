@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "cf5a5133d9c3b20070b0f5323757100b834bbef1ec992f2113a761a31db2aba0",
+  "size_bytes": 38337,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-05-02T18:47:38Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250502184738-00'00'",
+  "raw_modification_date": null,
+  "pages": "4",
+  "first_page_text": "      From Brick to Sponge: RSVP Cosmology and the\n            Entropic Emergence of Structure\n                                 Anonymous Trailblazer\n\n                                         May 2, 2025\n\n\n                                           Abstract\n        We propose a novel cosmological framework where gravity emerges from en-\n     tropy redistribution, modeled through the Recursive Scalar-Vector Plenum (RSVP)\n     theory. The early universe transitions from a thermally vibrating \u201cbrick\u201d to a scalar-\n     permeable \u201csponge,\u201d with the Cosmic Microwave Background (CMB) serving as an\n     entropy field map. We introduce modular engines driving cosmic evolution and out-\n     line simulation and observational strategies to test the model.\n\n\nContents\n1 Introduction                                                                                 2\n\n2 Thermodynamic Foundations of RSVP Cosmology                                                  2\n  2.1 Gravity as Entropic Redistribution . . . . . . . . . . . . . . . . . . . . . . . . . .   2\n  2.2 The Dual-Shell Feedback Model . . . . . . . . . . . . . . . . . . . . . . . . . . . .    2\n  2.3 Cosmogenesis: From Brick to Sponge . . . . . . . . . . . . . . . . . . . . . . . .       2\n\n3 RSVP Framework: Recursive Modules of Cosmic Evolution                                        2\n  3.1 Plenum Architecture and Scalar-Vector Dynamics . . . . . . . . . . . . . . . .           2\n  3.2 The Five Modular Engines . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   2\n\n4 The CMB as Entropic Blueprint                                                                3\n  4.1 Rethinking the Cosmic Microwave Background . . . . . . . . . . . . . . . . . .           3\n  4.2 Multipole Alignment and Entropic Shear . . . . . . . . . . . . . . . . . . . . . .       3\n\n5 Mathematical Framework and Analogs                                                           3\n  5.1 Entropy-Curvature Field Equations . . . . . . . . . . . . . . . . . . . . . . . . .      3\n  5.2 Physical Analog: Paper M\u00e2ch\u00e9 in Detergent Water . . . . . . . . . . . . . . . .          3\n\n6 Simulation Framework and Results                                                             3\n\n7 Observational Testing Strategy                                                               3\n  7.1 CMB\u2013Void Cross-Correlation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   3\n  7.2 Filament Orientation and CMB Multipoles . . . . . . . . . . . . . . . . . . . . .        3\n  7.3 Gravitational Weakening and Entropic Saturation . . . . . . . . . . . . . . . .          3\n\n8 Discussion                                                                                   3\n\n9 Conclusions                                                                                  4\n\nA Mathematical Formulations of Entropic Dynamics                                               4\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-05-02T18:47:38Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       38337 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250502184738-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       38337 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f7118835e688e7e1418c79b08a74068be50ae2bac9c706b5c54ebbf65ee01dd8",
+  "size_bytes": 324837,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-02T09:07:38-04",
+  "modification_date": "2026-11-02T09:07:38-04",
+  "raw_creation_date": "D:20261102090738-04'00'",
+  "raw_modification_date": "D:20261102090738-04'00'",
+  "pages": "14",
+  "first_page_text": "            Altered Records and Available Actions:\n Counterfactual Search in Knowledge Tracing and the Limits of\n                     Educational Recourse\n                                             Flyxion\n                                      Independent Researcher\n\n                                            November 2026\n\n\n                                                Abstract\n      Knowledge tracing models predict whether a learner will answer a future question correctly\n      from a record of past answers. A recent proposal, RA4KT, searches for a sparse set of\n      changes to that record, restricted to turning incorrect answers into correct ones, under\n      which a trained predictor would forecast success on a target concept, and then orders the\n      associated concepts into a study path using a curriculum graph. This essay examines what\n      such a procedure establishes. Its defensible result is a statement about the sensitivity of\n      a fixed predictor to edited inputs, together with a graph-guided ordering of the concepts\n      involved. A recommendation to a learner is a different kind of object, because it concerns\n      an action taken now whose effect on later performance requires evidence that ordinary\n      predictive training does not, by itself, provide. The essay states this distinction formally,\n      shows how the evaluation design keeps the two objects from being separated empirically, and\n      identifies several internal inconsistencies in the reported statistics, the temporal constraint,\n      and the claimed ordering guarantees. The paper\u2019s properties are sorted into those the\n      method enforces, those it only encourages, those supported by agreement with a supplied\n      curriculum structure, and those that remain unvalidated, and the essay closes by specifying\n      the evidence needed to support the stronger educational claims.\n\n\n1    Introduction\nKnowledge tracing, in the tradition of Corbett and Anderson (1994) and its neural descendants\n(Piech et al., 2015), treats a learner\u2019s history of answers as evidence about latent competence\nand uses that evidence to predict performance on questions not yet attempted. The models\nare evaluated by predictive accuracy, and they are good at it. Predictive accuracy alone does\nnot establish which teaching action should follow. A teacher or a learner who sees a low\npredicted probability of success on a concept wants to know what to do about it, and the\nliterature on explanation in machine learning supplies an obvious computational starting point:\ncounterfactual explanation, the search for changes to an input that would alter a prediction\n(Wachter et al., 2018; Mothilal et al., 2020). Algorithmic recourse adds the further requirement\nthat the proposed changes correspond to feasible actions (Karimi et al., 2021).\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-02T09:07:38-04\nModDate:         2026-11-02T09:07:38-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       324837 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261102090738-04'00'\nModDate:         D:20261102090738-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       324837 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

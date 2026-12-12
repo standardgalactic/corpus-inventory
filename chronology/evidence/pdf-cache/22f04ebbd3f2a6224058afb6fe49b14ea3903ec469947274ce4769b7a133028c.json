@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "22f04ebbd3f2a6224058afb6fe49b14ea3903ec469947274ce4769b7a133028c",
+  "size_bytes": 504841,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2026-03-17T13:43:31-03",
+  "modification_date": "2026-03-17T13:43:31-03",
+  "raw_creation_date": "D:20260317134331-03'00'",
+  "raw_modification_date": "D:20260317134331-03'00'",
+  "pages": "198",
+  "first_page_text": " Dynamics of Theory Space\nRenormalization, Fixed Points, and Quantum Gravity\n\n\n\n\n                      Flyxion\n\n\n\n\n                   March 17, 2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2026-03-17T13:43:31-03\nModDate:         2026-03-17T13:43:31-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           198\nEncrypted:       no\nPage size:       481.89 x 680.315 pts\nPage rot:        0\nFile size:       504841 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20260317134331-03'00'\nModDate:         D:20260317134331-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           198\nEncrypted:       no\nPage size:       481.89 x 680.315 pts\nPage rot:        0\nFile size:       504841 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

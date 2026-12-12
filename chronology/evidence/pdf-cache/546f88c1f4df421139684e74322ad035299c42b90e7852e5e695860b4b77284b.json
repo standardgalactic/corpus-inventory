@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "546f88c1f4df421139684e74322ad035299c42b90e7852e5e695860b4b77284b",
+  "size_bytes": 110656,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-18T08:40:33-03",
+  "modification_date": "2026-09-18T08:40:33-03",
+  "raw_creation_date": "D:20260918084033-03'00'",
+  "raw_modification_date": "D:20260918084033-03'00'",
+  "pages": "5",
+  "first_page_text": "The Economy of Replaced Things: Withdrawn Admissibility When\n                 Physical Capability Persists\n                                                   Flyxion\n\n                                        Independent Researcher\n\n                                             September 2026\n\n                                                  Abstract\n         A repair lock does not remove a tractor\u2019s farming service from the set of things the tractor\n     institutionally may do; it restricts an action, diagnosis, calibration, reprogramming, that would\n     preserve or restore that service without replacement. This paper defines withdrawn admissibility\n     over actions rather than over services directly: an intervention is technically feasible on an object,\n     would preserve or restore the object\u2019s service without requiring replacement, and is nonetheless\n     excluded from the set of institutionally authorized interventions. It distinguishes this from the\n     companion paper Manufactured Necessity not by whether a burden is externalized, burdens are\n     distributed away from the chooser in both papers, but by whether control over the object\u2019s\n     continued-use pathway is heteronomous: exercised by a party other than the object\u2019s owner or\n     user, who removes a technically feasible continuation action from the authorized set regardless of\n     who ultimately bears the resulting cost. Two worked examples, both instances of the same formal\n     structure, are used: repair-authorization restriction in agricultural equipment, and parts-pairing\n     restriction in consumer electronics. A withdrawal is reversible in principle, since the foreclosed\n     action remains technically available throughout; a companion paper to follow, Artificial Scarcity,\n     Perfectly Preserved, treats the case where the action or object is physically foreclosed instead,\n     so that reopening authorization can no longer restore it.\n\n\n1   Introduction\nA tractor whose engine, hydraulics, and drivetrain all work is not, in the relevant sense, broken\nwhen its onboard diagnostic software refuses to authorize a repair performed by anyone but an\nauthorized dealer. What has been withdrawn is not the tractor\u2019s farming service directly; the\ntractor can still be driven into a field. What has been withdrawn is a specific action, diagnosis\nand reprogramming, that would keep the tractor delivering that service without the owner having\nto replace it or pay a toll to a party who did not do the repair. This paper is about that class of\naction, technically available, institutionally foreclosed, and asks what it costs when the foreclosure\nproduces a replacement decision the object\u2019s physical condition did not require.\nSection 3 defines withdrawn admissibility over actions rather than services, which is the more\nexact of the two formulations and the one this paper uses throughout. Section 4 distinguishes\nheteronomous governance from mere burden externalization, since the companion paper\u2019s cases\nalready distribute cost away from the chooser and something sharper than that is needed to mark\nthis paper\u2019s cases as different in kind. Section 5 states the manufactured-necessity condition as\na separate, empirical claim rather than one true by construction. Sections 6 and 7 apply the\napparatus to two worked examples with the same formal shape: agricultural repair restriction\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-18T08:40:33-03\nModDate:         2026-09-18T08:40:33-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       110656 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260918084033-03'00'\nModDate:         D:20260918084033-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       110656 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

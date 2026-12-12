@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8ddbd94d0bfa4e1a958ddfc38827ec3a829361e9b4a31275c964a79d41360537",
+  "size_bytes": 102987,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-30T16:22:02-03",
+  "modification_date": "2026-09-30T16:22:02-03",
+  "raw_creation_date": "D:20260930162202-03'00'",
+  "raw_modification_date": "D:20260930162202-03'00'",
+  "pages": "8",
+  "first_page_text": "                               The Unit of Knowledge\n                                             Flyxion\n                                      Independent Researcher\n\n                                       30 September 2026\n\n\n                                             Abstract\n      A shared knowledge base has to decide what one entry is. The decision looks clerical,\n      and it is not: the unit \u001cxes which failures the system can express and which it must hide.\n      Two units dominate current practice, the page and the statement. Each handles most\n      of what readers ask of it and each has a characteristic blind spot. The page cannot say\n      where two entries con\u001dict, and the statement cannot say why it holds or what would end\n      it. This essay describes a third unit, the argued proposition, consisting of a claim, the\n      region over which it is asserted, the grounds o\u001bered, the warrant connecting grounds to\n      claim, the objections raised, and the standing these currently yield. It explains what\n      the third unit makes computable, what it leaves open on purpose, and what it costs.\n      The formal statements referred to here are proved in the monograph Adversaria: A\n      Speci\u001ccation for a Public Claim Graph ; this essay states them in words and does not\n      repeat the proofs.\n\n\n1    A unit is a decision\nEvery system that stores knowledge for many people to read and revise has a smallest thing\nthat can be created, cited, disputed and corrected. Call it the unit. An encyclopedia's unit\nis the article. A structured data store's unit is the statement: a subject, a property, a value,\nand some annotation about where the value came from.             A journal's unit is the paper, a\nforum's is the post, a court's is the opinion.\n\nChoosing a unit looks like a matter of convenience, but it \u001cxes the grammar of everything\nsaid afterward. If the unit is an article, a dispute is a dispute about prose, and its resolutions\nare edits. If the unit is a statement, a dispute is a disagreement between two values, and its\nresolutions are to rank, deprecate or delete. Neither grammar has a word for the situations\nthat arise most often when careful people disagree: the claim is true over part of the territory\nand not another, the evidence is good and the inference from it is not, the two sides are\nusing one word for two things, or the question is whether a failed search for an e\u001bect shows\nthat there is none.\n\nThe argument of this essay is that these situations are not exotic, that a unit able to express\nthem exists, and that it can be de\u001cned precisely enough for its guarantees to be proved. The\n\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-30T16:22:02-03\nModDate:         2026-09-30T16:22:02-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       102987 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260930162202-03'00'\nModDate:         D:20260930162202-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       102987 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

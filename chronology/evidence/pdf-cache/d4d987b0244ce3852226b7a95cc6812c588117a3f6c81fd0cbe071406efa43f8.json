@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d4d987b0244ce3852226b7a95cc6812c588117a3f6c81fd0cbe071406efa43f8",
+  "size_bytes": 76247,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-07-03T13:16:10Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250703131610-00'00'",
+  "raw_modification_date": null,
+  "pages": "5",
+  "first_page_text": " Cognitive Fiber Dynamics: Entropic Descent and Modal Reflex in\n                      RSVP Field Space\n                                                  Flyxion\n\n                                                 July 2025\n\n\n                                                 Abstract\n          We propose a computational and geometric theory of cognitive reflex within the Relativis-\n      tic Scalar Vector Plenum (RSVP) framework, modeling semantic vectors in latent space as\n      dynamic fields undergoing recursive transformations via fiber bundle dynamics and entropic\n      descent. These transformations trigger activation thresholds in motor control (central pattern\n      generators, CPGs) and phonological loops, establishing reflexive cognitive loops. By integrating\n      neuroscience, provability logic, and geometric field theory, we develop a category-theoretic model\n      of thought that is both simulation-friendly and formally rigorous. The model captures semantic\n      stabilization, bifurcation, and recursive fixpoints, offering a novel synthesis for understanding\n      cognition.\n\n\n1    Introduction\n The human brain orchestrates semantic transformations within high-dimensional latent spaces,\n dynamically shaping internal representations through sensory inputs and recursive feedback. Tra-\n ditional symbolic and connectionist models struggle to capture the fluid, recursive nature of cog-\n nition, particularly its interplay with embodied action and phonological recursion. We introduce a\n geometric and field-theoretic framework, the Relativistic Scalar Vector Plenum (RSVP), to model\n cognition as the evolution of semantic vectors within a coupled scalar field \u03a6, vector flow field\n\u20d7v , and entropy field S. These fields evolve under recursive entropy minimization and topological\n constraints, formalizing thought trajectories as geometric flows that stabilize, bifurcate, or trigger\n embodied loops via central pattern generators (CPGs) and phonological recursion.\n      Our contributions are threefold:\n\n    1. A formal model of thought as recursive transformations in RSVP fields, governed by entropic\n       descent and fiber bundle dynamics.\n\n    2. A categorical framework mapping cognitive processes to modal fixpoints and G\u00f6delian loops,\n       bridging provability logic and neural dynamics.\n\n    3. A simulation-friendly paradigm for prototyping RSVP-based cognitive architectures, with\n       applications to motor control and phonological processing.\n\n     This paper synthesizes insights from neuroscience [?], modal logic [?], and geometric field theory\n[?], offering a unified language for recursive cognition.\n\n\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-07-03T13:16:10Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       76247 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250703131610-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       76247 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "74809d20bdbd85ee70965a65fa602be6904582bf4e337e979a69652c6cf93f36",
+  "size_bytes": 235030,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-27T21:26:32-03",
+  "modification_date": "2026-08-27T21:26:32-03",
+  "raw_creation_date": "D:20260827212632-03'00'",
+  "raw_modification_date": "D:20260827212632-03'00'",
+  "pages": "21",
+  "first_page_text": "           A Relativistic Theory of Longevity\n\n                                      Flyxion\n\n                                   August 2026\n\n                                      Abstract\n\n    This essay reconceives longevity as a special case of a more general condition:\nthe recoverability of a distinction under transformation. Rather than beginning\nfrom a field-theoretic picture of the organism, it begins from the minimal apparatus\nof a structured domain \u2014 a space of states, a family of transformations that degrade\nthem, and a family of admissible reconstruction operators capable of restoring what\nthose transformations threaten to destroy. An organism, on this view, is not a\nfixed material configuration but a persistence attractor: a pattern of distinctions\nthat remains recoverable, and therefore identifiable as the same organism, across\ncontinuous replacement of its substrate. Longevity is the maintained sufficiency of\nan organism\u2019s repair operators against the transformations that erode it; aging is\nwhat happens when that sufficiency fails.\n    Biologically, this principle is given a concrete architecture in the Hepastitium:\na distributed program of continuous tomographic sensing coupled to enormous\nnumbers of small, targeted repair interventions, converting medicine from episodic\ndiagnosis into endogenous maintenance. A working precursor to this architecture\nalready exists in Physiome, the author\u2019s Rust-based whole-body physiology simula-\ntor, whose eleven interacting organ systems are governed by admissibility and repair\noperators rather than fixed differential equations \u2014 the diagnostic and homeostatic\nhalf of the Hepastitium\u2019s program, already running. The same repair-theoretic\nvocabulary extends to architecture, where xylomorphic cities are treated as dis-\ntributed reconstruction systems; to epistemics, where a semantic microscope orga-\nnizes medical knowledge around recoverable causal structure rather than disease\ntaxonomy, disciplined by an explicit Record-Recognize-Interpret-Admit-Intervene-\nVerify pipeline that keeps detection from collapsing directly into intervention; to\ncognition, where longevity means the continuity of a self-reconstructing cognitive\nframe under transformation, informed both by a relativistic account of conscious-\nness and by the general theory of self-reconstruction as a persistence attractor; and\nto the longevity of a lineage, where the classical grandparent hypothesis and the\nreallocation of cognitive resources in old age are read as a shift from individual\nrepair capacity toward distributed epistemic revisability at the level of the group.\n    A compact field-theoretic gloss of this material, in the author\u2019s earlier Relativis-\ntic Scalar-Vector Plenum (RSVP) notation, is retained as an optional appendix for\nreaders who want it; nothing in the main argument depends on it.\nKeywords: recoverable distinction; persistence; repair operators; Hepastitium;\nPhysiome; admissibility; cognitive anti-senescence; distributed reconstruction.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-27T21:26:32-03\nModDate:         2026-08-27T21:26:32-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       235030 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260827212632-03'00'\nModDate:         D:20260827212632-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       235030 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "74c87a8820eb9a037187d43359751e2ee2deca1241c86b3ac3ddd16b46b525e4",
+  "size_bytes": 331443,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-30T17:59:06-03",
+  "modification_date": "2026-09-30T17:59:06-03",
+  "raw_creation_date": "D:20260930175906-03'00'",
+  "raw_modification_date": "D:20260930175906-03'00'",
+  "pages": "16",
+  "first_page_text": "                                  Replay and Anchors\n\n                                               Flyxion\n                                       Independent Researcher\n\n\n                                        30 September 2026\n\n\n                                              Abstract\n\n      A public record of argued claims is shared among replicas that may receive its records in\n      different orders, through relays that may delay, reorder, duplicate or withhold them, and\n      is governed by acts (granting a capability, restricting a surface) whose validity depends\n      on time. We give the protocol core of such a record and argue its security properties\n      against an explicitly stated threat model. Evaluation is a function of the set of records\n      and a policy, so replicas that hold the same set agree, whatever the order of delivery;\n      any disagreement between replicas with a common policy is traceable to records in the\n      backward closure of the disputed argument. Time is not a field of a record: ledger time\n      is the index of the first anchor in a chain whose reference closure contains the record, so\n      no contributor supplies it, a record created after an anchor cannot join it, a revocation is\n      prospective with a stated tie rule, and effective intervals are half-open so that renewals\n      neither overlap nor leave gaps. Governance records live in an authorization plane that is\n      never read from the argument plane, so that admission reads no labels and a capability\n      confers no standing. A closure certificate against a commitment in an anchor makes\n      the completeness of a displayed proof object checkable. Ten anti-capture invariants are\n      listed with the kind of guarantee behind each: a proved property, an enforced validation,\n      or a design requirement. The guarantees are conditional. The anchoring authority must\n      be trusted or audited, certificates are correct only relative to the commitment they check\n      against, the formation of independence families is contestable, the quality of a gate is\n      institutional, authorship is assumed authenticated by means outside the model, and the\n      cost of labeling and of grading is not analyzed. The construction is that of Chapters 9,\n      14, 16 and 18 of the monograph Adversaria: A Specification for a Public Claim Graph;\n      the proofs are restated here, with three sharpenings of the monograph\u2019s statements\n      marked as such.\n\n\n\n1    Introduction\n\nA claim graph that many parties read and extend has three protocol problems that are\nindependent of the semantics of argument. The first is agreement: two replicas that have\nseen the same contributions should show the same thing, without a coordinator. The second\nis time: acts such as a grant of authority, a revocation, or a restriction of a shared surface are\nvalid during intervals, and the time against which they are checked must not be something\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-30T17:59:06-03\nModDate:         2026-09-30T17:59:06-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       331443 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260930175906-03'00'\nModDate:         D:20260930175906-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       331443 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

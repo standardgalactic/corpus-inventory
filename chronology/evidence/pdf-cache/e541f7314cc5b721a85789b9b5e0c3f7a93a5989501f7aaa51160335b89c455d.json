@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e541f7314cc5b721a85789b9b5e0c3f7a93a5989501f7aaa51160335b89c455d",
+  "size_bytes": 311685,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "WPS Writer",
+  "producer": "",
+  "creation_date": "2023-06-24T23:19:30+02:19",
+  "modification_date": "2023-06-24T23:19:30+02:19",
+  "raw_creation_date": "D:20230624231930+02'19'",
+  "raw_modification_date": "D:20230624231930+02'19'",
+  "pages": "13",
+  "first_page_text": "Sphinx of\nNaxos\nFrom Wikipedia, the free encyclopedia\n\n\n\n\n                      114 revisions since 2015-04-04 (+14 days),\n39 editors, 1,391 pageviews (30 days), created by:\nPostscriptum123 (451) \u00b7 See full page statistics\nJump to navigation Jump to search\nSphinx of Naxos\n(560 BC)\n\n\n\n\nThe Sphinx of the Naxians, Delphi\nArchaeological Museum\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         WPS Writer\nProducer:        \nCreationDate:    2023-06-24T23:19:30+02:19\nModDate:         2023-06-24T23:19:30+02:19\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       595.3 x 841.95 pts (A4)\nPage rot:        0\nFile size:       311685 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         WPS Writer\nProducer:        \nCreationDate:    D:20230624231930+02'19'\nModDate:         D:20230624231930+02'19'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       595.3 x 841.95 pts (A4)\nPage rot:        0\nFile size:       311685 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

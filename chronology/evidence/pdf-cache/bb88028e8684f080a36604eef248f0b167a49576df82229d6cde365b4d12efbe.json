@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "bb88028e8684f080a36604eef248f0b167a49576df82229d6cde365b4d12efbe",
+  "size_bytes": 137723,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-23T09:03:39Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251223090339-00'00'",
+  "raw_modification_date": null,
+  "pages": "24",
+  "first_page_text": "                Constraints Without Commitment:\n    On the Limits of Algebraic Unification in Contemporary Deep\n                              Learning\n                                              Flyxion\n\n                                         December 2025\n\n\n\n1   Introduction\nRecent work in Categorical Deep Learning (CDL) proposes a unifying mathematical language for\nneural network design, capable of bridging the long-standing divide between top-down constraints\nand bottom-up implementation. By appealing to category theory\u2014specifically to universal algebra\nin a 2-category of parametric maps\u2014this framework offers a principled account of architectural\ninvariance, recursion, and weight tying.\n    The ambition of this project is substantial and, in many respects, successful. Practices that\npreviously appeared as engineering heuristics are reinterpreted as algebraic necessities. Entire\nclasses of models\u2014geometric, recurrent, and message-passing\u2014are shown to instantiate a shared\ncompositional structure.\n    This essay does not contest these achievements. Instead, it argues that the very success of cate-\ngorical unification reveals a boundary. While CDL excels at formalizing constraints on computation,\nit does not formalize commitment in the sense required for agency, history, and accountability. The\ndistinction is not cosmetic. It marks the limit of what can be expressed in purely algebraic terms.\n    The argument proceeds by strengthening the technical foundation of this claim, deepening its\nphilosophical implications, and engaging constructively with the framework\u2019s genuine contributions.\n\n\n2   Accountable Lawfulness\nThe preceding analysis suggests a precise characterization of the systems described by categorical\ndeep learning. They are maximally lawful and minimally accountable. They perfectly respect\nalgebraic priors, internalize structure, and generalize efficiently. At the same time, they lack the\ninternal resources to record refusal, bear loss, or bind themselves to history.\n    Non-invertible computation allows such systems to destroy information, but not to incur obli-\ngation. Actions change representations, but they do not settle futures. The result is a form of\nintelligence that participates in computation but not in history.\n    This diagnosis does not undermine the value of categorical unification. Rather, it clarifies its\nscope. The framework explains how systems act. It does not explain why they never give, refuse,\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-23T09:03:39Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       137723 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251223090339-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       137723 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

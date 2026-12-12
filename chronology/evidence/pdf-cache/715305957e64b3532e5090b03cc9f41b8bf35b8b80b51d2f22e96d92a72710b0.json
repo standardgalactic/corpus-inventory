@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "715305957e64b3532e5090b03cc9f41b8bf35b8b80b51d2f22e96d92a72710b0",
+  "size_bytes": 3344628,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)",
+  "creation_date": "2024-03-10T19:54:17-03",
+  "modification_date": "2024-03-13T03:49:26-07",
+  "raw_creation_date": "D:20240310195417-03'00'",
+  "raw_modification_date": "D:20240313034926-07'00'",
+  "pages": "862",
+  "first_page_text": "THE ECONOMY OF\nALGORITHMS:\nAI and the Rise of\nthe Digital Minions\nMarek Kowalkiewicz\n\u2018AI appears to be eating the world.\nHow then to\nunderstand where this is taking us,\nboth the promises\nand the threats? This book is for\nyou. A down-to-earth tour that will\nhelp you understand how the\nalgorithms are increasingly taking on\nhuman roles.\u2019\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    2024-03-10T19:54:17-03\nModDate:         2024-03-13T03:49:26-07\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           862\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       3344628 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    D:20240310195417-03'00'\nModDate:         D:20240313034926-07'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           862\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       3344628 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

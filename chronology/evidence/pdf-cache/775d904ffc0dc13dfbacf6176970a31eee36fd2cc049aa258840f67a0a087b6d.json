@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "775d904ffc0dc13dfbacf6176970a31eee36fd2cc049aa258840f67a0a087b6d",
+  "size_bytes": 142255,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-02T17:36:41-04",
+  "modification_date": "2026-11-02T17:36:41-04",
+  "raw_creation_date": "D:20261102173641-04'00'",
+  "raw_modification_date": "D:20261102173641-04'00'",
+  "pages": "16",
+  "first_page_text": "                       What a Network Edit Licenses\nReading, Constructing, and Repairing Trained Networks Through Their Parameters\n\n                                          Flyxion\n                                   Independent Researcher\n\n                                        November 2026\n\n\n                                              Abstract\n    Recent work reports that a general-purpose language model can read neural network\n    weights supplied as text and write or edit them to meet a natural-language specifica-\n    tion, in some cases without gradient descent and without environment feedback. This\n    essay examines that proposal, called weight-space programming, through the distinction\n    between a network\u2019s disposition space and the trajectories it realizes, and it classifies each\n    reported intervention by its purpose and by its means. It argues that the reported results\n    combine three kinds of claim with different warrants: structural recognition, construc-\n    tion of a network from a specification, and repair of an existing network. The reading\n    results support structural recognition and show that one tested procedure failed to infer\n    contextual behavior from weights alone. The construction results support the translation\n    of specifications into parameters and do not isolate parameters as a medium, since the\n    comparison with trained policies confounds information access with method. The repair\n    results support the removal of a diagnosed pathology in one model, and the budget pat-\n    tern, the unmatched baselines, and the small parameter footprint leave open how much is\n    attributable to interpreting weights, to evaluation-guided search, or to the generic effect\n    of a good intervention. The essay proposes a parameter-access ablation to test whether\n    access to parameter values adds value beyond behavioral diagnosis, argues that an ex-\n    planation attached to a successful edit proposes an intervention profile whose evidential\n    warrant depends on discriminating tests, sketches a use of diagnostic records for locating\n    recurring failures of the models themselves, and keeps its own conclusions bounded by\n    the reported protocols.\n\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-02T17:36:41-04\nModDate:         2026-11-02T17:36:41-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       142255 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261102173641-04'00'\nModDate:         D:20261102173641-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       142255 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

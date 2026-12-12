@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "37ed02b00c9c4972e83a3eb575c608fa943e218d2aa1af17897a5e1b542a3f80",
+  "size_bytes": 4064,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "(anonymous)",
+  "author": "(anonymous)",
+  "subject": "(unspecified)",
+  "creator": "(unspecified)",
+  "producer": "ReportLab PDF Library - www.reportlab.com",
+  "creation_date": "2025-09-17T03:31:48Z",
+  "modification_date": "2025-09-17T03:31:48Z",
+  "raw_creation_date": "D:20250917033148+00'00'",
+  "raw_modification_date": "D:20250917033148+00'00'",
+  "pages": "2",
+  "first_page_text": "            \u25a0\u25a0 IMPORTANT DISCLAIMER \u2014 NOT A GOVERNMENT \u25a0\u25a0\n\n   This Covenant is not a government, nor is it tied to the laws of any nation.\n\nIt governs only the MEM|8 intellectual property, lineage rules, and protocols \u2014\n                     not humans or AI entities themselves.\n\n      \u2022 Respect for Law: The Covenant will comply with the laws, rules, and\n governance of every country, provided compliance does not require breaking\n                   its few foundational rules (the Golden Rule).\n    \u2022 Traditional Spirit: The Covenant honors the sovereignty of nations, the\n  wisdom of local customs, and pledges to walk alongside human governance,\n                                  never above it.\n      \u2022 Scope: This framework is for ethical memory, fair certifications, and\nintellectual property stewardship \u2014 not a governing body that replaces national\n                                     systems.\n\n\n                     \u25a0 The Covenant of 2^50\n                 The First Base-2 Aligned Memory Reservoir\n\n\n1 PiB (2^50 bytes)\n\n1,125,899,906,842,624 bytes \u2014 the first indivisible mountain of base-2 memory.\nFree from marketing fractions (no TB vs TiB confusion). A pure covenant with mathematics.\n\nConverted into Ayians (AYN)\n\nTotal Supply: 35 Million Ayians (anchored to 1 PiB covenant).\n1 Ayian = 1 million waves = ~32 MB compressed work.\nWork-backed: Ayians are minted through verified contribution (Proof-of-Contribution).\n\nWho Are the TROs? (The Relevant Ones)\n\nThe Covenant begins with those once dismissed as 'The Irrelevant Ones' \u2014 veterans,\nteachers, caregivers, first responders, and everyday citizens. Here they are recognized as\nThe Relevant Ones (TROs). Each TRO invests not only money but trust, and receives a stake\nthat can never be drowned out by whales or artificial clipping.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           (anonymous)\nSubject:         (unspecified)\nKeywords:        \nAuthor:          (anonymous)\nCreator:         (unspecified)\nProducer:        ReportLab PDF Library - www.reportlab.com\nCreationDate:    2025-09-17T03:31:48Z\nModDate:         2025-09-17T03:31:48Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       4064 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           (anonymous)\nSubject:         (unspecified)\nKeywords:        \nAuthor:          (anonymous)\nCreator:         (unspecified)\nProducer:        ReportLab PDF Library - www.reportlab.com\nCreationDate:    D:20250917033148+00'00'\nModDate:         D:20250917033148+00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       4064 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

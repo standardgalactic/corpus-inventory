@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6f88b5bb8b600dc9789aa0bf66183255366d0687be0c0d36588a6a4b5f7edee4",
+  "size_bytes": 319886,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.2",
+  "creation_date": "2022-04-13T17:09:48-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20220413170948-03'00'",
+  "raw_modification_date": null,
+  "pages": "18",
+  "first_page_text": "Pantherophis obsoletus[edit]\n\n\nFrom Wikipedia, the free encyclopedia\n                       540 revisions since 2003-06-09 (+21 days), 292 editors, 39\nwatchers, 6,577 pageviews (30 days), created by: Marknen (548) \u00b7 See full page\nstatistics\n\n\n\n\n   Pantherophis\n     obsoletus\n\n\n\n   Conservation\n      status\n\nSecure (NatureServe\n         )[1]\n\n\n      Least\n Concern (IUCN 3.1)\n         [2]\n     Scientific\n  classification\nKingdom Animalia\n:\nPhylum Chordata\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.2\nCreationDate:    2022-04-13T17:09:48-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       319886 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.2\nCreationDate:    D:20220413170948-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       319886 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

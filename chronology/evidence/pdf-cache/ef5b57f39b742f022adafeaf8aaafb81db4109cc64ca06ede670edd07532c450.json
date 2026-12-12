@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ef5b57f39b742f022adafeaf8aaafb81db4109cc64ca06ede670edd07532c450",
+  "size_bytes": 275504,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-08T08:35:14-03",
+  "modification_date": "2026-10-08T08:35:14-03",
+  "raw_creation_date": "D:20261008083514-03'00'",
+  "raw_modification_date": "D:20261008083514-03'00'",
+  "pages": "34",
+  "first_page_text": "                                Corrigible Civilizations\n               Warning, Alignment, and the Responsibility of Intellectuals\n\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                           October 2026\n\n\n                                              Abstract\n\n     In late September and early October 2026, Steven Pinker and Scott Alexander exchanged\n     open letters on the dangers of artificial intelligence. This essay uses the exchange as a case\n     study in what intellectuals owe the public when they speak about existential risk, and it\n     applies one set of standards to both authors. Its thesis is that a civilization is corrigible\n     to the extent that its errors can be detected, contested, and corrected, and that the main\n     questions in the debate are questions about that property. Correctability is defined by a\n     path from detection to an answerable authority, traversed before the unacceptable conse-\n     quence can no longer be prevented, and correction takes restorative, transformative, and\n     systemic forms. Corrigibility can be lost through loss of control over a system, through\n     common-mode and specification failure, and through systemic failure in which every insti-\n     tution succeeds by its own objectives. Technology and public warnings can each preserve or\n     erode the capacity for correction. The essay assesses particular claims on each side without\n     declaring an overall winner, and it separates what each author argued from what the essay\n     argues independently.\n\n\n\n1   An Exchange and a Standard\n\nPinker\u2019s open letter to Alexander appeared in Quillette on 26 September 2026 [2]. It declined\na public debate, arguing that audience-judged debates are poor instruments of truth-seeking\nand that bets on verifiable predictions would serve better. It disputed the arguments for AI\ncatastrophe on four points: that they treat intelligence as a single quantity extrapolable to\nnear-omniscience, that they assume self-preservation and dominance drives bundled with intel-\nligence by natural selection, that they posit monomaniacal single-goal pursuit, and that they\nassume engineers would grant unconstrained control over physical infrastructure. It named\nbioterrorism, cyber-sabotage, and unconstrained agents as real dangers and proposed inde-\npendent oversight, mandatory accident investigation, liability, humans in the loop, and kill\nswitches. It conceded two errors, that language models would prove so general and that they\nwould be released so fast. It also said that provenance does not determine validity, so the\npeople issuing warnings could still be right.\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-08T08:35:14-03\nModDate:         2026-10-08T08:35:14-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       275504 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261008083514-03'00'\nModDate:         D:20261008083514-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       275504 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

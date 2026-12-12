@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7efca6358e6aa615f19909c698c2b35ceccf8a804e694f498ed2620981e09d1d",
+  "size_bytes": 98262,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-24T22:20:23-03",
+  "modification_date": "2026-09-24T22:20:23-03",
+  "raw_creation_date": "D:20260924222023-03'00'",
+  "raw_modification_date": "D:20260924222023-03'00'",
+  "pages": "8",
+  "first_page_text": "                                       The Spin Count\n      Component, System, and Composed Capacity in a 96,000-Spin Ising Machine\n\n                                             Flyxion\n                                      Independent Researcher\n\n                                           September 2026\n\n\n                                                Abstract\n         A recent Nature Electronics paper describes a CMOS-integrated spintronic Ising machine\n     as a memory \u201cwith 96,000 spins\u201d and as an \u201con-chip all-to-all Ising machine.\u201d Both descriptions\n     are supported by evidence in the paper, but by different evidence: the first by a fabricated\n     96-kb memory array, the second by problem instances of 60 to 450 spins. This essay asks\n     what a spin count certifies when the capacities it summarizes are established separately. It\n     distinguishes component capacity, system capacity, and demonstrated compositional capacity,\n     and observes that the spin count measures a resource that grows linearly with problem size\n     while all-to-all coupling consumes a resource that grows quadratically. Two bounds follow\n     for the demonstrated apparatus. An information-theoretic storage bound shows that the\n     most charitable representation of an arbitrary dense binary coupling matrix at 96,000 spins\n     exceeds the entire external memory of the controlling FPGA board. A bandwidth bound,\n     derived from the paper\u2019s own definition of an iteration, shows that the reported 45 ns iteration\n     time is compatible at that scale only with a system in which almost no spins flip. Neither\n     bound shows that the paper\u2019s results are wrong. Together they show that \u201c96,000-spin\u201d and\n     \u201call-to-all\u201d are each demonstrated, and that their conjunction is not.\n\n\n1   A Number in a Title\nThe abstract of the paper under discussion [1] describes its device as a magnetoresistive random-\naccess memory \u201cwith 96,000 spins\u201d and, two sentences later, as an \u201con-chip all-to-all Ising\nmachine.\u201d Neither phrase is false. The chip contains a 96-kb array of voltage-controlled magnetic\ntunnel junctions, each of which serves as a probabilistic Ising spin, and the system solves problems\nin which any spin may be coupled to any other. A reader who joins the two phrases arrives at a\nthird claim that the paper never states: a machine that couples 96,000 spins all to all.\n    The joining is not a careless reading. It is what the phrases invite by appearing together,\nand the paper reinforces it elsewhere, describing a \u201ccurrent spin capacity of 96k that can be\nstraightforwardly extended to larger system sizes\u201d and calling such scalability indispensable for\nindustrial-scale workloads [1]. The question this essay pursues is narrower than whether the\npaper overstates its result. It is what kind of fact a spin count is, and which of several possible\ncapacities the number 96,000 actually measures.\n    The problem is general. Headline counts of processing elements (cores, qubits, neurons, tokens\nof context) routinely summarize a machine by the size of one component, and the component\nis usually the one whose size grows most gently with the problem. The Ising machine is an\nunusually clean specimen because its two resources, spins and couplings, have an exact and simple\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-24T22:20:23-03\nModDate:         2026-09-24T22:20:23-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       98262 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260924222023-03'00'\nModDate:         D:20260924222023-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       98262 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

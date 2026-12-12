@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f7b7dcf6461f1bf93553ebc4bf44c0ce8d495cf32b06267b9bcc5b348edec1ff",
+  "size_bytes": 227031,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "haplopraxis-design-document.md",
+  "author": null,
+  "subject": null,
+  "creator": "Chromium",
+  "producer": "Skia/PDF m150",
+  "creation_date": "2026-07-15T18:30:08Z",
+  "modification_date": "2026-07-15T18:30:08Z",
+  "raw_creation_date": "D:20260715183008+00'00'",
+  "raw_modification_date": "D:20260715183008+00'00'",
+  "pages": "20",
+  "first_page_text": "Haplopraxis \u2014 Design Notes\n\nA tiny web game where history is the world. Private space,\nshared history.\n\nRepo: standardgalactic/haplopraxis \u2014 current build is\nthe \"Starfield edition\" / Playable Baseline.\n\n\n\n\nPremise\n\nThe game begins in the year 2400. Players navigate a\nstarfield of roughly 150,000 star systems in a ship, using\nbubble/sphere mechanics derived from Spherepop\nprinciples. There is no hidden state \u2014 everything that\nhappens is an append-only event history ( POP , REFUSE ,\nBIND , COLLAPSE , SEEN ), and the order in which a player\nencounters things determines what can later be\nreconstructed about the world (\"the order you see things\nchanges the autopsy\").\n\n\nFraming: history-theoretic, not merely continuation-\ntheoretic\n\nThe slogan \"history is the world\" is not metaphorical. The\nevent log is the ontology; states are derived views over it.\nThe event vocabulary ( POP , REFUSE , BIND , COLLAPSE ,\nSEEN ) descends from Spherepop's operational vocabulary,\nbut in the game these stop being language operations and\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           haplopraxis-design-document.md\nCreator:         Chromium\nProducer:        Skia/PDF m150\nCreationDate:    2026-07-15T18:30:08Z\nModDate:         2026-07-15T18:30:08Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       227031 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           haplopraxis-design-document.md\nCreator:         Chromium\nProducer:        Skia/PDF m150\nCreationDate:    D:20260715183008+00'00'\nModDate:         D:20260715183008+00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       227031 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

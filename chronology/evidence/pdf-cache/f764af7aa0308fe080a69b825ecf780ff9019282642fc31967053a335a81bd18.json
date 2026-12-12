@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f764af7aa0308fe080a69b825ecf780ff9019282642fc31967053a335a81bd18",
+  "size_bytes": 1345433,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-12-09T18:28:45-04",
+  "modification_date": "2026-12-09T18:28:45-04",
+  "raw_creation_date": "D:20261209182845-04'00'",
+  "raw_modification_date": "D:20261209182845-04'00'",
+  "pages": "15",
+  "first_page_text": "                                 Effort as Evidence\n                                            Flyxion\n                                 Independent Researcher\n\n                                       December 2026\n\n\n                                            Abstract\n\n     Institutions rarely observe effort directly. They observe output and infer from it the\n     practice, discipline, and sustained attention that produced it, and they treat that\n     inference as warranted so long as producing the output is costly for those who lack\n     the underlying capacity. Generative systems narrow that condition for a large class\n     of outputs. Fluent prose, finished images, working code, and regular activity can now\n     be obtained at a cost that depends far less on the producer\u2019s training, so familiar\n     indications of effort separate those who have worked from those who have not less well\n     than before. The older aesthetic norm of concealing labor, which presumed an audience\n     able to reconstruct what the ease concealed, compounds the difficulty, because polished\n     ease can now read as automation. Work whose success consists in the absence of a\n     visible problem, such as repair and upkeep, was already poorly indexed by any scheme\n     that rewards visible effort, and it shows in plain form a limitation that cheap generation\n     extends: the observed result does not uniquely identify the contribution responsible for\n     it. Screening institutions often respond to weakened proxies by raising the burden of\n     proof, and that burden can fall unevenly on people whose labor has not passed through\n     a body able to attest to it. Two custodial arrangements for provenance, the registry\n     that reissues attestations on demand and the open dated record that no single body\n     holds, are compared. Producing evidence that an institution will recognize is itself\n     work, distinct from the contribution being evaluated, and institutions can account for\n     its cost without making recognition depend on maximal disclosure, visible struggle, or\n     membership in an established registry.\n\n\n\nKeywords: effort, signaling, concealment, provenance, credentials, maintenance, screening,\nlegibility\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-12-09T18:28:45-04\nModDate:         2026-12-09T18:28:45-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1345433 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261209182845-04'00'\nModDate:         D:20261209182845-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1345433 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

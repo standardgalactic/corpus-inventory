@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fce6d52d9e0fb3d51efa753e07afad5cf5ed15bd47fffebba91890f08f1b3445",
+  "size_bytes": 203593,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-21T16:44:14-04",
+  "modification_date": "2025-12-21T16:44:14-04",
+  "raw_creation_date": "D:20251221164414-04'00'",
+  "raw_modification_date": "D:20251221164414-04'00'",
+  "pages": "5",
+  "first_page_text": "     Causal Mechanistic Interpretability: From Inspection to\nEvent-Historical Structures, Two-Channel Mediation, and Resilience\n                 in Neural and Knowledge Systems\n                                                Flyxion\n\n                                           December 2025\n\n\n                                               Abstract\n\n        Recent advances in mechanistic interpretability have grounded explanations of neural networks\n    in causal reasoning, progressing from descriptive inspection to interventions, counterfactuals,\n    and causal abstractions. However, state-centric approaches overlook irreversibility, history\n    sensitivity, and regime shifts. This essay synthesizes a unified causal paradigm, introducing\n    a typed framework distinguishing texture-nodes (value-carrying variables) from event-nodes\n    (regime-selecting constraints). We formalize two-channel mediation, graph rewrite semantics, and\n    event-triggered irreversibility, proving decomposition theorems that clarify substitution failures\n    and algorithmic mixtures. The framework extends to knowledge networks, where resilience\n    depends on event-level structure. By embedding history within causal graphs, mechanistic\n    understanding becomes temporal, plural, and constraint-aware, resolving tensions in existing\n    methods while preserving empirical rigor.\n\n\nContents\n1 Introduction                                                                                           1\n\n2 What Does \u201cMechanistic\u201d Mean?                                                                          2\n\n3 Causality as the Foundation of Mechanism                                                               2\n\n4 Activation Steering as Linear Intervention                                                             2\n\n5 Causal Mediation and Tracing Information Flow                                                          2\n\n6 Causal Abstraction and Algorithmic Understanding                                                       3\n\n7 Limits of State-Based Approaches                                                                       3\n\n8 Event-Nodes and Texture-Nodes                                                                          3\n\n9 Typed Causal Graphs and Rewrite Semantics                                                              3\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-21T16:44:14-04\nModDate:         2025-12-21T16:44:14-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       203593 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251221164414-04'00'\nModDate:         D:20251221164414-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       203593 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

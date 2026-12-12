@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ae04dfffcc88c9764526b3f4f98671be039535cc171ba03081bef474feadeaec",
+  "size_bytes": 108181,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20250410)",
+  "creation_date": "2025-10-30T20:01:16-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20251030200116-03'00'",
+  "raw_modification_date": null,
+  "pages": "15",
+  "first_page_text": "                The Ecology of Neoteny\n      Institutions, Entropy, and the Steady-State Civilization\n\n                                         Flyxion\n\n                                      October 2025\n\n                                         Abstract\n          This essay argues that civilisations creative longevity depends on the managed\n      preservation of neotenous cognition\u2014curiosity, play, and exploration\u2014within pro-\n      tective institutional niches. Drawing on Alison Gopniks tripartite model of human\n      intelligences (Exploit, Explore, Empower) [15, 16], it extends these ideas into an\n      entropic framework, treating curiosity as a thermodynamic variable that must be\n      subsidised and regulated. The result is a vision of the steady-state civilisation\u2014\n      a society that sustains perpetual exploration through equilibrium, not expansion.\n      Empirical evidence from cognitive economics, cooperative game theory, and aging\n      research is incorporated to show that social systems can maintain innovation and\n      well-being without continuous material growth.\n\n\n1    Introduction: Curiosity as a Civilizational Trait\nHumanitys success derives less from strength or instinct than from the peculiar persistence\nof juvenile cognition. Traits such as curiosity, hyperfocus, and imaginative play\u2014adaptive\nin children but maladaptive in isolation\u2014are preserved in adults through social and\ninstitutional care. Civilisation, in this sense, is a machinery for managing prolonged\nimmaturity [15].\nThis essay examines how societies sustain and regulate these neotenous modes of thought\nthrough economic and thermodynamic mechanisms. The university, the laboratory, and\nthe studio are not accidents of culture; they are engineered sanctuaries where curiosity\nmay safely consume entropy. Such institutions act as what Georgescu-Roegen [13] called\n\u201centropy converters\u201d\u2014systems that absorb disorder locally to preserve order globally.\n\n\n2    Neoteny and Institutional Sca\ufb00olding\nBiologically, neoteny is the retention of juvenile traits into adulthood. Cognitively, it\nmanifests as a preference for exploration over exploitation\u2014a willingness to suspend\nimmediate reward in pursuit of novel information. Such tendencies are energetically\nexpensive and socially destabilising unless bu\ufb00ered by structured environments [16].\nAcademic and artistic institutions perform this bu\ufb00ering function. They absorb the\nmetabolic cost of curiosity by shielding practitioners from the demands of immediate\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    2025-10-30T20:01:16-03\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       108181 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    D:20251030200116-03'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       108181 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

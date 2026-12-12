@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "96bd017f5c6d21934f3298d9074fb73edb6e532e339272c708239144bf577e49",
+  "size_bytes": 202212,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-13T12:42:40Z",
+  "modification_date": "2025-12-13T12:42:40Z",
+  "raw_creation_date": "D:20251213124240Z",
+  "raw_modification_date": "D:20251213124240Z",
+  "pages": "4",
+  "first_page_text": "         spmerge: A Canonicalization Utility for Spherepop OS\n                                                Flyxion\n\n                                        December 13, 2025\n\n\n1     Purpose\nspmerge is a user-facing utility that proposes semantic equivalence between objects in Spherepop\nOS by generating MERGE or COLLAPSE events.\n   Its sole responsibility is to express equivalence explicitly. It does not infer, guess, or commit\nsemantics on behalf of the kernel.\n\n\n2     Design Position\nspmerge occupies a narrow position in the system:\n\n    \u2022 It is not a kernel component.\n\n    \u2022 It does not mutate authoritative state.\n\n    \u2022 It does not perform semantic inference.\n\n    \u2022 It operates entirely through event proposals.\n\n    The kernel remains the sole interpreter of equivalence.\n\n\n3     Input Model\nspmerge accepts a set of object identifiers {o1 , o2 , . . . , on } supplied explicitly by the user.\n    These identifiers must already exist in the replayed kernel state. No implicit creation of objects\nis permitted.\n\n\n4     Operational Modes\n4.1    Pairwise Merge\nIn the simplest mode, spmerge proposes a single equivalence:\n\n      MERGE(o_a, o_b)\n\n   This induces equivalence between two objects. Representative selection is deferred entirely to\nthe kernel.\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-13T12:42:40Z\nModDate:         2025-12-13T12:42:40Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       202212 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251213124240Z\nModDate:         D:20251213124240Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       202212 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

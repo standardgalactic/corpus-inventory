@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c2a3eaf71f7e493a0b54c59d9caf12a02e4993705882e46cf57d107833e41067",
+  "size_bytes": 313593,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3",
+  "creation_date": "2023-10-22T08:32:32-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20231022083232-03'00'",
+  "raw_modification_date": null,
+  "pages": "262",
+  "first_page_text": "Multiscale Intelligence Test\nBy Flicksy-on\nGPT, October 2023\nArtificial Intelligence: Language,\nCommon Sense, and the Winograd\nSchema Challenge by Jacob\nBrowning & Yann LeCun\nSummary:\nThe paper delves into the idea\nof testing an AI's common-sense\nreasoning abilities using linguistic\ndisambiguation, especially\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    2023-10-22T08:32:32-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           262\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       313593 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    D:20231022083232-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           262\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       313593 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

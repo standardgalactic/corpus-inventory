@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1e0b772e91ac278440c9e30c5cc628610ceffccc248c5a64aef4a962999af6ed",
+  "size_bytes": 191156,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-30T17:58:51-03",
+  "modification_date": "2026-09-30T17:58:51-03",
+  "raw_creation_date": "D:20260930175851-03'00'",
+  "raw_modification_date": "D:20260930175851-03'00'",
+  "pages": "8",
+  "first_page_text": "                            Standing Without Scores\n\n                                            Flyxion\n                                    Independent Researcher\n\n\n                                     30 September 2026\n\n                                           Abstract\n     Wherever a shared record has to say how well a claim is doing, there is a strong pull\n     toward one number: a score, a grade, a probability of truth. This essay argues that the\n     number should be refused, for reasons that can be stated exactly. A claim\u2019s standing\n     has several components that are not derived from one another. They can be compared\n     by dominance, and dominance leaves some pairs incomparable. Any scalar must rank\n     those pairs anyway, and the ranking is an exchange rate between components that the\n     record itself does not contain. Weighted sums make the exchange rate explicit and\n     can also delete a balanced claim that nothing dominates. A published figure then\n     becomes a target. The design answer is to publish the vector, to show the set of claims\n     that nothing beats, and to allow ranked displays only as named, versioned views whose\n     exchange rates are declared. The formal results are proved in the monograph Adversaria:\n     A Specification for a Public Claim Graph; this essay states them in words with small\n     numerical examples.\n\n\n1    The pull of one number\n\nA reader looking at a contested claim wants to know how it stands. The most economical\nanswer is a figure. Five stars, a grade from A to F, a confidence of 0.83, a rank of 12 in its\nfield. A figure is easy to sort, easy to filter, easy to put in a table, and easy to understand\nat a glance. It can be computed once and reused everywhere. For a system that must serve\nmany readers quickly, it is the obvious thing to build.\nThe figure is also always a summary of something, and the question worth asking is what\nit summarizes and what it throws away. A claim might be well supported by one careful\ntrial and poorly replicated. Another might be supported by many independent observational\nstudies and have no controlled test. A third might be strong in one population and untested\nin another. A single figure has to place these relative to one another, and it does so by\nsome rule. The rule is usually invisible to the reader, frequently invisible to the people who\nmaintain the system, and never neutral.\nThis essay is about that rule. It argues that the record should not contain it, that there\nare mathematical reasons why no rule can be extracted from what the record does contain,\nand that there is a workable alternative. The alternative is less convenient than a number\nand more honest about what is known.\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-30T17:58:51-03\nModDate:         2026-09-30T17:58:51-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       191156 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260930175851-03'00'\nModDate:         D:20260930175851-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       191156 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

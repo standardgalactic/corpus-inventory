@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8c8fbdcd09d93e06155815ea9f36854898990273cdf7459888da7f528d2b7639",
+  "size_bytes": 73148,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-01-04T23:50:41Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260104235041-00'00'",
+  "raw_modification_date": null,
+  "pages": "21",
+  "first_page_text": "                   VineRail Unipurpose Ball-Bots:\n       Ceiling-Brachiated Relay Robotics for Warehouse Sorting,\n                      Scanning, and Dismantling\n                                                     Flyxion\n\n                                                January 4, 2026\n\n\n                                                     Abstract\n\n             This proposal introduces VineRail Unipurpose Ball-Bots, a biomimetic warehouse automation\n        system based on ceiling-mounted brachiation rather than floor-based locomotion. The system con-\n        sists of spherical mobile robots equipped with dual telescoping arms that traverse a suspended cable\n        lattice, performing narrowly scoped tasks via single-purpose tool modules. Instead of monolithic,\n        humanoid general-purpose robots, VineRail implements a relay-style pipeline in which specialized\n        agents sequentially process materials such as mixed waste, recyclables, and inbound goods.\n             By externalizing locomotion complexity into the environment and constraining each robot to a\n        single operational role per traversal cycle, the system reduces manipulation complexity, improves\n        throughput, and enables scalable parallelism in cluttered, irregular warehouse settings. This docu-\n        ment outlines the conceptual architecture, mechanical principles, task model, safety considerations,\n        and a feasible minimum viable deployment strategy.\n\n\n1      Problem Statement\nWarehouse automation remains constrained by a mismatch between task diversity and robotic general-\nity. Current approaches rely heavily on wheeled autonomous mobile robots (AMRs), fixed gantries, or\nhumanoid manipulators, each of which encounters fundamental limitations when operating in dense,\nirregular, or continuously reconfigured environments such as waste sorting facilities, reverse logistics\ncenters, and mixed-material warehouses.\n     Key challenges include:\n\n    \u2022 Floor congestion and path planning conflicts among mobile robots.\n\n    \u2022 High mechanical and control complexity required for general-purpose manipulation.\n\n    \u2022 Poor robustness to heterogeneous object geometry, contamination, and partial damage.\n\n    \u2022 Inefficient task switching, leading to idle time and reduced throughput.\n\n\n\n\n                                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-01-04T23:50:41Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       73148 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260104235041-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       73148 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

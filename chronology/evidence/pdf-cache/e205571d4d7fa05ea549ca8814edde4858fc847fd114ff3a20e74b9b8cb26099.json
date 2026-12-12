@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e205571d4d7fa05ea549ca8814edde4858fc847fd114ff3a20e74b9b8cb26099",
+  "size_bytes": 140560,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-18T08:40:23-03",
+  "modification_date": "2026-09-18T08:40:23-03",
+  "raw_creation_date": "D:20260918084023-03'00'",
+  "raw_modification_date": "D:20260918084023-03'00'",
+  "pages": "7",
+  "first_page_text": "    Borrowed Climate: Environments Maintained Against a Local\n                       Reference Trajectory\n                                                  Flyxion\n\n                                        Independent Researcher\n\n                                             September 2026\n\n                                                  Abstract\n          A building\u2019s construction burden is committed once; the recurring burden examined here is\n      incurred again in every period a maintained environmental state is preserved, and past expendi-\n      ture does not reduce the physical flux the next period requires. This is not unique to the outdoor\n      landscapes this paper examines, a heated building or a refrigerated warehouse faces the same\n      general thermodynamic structure, but the deliberate maintenance of an outdoor biophysical\n      state substantially displaced from its location\u2019s own reference trajectory is a particular, ecolog-\n      ically and geographically situated instance of it, and one the companion papers\u2019 apparatus has\n      not yet addressed. This paper separates the descriptive mechanism, a maintained state requir-\n      ing recurrent external flux because it diverges from a declared local reference trajectory, from\n      the narrower, normative question of when that divergence is discretionary in the companion\n      series\u2019 sense: large recurring burden purchasing negligible additional capability over a reference-\n      consonant substitute. Two cases are examined: non-functional turfgrass in the arid Southwest,\n      which this paper argues plausibly satisfies both the descriptive and the normative criterion, and\n      machine snowmaking on a warming mountain, which clearly satisfies the descriptive criterion\n      while its normative status remains unsettled and resort-specific. A final section extends the\n      apparatus from avoided burden to reinvestment, asking what durable ecological capability the\n      resources released by ending a borrowed climate could instead create.\n\n\n1   Introduction\nAspen Skiing Company\u2019s own vice president of sustainability has described snowmaking as \u201dcan-\nnibalizing the climate,\u201d and called it a \u201dnecessary evil\u201d his industry\u2019s regional economy depends\non. The phrase is worth taking literally rather than as color: a ski slope built where snow no\nlonger reliably falls, or a lawn maintained where rain no longer reliably comes, requires a standing,\nrecurring commitment of energy, water, or material to hold a state displaced from what the location\nwould otherwise produce on its own.\nThis is a particular case of a general thermodynamic fact, not an exception to how maintained\nsystems otherwise behave; a data center, a greenhouse, and a refrigerated warehouse all resist am-\nbient conditions continuously as well. What distinguishes this paper\u2019s subject is the setting, an\noutdoor, ecologically embedded state rather than an enclosed mechanical one, and the resulting\nentanglement with a reference trajectory that is itself dynamic, historically contingent, and in some\nof this paper\u2019s cases actively drifting under regional climate change. Section 2 states the distinction\nbetween committed and recurrent counter-gradient burden precisely, without overclaiming unique-\nness. Section 3 gives the descriptive mechanism and the narrower, normative subset that qualifies\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-18T08:40:23-03\nModDate:         2026-09-18T08:40:23-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       140560 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260918084023-03'00'\nModDate:         D:20260918084023-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       140560 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4d91700a1074d53bb79f7843489c46e932088e351a721e2124d7bbb31d9b94a0",
+  "size_bytes": 275342,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-06T19:32:42-04",
+  "modification_date": "2026-11-06T19:32:42-04",
+  "raw_creation_date": "D:20261106193242-04'00'",
+  "raw_modification_date": "D:20261106193242-04'00'",
+  "pages": "14",
+  "first_page_text": "            Execution Is Not Validation:\nAuthority and Verification in AI-Assisted Policymaking\n                                   Flyxion\n                            Independent Researcher\n                                  November 2026\n\n\n                                       Abstract\n   AI systems can now produce the forms through which institutions recognize\n   knowledge: policy recommendations, simulation results, expert-like judgments,\n   and fluent explanations. This capacity creates a risk that such representations\n   acquire institutional authority before the relationship between them and the\n   world has been verified. The essay argues that this risk cannot be addressed\n   by improving model accuracy alone, because it arises from the structure of AI-\n   assisted analysis. Agreement with expert judgment does not establish that a\n   recommendation is correct, particularly when experts disagree with one another.\n   Executing a simulation does not establish that it was configured as intended or\n   that its assumptions fit the case. A complete record of provenance does not supply\n   the justification that would warrant relying on a conclusion. Most importantly,\n   confidence in individual components does not compose into confidence in a workflow,\n   since errors arise at the interfaces between stages and correlated components create\n   false corroboration. The essay therefore treats verification, which asks whether a\n   procedure was carried out correctly, and validation, which asks whether the result\n   is adequate for its intended use, as separate obligations, and it adds an explicit\n   obligation to establish the validity of each transformation between stages. It also\n   argues that institutional selection pressures, which reward speed, persuasiveness,\n   and administrative convenience, can favor confident analysis over reliable analysis\n   without anyone intending it. The proposed remedy is a graded standard of\n   admissibility, under which a claim is admitted as a ground for decision only when\n   its dependencies, transformations, and application-specific constraints have been\n   evaluated against the evidentiary and procedural standards that the stakes of the\n   decision require.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-06T19:32:42-04\nModDate:         2026-11-06T19:32:42-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       275342 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261106193242-04'00'\nModDate:         D:20261106193242-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       275342 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

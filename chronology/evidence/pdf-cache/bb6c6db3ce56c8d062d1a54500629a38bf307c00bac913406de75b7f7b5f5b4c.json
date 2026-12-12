@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "bb6c6db3ce56c8d062d1a54500629a38bf307c00bac913406de75b7f7b5f5b4c",
+  "size_bytes": 425012,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2026-03-07T20:21:10-04",
+  "modification_date": "2026-03-07T20:21:10-04",
+  "raw_creation_date": "D:20260307202110-04'00'",
+  "raw_modification_date": "D:20260307202110-04'00'",
+  "pages": "70",
+  "first_page_text": "                     The Coordination Engine:\n                 Civilization as an Error-Correcting System\n\n                                        Flyxion\n\n                                   March 7, 2026\n\n\n                                       Abstract\n\n   A growing body of cultural commentary argues that civilization is entering an\ninevitable phase of collapse. According to this view, the agricultural revolution initi-\nated a long historical mistake: the abandonment of small egalitarian bands for large\nhierarchical societies that generate alienation, inequality, and systemic fragility. Mod-\nern technological civilization, despite its conveniences, is portrayed as psychologically\ncorrosive and structurally unstable.\n   This essay argues that such interpretations fundamentally mischaracterize the nature\nof civilization itself. Civilization is not a pathological deviation from human nature but\nan evolving coordination system that enables large-scale cooperation among strangers\nacross time and space. Many of the problems attributed to civilization arise not from\nits existence but from transitional phases in its development. Periods of institutional\ninstability frequently accompany major shifts in the technological and informational\ninfrastructure that supports social organization.\n   What appears to some observers as civilizational decline is more plausibly inter-\npreted as a phase transition in the architecture of coordination. Such transitions are\nmathematically characterized by bifurcations in the parameter space of institutional\ndynamics, in which old equilibria become unstable and new attractors emerge. The\nformal tools developed here\u2014spanning information-theoretic error correction, replicator\ndynamics, sheaf-theoretic knowledge integration, categorical coordination functors, and\nthermodynamic entropy production\u2014provide a unified framework within which this\ninterpretation can be rendered precise.\n   The challenge of the present moment is therefore not to retreat from civilization\nbut to understand how its emerging forms of organization can better align with\nhuman psychological and social needs while preserving the distributed error-correcting\ncapacities that make long-term knowledge accumulation possible.\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2026-03-07T20:21:10-04\nModDate:         2026-03-07T20:21:10-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           70\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       425012 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20260307202110-04'00'\nModDate:         D:20260307202110-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           70\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       425012 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

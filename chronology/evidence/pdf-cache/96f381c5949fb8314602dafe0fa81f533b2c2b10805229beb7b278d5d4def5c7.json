@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "96f381c5949fb8314602dafe0fa81f533b2c2b10805229beb7b278d5d4def5c7",
+  "size_bytes": 25701,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.06.11:2151",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-06-11T21:51:48Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250611215148-00'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "1     The Homology of Meaning\n1.1    RSVP as a Semantic Filtration Space\nLet M be an RSVP manifold with fields \u03a6, \u20d7v , S. Define a filtration K\u03f5 \u2286 M,\nparameterized by \u03f5 \u2208 {\u03f5s , \u03f5t , \u03f5S }, representing scale, time, or entropy. The \u010cech\ncomplex C\u03f5 is constructed from agent trails, with simplices encoding semantic\nconnectivity.\n\n1.2    Persistent Sheaf Cohomology\nAttach a sheaf S to C\u03f5 , assigning CRDT merge states to simplices. The coho-\nmology groups H p (C\u03f5 ; S) capture:\n    \u2022 H 0 : Conceptual clusters (robust memes).\n    \u2022 H 1 : Ambiguity loops (persistent contradictions).\n    \u2022 H 2 : Knowledge voids (long-term blind spots).\n\nPersistent cohomology yields barcodes, with bar length indicating semantic sta-\nbility.\n\n1.3    Torsion Events and Cognitive Crises\n                            d\nA torsion event occurs when d\u03f5 dim H 1 (C\u03f5 ; S) \u226b 0, signaling dialectical break-\ndown or polysemic overload.\n\n1.4    Circular Coordinates\n                                                                    \u222b\nFor long-lived 1-cocycles \u03b1, define \u03b8 : C\u03f5 \u2192 S 1 via \u03b8(x) =             \u03b3\n                                                                            \u03b1, mapping\nsemantic periodicity.\n\n1.5    Robustness Index\nDefine Robustness Index(\u03f5) = Pers(\u03f5)\n                                 S(\u03f5) , where Pers(\u03f5) is the length-weighted sum\nof persistent bars and S(\u03f5) is average entropy.\n\n\n\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.06.11:2151\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-06-11T21:51:48Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       25701 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.06.11:2151\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250611215148-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       25701 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

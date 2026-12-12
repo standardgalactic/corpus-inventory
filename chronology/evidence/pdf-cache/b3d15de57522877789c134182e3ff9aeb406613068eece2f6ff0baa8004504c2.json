@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b3d15de57522877789c134182e3ff9aeb406613068eece2f6ff0baa8004504c2",
+  "size_bytes": 28102,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:08:01-03",
+  "modification_date": "2026-08-29T14:08:01-03",
+  "raw_creation_date": "D:20260829140801-03'00'",
+  "raw_modification_date": "D:20260829140801-03'00'",
+  "pages": "3",
+  "first_page_text": "       A Microscope Cannot Keep a Secret Forever: Royal Rife\u2019s\n                        Frequency Machine\n                                                  Flyxion\n                                          Independent Researcher\n\n\n\n                                                  Abstract\n         Royal Rife claimed in the 1930s to have built an optical microscope capable of magnification\n     far beyond the diffraction limit of visible light, permitting direct observation of living viruses,\n     and a companion \u201dBeam Ray\u201d device claimed to destroy pathogens, including cancer-causing\n     microorganisms Rife believed he had identified, by exposing them to specific electromagnetic\n     frequencies matched to their individual resonant destruction point. This paper argues that\n     the claimed microscope\u2019s stated magnification and resolution figures are incompatible with the\n     diffraction limit of visible light, a physical constraint independent of lens quality or construction\n     skill, that no surviving Rife microscope or replica has been shown to resolve virus-scale structures\n     under independent modern examination, and that the frequency-based destruction mechanism\n     has no established basis in the physics of how electromagnetic radiation at the low frequencies\n     and field strengths Rife\u2019s devices used interacts with microorganisms, a gap that has not stopped\n     the general \u201dRife frequency\u201d concept from persisting as the basis for a large contemporary market\n     in frequency-generating wellness devices with no independent evidence of pathogen-destroying\n     capability.\n\n\n1   Introduction\nRoyal Rife announced in the 1930s that his \u201dUniversal Microscope,\u201d using a series of prisms and\nreportedly avoiding fixed or stained specimens in favor of live observation, achieved magnifications\nas high as sixty thousand or more, sufficient, he claimed, to directly observe individual virus\nparticles including one he identified as the specific causative agent of cancer, and that a companion\ndevice, the Beam Ray, could destroy this and other pathogens by transmitting radio frequencies\ntuned to each organism\u2019s specific resonant destructive frequency, a concept Rife termed the mortal\noscillatory rate.\n\n\n2   The Diffraction Limit Is Not an Engineering Problem\nThe resolution achievable by any optical microscope using visible light is fundamentally limited by\nthe wavelength of that light, a physical constraint, the diffraction limit, first rigorously described\nby Ernst Abbe in the nineteenth century, that restricts conventional optical microscopy to resolving\nstructures no smaller than roughly half the wavelength of the light used, on the order of two to\nthree hundred nanometers for visible light, a resolution too coarse to directly image individual virus\nparticles, which are generally smaller than this limit, regardless of how well constructed or cleverly\ndesigned the microscope\u2019s lenses and prisms are. This is not a limitation of 1930s manufacturing\nprecision that a sufficiently skilled instrument maker could engineer around; it is a consequence of\nthe wave nature of light itself, only circumvented by techniques unavailable in Rife\u2019s era, including\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:08:01-03\nModDate:         2026-08-29T14:08:01-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28102 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140801-03'00'\nModDate:         D:20260829140801-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28102 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

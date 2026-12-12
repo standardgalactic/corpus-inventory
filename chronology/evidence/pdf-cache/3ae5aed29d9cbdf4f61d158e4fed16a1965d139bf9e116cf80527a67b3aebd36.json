@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3ae5aed29d9cbdf4f61d158e4fed16a1965d139bf9e116cf80527a67b3aebd36",
+  "size_bytes": 35981,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-10-30T20:26:45-03",
+  "modification_date": "2025-10-30T20:26:45-03",
+  "raw_creation_date": "D:20251030202645-03'00'",
+  "raw_modification_date": "D:20251030202645-03'00'",
+  "pages": "6",
+  "first_page_text": "                          Principia Ratio Entropica\n                                        Volumen Tertium\n                                  De Machinis et Arte Recursiva\n\n                                                 \ufffd\n                  Ratio a caelo in mentem, a mente in machinamenta descendit.\n                                               \ufffd\n\n                           \ufffd Ars \u2013 Machina \u2013 Aesthetica \ufffd\n                                                 \ufffd\n                              Sub signo Flyxionis \u00b7 Anno MMXXV\n\n                                                 \ufffd\n\n                                             Praefatio\nQuod in primo volumine de plenitudine cosmica, in secundo de forma mentis constitutum est,\nin hoc tertio ad artem et machinamenta deducitur. Machina non est hostis naturae, sed pars eius\nordinabilis; ars non est lusus inanis, sed vis negentropica quae formas componit ad mensuram\ncommunem. In his quae sequuntur, instrumenta, organa, ludi, et formae ostendentur ut exempla\nrecursus; et demonstrabitur quemadmodum ratio in ferro, sono, imagine, codiceque eadem maneat.\n\n                                                 \ufffd\n\n\n                       Liber I \u2014 De Arte Mechanica\n                                                 \ufffd\n\n                                          Definitiones.\nDefinitio I. In\ufb06rumentum est pars plenitudinis ordinatae, per quam vis exterior in mensuram\ninternam convertitur.\nDefinitio II. Reflexus mechanicus est circulus feedback, quo error ad minimum reducitur.\nDefinitio III. Ars mechanica est scientia componendi reflexus ad finem determinatum sub lege\ntemperantiae.\n\n                                           Axiomata.\nAxioma I. Nihil stabile in machina sine reflexu; nihil prudens in reflexu sine mensura communi.\nAxioma II. Ubi superflua co\u00ebrcitio est, ibi energia perit; ubi nulla prorsus, ibi forma solvitur.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-10-30T20:26:45-03\nModDate:         2025-10-30T20:26:45-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       35981 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251030202645-03'00'\nModDate:         D:20251030202645-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       35981 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

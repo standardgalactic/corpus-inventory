@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2715c7da771b41d1cb1da6c311163cc41b9f1c1a5e217d7a959c70a480425d20",
+  "size_bytes": 708097,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-06T21:12:08-03",
+  "modification_date": "2026-08-06T21:12:08-03",
+  "raw_creation_date": "D:20260806211208-03'00'",
+  "raw_modification_date": "D:20260806211208-03'00'",
+  "pages": "212",
+  "first_page_text": "                        The Essay as a Pipeline\n       External Memory, Asymmetric Models, and Inspectable Repair\n                   in Local Language-Model Writing\n\n\n                                         Flyxion\n\n                                      August 2026\n\n                                         Abstract\n\n    The ordinary interface to a large language model encourages a misleading picture of\nmachine-assisted writing. A prompt is supplied, a text is returned, and the resulting essay\nis evaluated as though it were the product of a single cognitive act. This paper develops\nand examines a different architecture in which writing is decomposed into a sequence of\nmaterially persistent transformations. A topic is first converted into an argumentative\noutline, the outline into a draft, the draft into an independent critical review, and the\ncombination of draft and review into a proposed revision. The implementation considered\nhere uses local Granite 4.1 models through Ollama, assigning the smaller 3B model pri-\nmarily to generative operations and the larger 8B model to criticism. The significance of\nthe arrangement lies less in the particular models than in the separation of cognitive roles.\nGeneration and evaluation are treated as distinct operations, intermediate representations\nare externalized into ordinary files, and the entire apparatus can be inspected through the\nfilesystem and Git history rather than disappearing into an opaque conversational context.\n    This architecture suggests that language-model writing is better understood as a tra-\njectory through a space of textual artifacts than as a mapping from prompt to answer. An\noutline constrains a draft without determining it; a review diagnoses properties of the\ndraft without directly rewriting it; and a revision attempts to repair the diagnosed defects\nwhile preserving material that survived criticism. Because each state persists indepen-\ndently, disagreement between diagnosis and repair becomes observable. The experiments\nexamined here demonstrate why this distinction matters. The larger reviewing model can\nidentify weak definitions, unsupported transitions, hidden assumptions, and conclusions\nstronger than their argumentative warrant even when the subsequent revision fails to\nincorporate those criticisms adequately. Such a case is not merely a failed generation. It is\nevidence that diagnostic competence and repair competence are separable properties of a\nmodel-mediated writing system.\n    The paper therefore treats the essay pipeline as a small experimental cognitive archi-\ntecture. It develops a formal account of staged generation, externalized memory, asym-\nmetric allocation of computational capacity, critical diagnosis, conservative revision, and\n\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-06T21:12:08-03\nModDate:         2026-08-06T21:12:08-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           212\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       708097 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260806211208-03'00'\nModDate:         D:20260806211208-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           212\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       708097 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

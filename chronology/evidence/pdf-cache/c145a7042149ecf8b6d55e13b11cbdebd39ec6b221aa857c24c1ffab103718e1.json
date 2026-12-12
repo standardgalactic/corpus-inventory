@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c145a7042149ecf8b6d55e13b11cbdebd39ec6b221aa857c24c1ffab103718e1",
+  "size_bytes": 47854,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T10:06:57-03",
+  "modification_date": "2026-08-29T10:06:57-03",
+  "raw_creation_date": "D:20260829100657-03'00'",
+  "raw_modification_date": "D:20260829100657-03'00'",
+  "pages": "2",
+  "first_page_text": "Two Unproven Effects Do Not Average to One Proven Effect: Cold\n            Fusion and Antigravity Hybrid Claims\n                                                  Flyxion\n                                           Independent Researcher\n\n\n\n                                                  Abstract\n          A recurring subgenre of fringe physics literature proposes that low-energy nuclear reactions,\n      popularly known as cold fusion, produce as a byproduct or side effect a local reduction in grav-\n      itational weight, sometimes framed through an appeal to exotic nuclear or lattice-confinement\n      processes said to alter the local mass-energy density in a manner that couples to gravitation.\n      This paper argues that combining two independently unestablished claims does not strengthen\n      either one, that the specific mechanism proposed, a coupling between anomalous nuclear heat\n      production and gravitational weight, has no basis in the (already contested) cold fusion literature\n      itself, and that the appeal of the hybrid claim rests on borrowing the more mainstream-adjacent\n      legitimacy of ongoing low-energy nuclear reaction research to lend credibility to a gravitational\n      claim that research has never made.\n\n\n1   Introduction\nSince the 1989 Fleischmann-Pons announcement of apparent excess heat from electrolysis of heavy\nwater using palladium electrodes, low-energy nuclear reaction research has continued as a small,\nlargely marginalized field, with proponents pointing to occasional excess-heat measurements as\nevidence of an unrecognized nuclear process, and the broader physics community remaining uncon-\nvinced, citing failed replications, the absence of expected nuclear reaction products such as neutrons\nor gamma rays in the quantities a nuclear process would require, and persistent difficulty ruling out\nmundane calorimetric error. A further, smaller subset of this literature layers a gravitational claim\non top of the excess-heat claim, proposing that the same unspecified process reduces the weight of\nthe reacting apparatus or of nearby objects.\n\n\n2   Why the Excess-Heat Claim Provides No Support for a Gravitational\n    Claim\nEven granting, for the sake of argument, that some genuine anomalous heat production occurs in\nthese experiments, an anomalous heat source is not evidence of a gravitational effect unless an\nindependent mechanism links the two, and no such mechanism is specified in this literature beyond\nthe observation that both are, individually, unexplained. Two unexplained phenomena occurring\nin the same apparatus at the same time are not evidence that they share a cause; they are, in the\nabsence of a specified linking mechanism, exactly as likely to be two separate errors, or one error and\none non-effect, as they are to be a single underlying discovery. The hybrid claim\u2019s persuasive force\ncomes from proximity rather than argument: an apparatus already associated with one contested\nclaim of anomalous physics is treated as more hospitable ground for a second, unrelated one.\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T10:06:57-03\nModDate:         2026-08-29T10:06:57-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       47854 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829100657-03'00'\nModDate:         D:20260829100657-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       47854 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fc894f789f4add8610d397f8173d9743ab9979f4e13d8b6eda62fff39dbc64ba",
+  "size_bytes": 115345,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-18T08:40:21-03",
+  "modification_date": "2026-09-18T08:40:21-03",
+  "raw_creation_date": "D:20260918084021-03'00'",
+  "raw_modification_date": "D:20260918084021-03'00'",
+  "pages": "6",
+  "first_page_text": "Artificial Scarcity: Market-Preserving Destruction and Withholding\n                                                  Flyxion\n\n                                        Independent Researcher\n\n                                             September 2026\n\n                                                  Abstract\n          The companion paper The Economy of Replaced Things treated cases in which a technically\n      feasible action is excluded from an authorized set while the physical basis for that action remains\n      intact, so that reopening authorization restores what was withdrawn. This paper treats the lim-\n      iting case in which the physical basis is removed instead: a good capable of delivering a service\n      is destroyed, disabled, or permanently withheld, specifically to prevent its sale, discounting, or\n      resale from lowering the market price of the class of goods it belongs to. Unlike the companion\n      paper\u2019s cases, no policy reversal restores what this mechanism removes, since the object or the\n      withheld quantity no longer exists to be reauthorized. Two documented mechanisms are exam-\n      ined: outright destruction of unsold luxury inventory, and permanent stockpile withholding of\n      rough diamonds by a historical cartel. The two differ in which term of the accounting they load:\n      destruction is a discrete, unrecoverable loss to M , since the embodied burden of the destroyed\n      good is wasted outright; withholding preserves M but imposes an ongoing loss to C, since the\n      withheld good could deliver its service to someone and does not. Both require a documented\n      intent to defend exchange value to qualify under this paper\u2019s definition, a requirement this paper\n      treats as load-bearing rather than incidental, since without it the same events reduce to ordinary\n      inventory management or ordinary market-making.\n\n\n1   Introduction\nA cracked windshield does not stop a car from being driven, and a repair lock does not stop a tractor\nfrom working once its software is reauthorized; both of the companion paper\u2019s mechanisms leave\nthe underlying physical capability intact, foreclosing only a pathway to it. This paper\u2019s subject\nis different in kind. A coat burned in an incinerator does not regain its capacity to keep anyone\nwarm no matter what policy changes afterward, and a stockpiled diamond withheld from sale for a\ndecade delivers no ornamental or symbolic service to anyone during that decade regardless of who\nlater decides to release it. Where the companion paper\u2019s withdrawals are reversible because the\ntechnical basis for the foreclosed action survives, this paper\u2019s are not, because the technical basis\nis exactly what has been removed.\nThe added requirement this paper carries, and the companion paper\u2019s cases did not need, is intent.\nAn object can lose its capability for reasons that have nothing to do with defending a price:\naccidental damage, safety recall, genuine spoilage, ordinary end of service life. This paper\u2019s claim\nis narrower and applies only where a good capable of delivering its service is deliberately destroyed,\ndisabled, or withheld by a party with market power over the price of the class it belongs to, in\norder to prevent its sale, discounting, or release from lowering that price. Section 3 states this as a\nformal condition rather than an assumption. Section 4 distinguishes two mechanisms that satisfy\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-18T08:40:21-03\nModDate:         2026-09-18T08:40:21-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       115345 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260918084021-03'00'\nModDate:         D:20260918084021-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       115345 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

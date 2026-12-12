@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b283aa68b39e037293d7f701b43001652505da24e13e91b3e21bf8c99ef386ef",
+  "size_bytes": 1576570,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "0199226555.pdf",
+  "author": "",
+  "subject": null,
+  "creator": "PScript5.dll Version 5.2",
+  "producer": "Acrobat Distiller 7.0 (Windows)",
+  "creation_date": "2010-06-28T15:25:53+05:30",
+  "modification_date": "2010-06-30T14:59:32+05:30",
+  "raw_creation_date": "D:20100628152553+05'30'",
+  "raw_modification_date": "D:20100630145932+05'30'",
+  "pages": "229",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           0199226555.pdf\nAuthor:          \nCreator:         PScript5.dll Version 5.2\nProducer:        Acrobat Distiller 7.0 (Windows)\nCreationDate:    2010-06-28T15:25:53+05:30\nModDate:         2010-06-30T14:59:32+05:30\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           229\nEncrypted:       no\nPage size:       252 x 377.28 pts\nPage rot:        0\nFile size:       1576570 bytes\nOptimized:       yes\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           0199226555.pdf\nAuthor:          \nCreator:         PScript5.dll Version 5.2\nProducer:        Acrobat Distiller 7.0 (Windows)\nCreationDate:    D:20100628152553+05'30'\nModDate:         D:20100630145932+05'30'\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           229\nEncrypted:       no\nPage size:       252 x 377.28 pts\nPage rot:        0\nFile size:       1576570 bytes\nOptimized:       yes\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

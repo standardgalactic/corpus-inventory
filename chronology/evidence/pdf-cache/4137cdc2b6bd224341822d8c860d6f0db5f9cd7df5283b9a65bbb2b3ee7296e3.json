@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4137cdc2b6bd224341822d8c860d6f0db5f9cd7df5283b9a65bbb2b3ee7296e3",
+  "size_bytes": 237507,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-12-01T16:35:58-04",
+  "modification_date": "2026-12-01T16:35:58-04",
+  "raw_creation_date": "D:20261201163558-04'00'",
+  "raw_modification_date": "D:20261201163558-04'00'",
+  "pages": "29",
+  "first_page_text": "                The Heritability of a Definition\n          Diagnostic Reification, Developmental Neoteny, and the\n              Counterfactual Limits of Behavioural Genetics\n\n\n                                         Flyxion\n                                Independent Researcher\n\n                                     December 2026\n\n                                         Abstract\n\nA diagnostic category can be highly heritable. This paper asks what that fact is evidence\nof, and applies to the answer the ordinary standards of inference that would be applied\nto any other statistical result. A diagnosis is represented as a decision rule on a vector of\nmeasured characteristics. It is then shown that the heritability of a weighted composite\ndepends on the weights; that a composite assembled from independently inherited\ntraits, with no shared cause anywhere in the generating process, can be highly heritable,\nreliably rated and concordant in identical twins; that a rule requiring two independent\ndomains at once also runs in families and is fitted exactly, within each kind of twin, by\na single liability; that membership of a summed category induces associations among\nits members\u2019 traits which are absent from the population; that a label which detects\na disposition and a label which induces it can be observationally identical; and that\ntwo developmental systems can agree on every quantity observable in a given range of\nenvironments while differing without bound outside it. Further results concern scalar\nmeasures of maturity, descriptions that record the persistence of a behaviour while\ndiscarding what develops within it, and the dependence of standardised scores on a\nreference population. Published estimates for autism and for ordinary fussiness are\nset beside these constructions. A conjecture connecting some autistic characteristics to\nselective developmental heterochrony and environmental enrichment is stated, together\nwith observations that would count against it. The paper does not prove that conjecture,\ndoes not support it with new human data, and does not show that autism diagnoses arise\nin the manner of any of its synthetic examples. High heritability remains meaningful\nevidence of genetic influence. The conclusions concern what the evidence can and\ncannot establish.\n\n\nKeywords: heritability; autism; diagnostic classification; construct validity; reification;\nheterochrony; neoteny; labelling; twin models; gene and environment interaction; iden-\ntifiability\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-12-01T16:35:58-04\nModDate:         2026-12-01T16:35:58-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       237507 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261201163558-04'00'\nModDate:         D:20261201163558-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       237507 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

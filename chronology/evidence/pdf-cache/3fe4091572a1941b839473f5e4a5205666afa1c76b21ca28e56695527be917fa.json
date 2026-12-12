@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3fe4091572a1941b839473f5e4a5205666afa1c76b21ca28e56695527be917fa",
+  "size_bytes": 2395850,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "octoplect",
+  "author": "",
+  "subject": null,
+  "creator": "ocrmypdf 15.2.0+dfsg1 / Tesseract OCR-PDF 5.3.4",
+  "producer": "pikepdf 8.7.1",
+  "creation_date": "2026-05-31T15:00:49Z",
+  "modification_date": "2026-05-31T15:01:02Z",
+  "raw_creation_date": "D:20260531150049",
+  "raw_modification_date": "D:20260531150102+00'00'",
+  "pages": "8",
+  "first_page_text": "                              THE   CALL    FROM   ANKYRA   CONTINUES...                      Yee       COMMODORE\nFLYXION                                                                                         BASIC     4.6   **\u00ab\n\n\n\n \u201c y                      ye                             AWLERS                               | ReHOY.              7\n\n                                                                                                        NEW\n                                                   0 F                                               CHAPTER!\n                                                                                                        NEW\n                                                                                                    MYSTERIES!\n REALITY     |\n IS WHAT\n CAN BE\n REACHED.\n\n\n\n\n   me\n  ety)           oe)\n                      A                                                       ssee|\n                                                                                        lantraaite\n                                                                                          ACCESS IS       LIFE.\n                                                                                                                      an\n                  A                                                                a]\n                 i                                               LS                | RELATION            IS REAL.\n             i                                                        ome              ppesepy\n                                                                               > * | PRESERVE                va\n                          -                                           Fer.\u2019                              THE YARN.\n            iv)                                                        Sta,\n                                                                       h\n                                                                           p \u2018ew\n\n\n/ DIRECT ACCESS\n\n                                | NEXT      ISSUE:                             a\n Ml      ll                       THE       FORESTS         OF         GANYMEDE * fo)\n                                    WHERE    MEMORY      GROWS        ROOTS.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           octoplect\nAuthor:          \nCreator:         ocrmypdf 15.2.0+dfsg1 / Tesseract OCR-PDF 5.3.4\nProducer:        pikepdf 8.7.1\nCreationDate:    2026-05-31T15:00:49Z\nModDate:         2026-05-31T15:01:02Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       1024 x 1536 pts\nPage rot:        0\nFile size:       2395850 bytes\nOptimized:       yes\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           octoplect\nAuthor:          \nCreator:         ocrmypdf 15.2.0+dfsg1 / Tesseract OCR-PDF 5.3.4\nProducer:        pikepdf 8.7.1\nCreationDate:    D:20260531150049\nModDate:         D:20260531150102+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       1024 x 1536 pts\nPage rot:        0\nFile size:       2395850 bytes\nOptimized:       yes\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

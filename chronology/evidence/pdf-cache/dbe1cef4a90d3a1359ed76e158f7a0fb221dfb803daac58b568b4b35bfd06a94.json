@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "dbe1cef4a90d3a1359ed76e158f7a0fb221dfb803daac58b568b4b35bfd06a94",
+  "size_bytes": 1925607,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": null,
+  "producer": "GPL Ghostscript 10.02.1",
+  "creation_date": "2026-10-04T09:26:09-03",
+  "modification_date": "2026-10-04T09:26:09-03",
+  "raw_creation_date": "D:20261004092609-03'00'",
+  "raw_modification_date": "D:20261004092609-03'00'",
+  "pages": "11",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Producer:        GPL Ghostscript 10.02.1\nCreationDate:    2026-10-04T09:26:09-03\nModDate:         2026-10-04T09:26:09-03\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       1376 x 768 pts\nPage rot:        0\nFile size:       1925607 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Producer:        GPL Ghostscript 10.02.1\nCreationDate:    D:20261004092609-03'00'\nModDate:         D:20261004092609-03'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       1376 x 768 pts\nPage rot:        0\nFile size:       1925607 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

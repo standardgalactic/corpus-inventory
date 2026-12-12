@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f7dc8b5084bcaff17699c585c3cfec72e8c8488d478513bec17f372d1f00711e",
+  "size_bytes": 416163,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Constraint Before Content",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-01T21:02:07-03",
+  "modification_date": "2026-06-01T21:02:07-03",
+  "raw_creation_date": "D:20260601210207-03'00'",
+  "raw_modification_date": "D:20260601210207-03'00'",
+  "pages": "96",
+  "first_page_text": "       Constraint Before Content\n\n   A Mathematical Roadmap Toward the Study of\nStructure-Preserving Transformations and Field Theory\n\n\n\n                         Flyxion\n                  Independent Researcher\n\n\n\n\n                     First Edition, 2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Constraint Before Content\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-01T21:02:07-03\nModDate:         2026-06-01T21:02:07-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           96\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       416163 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Constraint Before Content\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260601210207-03'00'\nModDate:         D:20260601210207-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           96\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       416163 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

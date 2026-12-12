@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4e8c6cb55febdeb216b559fe58255570e4f76fbd8a29bbf0821b1aa9d7ad74e9",
+  "size_bytes": 21007536,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The history of the calculus and its conceptual development",
+  "author": "Carl B. Boyer",
+  "subject": null,
+  "creator": "Internet Archive (Scribe Version 5.2-initial-90-g3e70aadf)",
+  "producer": "Internet Archive PDF 1.4.16; including mupdf and pymupdf/skimage",
+  "creation_date": "2022-08-20T14:06:49Z",
+  "modification_date": "2022-08-20T14:06:49Z",
+  "raw_creation_date": "D:20220820140649Z",
+  "raw_modification_date": "D:20220820140649Z",
+  "pages": "380",
+  "first_page_text": "THE HISTORY OF THE\nMALCULUS AND ITS\nPONCEPTUAL DEVELOF\nMENT\n(THE CONCEPTS OF THE CALCULUS)\n                               ne\n                               % hy\nBY CARL B. BOYER\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The history of the calculus and its conceptual development\nKeywords:        https://archive.org/details/historyofcalculu0000carl\nAuthor:          Carl B. Boyer\nCreator:         Internet Archive (Scribe Version 5.2-initial-90-g3e70aadf)\nProducer:        Internet Archive PDF 1.4.16; including mupdf and pymupdf/skimage\nCreationDate:    2022-08-20T14:06:49Z\nModDate:         2022-08-20T14:06:49Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           380\nEncrypted:       no\nPage size:       359 x 559 pts\nPage rot:        0\nFile size:       21007536 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The history of the calculus and its conceptual development\nKeywords:        https://archive.org/details/historyofcalculu0000carl\nAuthor:          Carl B. Boyer\nCreator:         Internet Archive (Scribe Version 5.2-initial-90-g3e70aadf)\nProducer:        Internet Archive PDF 1.4.16; including mupdf and pymupdf/skimage\nCreationDate:    D:20220820140649Z\nModDate:         D:20220820140649Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           380\nEncrypted:       no\nPage size:       359 x 559 pts\nPage rot:        0\nFile size:       21007536 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

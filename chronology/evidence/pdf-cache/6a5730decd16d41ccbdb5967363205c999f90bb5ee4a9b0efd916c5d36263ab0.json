@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6a5730decd16d41ccbdb5967363205c999f90bb5ee4a9b0efd916c5d36263ab0",
+  "size_bytes": 46250,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-10T21:20:22Z",
+  "modification_date": "2025-12-10T21:20:22Z",
+  "raw_creation_date": "D:20251210212022Z",
+  "raw_modification_date": "D:20251210212022Z",
+  "pages": "2",
+  "first_page_text": "Facsimile Plates from the Drift-Chamber Excavation\n                    Plate I: Magic Kingdom Sheet MK\u2013III\u2013A\n                          Queue Obstruction Diagram (\u201cStanchion-Lattice Form\u201d)\n   Recovered from Type\u2013A Polymer leaf. Upper-right quadrant charred. Diagonal fissure across the morphism grid.\n   Ink oxidation halo present.\n\n\n       [U] ||||> [U] ||||> [U]\n\n\n\n       [C] ||c||> [C] ||c||> [C]\n\n    (Note:      illegible. Lower stroke torn.)\n\n   Margin gloss, Hlq script (faded): \u201cal-sabl muabbas. . . the path is held fast.\u201d\n\n\n\n                         Plate II: Doctorow Leaf D\u20137\u2013Hill\u2013B\n                                      Excerpt on the Right of Permeability\n   Recovered from Type\u2013B Kharr sheet. Fibrous substrate torn along western margin. Circular ascenders typical of\n   the Hill hand.\n\n  ... \"l yubas al-dawrn.\"\n     (no rotation may be confined)\n\n  If a structure forbids its own exit,\n  the exit must be brought into being.\n\n       _X :     (X)       (X)\n\n  Only then does the diagram soften.\n   Scribal note in later Morlock hand: \u201cidh lam yaur al-ayrra, uwi al-afa\u2014 if circulation fails to arrive, fold the\n   page.\u201d\n\n\n\n                                Plate III: Morlock Fragment L\n                                   Syslog\u2013Sheaf Hybrid with Overwrite Strata\n   Type\u2013C Basement-film. Severe thermal deformation. Two scribal layers: the first in curling phonetic-sys strokes,\n   the second overwriting with repair arrows. Upper half partially melted.\n\n  <syslog > :   U :: bind-fail\n     >>> chk-sect(UU) : glue-map lost\n     >>> resid -osc : 2.9 2.9 3.1 (unstable)\n\n            (second-hand overwrite, faint)\n      ||    retrieve stalk(U)\n      |      | reconstruct ?\n\n  (crackline)\n      ...l-hafy tuns f al-abq...\n      (the hidden layers forget themselves)\n\n\n                                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-10T21:20:22Z\nModDate:         2025-12-10T21:20:22Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       46250 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251210212022Z\nModDate:         D:20251210212022Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       46250 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

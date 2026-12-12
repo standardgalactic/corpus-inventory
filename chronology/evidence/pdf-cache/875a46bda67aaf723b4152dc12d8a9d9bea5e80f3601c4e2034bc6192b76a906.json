@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "875a46bda67aaf723b4152dc12d8a9d9bea5e80f3601c4e2034bc6192b76a906",
+  "size_bytes": 83661,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.09.12:1232",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-09-12T12:32:49Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250912123249-00'00'",
+  "raw_modification_date": null,
+  "pages": "6",
+  "first_page_text": " Memory as Generative Influence: Unifying Cognition,\n Cosmology, and Spectroscopy Through Autoregressive\n                      Dynamics\n                                             Flyxion\n\n                                       September 2025\n\n\nAbstract                                         larly, in spectroscopy, the spectral lines of stars\n                                                 and galaxies are interpreted as reflections of\nThis paper proposes that memory is not a sys- thermodynamic histories, as pioneered by Ce-\ntem of episodic storage but a process of genera- cilia Payne-Gaposchkin (?). Despite their differ-\ntive influence, where past states exert continu- ences, these fields grapple with a shared chal-\nous, weighted effects on future configurations lenge: reconciling the apparent discreteness\nwithout requiring discrete retrieval. By syn- of events\u2014episodic memories, halo spins, or\nthesizing cognitive science (?), cosmology (?), spectral lines\u2014with the underlying continuity\nand spectroscopy (?), we demonstrate that non- of processes like attention, entropy flows, and\nMarkovian autoregression unifies these do- ionization equilibria. This tension suggests a\nmains. Anchored in the Rapid Serial Visual Pre- need for a unified framework that transcends\nsentation (RSVP) paradigm reinterpreted cos- domain-specific metaphors.\nmologically, Barenholtz\u2019s autoregressive cogni-\ntion (?), and Cecilia Payne-Gaposchkin\u2019s ther-\nmodynamic spectroscopy (?), we argue that\n                                                 1.2 Description\ncognition, galaxy formation, and spectral fea- We propose that memory is not a static repos-\ntures are driven by history-dependent dynam- itory but a process of generative influence,\nics. Contributions include an entropic damping where past states shape future ones through\nmodel for little red dots (LRDs), discriminative weighted, non-Markovian dynamics. This per-\npredictions against \u039bCDM (?), and applications spective reinterprets cognitive buffers as au-\nto cognitive pathology and enhancement. Pre- toregressive loops (?), galactic spins as dy-\ndictions include halo-spin decoupling, filament namically quenched trajectories (?), and spec-\nentropy alignment, and spectral-entropy corre- tral features as entropy-driven signatures (?).\nlations, testable with JWST (?) and neuroimag- By framing memory as a continuous, history-\ning.                                             dependent process, we bridge cognitive sci-\n                                                 ence, cosmology, and spectroscopy under a sin-\n                                                 gle paradigm of generative influence, challeng-\n1 Introduction: Memory as a ing traditional storage-based models.\n      Universal Problem\n                                                       1.3   Explanation\n1.1   Background\n                                                       The stakes of this reframing are profound.\nMemory is a foundational concept across dis-           In cognition, mischaracterizing memory as\nciplines, shaping how we understand human              storage leads to flawed interventions for\ncognition, cosmic evolution, and physical sys-         pathologies like amnesia or dementia, where\ntems. In cognitive science, memory has histor-         patients retain non-episodic influences despite\nically been modeled as a storage system, with          retrieval deficits (?). In cosmology, static spin\ninformation organized into discrete compart-           models fail to capture the dynamical quench-\nments for later retrieval, as in the Atkinson-         ing that produces compact galaxies like LRDs,\nShiffrin model (?). This archival metaphor res-        as seen in recent JWST observations (??). In\nonates in cosmology, where the initial condi-          spectroscopy, assuming static compositions\ntions of the universe, such as density perturba-       overlooks the thermodynamic histories that\ntions, are thought to \u201dencode\u201d the formation of        shape spectral features, as Payne-Gaposchkin\ngalaxies and large-scale structures (??). Simi-        demonstrated (?). A generative framework\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.09.12:1232\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-09-12T12:32:49Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       83661 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.09.12:1232\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250912123249-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       83661 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

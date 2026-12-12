@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7044ae63b0c1c0a8b2bab5ea3c75ccf6b3423bee19637dff684849b09c5eff67",
+  "size_bytes": 505033,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Fixed-Point Causality: Physics, Consciousness, and Computation in the Relativistic Scalar\u2013Vector Plenum",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-10-28T21:05:51-03",
+  "modification_date": "2025-10-28T21:05:51-03",
+  "raw_creation_date": "D:20251028210551-03'00'",
+  "raw_modification_date": "D:20251028210551-03'00'",
+  "pages": "46",
+  "first_page_text": "                  Fixed\u2013Point Causality\n   Physics, Consciousness, and Computation in the\n          Relativistic Scalar\u2013Vector Plenum\n\n                                          Flyxion\n                                      October 2025\n\n\n                                          Abstract\n         Modern theories of physics, cognition, and computation face a common impasse:\n     evaluation appears to require an external frame. The Relativistic Scalar\u2013Vector\n     Plenum (RSVP) advances a remedy by treating energy, information, and meaning as\n     co-evolving fields whose stability\u2014rather than their motion through a background\u2014\n     constitutes reality. Within this setting, causality is not a chain of prior events but\n     a condition of equilibrium: an event occurs when further evaluation no longer alters\n     its outcome. We formalize this as Fixed\u2013Point Causality (FPC): processes persist\n     insofar as they are invariant under their own transformation.\n         FPC dissolves the regress of self-reference by replacing recursive repetition\n     with evaluative closure. The same operator grammar governs (i) a physical layer,\n     where scalar potential (\u03a6), vector flow (v), and entropy (S) mutually relax; (ii)\n     a cognitive layer (CLIO), where predictive inference halts when expected and\n     observed information coincide; and (iii) a computational\u2013semantic layer, where lazy\n     continuation and categorical tiling (TARTAN) converge on idempotent meanings.\n     The result links thermodynamic, cognitive, and algorithmic halting via one invariant:\n                         d\n     F[\u03a8] = \u03a8 \u21d0\u21d2 dt        S = 0. We develop the mathematics, empirical implications,\n     and conceptual unification, showing how meaning can be identified with the stable\n     coincidence of observation and existence.\n\n\nContents\n1 Introduction                                                                                2\n  1.1 Historical context: from expansion and representation to evaluation . . .               2\n  1.2 From recursion to continuation: the grammar of closure . . . . . . . . . .              2\n  1.3 Outline and contributions . . . . . . . . . . . . . . . . . . . . . . . . . .           2\n\n2 Fixed\u2013Point Causality (FPC)                                                                 3\n  2.1 Definition: causality as invariance under evaluation . . . . . . . . . . . .            3\n  2.2 Lazy continuation and proximal stationarity . . . . . . . . . . . . . . . .             3\n  2.3 Ontological and epistemic reading . . . . . . . . . . . . . . . . . . . . . .           3\n  2.4 Comparative paradigms . . . . . . . . . . . . . . . . . . . . . . . . . . .             4\n  2.5 Remarks on computation and undecidability . . . . . . . . . . . . . . . .               4\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Fixed-Point Causality: Physics, Consciousness, and Computation in the Relativistic Scalar\u2013Vector Plenum\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-10-28T21:05:51-03\nModDate:         2025-10-28T21:05:51-03\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           46\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       505033 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Fixed-Point Causality: Physics, Consciousness, and Computation in the Relativistic Scalar\u2013Vector Plenum\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251028210551-03'00'\nModDate:         D:20251028210551-03'00'\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           46\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       505033 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

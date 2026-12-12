@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "91c1177e301602119bc6b3308bf369a8e16cbe685ef7cd40c9b25deb0a660948",
+  "size_bytes": 151348,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-31T07:53:28Z",
+  "modification_date": "2025-12-31T07:53:28Z",
+  "raw_creation_date": "D:20251231075328Z",
+  "raw_modification_date": "D:20251231075328Z",
+  "pages": "4",
+  "first_page_text": "                    Admissible Histories:\n The Incongruent Neuron and the Ontological Structure of Error\n                                                 Flyxion\n\n                                         December 31, 2025\n\n\n\n1    Introduction: The Epistemic Shock of the Incongruent Neuron\nRecent work on biomimetic corticostriatal models reports the discovery of a class of neural signals\nwhose activity predicts an erroneous behavioral outcome more than one second before that out-\ncome is expressed. These so-called incongruent neurons fire reliably within the first two hundred\nmilliseconds of stimulus onset, despite the fact that the associated motor response occurs an order\nof magnitude later in time. The epistemic shock of this finding lies not merely in its predictive\npower, but in the contradiction it poses to dominant accounts of error in neuroscience. In such\naccounts, error is typically treated as noise, stochastic drift, or late-stage failure to converge on a\ntarget representation. Under that view, errors arise when computation breaks down.\n    The existence of early, stable, causally efficacious error-predictive activity renders such failure-\ncentric models untenable. The incongruent neuron does not mark the absence of computation; it\nmarks the presence of a fully specified internal process that unfolds coherently toward an outcome\nthat is externally evaluated as incorrect. The central thesis of this paper is therefore ontological\nrather than descriptive: the incongruent neuron authorizes an admissible history. What appears\nas error at the level of behavior is, at the level of neural dynamics, the successful execution of a\ncomplete and internally coherent trajectory that happens to be disfavored by task contingencies.\n\nFormal Derivation\nLet a trial be modeled as a finite sequence of neural states\n\n                                         h = (x0 , x1 , . . . , xT ),\n\nwith x0 corresponding to stimulus onset and xT to behavioral expression. Define a mapping\n\n                                            \u03c0 : h 7\u2192 a \u2208 A,\n\nfrom histories to actions. The empirical finding implies that for some t \u001c T , the conditional\nprobability\n                                P(\u03c0(h) = aerr | x0 , . . . , xt ) \u2248 1.\n\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-31T07:53:28Z\nModDate:         2025-12-31T07:53:28Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       151348 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251231075328Z\nModDate:         D:20251231075328Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       151348 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

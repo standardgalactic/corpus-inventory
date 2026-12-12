@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8d59fc6ae77e260577ff8d4b268715e86198254fffee285a09b8ccca2d9c3a40",
+  "size_bytes": 5071364,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Why Machines Will Never Rule the World: Artificial Intelligence without Fear",
+  "author": "Landgrebe, Jobst & Smith, Barry",
+  "subject": null,
+  "creator": "calibre 7.4.0",
+  "producer": "calibre 7.4.0",
+  "creation_date": "2025-02-28T20:42:47Z",
+  "modification_date": "2025-02-28T20:42:47Z",
+  "raw_creation_date": "D:20250228204247+00'00'",
+  "raw_modification_date": "D:20250228204247+00'00'",
+  "pages": "680",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Why Machines Will Never Rule the World: Artificial Intelligence without Fear\nAuthor:          Landgrebe, Jobst & Smith, Barry\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    2025-02-28T20:42:47Z\nModDate:         2025-02-28T20:42:47Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           680\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       5071364 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Why Machines Will Never Rule the World: Artificial Intelligence without Fear\nAuthor:          Landgrebe, Jobst & Smith, Barry\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    D:20250228204247+00'00'\nModDate:         D:20250228204247+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           680\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       5071364 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

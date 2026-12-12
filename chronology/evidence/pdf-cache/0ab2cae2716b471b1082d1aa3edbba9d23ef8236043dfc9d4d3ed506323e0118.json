@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0ab2cae2716b471b1082d1aa3edbba9d23ef8236043dfc9d4d3ed506323e0118",
+  "size_bytes": 50830,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.06.26:0543",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-06-26T05:43:40Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250626054340-00'00'",
+  "raw_modification_date": null,
+  "pages": "3",
+  "first_page_text": " Relevance Activation Theory in the RSVP Framework:\n     A Derived Field-Theoretic Model of Cognition\n\n                                            June 26, 2025\n\n                                                 Abstract\n         This paper presents a field-theoretic model of cognition, integrating Relevance Activation\n     Theory (RAT) within the Relativistic Scalar Vector Plenum (RSVP) framework. Cognition\n     is modeled as recursive associative trajectories through a derived semantic manifold M, gov-\n     erned by a scalar potential \u03a6, vector flow \u20d7v , and entropy density S. These fields evolve accord-\n     ing to coupled differential equations, with relevance defined as vector alignment \u20d7v \u00b7 \u2207\u03a6. The\n     framework generalizes predictive processing, global workspace theory, and embodied cogni-\n     tion, while providing diagnostic metrics (e.g., semantic torsion, entropy descent) for reasoning\n     failures in large reasoning models (LRMs). We formalize the dynamics, geometry, and neu-\n     rocognitive mappings, proposing empirical and computational pathways for validation.\n\n\n\n1   Introduction\nRecent empirical findings (e.g., [?]) reveal that large reasoning models (LRMs) often produce\nshallow outputs under high-complexity conditions, suggesting that chain-based reasoning is lo-\ncally plausible but globally brittle. We propose a novel model of cognition that reframes rea-\nsoning as recursive vectorial descent through a semantic field. Relevance Activation Theory\n(RAT) posits that cognition involves feedback-mediated alignment of latent semantic cues with\ninternal goals, formalized as vector flows on a derived manifold. The Relativistic Scalar Vec-\ntor Plenum (RSVP) provides a geometric and thermodynamic substrate, modeling cognition as\ntrajectories governed by scalar potential \u03a6, vector flow \u20d7v , and entropy S. This paper formalizes\nthe RSVP-RAT framework, addressing its mathematical structure, neurocognitive mappings, and\nimplications for cognitive science and artificial intelligence.\n\n\n2 Relevance Activation Theory\nRAT conceptualizes cognition as a control system over semantic affordances, where relevance\nis dynamically activated through feedback between internal reference signals and perceptual\ninputs. For a semantic manifold M, relevance is defined as:\n\n                                          R(x) = \u20d7v (x) \u00b7 \u2207\u03a6(x),\n\nwhere \u20d7v is the vector flow, \u2207\u03a6 is the gradient of the scalar potential, and x \u2208 M. Cognitive\ntrajectories \u03b3(t) \u2282 M evolve according to:\n                                       d\u03b3\n                                          = \u20d7v (\u03b3(t)) \u2212 \u03bb\u2207S(\u03b3(t)),\n                                       dt\nwhere \u03bb modulates entropy-based correction, ensuring recursive descent toward high-relevance,\nlow-entropy configurations.\n\n\n3 RSVP Field Framework\nThe RSVP framework models cognition as the evolution of three coupled fields on a Lorentzian\nmanifold (M, g):\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.06.26:0543\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-06-26T05:43:40Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       50830 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.06.26:0543\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250626054340-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       50830 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

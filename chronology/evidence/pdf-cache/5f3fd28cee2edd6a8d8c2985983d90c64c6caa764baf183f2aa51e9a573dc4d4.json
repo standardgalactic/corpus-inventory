@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5f3fd28cee2edd6a8d8c2985983d90c64c6caa764baf183f2aa51e9a573dc4d4",
+  "size_bytes": 689341,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3",
+  "creation_date": "2023-07-04T08:00:12-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20230704080012-03'00'",
+  "raw_modification_date": null,
+  "pages": "381",
+  "first_page_text": "Reinterpreting Free-Energy\nPrinciple\nGalactromeda\nJulay 4, 2023\nSkip to content De Gruyter 0 IBZ\nOnline Search IBZ Online De Gruyter\nSUBJECTS SERVICES PUBLICATIONS\nABOUT Change language English\nDeutsch Change currency \u20ac EUR \u00a3\nGBP $ USD The anticipating brain is\nnot a scientist: the free-energy\nprinciple from an ecological-enactive\nperspective Synthese Author(s) Jelle\nBruineberg, Julian Kiverstein, Erik\nRietveld Title The anticipating brain\nis not a scientist: the free-energy\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    2023-07-04T08:00:12-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           381\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       689341 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    D:20230704080012-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           381\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       689341 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b1c7770588a5f5ba4dc5a70098f5b8b31f7788be7e1c1cb6dd9c28d75b19f1fb",
+  "size_bytes": 526324,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-20T13:10:28-03",
+  "modification_date": "2026-09-20T13:10:28-03",
+  "raw_creation_date": "D:20260920131028-03'00'",
+  "raw_modification_date": "D:20260920131028-03'00'",
+  "pages": "99",
+  "first_page_text": "An Introduction to Typing Tutors\n            From Shorthand to Letter Invaders:\n The Machines, Exercises, and Games That Taught Us to Type\n\n\n                           Flyxion\n                     Independent Researcher\n\n\n                       September 2026\n                         Working draft\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-20T13:10:28-03\nModDate:         2026-09-20T13:10:28-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           99\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       526324 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260920131028-03'00'\nModDate:         D:20260920131028-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           99\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       526324 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

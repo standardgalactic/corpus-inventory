@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0cd388bf5981f0ac77ef4f8f57d815e4dc629c42bec6f04737c329c5d21390d7",
+  "size_bytes": 2251351,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3",
+  "creation_date": "2024-03-04T01:05:46-04",
+  "modification_date": null,
+  "raw_creation_date": "D:20240304010546-04'00'",
+  "raw_modification_date": null,
+  "pages": "625",
+  "first_page_text": "The Aristos\nby John Fowles\nFirst Printing, May, 1970\nCONTENTS\nPreface to a New Edition\nIntroduction\n1 The Universal Situation\n2 Human Dissatisfactions\n3 TheNemo\n4 Relativity of Recompense\n5 Doing the Good\n6 The Tensional Nature of Human\nReality\n7 Other Philosophies\n8 The Obsession with Money\n9 A New Education\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    2024-03-04T01:05:46-04\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           625\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       2251351 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    D:20240304010546-04'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           625\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       2251351 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

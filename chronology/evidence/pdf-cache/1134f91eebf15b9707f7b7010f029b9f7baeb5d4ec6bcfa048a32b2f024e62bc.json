@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1134f91eebf15b9707f7b7010f029b9f7baeb5d4ec6bcfa048a32b2f024e62bc",
+  "size_bytes": 82266,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-06-07T12:22:43Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260607122243-00'00'",
+  "raw_modification_date": null,
+  "pages": "18",
+  "first_page_text": "The Armillary Sphere and the Thought\n             Experiment\nOn Proposals That Are Neither Blueprints Nor Metaphors\n\n                                 Flyxion\n\n\n                                 Abstract\n\n    Speculative proposals \u2014 imagined cities, hypothetical organisms, im-\n possible machines, impossible institutions \u2014 are routinely misclassified.\n They are read either as blueprints (literal plans for construction) or as\n metaphors (ornamental illustrations of something already known). This\n essay argues that a significant class of speculative proposals belongs\n to neither category. Following the logic of the thought experiment in\n physics and the armillary sphere in navigation, these proposals func-\n tion as coordinate transformations: instruments for making visible the\n assumptions that ordinarily remain hidden inside our frameworks for\n understanding civilization, design, ecology, and infrastructure. The es-\n say develops a formal apparatus for this claim, representing civilizations\n as points in a five-dimensional parameter manifold C and armillary pro-\n posals as directional vectors in the tangent space TC C. A visibility func-\n tional V (T ) measures the epistemic value of a proposal by the signifi-\n cance of the assumptions it makes visible rather than the feasibility of\n the configuration it imagines. The Invariant Discovery Principle iden-\n tifies the true objects of study: not optimal civilizational configurations\n but structural invariants that persist under broad families of transforma-\n tions. The Armillary Principle closes the formal account: the value of a\n proposal is determined by \u2206I and \u2206\u2126 \u2014 new invariants revealed and\n new reachable possibilities exposed \u2014 not by the magnitude of its depar-\n ture from present reality. The essay concludes by identifying five civi-\n lizational axes \u2014 maintenance, ecology, persistence, accessibility, and\n coordination \u2014 as the invariant structure that a large body of otherwise\n disparate speculative work collectively orbits.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-06-07T12:22:43Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       82266 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260607122243-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       82266 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

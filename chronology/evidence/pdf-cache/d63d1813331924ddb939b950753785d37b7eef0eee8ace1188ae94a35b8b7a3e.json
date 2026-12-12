@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d63d1813331924ddb939b950753785d37b7eef0eee8ace1188ae94a35b8b7a3e",
+  "size_bytes": 294593,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-20T18:16:07-03",
+  "modification_date": "2026-08-20T18:16:07-03",
+  "raw_creation_date": "D:20260820181607-03'00'",
+  "raw_modification_date": "D:20260820181607-03'00'",
+  "pages": "48",
+  "first_page_text": "                                 Borrowed Intuition\n                              Compression Without Experience\n\n\n                                           Flyxion\n                                    Independent Researcher\n\n                                                2026\n\n\n                                              Abstract\n\n         Competence is often treated as evidence of the experience required to produce it. An\n     expert recognizes a pattern quickly because earlier encounters have compressed a difficult\n     search into an apparently immediate judgment. Yet the person exercising such judgment\n     need not be the person whose exploration produced the compression. Rules of thumb,\n     diagnostic categories, precedents, checklists, and trained models can transmit the residue\n     of earlier search without transmitting the search itself. This paper calls the resulting ca-\n     pacity borrowed intuition. It distinguishes the provenance of a competence from the con-\n     ditions under which it is acquired, separating compression generated through an agent\u2019s\n     own trajectory from compression received from other agents, records, or institutions. The\n     distinction is one of degree rather than kind: inherited competence may be tested, revised,\n     and partially re-earned through subsequent experience. Testimony supplies propositions,\n     but borrowed intuition can also transmit policies of attention, exclusion, and action. Insti-\n     tutions distribute such policies across people and records, while pretrained computational\n     systems provide a limiting case in which extensive compression is available to a receiver\n     that did not conduct the originating exploration. The relevant question is therefore not\n     whether inherited competence is genuine, but whose trajectory produced it, how it was\n     subsequently validated, and how much trust its provenance can support.\n\n\n\n1   Two Kinds of Ease\n\nAn apprentice encounters a fault that has resisted several ordinary repairs. The visible symp-\ntoms suggest a damaged component, but the master advises checking the connection immedi-\nately behind it. The apprentice follows the advice and finds the defect. Months later, a similar\nfailure occurs. This time the apprentice checks the connection without deliberation. What had\nfirst arrived as an instruction now appears as intuition.\nThe ease of the later judgment admits at least two explanations. The apprentice may have\nlearned from repeated encounters that faults attributed to the component often originate in\nits connection. In that case, the judgment compresses a trajectory of observation, unsuccessful\nintervention, comparison, and eventual stabilization. Alternatively, the apprentice may simply\nhave retained the master\u2019s rule and learned when to apply it. The same outward competence\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-20T18:16:07-03\nModDate:         2026-08-20T18:16:07-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           48\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       294593 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260820181607-03'00'\nModDate:         D:20260820181607-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           48\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       294593 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

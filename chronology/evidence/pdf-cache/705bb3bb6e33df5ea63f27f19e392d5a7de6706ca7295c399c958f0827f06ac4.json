@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "705bb3bb6e33df5ea63f27f19e392d5a7de6706ca7295c399c958f0827f06ac4",
+  "size_bytes": 151999,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-10T15:54:40-03",
+  "modification_date": "2026-10-10T15:54:40-03",
+  "raw_creation_date": "D:20261010155440-03'00'",
+  "raw_modification_date": "D:20261010155440-03'00'",
+  "pages": "19",
+  "first_page_text": "                                      On Mental Imagery\n                                              Flyxion\n                                       Independent Researcher\n\n                                              October 2026\n\n\n                                                 Abstract\n            The vocabulary of seeing, picturing, and imagining pervades the description of thought,\n        and it has repeatedly been taken as evidence that thought is carried out in internally\n        experienced pictures. This essay follows that inference through a sequence of cases: Galton\u2019s\n        breakfast-table inquiry of 1880 and its later reanalysis, Swedenborg\u2019s waking visions,\n        Temple Grandin\u2019s account of thinking in pictures, Aldous Huxley\u2019s self-description as a poor\n        visualizer, and Kant\u2019s theory of schematism, in which imagination is a rule-governed capacity\n        and not a gallery of pictures. Frege and the later Wittgenstein supply the philosophical\n        analysis of why an accompanying image cannot constitute understanding, and evidence\n        from congenital blindness and from aphantasia supplies a test of what visual language\n        requires of those who use it. The essay separates three things that the word image tends to\n        run together: a representation that is available to a system, the conscious experience of\n        something like seeing, and the competence to perform tasks associated with visualization.\n        It does not argue that mental imagery is illusory. It argues that a practice shared by an\n        entire linguistic community is weak evidence about the uniformity of the experience its\n        words appear to describe.\n\n\n1       Three Things the Word Image Covers\nOrdinary speech about the mind is saturated with the vocabulary of vision. A person pictures a\nfuture, sees a point, takes a view, brings a difficulty into focus, and forms an idea, a word that\ndescends from the Greek verb for seeing.1 The vocabulary is so pervasive that it invites a theory,\naccording to which thinking consists, at least in its paradigm cases, in the inspection of internal\npictures, and the language of vision is simply the literal description of what thinkers undergo.\nThe theory has a long philosophical pedigree and an equally long record of embarrassment,\nbecause whenever the question has been put directly to people, they have disagreed about\nwhether anything of the kind occurs in them.\n    The phrase mental image bundles together at least three distinct claims, and much of the\nconfusion surrounding it arises from sliding between them. The first concerns representation:\nthat some state of a person or system carries information about a scene, an object, or a\nconfiguration in a form that can be used in later tasks. The second concerns experience: that\nthe person undergoes something quasi-perceptual, a presentation to consciousness with some of\nthe character of seeing. The third concerns competence: that the person can describe, draw,\n    1\n   The Greek idea and eidos are related to idein, to see; the Latin videre gives evident, provide, and vision.\nEtymology is cited here as history of the vocabulary, not as an argument about present meaning, a distinction\ndeveloped in Section 9.\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-10T15:54:40-03\nModDate:         2026-10-10T15:54:40-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       151999 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261010155440-03'00'\nModDate:         D:20261010155440-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       151999 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

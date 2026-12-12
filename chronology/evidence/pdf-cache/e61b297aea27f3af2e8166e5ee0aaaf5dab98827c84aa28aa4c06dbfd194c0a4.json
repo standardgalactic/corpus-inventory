@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e61b297aea27f3af2e8166e5ee0aaaf5dab98827c84aa28aa4c06dbfd194c0a4",
+  "size_bytes": 11146348,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The Rise of Technosocialism",
+  "author": "Brett King",
+  "subject": null,
+  "creator": "calibre 7.4.0",
+  "producer": "calibre 7.4.0",
+  "creation_date": "2025-04-25T12:13:18Z",
+  "modification_date": "2025-04-25T12:13:18Z",
+  "raw_creation_date": "D:20250425121318+00'00'",
+  "raw_modification_date": "D:20250425121318+00'00'",
+  "pages": "410",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Rise of Technosocialism\nAuthor:          Brett King\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    2025-04-25T12:13:18Z\nModDate:         2025-04-25T12:13:18Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           410\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       11146348 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Rise of Technosocialism\nAuthor:          Brett King\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    D:20250425121318+00'00'\nModDate:         D:20250425121318+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           410\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       11146348 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

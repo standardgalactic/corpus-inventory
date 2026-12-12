@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "786083fd241a4a70b6e1e46ee898e8e62083920e568fab94cc223b408a631982",
+  "size_bytes": 242755,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Rebel Without a Cost",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-15T16:28:38-03",
+  "modification_date": "2026-08-15T16:28:38-03",
+  "raw_creation_date": "D:20260815162838-03'00'",
+  "raw_modification_date": "D:20260815162838-03'00'",
+  "pages": "23",
+  "first_page_text": "WORKING TITLE\n\n\n\nRebel Without a Cost\nContribution, Recognition, and Authority Without Conversion\n\n\nFlyxion\n\n\n\n\nAugust 2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Rebel Without a Cost\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-15T16:28:38-03\nModDate:         2026-08-15T16:28:38-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       242755 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Rebel Without a Cost\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260815162838-03'00'\nModDate:         D:20260815162838-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       242755 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

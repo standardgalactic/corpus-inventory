@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "eb8716a6e1f35db5c5a968e99f36d0943b78b35eadf26c53b5941c116d36f3fa",
+  "size_bytes": 137578,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-13T01:17:08Z",
+  "modification_date": "2025-12-13T01:17:08Z",
+  "raw_creation_date": "D:20251213011708Z",
+  "raw_modification_date": "D:20251213011708Z",
+  "pages": "9",
+  "first_page_text": " Spherepop OS: A Deterministic Semantic Operating System Formal\n                             Specification and Architectural Rationale\n\n                                                  Flyxion\n\n                                           December 13, 2025\n\n\n                                                 Abstract\n          Spherepop OS is a semantic operating system whose primary abstraction is not the process,\n     file, or thread, but a deterministic, append-only relational event substrate. The system is designed\n     to support collaborative, time-aware, and introspectable computation by enforcing strict causal\n     ordering, replayability, and separation between authoritative state transitions and derived views.\n     This document presents a formal specification of Spherepop OS, together with the rationale for\n     each architectural choice. Particular emphasis is placed on determinism, observational purity,\n     and the treatment of geometry, layout, and speculation as non-causal metadata layered atop\n     an immutable event log. The resulting system occupies an intermediate position between an\n     operating system kernel, a distributed database, and a semantic field theory of computation.\n\n\n1    Motivation and Design Goals\nContemporary operating systems are historically organized around mutable global state, imperative\ncontrol flow, and opaque side effects. While these designs have proven effective for single-user,\nsingle-machine computation, they exhibit deep structural limitations when extended to collaborative,\ndistributed, or semantically rich environments. In particular, traditional systems struggle to provide\nstrong guarantees of determinism, introspectability, and time-consistent reasoning.\n    Spherepop OS is motivated by the following design goals:\n\n G1. Deterministic Replay: Any system state must be reproducible exactly from an authoritative\n     log.\n\n G2. Total Causal Order: All state transitions must admit a global, unambiguous ordering.\n\n G3. View\u2013Cause Separation: Observations, visualizations, and speculative reasoning must not\n     interfere with authoritative state.\n\n G4. Semantic Primacy: Relations, equivalence, and meaning precede processes and files as\n     first-class concepts.\n\n G5. Collaborative Introspection: Multiple observers may join, leave, rewind, and speculate\n     without destabilizing the system.\n\n   These goals jointly rule out large classes of conventional kernel and database architectures,\nmotivating a log-centric, event-sourced design with strict discipline around causality and derivation.\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-13T01:17:08Z\nModDate:         2025-12-13T01:17:08Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       137578 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251213011708Z\nModDate:         D:20251213011708Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       137578 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

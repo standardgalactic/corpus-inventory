@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "53f5ce97dd1041013d1818e845c95e147b71f358bccfcc2f1914f8b65dd02111",
+  "size_bytes": 96509,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-24T22:20:21-03",
+  "modification_date": "2026-09-24T22:20:21-03",
+  "raw_creation_date": "D:20260924222021-03'00'",
+  "raw_modification_date": "D:20260924222021-03'00'",
+  "pages": "6",
+  "first_page_text": "                                The Location of Chance\n                   Locality, Naming, and the Parts of a Hybrid Machine\n\n                                             Flyxion\n                                      Independent Researcher\n\n                                           September 2026\n\n\n                                                Abstract\n         A spintronic Ising machine reported in Nature Electronics is described as \u201con-chip,\u201d \u201call-\n     to-all,\u201d and as performing spin updates \u201cin situ.\u201d Each description is accurate for some part\n     of the apparatus. A probabilistic spin update decomposes into valuation, the computation of\n     each spin\u2019s energy change, and sampling, the random decision to flip. In the demonstrated\n     system, sampling happens in magnetic tunnel junctions on the chip, while valuation, coupling,\n     scheduling, and problem mapping happen in an FPGA and a host computer. The locality\n     words follow the sampling. This essay argues that such naming is not false but asymmetric: the\n     machine is named after the location of its chance rather than the location of its valuation, and\n     the choice tracks which component is new rather than which component governs performance.\n     At the paper\u2019s own benchmark, the junctions account for roughly a tenth of a percent of the\n     energy of an iteration, and the system\u2019s projected speedup comes entirely from relocating\n     the unnamed part. An Amdahl-style bound makes the consequence precise. The same\n     pattern appears across physics-inspired computing, where machines are named for whichever\n     operation their novel physics performs. The essay proposes a descriptive discipline: a locality\n     claim should say which operations it covers, and should be judged informative in proportion\n     to the share of cost those operations carry.\n\n\n1   Three Words\nThe published abstract calls the system an \u201con-chip all-to-all Ising machine.\u201d The introduction\ncriticizes conventional CMOS Ising machines for \u201ccomputational latency due to ex situ Ising\nspin updates\u201d and presents the new design as achieving \u201cin situ Ising spins.\u201d The routing\ndemonstration is described as \u201cefficiently implemented on chip using the VSIM system\u201d [1].\nThe arXiv version of the same paper puts it more compactly: \u201cthe all-to-all Ising machine\nimplemented on-chip\u201d [2].\n    The methods section describes the same system differently. A problem is mapped to an Ising\nmodel on the processing system of a Xilinx PYNQ-Z2 board, where the couplings J and fields h\nare determined. These are transferred to the board\u2019s programmable logic, which \u201cperforms MVM\noperations to calculate the required pulse width\u201d and configures the chip\u2019s pulse generator. After\neach pulse, the logic reads back the spin states. A host computer running a Jupyter notebook\nconfigures the run and displays the result [1].\n    Both descriptions are accurate. The question is how the first inherits its unity from the\nsecond. Three locality words, on-chip, in situ, and all-to-all, are attached to a machine whose\noperations are distributed over a magnetic chip, a field-programmable gate array, an embedded\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-24T22:20:21-03\nModDate:         2026-09-24T22:20:21-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       96509 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260924222021-03'00'\nModDate:         D:20260924222021-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       96509 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

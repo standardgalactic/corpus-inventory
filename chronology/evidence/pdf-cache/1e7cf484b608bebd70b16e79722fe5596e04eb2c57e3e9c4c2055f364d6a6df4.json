@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1e7cf484b608bebd70b16e79722fe5596e04eb2c57e3e9c4c2055f364d6a6df4",
+  "size_bytes": 113045,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-31T17:19:19Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251231171919-00'00'",
+  "raw_modification_date": null,
+  "pages": "21",
+  "first_page_text": "            Worldline Selection Under Constraint:\n   Equilibrium Pruning in an Event-Historical Framework\n                                            Flyxion\n\n                                     December 31, 2025\n\n\n                                           Abstract\n\n    Recent work on equilibrium-driven pruning reframes neural network sparsification as an\nemergent outcome of strategic interaction rather than an externally imposed heuristic. This\npaper integrates that framework into an event-historical, admissibility-first ontology of learn-\ning systems. We argue that pruning corresponds not to deletion of parameters but to the\nirreversible termination of inadmissible continuations, yielding a precise notion of worldline\nselection. By formalizing dominated strategies as failures of admissibility, we show that spar-\nsity arises through historical selection rather than global optimization. This perspective unifies\nlearning dynamics, simulated agency, governance, and structure formation under a single princi-\nple: only constraint-compatible futures persist. Formal derivations accompany each conceptual\nsection, and implications are drawn for alignment theory, free energy minimization, and sparse\nintelligence.\n\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-31T17:19:19Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       113045 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251231171919-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       113045 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

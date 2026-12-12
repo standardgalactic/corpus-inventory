@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7b720657b6298802b6ea44e3d5bd1a39c9f12cc7b3530788ec90c5e804bee4a2",
+  "size_bytes": 17620,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-13T14:54:19Z",
+  "modification_date": "2026-09-13T14:54:19Z",
+  "raw_creation_date": "D:20260913145419Z",
+  "raw_modification_date": "D:20260913145419Z",
+  "pages": "1",
+  "first_page_text": "                                Benchmark Leaderboards\n\n                                                 Flyxion\n\n                                            September 2026\n\n\nA laboratory builds a benchmark, trains near the tasks it measures, tunes against the surrounding evalua-\ntion culture, selects its strongest checkpoint, and announces the checkpoint has surpassed humanity.\n\nHumanity, in this comparison, is represented by a handful of contractors answering unfamiliar questions\nunder time pressure for an undisclosed rate. The model is represented by the sole survivor of an opti-\nmization process that cost several hundred million dollars and discarded every worse attempt along the\nway. Fairness, in this setup, requires only that neither side be permitted to complain, which is easy to\narrange when one side is a spreadsheet.\n\nA real exam works because the party who writes the questions, the party who takes them, and the party\nwho grades them are three different parties, none able to adjust the others\u2019 incentives. Collapse those\nthree into one and the leaderboard stops measuring the capability it was built to proxy for and starts\nmeasuring how well the model has been optimized against the proxy itself, which is a different quantity\nthat happens to share a name with the first one. Contamination compounds it: a model that has seen the\nquestions, or their near cousins, during training is not generalizing, it\u2019s recalling, in a format designed\nto look like the former. When the benchmark eventually saturates, this is reported as evidence that\nintelligence has been solved rather than evidence that the test has been memorized, and a new benchmark\nis introduced so that intelligence can be solved again next quarter, by the same method, against the same\nabsence of anyone in the room whose job is to say the number went down.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-13T14:54:19Z\nModDate:         2026-09-13T14:54:19Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       17620 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260913145419Z\nModDate:         D:20260913145419Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       17620 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "473c0cc348c6ee2e7b14a5baf34b95eb6aa2bf48ff51405156df807c8fc28532",
+  "size_bytes": 29731588,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Adobe InDesign CC 2015 (Windows)",
+  "producer": "Adobe PDF Library 15.0",
+  "creation_date": "2016-06-17T19:04:43+05:30",
+  "modification_date": "2016-06-23T18:49:58+05:30",
+  "raw_creation_date": "D:20160617190443+05'30'",
+  "raw_modification_date": "D:20160623184958+05'30'",
+  "pages": "180",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Adobe InDesign CC 2015 (Windows)\nProducer:        Adobe PDF Library 15.0\nCreationDate:    2016-06-17T19:04:43+05:30\nModDate:         2016-06-23T18:49:58+05:30\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           180\nEncrypted:       no\nPage size:       504.63 x 737.01 pts\nPage rot:        0\nFile size:       29731588 bytes\nOptimized:       yes\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Adobe InDesign CC 2015 (Windows)\nProducer:        Adobe PDF Library 15.0\nCreationDate:    D:20160617190443+05'30'\nModDate:         D:20160623184958+05'30'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           180\nEncrypted:       no\nPage size:       504.63 x 737.01 pts\nPage rot:        0\nFile size:       29731588 bytes\nOptimized:       yes\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

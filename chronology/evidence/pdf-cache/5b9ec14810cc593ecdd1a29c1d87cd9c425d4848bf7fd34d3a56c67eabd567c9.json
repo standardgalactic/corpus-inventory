@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5b9ec14810cc593ecdd1a29c1d87cd9c425d4848bf7fd34d3a56c67eabd567c9",
+  "size_bytes": 413844,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-03T13:30:57Z",
+  "modification_date": "2025-12-03T13:30:57Z",
+  "raw_creation_date": "D:20251203133057Z",
+  "raw_modification_date": "D:20251203133057Z",
+  "pages": "102",
+  "first_page_text": " THE KANT\u2013SWEDENBORG BOUNDARY PAPERS\n1em]ACRIT ICALEDIT ION OF CERT AIN U N P U BLISHEDM AN U SCRIP T S, JOU RN ALS, AN\n\n            Collected and Trancribed from Authentic Sources\n\n                                  2em]\n\n                     Printed for the Learned Reader\n\n                                  1em]\n\n                 By G. E. Hartmann, Printer in Leipzig\n\n                                  2em]\n\n                               MDCCXC\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-03T13:30:57Z\nModDate:         2025-12-03T13:30:57Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           102\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       413844 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251203133057Z\nModDate:         D:20251203133057Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           102\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       413844 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

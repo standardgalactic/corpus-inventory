@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "de7965ec9520f107d10ee9aab4804b06014a8ba1d3486f68544e97b76047301d",
+  "size_bytes": 107290,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-03T15:22:05Z",
+  "modification_date": "2025-12-03T15:22:05Z",
+  "raw_creation_date": "D:20251203152205Z",
+  "raw_modification_date": "D:20251203152205Z",
+  "pages": "26",
+  "first_page_text": "VISIONS OF A SPIRIT SEER\n\n         Written by\n        Nate Guimond\n\n         (feature film)\n\n\n\n\n     DRAFT \u2014 FOR REVIEW\n\n\n\n\n               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-03T15:22:05Z\nModDate:         2025-12-03T15:22:05Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       107290 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251203152205Z\nModDate:         D:20251203152205Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       107290 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

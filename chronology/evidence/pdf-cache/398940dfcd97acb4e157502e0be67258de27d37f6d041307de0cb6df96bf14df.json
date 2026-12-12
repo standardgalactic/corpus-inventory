@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "398940dfcd97acb4e157502e0be67258de27d37f6d041307de0cb6df96bf14df",
+  "size_bytes": 176685,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-03-22T14:49:56Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260322144956-00'00'",
+  "raw_modification_date": null,
+  "pages": "43",
+  "first_page_text": "              Text as Substrate:\nOn Semantic Compression and the Emergence\n  of a Universal Representational Medium\n                                   Flyxion\n\n                              March 22, 2026\n\n\n                                    Abstract\n\n     Contemporary compression theory is grounded in the statistical struc-\n  ture of signals: redundancy within waveforms, frequency-domain regular-\n  ities, and inter-frame correlations are exploited to reduce bitrate while pre-\n  serving fidelity. This essay proposes and develops a categorically distinct\n  paradigm, in which compression is achieved not through signal approxi-\n  mation but through semantic reduction. Multimodal data is translated into\n  structured textual representations capable of regenerating perceptually equiv-\n  alent output via a shared generative substrate. Audio is encoded as lexical\n  content augmented by prosodic and vocal metadata; video is represented as\n  structured scenario descriptions composed of agents, actions, environments,\n  and camera dynamics. The result is a universal representational medium\n  in which text functions as a compact, interpretable, and generative interface\n  between raw sensation and structured meaning.\n     The theoretical development proceeds across three registers. First, an\n  information-theoretic analysis demonstrates how semantic compression re-\n  distributes entropy between the description and the generative model, recov-\n  ering a generalized rate\u2013distortion framework in which model expressive-\n  ness replaces channel capacity as the primary resource. Second, a categorical\n  formalization treats compression and reconstruction as adjoint functors be-\n  tween a category of multimodal signals and a category of structured textual\n  descriptions, with natural transformations enforcing cross-modal coherence,\n  fibered categories capturing hierarchical template structure, and sheaf con-\n  ditions governing the local-to-global assembly of descriptions. Third, a con-\n  structive account introduces prototype libraries, structured deviation encod-\n\n\n                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-03-22T14:49:56Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           43\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       176685 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260322144956-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           43\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       176685 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

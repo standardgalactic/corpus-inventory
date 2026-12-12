@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f707dc955da459c839b77f6f2cdf40fa28bece6fe4bff80655d42e9e134b04ce",
+  "size_bytes": 27981,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:30-03",
+  "modification_date": "2026-08-29T14:07:30-03",
+  "raw_creation_date": "D:20260829140730-03'00'",
+  "raw_modification_date": "D:20260829140730-03'00'",
+  "pages": "3",
+  "first_page_text": " Time Is Not a Substance to Be Focused: Nikolai Kozyrev\u2019s Causal\n                Mechanics and Mirror Experiments\n                                                 Flyxion\n                                          Independent Researcher\n\n\n\n                                                  Abstract\n          Nikolai Kozyrev, a Soviet astrophysicist, proposed from the 1950s a theory of \u201dcausal me-\n      chanics\u201d in which time possesses a physical density or flow rate that can be locally concentrated\n      using specially shaped concave aluminum mirrors, claiming resulting effects on biological sam-\n      ples, human physiology, and instrument readings placed at the mirror\u2019s focus, a research program\n      later extended by other Soviet and post-Soviet researchers into claims of precognition enhance-\n      ment and remote biological influence. This paper argues that the specific reported effects,\n      weight changes, biological activity changes, and instrument readings at the mirror focus, have\n      not been independently replicated under adequately blinded conditions ruling out the concave\n      mirror\u2019s ordinary optical, acoustic, and electromagnetic focusing properties, that \u201dtime density\u201d\n      as Kozyrev\u2019s theory describes it has no operational definition allowing it to be measured in-\n      dependently of the very effects it is invoked to explain, making the theory unfalsifiable in its\n      core claim, and that concave mirrors are well understood conventional optical devices capable\n      of concentrating ordinary ambient electromagnetic radiation, infrared heat, and acoustic energy\n      at their focus, a mundane confound that Kozyrev\u2019s original experiments and most subsequent\n      replications have not been shown to adequately exclude.\n\n\n1   Introduction\nNikolai Kozyrev, a professionally credentialed and in some respects distinguished Soviet astrophysi-\ncist known separately for legitimate observational work on stellar and lunar phenomena, developed\nfrom the 1950s a theoretical framework he called causal mechanics, proposing that time is not\nmerely a coordinate but possesses physical properties, including a directional flow and a density\nthat varies with the causal structure of physical processes, and that this time density could be lo-\ncally concentrated using concave mirrors of a specific geometry, with Kozyrev and later researchers\nreporting effects on the weight of samples, on biological activity, and on various instrument readings\nplaced at such a mirror\u2019s focal point, a research program substantially continued and extended by\nlater Russian researchers into the post-Soviet period, including claims connecting mirror-focused\neffects to precognitive information transfer between distant observers.\n\n\n2   The Definitional Problem at the Theory\u2019s Core\nCausal mechanics proposes that time density is a genuine physical quantity, but Kozyrev\u2019s theory\ndoes not supply an independent means of measuring this quantity separate from the biological,\nweight, or instrumental effects it is invoked to explain, meaning the theory\u2019s central claim cannot\nbe tested by first establishing that time density has changed and then checking for a predicted\neffect; instead, an observed effect at the mirror\u2019s focus is itself taken as evidence that time density\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:30-03\nModDate:         2026-08-29T14:07:30-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27981 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140730-03'00'\nModDate:         D:20260829140730-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27981 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

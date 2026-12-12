@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "39cbd4892418d4c9b2fbbbcc23faf8662b8d0b71989dbb125756def7f83eb88a",
+  "size_bytes": 20876,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.1, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.1",
+  "creation_date": "2026-11-26T03:46:33-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261126034633-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "                                                     Modifications\n                    package.json\n               package-lock.json\n        src/components/util.tsx\n      src/components/Chart.tsx\n src/analyzer/analyze.server.ts\n             src/routes/repo. .tsx\n    src/components/Details.tsx\nsrc/components/GlobalInfo.tsx\n                     README.md\n           src/analyzer/model.ts\n   src/components/Legend.tsx\n src/components/Providers.tsx\n             src/routes/index.tsx\n                    src/metrics.ts\napp/src/components/Chart.tsx\nsrc/analyzer/git-caller.server.ts\n              parser/src/parse.ts\n                 parser/src/util.ts\n         prototype1/src/App.tsx\n    src/components/Tooltip.tsx\n\n                                      0   50   100     150           200   250   300\n                                                       Commits\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.1, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.1\nCreationDate:    2026-11-26T03:46:33-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       720 x 432 pts\nPage rot:        0\nFile size:       20876 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.1, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.1\nCreationDate:    D:20261126034633-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       720 x 432 pts\nPage rot:        0\nFile size:       20876 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

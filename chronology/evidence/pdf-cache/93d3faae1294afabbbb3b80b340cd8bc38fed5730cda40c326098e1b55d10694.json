@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "93d3faae1294afabbbb3b80b340cd8bc38fed5730cda40c326098e1b55d10694",
+  "size_bytes": 27025,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:06:55-03",
+  "modification_date": "2026-08-29T14:06:55-03",
+  "raw_creation_date": "D:20260829140655-03'00'",
+  "raw_modification_date": "D:20260829140655-03'00'",
+  "pages": "3",
+  "first_page_text": "    A Credential Is Not a Sample: Bob Lazar, Element 115, and the\n                        Gravity Wave Amplifier\n                                                  Flyxion\n                                           Independent Researcher\n\n\n\n                                                  Abstract\n          Bob Lazar has claimed since 1989 to have worked at a classified facility reverse engineering\n      extraterrestrial spacecraft powered by a then-undiscovered, stable superheavy element, \u201dEle-\n      ment 115,\u201d whose nuclear properties allegedly permitted the generation and amplification of\n      gravity waves for propulsion. This paper argues that the element Lazar named was in fact later\n      synthesized, briefly, by conventional nuclear physics under the name moscovium, with measured\n      properties, extreme radioactive instability and a half-life of milliseconds, directly contradicting\n      the stable, gravity-wave-amplifying material Lazar described, that Lazar\u2019s claimed academic\n      and employment credentials have not been independently verified by any institution he named,\n      and that \u201dgravity wave amplification\u201d as a propulsion mechanism does not correspond to any\n      established physical process, gravitational waves being an extraordinarily weak, radiative phe-\n      nomenon with no known amplification mechanism bearing any resemblance to the reactor-like\n      device Lazar described.\n\n\n1    Introduction\nBob Lazar stated in a series of 1989 television interviews that he had been employed at a facility near\nArea 51 to reverse engineer alien spacecraft, one of which was purportedly powered by a reactor\nusing a stable element with atomic number 115, which Lazar claimed produced a gravitational\nwave the craft\u2019s onboard systems could amplify and direct for propulsion and, in some retellings,\nfor gravity distortion enabling faster than light travel. Lazar\u2019s claims launched a substantial and\ndurable body of interest, and element 115 in particular became a fixture of subsequent UFO and\nantigravity discourse for the following three decades.\n\n\n2    What Element 115 Actually Turned Out to Be\nIn 2003, a Russian-American collaboration synthesized several atoms of element 115, later officially\nnamed moscovium, in a particle accelerator, confirming its existence as a real, if fleeting, entry on\nthe periodic table. The synthesized isotopes of moscovium are extremely radioactively unstable,\nwith half-lives measured in tens to hundreds of milliseconds, decaying rapidly through alpha emis-\nsion into lighter elements, a direct empirical contradiction of Lazar\u2019s claim that element 115 exists\nas a stable, non-radioactive isotope suitable for use as a handled reactor fuel. Some defenders of\nLazar\u2019s account have proposed that a different, undiscovered stable isotope of element 115 might\nexist beyond the neutron-poor isotopes actually synthesized, appealing to the theoretical \u201disland of\nstability\u201d hypothesis in nuclear physics; this hypothesis genuinely exists as a serious area of nuclear\nstructure research, but predicted island-of-stability isotopes for element 115 remain neutron-rich\nvariants not yet synthesized, and even the most optimistic theoretical treatments predict half-lives\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:06:55-03\nModDate:         2026-08-29T14:06:55-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27025 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140655-03'00'\nModDate:         D:20260829140655-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27025 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

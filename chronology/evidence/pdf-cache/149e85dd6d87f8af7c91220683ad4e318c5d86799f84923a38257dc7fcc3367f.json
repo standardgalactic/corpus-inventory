@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "149e85dd6d87f8af7c91220683ad4e318c5d86799f84923a38257dc7fcc3367f",
+  "size_bytes": 26912,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:25-03",
+  "modification_date": "2026-08-29T14:07:25-03",
+  "raw_creation_date": "D:20260829140725-03'00'",
+  "raw_modification_date": "D:20260829140725-03'00'",
+  "pages": "3",
+  "first_page_text": "     The Patent Office Was Right the First Time: Joe Newman\u2019s\n                         Energy Machine\n                                                  Flyxion\n                                           Independent Researcher\n\n\n\n                                                  Abstract\n          Joe Newman\u2019s Energy Machine, a large rotating assembly of permanent magnets and coils\n      patented and promoted from the late 1970s onward, was claimed to produce more usable energy\n      output than electrical input, a claim tested directly by the National Bureau of Standards in\n      1986 at a federal court\u2019s request and found, under conditions Newman himself helped design, to\n      produce no more energy than it consumed once all output was properly measured. This paper\n      treats the case as unusual among the claims surveyed in this series precisely because it received a\n      rare, formal, court-ordered independent test with a clear negative result, and examines why the\n      claim nonetheless continued to circulate for decades afterward among a persistent community\n      of supporters.\n\n\n1   Introduction\nJoe Newman claimed from the late 1970s that his Energy Machine, a large assembly of permanent\nmagnets and wound coils driven in rotation, produced substantially more usable energy than the\nelectrical energy supplied to it, in violation of standard electromagnetic theory. Newman sued\nthe United States Patent and Trademark Office after his patent application was rejected, and the\nresulting federal court case led to a rare event in the history of these claims: a formal, independently\nconducted efficiency test performed by the National Bureau of Standards, now the National Institute\nof Standards and Technology, in 1986, with Newman\u2019s own participation in the test\u2019s design and\nsetup.\n\n\n2   What the Test Actually Found\nThe National Bureau of Standards test measured both electrical input and mechanical and electri-\ncal output from Newman\u2019s device under conditions negotiated with Newman\u2019s own involvement,\nspecifically to address his prior objections that previous informal tests had measured output in-\ncorrectly. The measured result showed the device\u2019s output did not exceed its input once all forms\nof output were properly accounted for, consistent with ordinary electromagnetic theory and incon-\nsistent with Newman\u2019s over-unity claim. This is among the more decisive negative results in the\nhistory of these claims specifically because it was conducted by a neutral government metrology\nbody under court order, with the inventor\u2019s own input into the test protocol, removing much of\nthe \u201dthe test wasn\u2019t fair\u201d objection available to less formally tested devices elsewhere in this genre.\n\n\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:25-03\nModDate:         2026-08-29T14:07:25-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26912 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140725-03'00'\nModDate:         D:20260829140725-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26912 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

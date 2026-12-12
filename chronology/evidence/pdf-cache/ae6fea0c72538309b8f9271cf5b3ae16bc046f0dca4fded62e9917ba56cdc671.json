@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ae6fea0c72538309b8f9271cf5b3ae16bc046f0dca4fded62e9917ba56cdc671",
+  "size_bytes": 105173,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-14T16:49:58-04",
+  "modification_date": "2025-12-14T16:49:58-04",
+  "raw_creation_date": "D:20251214164958-04'00'",
+  "raw_modification_date": "D:20251214164958-04'00'",
+  "pages": "7",
+  "first_page_text": "                        Replay and Invariance:\n           Toward a Structural Geometry of Semantic Systems\n                                                  Flyxion\n\n                                           December 14, 2025\n\n\n                                                 Abstract\n\n        Modern physics and mathematics are unified not by ontology but by invariance. Physical laws,\n     geometric structures, and mathematical objects are defined by what remains unchanged under\n     admissible transformations. This paper develops a parallel structural framework for semantic\n     systems, grounded in the notion of replayable construction histories. We treat replay as an\n     axiomatic constraint analogous to path-independence or flatness conditions in geometry, and\n     abstraction as the formation of equivalence classes invariant under replay. Without appealing to\n     representational semantics or physical interpretation, we show that semantic stability admits a\n     geometric description in terms of quotient structures, invariants, and structural phase transitions.\n     The resulting framework positions meaning as an emergent invariant of construction, aligning\n     semantic systems with the structural core of modern mathematics and physics.\n\n\n1   Introduction\nAcross physics and mathematics, explanatory power arises not from enumerating objects but from\nidentifying invariants. From classical mechanics to gauge theory, from topology to algebra, what\ndistinguishes structure from accident is invariance under transformation. Meaningful structure\npersists; noise does not.\n    Semantic systems\u2014whether scientific theories, mathematical formalisms, or computational\nconstructions\u2014exhibit a similar distinction. Some differences matter; others do not. Yet unlike\nphysical systems, semantics has traditionally been treated as interpretive or representational rather\nthan structural.\n    This paper advances a different position: semantic structure can be treated geometrically, as an\ninvariant arising from replayable construction histories. Replay is not a metaphor for time reversal\nor simulation; it is an axiomatic constraint ensuring that meaning is defined by necessity rather\nthan convenience. Abstraction, on this view, is not compression or symbol manipulation, but the\nformation of equivalence classes invariant under replay.\n    The goal is not to reduce semantics to physics, but to show that both obey the same structural\nlogic.\n\n\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-14T16:49:58-04\nModDate:         2025-12-14T16:49:58-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       105173 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251214164958-04'00'\nModDate:         D:20251214164958-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       105173 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "aae18d39f6145fb1effea88bfe14599d04a79d5b5117c6c6b4ae916c70e402c0",
+  "size_bytes": 851941,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.10.16:1442",
+  "producer": "xdvipdfmx (20250410)",
+  "creation_date": "2025-10-16T14:42:28-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20251016144228-03'00'",
+  "raw_modification_date": null,
+  "pages": "4",
+  "first_page_text": "                F ROM THE I SLAND OF E QUATIONS\n     A memorandum and a letter concerning the Relativistic Scalar\u2013Vector Plenum\n\n\n\n\nPrefatory Memorandum\n\nIn recent years, the public study of intelligence and cosmology has suffered an\nin\ufb02ation of wonder. Every idea must arrive wearing the costume of revelation,\nand every researcher is urged to perform a miracle or to declare one. Journalists,\nonce the natural allies of curiosity, now labour under twin terrors: the charge of\nsycophancy on one hand, and of conspiratorial credulity on the other. Thus the\nmiddle tone\u2014the sound of patient reasoning\u2014has become almost inaudible.\n   To publish a unifying model today is to invite diagnosis. Ambition reads as\nmania, coherence as control, speed as automation. Meanwhile, works of genuine\ncraft\u2014those slow, clerical projects that mend the seams of knowledge\u2014are mis-\ntaken for machine artefacts simply because they appear \ufb01nished.\n   The following letter is offered as an antidote to this distortion. It recounts, in\nplain arithmetic and older speech, the history of a modest \ufb01eld theory. Its purpose\nis neither self-praise nor revelation but testimony: that reasoning, though unfash-\nionable, may still be practised by hand.\n\n\n\n\n                         A Letter from the Island of Equations\n                      T HE M OST B ORING S TORY E VER T OLD\n\n\n\nMy honoured friend,\nIt hath pleased neither fortune nor the fashionable men of science to take much\nnotice of my endeavours, which are, I confess, of a humble and tedious nature. I\nwrite not to seek their praise, but to set in order the account of my long sojourn\namong symbols and quantities, that some future mind, less fatigued than mine,\nmay \ufb01nd the record serviceable.\n\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.10.16:1442\nProducer:        xdvipdfmx (20250410)\nCreationDate:    2025-10-16T14:42:28-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       851941 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.10.16:1442\nProducer:        xdvipdfmx (20250410)\nCreationDate:    D:20251016144228-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       851941 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": "Syntax Error: ExtGState 'pgf@CA0.2' is unknown\nSyntax Error: ExtGState 'pgf@ca0.2' is unknown\nSyntax Error: ExtGState 'pgf@CA0.2' is unknown\nSyntax Error: ExtGState 'pgf@ca0.2' is unknown\n"
+}

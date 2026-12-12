@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f6b0995f422efea0692b3bfe0ecdad481e86f64d45c37af12c2cb65fb078f16c",
+  "size_bytes": 461316,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-12T08:02:27-04",
+  "modification_date": "2026-11-12T08:02:27-04",
+  "raw_creation_date": "D:20261112080227-04'00'",
+  "raw_modification_date": "D:20261112080227-04'00'",
+  "pages": "31",
+  "first_page_text": "           Symbolic Correspondence Generation:\n       A Formal Specification with Scoped Certificates\n            and Reproducible Batch Semantics\n\n                                       Flyxion\n                                Independent Researcher\n\n                                     November 2026\n\n\n                                          Abstract\n    This paper gives a formal specification of a symbolic system that produces individualized\nemail drafts from a versioned memory of projects, author preferences and recipient histories.\nThe system separates a message plan, which records why the author is writing, which facts\nmay be stated and what response is requested, from a rendered draft, which expresses that\nplan in prose. Planning is governed by a small declarative evaluator with three-valued logic\nin which missing evidence is unknown rather than false, so that a positive requirement\ncan never be met by the absence of a contradiction. Every assertion a draft may make,\nincluding pragmatic implications such as a prior exchange, must be backed by a scope-\ncarrying certificate that records its sources, the inference rule used, the recipient and\noccasion scope, and whether the underlying evidence may be mentioned or only used for\nplanning. Realization operates on typed clause plans under a validity predicate that rejects\nunsupported implications, unrecoverable referents, repeated discourse moves, a second\nrequest, a changed action, and violations of layered author preferences. We state and\nprove the properties that make the design checkable: monotonicity of the evaluator on a\ndefined fragment, well-definedness of preference resolution, soundness of certificate coverage\nrelative to declared and lexically detected implications, stability of candidate selection\nunder tightened constraints, and independence of batch output from worker count, chunking\nand interruption under a recorded engine identity. We define three separate diversity\nmeasures, a capacity model for distinctness-constrained generation, and an append-only\nhash-chained ledger with an accounting identity. We then report measurements from a\nreference implementation: a 10,008 slot experiment, a 100,008 slot run, and a capacity\nestimate obtained by sampling the grammar\u2019s path space. We state what remains unverified,\nincluding the million slot benchmark, and identify the limits of the lexical implication check,\nthe recency sensitivity of bound evidence, and the bounded-sample source of the exhaustion\nevents observed at scale.\n\n\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-12T08:02:27-04\nModDate:         2026-11-12T08:02:27-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           31\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       461316 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261112080227-04'00'\nModDate:         D:20261112080227-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           31\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       461316 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

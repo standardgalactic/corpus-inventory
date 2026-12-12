@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "070860ef85ab8d4bfe40555a0fb199756db4dbb90ad5d91bec4edfda54c7250e",
+  "size_bytes": 954882,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "From Fields to Futures: A Recent History of Constraint, Admissibility, and Continuation",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-25T10:43:40-03",
+  "modification_date": "2026-07-25T10:43:40-03",
+  "raw_creation_date": "D:20260725104340-03'00'",
+  "raw_modification_date": "D:20260725104340-03'00'",
+  "pages": "274",
+  "first_page_text": "                          From Fields to Futures\n          A Recent History of Constraint, Admissibility, and Continuation\n\n\n                                             Flyxion\n\n                                            July 2026\n\n                                             Abstract\n\n    This essay reconstructs the recent development of my research program as a connected\nhistory rather than a collection of independent theories. Over roughly one year, a field-theoretic\ninvestigation of entropy, geometry, cognition, and computation developed into a broader account\nof irreversible history, constraint closure, admissibility, distinction, reachability, continuation,\nmaintenance, repair, restoration, and regenerative persistence. The central shift was not a\nreplacement of one ontology by another, but a progressive relocation of explanatory weight.\nStatic states gave way to trajectories; trajectories gave way to historically constrained spaces of\npossible continuation; and persistence was increasingly understood not as the survival of original\nmaterial or representation, but as the retention or regeneration of consequential possibilities\nunder irreversible transformation.\n    The resulting architecture links several research lines that can appear unrelated when viewed\nseparately. RSVP provides a field-theoretic account of structured dynamics. Spherepop\ntreats histories and refusals as computationally primitive. TARTAN and related reconstruction\nframeworks formalize constraint closure across distributed or partial views. Distinguishability\ngeometry studies which differences cannot be collapsed without consequence. Admissibility geom-\netry asks which transformations preserve the conditions of coherent continuation. Reachability\ntheory replaces present-state description with a geometry of what can still happen. Theories\nof maintenance, repair, restorability, and regenerative equivalence then investigate how such\npossibility structures survive degradation, compression, intervention, and reconstruction.\n    The same conceptual machinery later extends into epistemology, artificial intelligence, insti-\ntutional analysis, political economy, and social theory. Representation-centric AI, meritocratic\nattribution, extractive platforms, administrative systems, and philanthropic evaluation can all\nbe studied as projection systems that suppress histories while retaining simplified present-state\ndescriptions. The resulting errors are structurally related: state is mistaken for history, correspon-\ndence for presence, prediction for understanding, formal preservation for practical reachability,\nreconstruction for continuity, and intervention for improvement. Recent work on counterfactual\nsovereignty makes the political consequence explicit: control over the comparison class is itself a\nform of power because it determines which unrealized but reachable alternatives are permitted\nto count when actual outcomes are judged.\n    The essay therefore presents the recent history of these frameworks as the gradual articulation\nof a single underlying problem: how irreversible systems preserve, destroy, reorganize, or\nregenerate the distinctions that determine their future possibilities. On this view, the deepest\ncommon object of the program is neither information, representation, nor state, but retained\nadmissible possibility.\n\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           From Fields to Futures: A Recent History of Constraint, Admissibility, and Continuation\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-25T10:43:40-03\nModDate:         2026-07-25T10:43:40-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           274\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       954882 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           From Fields to Futures: A Recent History of Constraint, Admissibility, and Continuation\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260725104340-03'00'\nModDate:         D:20260725104340-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           274\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       954882 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

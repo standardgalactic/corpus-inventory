@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "85ffb2c42ce20ecf813732c3d71ec402e8cd48a4ea8495b7a806e4b1b3e7457e",
+  "size_bytes": 615965,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The Witness Plane",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-16T20:12:11-03",
+  "modification_date": "2026-09-16T20:12:11-03",
+  "raw_creation_date": "D:20260916201211-03'00'",
+  "raw_modification_date": "D:20260916201211-03'00'",
+  "pages": "190",
+  "first_page_text": "              The Witness Plane\nAdmissibility, Verification, and Commitment in Event Systems\n\n\n\n                          Flyxion\n                    Independent Researcher\n\n\n                      September 2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Witness Plane\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-16T20:12:11-03\nModDate:         2026-09-16T20:12:11-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           190\nEncrypted:       no\nPage size:       432 x 648 pts\nPage rot:        0\nFile size:       615965 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Witness Plane\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260916201211-03'00'\nModDate:         D:20260916201211-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           190\nEncrypted:       no\nPage size:       432 x 648 pts\nPage rot:        0\nFile size:       615965 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

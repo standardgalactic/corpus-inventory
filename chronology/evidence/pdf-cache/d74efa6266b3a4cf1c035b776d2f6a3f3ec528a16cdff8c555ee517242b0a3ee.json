@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d74efa6266b3a4cf1c035b776d2f6a3f3ec528a16cdff8c555ee517242b0a3ee",
+  "size_bytes": 260372,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-12T23:46:33-03",
+  "modification_date": "2026-04-12T23:46:33-03",
+  "raw_creation_date": "D:20260412234633-03'00'",
+  "raw_modification_date": "D:20260412234633-03'00'",
+  "pages": "114",
+  "first_page_text": "                    THE INCOHERENCE\n\n                          Flyxion\n\n                  Independent Researcher\n\n\n\n\nBased on the life and work of Ibn Rushd (Averroes, 1126\u20131198)\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-12T23:46:33-03\nModDate:         2026-04-12T23:46:33-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           114\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       260372 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260412234633-03'00'\nModDate:         D:20260412234633-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           114\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       260372 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

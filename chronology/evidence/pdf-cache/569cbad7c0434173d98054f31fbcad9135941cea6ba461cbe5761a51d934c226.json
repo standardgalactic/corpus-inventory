@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "569cbad7c0434173d98054f31fbcad9135941cea6ba461cbe5761a51d934c226",
+  "size_bytes": 199852,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-30T17:07:19-03",
+  "modification_date": "2026-09-30T17:07:19-03",
+  "raw_creation_date": "D:20260930170719-03'00'",
+  "raw_modification_date": "D:20260930170719-03'00'",
+  "pages": "10",
+  "first_page_text": "                  A Programmed Text on Argued Claims\n                                               Flyxion\n                                       Independent Researcher\n\n                                        30 September 2026\n\n                                               Abstract\n       This is a short programmed text: numbered frames that each teach one small step,\n       ask a question, and then give the answer under a rule. It teaches \u001cve ideas from the\n       monograph Adversaria: A Speci\u001ccation for a Public Claim Graph : the claim, its scope,\n       the argument, the attack, and the label (stands, defeated or unresolved) computed one\n       unit at a time. A set of exercises follows, and it ends with the labels of the graph in the\n       essay A Contested E\u001bect under that essay's two policies. The answer key is at the end,\n       and every answer to every exercise was checked by running a small per-unit grounded-\n       labeling script, as the section on checking explains. The booklet covers a small part\n       of the model and does not stand in for the monograph. It has not been tested with\n       students.\n\n\n1     How to use this booklet\n\n\nRead a frame, then cover everything below the short rule and answer the question before\nreading on. Answers are printed under the word ANSWER in capitals. The frames build\non each other, so work through them in order. The exercises come next. Their answers are\nnot printed beside them and are collected in the answer key at the end.\n\nThe booklet uses three labels for an argument at a unit:        IN (it stands), OUT (it is defeated)\nand   UND (unresolved). Units are the small cases a claim is asserted over, such as a kind\nof patient in a kind of setting. Examples here are invented and report nothing about the\nworld.\n\n\n\n\n2     Claims and scope\n\n\nFrame 1. A claim says two things.           One is what is asserted, with its key words pinned\ndown. The other is where it is asserted: the places, people, periods or conditions it covers.\nThe second is called the    scope.\nQuestion. A contributor writes \u0010shell mulch keeps slugs o\u001b seedlings.\u0011              What two things\nmust be added before others can dispute it usefully?\n\nANSWER. The exact meaning of the key words, such as what \u0010keeps o\u001b \u0011 means, and the\nscope, meaning where the claim is asserted.        By de\u001cnition (Chapter 4).\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-30T17:07:19-03\nModDate:         2026-09-30T17:07:19-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       199852 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260930170719-03'00'\nModDate:         D:20260930170719-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       199852 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

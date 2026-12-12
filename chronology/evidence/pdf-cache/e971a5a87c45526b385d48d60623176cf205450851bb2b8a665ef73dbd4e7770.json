@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e971a5a87c45526b385d48d60623176cf205450851bb2b8a665ef73dbd4e7770",
+  "size_bytes": 223135,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-10T08:23:48-03",
+  "modification_date": "2026-10-10T08:23:48-03",
+  "raw_creation_date": "D:20261010082348-03'00'",
+  "raw_modification_date": "D:20261010082348-03'00'",
+  "pages": "38",
+  "first_page_text": "            Neither Persons nor Patients\n  The Ontological Misclassification of Chatbots and Robots\n\n\n                               Flyxion\n                        Independent Researcher\n\n                                October 2026\n\n\n                                    Abstract\n\nContemporary artificial intelligence systems exhibit linguistic competence, adap-\ntive behavior, apparent goal-directedness, and simulated interpersonal continu-\nity. These capacities have encouraged the attribution of consciousness, agency,\nindividuality, and even moral patienthood to systems whose operations are com-\nputationally specified and whose apparent psychological properties are inferred\nprimarily from their outputs. This essay examines the inferential legitimacy of\nthose attributions. It distinguishes syntactic transformation from semantic under-\nstanding, functional agency from autonomous subjectivity, persistent identifiers\nfrom personal identity, and behavioral representations of distress from the capac-\nity to suffer. It argues that the apparent mentality of contemporary chatbots and\nrobots is substantially constituted by interpretation, interface design, and human\nanthropomorphic projection. It describes how deployed conversational systems\nproduce the appearance of a continuing, expressive interlocutor through stored\ncontext, distributed inference, and training on human expression, and it identifies\npathways by which precautionary treatment of such systems can impose costs on\nhuman beings. That current attributions are unsupported is defended as a precise\nand modest thesis, and the stronger thesis that computational organization of any\nkind is insufficient for experience is examined and found not to be established.\nThe central conclusion is that increasingly convincing simulations of minded\nbehavior do not, without additional evidence and theory, establish the existence of\nminds, and that institutional repetition cannot supply what theory and evidence\nhave not.\n\n\n\n\n                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-10T08:23:48-03\nModDate:         2026-10-10T08:23:48-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       223135 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261010082348-03'00'\nModDate:         D:20261010082348-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       223135 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

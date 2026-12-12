@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "bb1130eda9ad99a5e28c238772c25c5e189de257400efdd724f630f7ba230e7b",
+  "size_bytes": 27118,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:45-03",
+  "modification_date": "2026-08-29T14:07:45-03",
+  "raw_creation_date": "D:20260829140745-03'00'",
+  "raw_modification_date": "D:20260829140745-03'00'",
+  "pages": "3",
+  "first_page_text": "The Launch That Was Postponed Forever: Otis T. Carr\u2019s OTC-X1\n                                                Flyxion\n                                         Independent Researcher\n\n\n\n                                                 Abstract\n        Otis T. Carr, claiming to have worked with and been personally instructed by Nikola Tesla,\n     promoted from the mid-1950s a disc-shaped craft, the OTC-X1, said to be powered by rotating\n     counter-rotating discs generating a controllable antigravity field, culminating in a publicly an-\n     nounced 1959 flight demonstration that was postponed, repeatedly rescheduled, and ultimately\n     never occurred, followed shortly afterward by Carr\u2019s 1959 conviction for securities fraud related\n     to funds raised for the venture. This paper argues that no working model of the OTC-X1\n     at any scale was ever demonstrated to produce measured lift or thrust under independently\n     witnessed conditions, that Carr\u2019s claimed personal connection to Tesla has never been indepen-\n     dently corroborated by any Tesla-associated documentation or contemporaneous witness, and\n     that the specific, repeated pattern of an announced demonstration date being postponed for a\n     new, evolving set of stated technical reasons, without an eventual demonstration occurring, is\n     among the more direct behavioral markers separating a genuinely delayed but real technology\n     from one with no working technology to demonstrate at all.\n\n\n1   Introduction\nOtis T. Carr founded a company in the mid-1950s claiming to have developed, based on princi-\nples he said he learned directly from Nikola Tesla during Tesla\u2019s final years, a disc-shaped craft\ncalled the OTC-X1, using a set of concentric counter-rotating discs said to generate a field capable\nof neutralizing gravitational effects and enabling controlled flight, raising investor funds through\npublic stock sales and culminating in a widely publicized announcement that a full-scale piloted\ndemonstration flight would occur in April 1959 at a Oklahoma amusement park, an event that was\npostponed on the announced date citing technical difficulties, rescheduled, and ultimately never\nconducted in any form, with Carr convicted later that year on securities fraud charges related to\nthe funds raised for the venture.\n\n\n2   The Claimed Tesla Connection\nCarr\u2019s central claim to technical legitimacy rested substantially on his stated personal association\nwith and instruction by Tesla during the final period of Tesla\u2019s life, a claim that has never been\nindependently corroborated by any of Tesla\u2019s own surviving papers, correspondence, or by contem-\nporaneous witnesses documented in the extensive historical record of Tesla\u2019s final years compiled\nby Tesla biographers and archivists, a gap notable given the degree of documentation that does\nexist for Tesla\u2019s actual known associates and consultations during the same period, and one that\nplaces the claimed connection in a category, an assertion of association with a famous, deceased\nfigure with no independent corroboration, that recurs across several devices surveyed in this series.\n\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:45-03\nModDate:         2026-08-29T14:07:45-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27118 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140745-03'00'\nModDate:         D:20260829140745-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27118 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

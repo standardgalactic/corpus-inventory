@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "54fe114c30734c21aa93738173e4cf6f66faf59d81095ba9a32b1475400004eb",
+  "size_bytes": 594336,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-27T14:12:36-04",
+  "modification_date": "2026-11-27T14:12:36-04",
+  "raw_creation_date": "D:20261127141236-04'00'",
+  "raw_modification_date": "D:20261127141236-04'00'",
+  "pages": "98",
+  "first_page_text": "                    Confidence Is Not Certification\n       Calibration, Evidentiary Sufficiency, and the Authorization of\n                           Autonomous Systems\n\n                                        Flyxion\n                                 Independent Researcher\n\n                                      November 2026\n\n                                            Abstract\n      Numerical confidence estimates in autonomous computational systems reflect a\n      broader tendency to impose probabilistic representations, scalar measurements,\n      and total orderings upon domains whose epistemic structure may not support them.\n      This study distinguishes the production of confidence statements from statistical\n      calibration, deductive validity, evidentiary sufficiency, and the authorization of\n      consequential actions. Examples concerning institutional facts, meal photographs,\n      artificially coloured foliage, biochemical classification, and preference-dependent\n      planning show how an unidentifiable quantity, an unjustified comparison relation,\n      or an omitted causal explanation can survive a formally impeccable estimate. Two\n      results organize the constructive argument. First, when correctness labels are\n      obtained only through verification, and no further restrictions apply, calibration is\n      not identified on any confidence region that the routing policy never verifies, so that\n      a threshold policy can remove the evidence needed to evaluate it; randomized audits\n      with positive verification probability restore identification under stated assump-\n      tions. Second, confidence-based routing, which selects a verification procedure, is\n      separated from obligation-based commitment, which determines whether an action\n      may proceed. In the resulting architecture measurement, inference, verification,\n      adjudication, and authorization remain distinct operations, and observability is\n      preserved as an operational obligation.\n\n\n\nKeywords: statistical calibration, identifiability, measurement theory, epistemic uncertainty,\nselective verification, deductive validity, autonomous systems, evidentiary sufficiency, authoriza-\ntion, probabilistic representation\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-27T14:12:36-04\nModDate:         2026-11-27T14:12:36-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           98\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       594336 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261127141236-04'00'\nModDate:         D:20261127141236-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           98\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       594336 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

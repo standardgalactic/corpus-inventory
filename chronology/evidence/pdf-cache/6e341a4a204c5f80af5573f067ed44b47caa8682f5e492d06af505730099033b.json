@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6e341a4a204c5f80af5573f067ed44b47caa8682f5e492d06af505730099033b",
+  "size_bytes": 40956,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-08-22T12:45:14Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250822124514-00'00'",
+  "raw_modification_date": null,
+  "pages": "4",
+  "first_page_text": "    Roads Not Taken: Encoding Ratchets in Cinema,\n            Computation, and Cosmology\n                                          Flyxion\n                                       August 2025\n\n\n                                          Abstract\n          Histories of cinema, computation, and cosmology often appear as linear pro-\n      gressions, yet their trajectories are shaped by encoding ratchetsarbitrary represen-\n      tational choices that, once standardized, scale e\ufb03ciently and suppress alternatives.\n      This essay examines how cinemas 2D frame, computations ASCII and von Neu-\n      mann architecture, and cosmologys \u039bCDM model became dominant not through\n      inevitability but through scalability. Drawing on recent e\ufb00ective-\ufb02uid models in\n      cosmology [? ] and the Relativistic Scalar Vector Plenum (RSVP), it argues that\n      scaling ampli\ufb01es early encodings, potentially obscuring richer alternatives. An ap-\n      pendix explores how RSVPs \ufb01eld dynamics align with e\ufb00ective-\ufb02uid cosmology and\n      how computational architectures like data\ufb02ow and neuromorphic systems represent\n      suppressed roads in computing.\n\n\n1     Introduction\nThe development of cinema, computation, and cosmology is often narrated as a sequence\nof inevitable advancements: from reels to digital projection, teletypes to neural networks,\nand Einsteins relativity to the \u039bCDM model. However, these paths re\ufb02ect encoding\nratchetsrepresentational choices that, once adopted, scaled e\ufb03ciently and marginalized\nalternatives. As Richard Suttons Bitter Lesson [? ] suggests, scaling favors general meth-\nods, but it entrenches early encodings, not necessarily those best suited to reality. This\nessay explores three domainscinema, computation, and cosmologyto argue that scaling\nconceals deeper alternatives. Recent work by ? ] on e\ufb00ective-\ufb02uid cosmology highlights\nhow mainstream physics is converging toward entropic and structural insights formalized\nin the Relativistic Scalar Vector Plenum (RSVP) [? ].\n\n\n2     Cinemas Encoding Ratchet\n2.1    The Frame Standard\nCinema standardized on 2D frames on reels, chosen for their ease of duplication and\nprojection. This encoding enabled a global monoculture: one \ufb01lm, one set of actors,\nidentical everywhere [? ? ].\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-08-22T12:45:14Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       40956 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250822124514-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       40956 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

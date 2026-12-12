@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f169b5b579c6406ed90d46484169323ac2ed68455db18acfed6f58814561238a",
+  "size_bytes": 180053,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The Geometry of Spherepop",
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20250410)",
+  "creation_date": "2025-10-25T13:31:18-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20251025133118-03'00'",
+  "raw_modification_date": null,
+  "pages": "25",
+  "first_page_text": "          The Geometry of Spherepop\n  A Recursive Geometry of Coherence in the RSVP Framework\n        With Applications to AGI Safety, Trust, and the Paradox of Precaution\n\n                               Flyxion Research Group\n                                      October 2025\n\n\n                                         Abstract\n          This monograph presents The Geometry of Spherepop, a uni\ufb01cation of cosmo-\n      logical, cognitive, and ethical dynamics under the RSVP framework. It extends\n      the Spherepop Calculus (SPC) to model recursive coherence and mutual corrigibil-\n      ity across physical and moral systems. We argue that excessive precaution in AI\n      governance mirrors thermodynamic isolation: it collapses entropy \ufb02ow, suppresses\n      negentropic coupling, and dissolves trust. Spherepop geometry shows that safety is\n      achieved not through control but through entanglement\u2014an ecology of open feed-\n      back among intelligences. The work is organized as: Part 0 (Basics and Pedagogy),\n      Part I (The Mirror of Precaution), Part II (The Calculus of Coherence), Part III\n      (Entropic Trust and Alignment), and Part IV (The Trust Singularity), followed by\n      appendices containing the SPC core and implementation sketches.\n\n\n\n\nContents\n\n\n\n\nPart 0: The Basics of Spherepop \u2014 A Pedagogical\nPrelude\n0.1    Distinction and Participation\nEvery act of cognition begins by drawing a boundary. Let P be a smooth manifold (the\nplenum). A sphere is a compact submanifold with boundary S \u2282 P equipped with an\nembedding iS : S ,\u2192 P . A pop is a local transformation \u03c0 : (S, \u2202S) \u2192 (P, iS (S)) repre-\nsenting evaluation or dissolution of the enclosed scope. The di\ufb00erential D\u03c0 determines a\nlocal vector \ufb01eld v\u03c0 \u2208 T P that propagates e\ufb00ects to neighboring scopes.\n\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Geometry of Spherepop\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    2025-10-25T13:31:18-03\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       180053 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Geometry of Spherepop\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    D:20251025133118-03'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       180053 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

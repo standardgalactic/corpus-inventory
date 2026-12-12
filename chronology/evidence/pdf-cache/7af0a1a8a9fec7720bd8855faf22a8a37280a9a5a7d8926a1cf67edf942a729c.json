@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7af0a1a8a9fec7720bd8855faf22a8a37280a9a5a7d8926a1cf67edf942a729c",
+  "size_bytes": 135043,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-20T00:40:13-04",
+  "modification_date": "2026-11-20T00:40:13-04",
+  "raw_creation_date": "D:20261120004013-04'00'",
+  "raw_modification_date": "D:20261120004013-04'00'",
+  "pages": "11",
+  "first_page_text": "     Moral Coherence and the Boundary of the Moral Community\n            Animal Killing, Institutional Concealment, and Necrocapitalism\n\n                                                Flyxion\n                                        Independent Researcher\n                                             November 2026\n\n\n\n\n                                                Abstract\n\n\n     Moral principles are seldom applied to every being they could govern. They are partitioned\n     by categories inherited from custom, law, and economic organization, and the local rules on\n     each side of a partition may differ. This essay asks what must be true of such a partition for\n     the local rules to belong to one coherent principle. It defines accountability, the requirement\n     that a moral judgment depend only on properties the principle itself admits as relevant, and\n     shows that two accountable local judgments, one for humans and one for nonhuman animals,\n     extend to a single accountable judgment if and only if they agree on every relevance profile\n     that both domains realize. It then shows that adding a further relevant property removes a\n     disagreement only for the cases that the property distinguishes, and removes it vacuously\n     when the property merely separates the two domains. The framework is applied to the killing\n     of animals for food. Institutional concealment is analyzed as a loss of information that prevents\n     a community from implementing its own judgments, with no claim about psychological\n     effects. Necrocapitalism is given a two-tier definition that distinguishes revenue contingent\n     on death from accumulation that depends on the deliberate killing of organisms, and the\n     formal results are brought to bear on the second tier. Exceptions to a prohibition are analyzed\n     next, and causal contribution to suffering is separated from the symbolic normalization of\n     animal consumption. The thesis is conditional on an explicit commitment to nonarbitrary\n     moral distinctions and does not depend on any empirical claim about meat consumption:\n     given that commitment, a moral community cannot secure the coherence of its principles by\n     institutionalizing exceptions, and must justify the criteria by which exceptions are made.\n\n\n\nKeywords: moral coherence, accountability, gluing condition, moral community, institutional\nconcealment, necrocapitalism\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-20T00:40:13-04\nModDate:         2026-11-20T00:40:13-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       135043 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261120004013-04'00'\nModDate:         D:20261120004013-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       135043 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

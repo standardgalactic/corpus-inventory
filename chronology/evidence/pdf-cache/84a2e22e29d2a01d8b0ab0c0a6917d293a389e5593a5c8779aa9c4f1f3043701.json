@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "84a2e22e29d2a01d8b0ab0c0a6917d293a389e5593a5c8779aa9c4f1f3043701",
+  "size_bytes": 335886,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-16T18:30:48-03",
+  "modification_date": "2026-10-16T18:30:48-03",
+  "raw_creation_date": "D:20261016183048-03'00'",
+  "raw_modification_date": "D:20261016183048-03'00'",
+  "pages": "17",
+  "first_page_text": "                          The Unattempted Alternative:\n           AI, Engineering Complexity, and the Expansion of Feasible Work\n\n                                           Flyxion\n                                    Independent Researcher\n\n                                           October 2026\n\n\n                                              Abstract\n     A recent anecdote from an online programming forum describes a company whose AI-\n     generated chatbot grew into a nine-container system with a self-repairing maintenance\n     loop, hundreds of generated documents, and thousands of tests, and which the narrator\n     takes as proof that agentic development cannot produce production software. The account\n     is weak as a general indictment, since it supplies no counterfactual, no statement of re-\n     quirements, and no measurement of the work accomplished. It is stronger as a description\n     of a governance failure, in which automation became the object the application served and\n     the procedures that certified correctness were produced by the process they were meant to\n     check. This essay separates the intensive margin of technological change, where a tool low-\n     ers the cost of work that would have been done anyway, from the extensive margin, where\n     it changes which work can be attempted, and shows that comparisons restricted to shared\n     tasks cannot identify the second without further assumptions. It distinguishes attempting\n     a project from deploying it admissibly, and shows that fixed-task evaluations also cannot\n     see how cheap implementation changes which projects an agent recognizes as candidates.\n     It argues further that complexity counts need a functional denominator and that delegated\n     work is legitimate only while it remains recoverable. The controlled studies of AI-assisted\n     programming examined here measure performance on selected tasks and do not directly\n     identify the value of newly feasible or newly discovered projects. The essay makes no claim\n     about the size of the extensive effect; it claims only that an evaluation which ignores it is\n     incomplete.\n\n\n1    The Anecdote and What It Asserts\nThe account in question was posted to a programming forum in October 2026 by an engineer\nwith roughly twenty years of experience [1]. Its narrator reports that his employer built\na customer-facing chatbot with AI-generated code, that the first version was imperfect but\nsalvageable, and that he was assigned to rewrite it before being replaced by a newer colleague\nwho preferred autonomous agentic loops. Management, in the narrator\u2019s telling, rejected\nhis warning that such loops can produce demonstrations and prototypes but not dependable\nclient-facing software. Eight months later the first version had become unrecoverable, a second\nversion built in the same manner missed its deadlines, early customers abandoned it, and the\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-16T18:30:48-03\nModDate:         2026-10-16T18:30:48-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       335886 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261016183048-03'00'\nModDate:         D:20261016183048-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       335886 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

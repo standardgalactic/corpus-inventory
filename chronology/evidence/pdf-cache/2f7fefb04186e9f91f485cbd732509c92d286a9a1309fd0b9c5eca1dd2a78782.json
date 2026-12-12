@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2f7fefb04186e9f91f485cbd732509c92d286a9a1309fd0b9c5eca1dd2a78782",
+  "size_bytes": 222615,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-11T14:10:37-03",
+  "modification_date": "2026-10-11T14:10:37-03",
+  "raw_creation_date": "D:20261011141037-03'00'",
+  "raw_modification_date": "D:20261011141037-03'00'",
+  "pages": "26",
+  "first_page_text": "                                      The Charity Trap\n    Trust, Attribution, Emotional Dysregulation, and the Hidden Costs of Explaining\n                                Other People\u2019s Behavior\n\n\n                                             Flyxion\n                                      Independent Researcher\n\n                                              October 2026\n\n\n                                                 Abstract\n\n       Ordinary social life depends on a habit so familiar that it rarely receives a name: when\n       another person does something surprising, we supply a reason for it. The habit is indis-\n       pensable, because a world in which every unexplained act counted as evidence of hostility\n       or incompetence would be unlivable. It also has a cost that grows when a relationship\n       becomes unreliable. This essay argues that the same interpretive generosity that makes\n       cooperation possible can prevent an observer from updating their expectations, because\n       the observer may keep generating the doubt that licenses the next act of forbearance. The\n       argument is developed in four steps. First, the psychology of self-explanation and attribu-\n       tion is reviewed, including the finding that a widely taught actor\u2013observer asymmetry is\n       much weaker than its reputation. Second, a small formal apparatus is introduced, with five\n       propositions and two corollaries, each proved, that separates explanatory possibility from\n       justification, locates the silent threshold at which accepting commitments stops minimizing\n       expected cost relative to verification, shows how an unconstrained supply of excuses\n       removes the evidential content of any observation, shows that decisions based on conduct\n       do not depend on the hidden cause, and shows how precedent-setting accommodation can\n       exhaust a finite capacity in bounded expected time. Third, the framework is applied to rela-\n       tionships with people who have borderline personality disorder or bipolar disorder, which\n       are treated as distinct conditions with distinct time structures, distinct treatments, and, for\n       BPD in the one long cohort reviewed, high rates of symptomatic remission, and which\n       are not treated as synonyms for manipulation or danger. Fourth, a practice of bounded\n       charity is proposed in which compassion for a person\u2019s experience is kept separate from\n       acceptance of every consequence of their conduct. The mathematical results are conditional\n       statements about models and are not empirical findings. Clinical statements rest on sources\n       checked against their bibliographic records and abstracts, with two checked in full, and\n       their evidential strength is stated.\n\n\n\n1     Introduction: The Reasonable Explanation\n\nA man is told by a friend of twenty years that a scheduling change has been taken as a betrayal.\nA woman receives a string of messages at three in the morning that accuses her of things\nshe did not do, followed by an apology so complete that the accusations seem to belong to\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-11T14:10:37-03\nModDate:         2026-10-11T14:10:37-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       222615 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261011141037-03'00'\nModDate:         D:20261011141037-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       222615 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

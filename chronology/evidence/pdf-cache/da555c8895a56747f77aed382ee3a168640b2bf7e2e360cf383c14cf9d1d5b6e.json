@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "da555c8895a56747f77aed382ee3a168640b2bf7e2e360cf383c14cf9d1d5b6e",
+  "size_bytes": 370036,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "City of Brutes",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-22T19:42:06-03",
+  "modification_date": "2026-06-22T19:42:06-03",
+  "raw_creation_date": "D:20260622194206-03'00'",
+  "raw_modification_date": "D:20260622194206-03'00'",
+  "pages": "115",
+  "first_page_text": "          CITY OF BRUTES\n                           A Screenplay\n\n\n                               Flyxion\n\n                        Independent Researcher\n\n\n\n\nQuod animalia bruta ratione utantur melius homine \u2014 that the brute\nanimals employ reason better than man \u2014 constitutes not a provocation\nbut a hypothesis pressed upon its author by decades of irresolvable\ndeliberation, a residue crystallized at the terminus of an institutional\ncareer that accumulated impossibility as its primary product. This\nscreenplay is the event-history of that accumulation: not the treatise\nitself, but the sequence of irreversible states whose only admissible\nremainder was the treatise.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           City of Brutes\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-22T19:42:06-03\nModDate:         2026-06-22T19:42:06-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           115\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       370036 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           City of Brutes\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260622194206-03'00'\nModDate:         D:20260622194206-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           115\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       370036 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

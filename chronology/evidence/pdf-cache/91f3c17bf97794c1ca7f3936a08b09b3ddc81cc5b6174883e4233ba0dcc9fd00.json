@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "91f3c17bf97794c1ca7f3936a08b09b3ddc81cc5b6174883e4233ba0dcc9fd00",
+  "size_bytes": 27415,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:41-03",
+  "modification_date": "2026-08-29T14:07:41-03",
+  "raw_creation_date": "D:20260829140741-03'00'",
+  "raw_modification_date": "D:20260829140741-03'00'",
+  "pages": "3",
+  "first_page_text": "The Screen Went Dark When the Prism Was Removed in the Dark:\n                N-Rays and the Blondlot Affair\n                                                 Flyxion\n                                          Independent Researcher\n\n\n\n                                                 Abstract\n         Prosper-Ren\u00e9 Blondlot, a respected French physicist, announced in 1903 the discovery of\n     N-rays, a new form of radiation detectable by a slight brightening of a faintly illuminated phos-\n     phorescent screen, a discovery that was rapidly confirmed by dozens of other French researchers\n     before American physicist Robert W. Wood, visiting Blondlot\u2019s laboratory in 1904, secretly re-\n     moved the essential prism from the experimental apparatus during a demonstration conducted\n     in darkness and found Blondlot\u2019s assistant continued reporting N-ray detections regardless. This\n     paper treats the episode as the classic case study in the history of pathological science precisely\n     because it involves genuinely competent researchers operating in good faith, a formally struc-\n     tured experimental apparatus, and a claimed effect that dozens of independent laboratories\n     initially reported confirming, all of it explained by a single decisive intervention demonstrating\n     the entire effect depended on the observer\u2019s expectation of what should appear on a barely\n     visible screen rather than on any external physical stimulus, a pattern this series has traced in\n     less decisively resolved form across numerous later claims.\n\n\n1   Introduction\nProsper-Ren\u00e9 Blondlot, a physicist at the University of Nancy with a substantial and respected\nprior research record, announced in 1903 the discovery of a new form of radiation he called N-rays,\ndetected by observing a slight increase in the brightness of a faintly phosphorescent screen or spark\nwhen the purported rays, produced by various sources and refracted through an aluminum prism,\nwere directed onto it, a discovery that within months was reported as independently confirmed\nby dozens of other researchers, predominantly at French laboratories, generating over a hundred\npublished papers within roughly two years and considerable French scientific and national pride,\nbefore American physicist Robert W. Wood\u2019s 1904 visit to Blondlot\u2019s laboratory produced a decisive\nintervention that effectively ended the phenomenon\u2019s scientific credibility within a short period\nafterward.\n\n\n2   The Decisive Intervention\nWood, skeptical of N-rays after failing to observe any effect himself using Blondlot\u2019s published\nmethods, arranged to observe a demonstration in Blondlot\u2019s own laboratory, conducted, as the\nexperiment required, in a darkened room in which the aluminum prism essential to refracting the\nclaimed N-rays could not be visually monitored by the assistant reporting brightness changes; during\nthe demonstration, Wood secretly removed the prism from the optical path without informing\nBlondlot or his assistant, who continued to report detecting the characteristic N-ray brightening\nof the screen exactly as before, a result Wood published shortly afterward and which was rapidly\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:41-03\nModDate:         2026-08-29T14:07:41-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27415 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140741-03'00'\nModDate:         D:20260829140741-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27415 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

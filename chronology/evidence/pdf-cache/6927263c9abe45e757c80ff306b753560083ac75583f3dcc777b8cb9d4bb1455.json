@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6927263c9abe45e757c80ff306b753560083ac75583f3dcc777b8cb9d4bb1455",
+  "size_bytes": 270099,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-07T16:13:53-03",
+  "modification_date": "2026-10-07T16:13:53-03",
+  "raw_creation_date": "D:20261007161353-03'00'",
+  "raw_modification_date": "D:20261007161353-03'00'",
+  "pages": "20",
+  "first_page_text": "                      The Supplied Purpose:\n    Nietzsche, Delegated Agency, and the Admissibility of Ends\n                                                Flyxion\n                                        Independent Researcher\n\n                                            October 2026\n\n\n                                               Abstract\n      A person can execute a task competently without having selected its end, and this separa-\n      tion is often useful. It becomes a problem when the executor\u2019s competence, participation, or\n      dependence is treated as evidence that the end has been authorised. This essay separates\n      four achievements that are routinely run together: reliable execution, beneficial conse-\n      quence, organisational endurance, and legitimate purpose-setting. A Nietzschean passage\n      on the moral ideal supplies a genealogical point of departure, since it describes a person\n      made useful to purposes that person cannot establish. The formal apparatus distinguishes\n      effective control from authorisation, and feasibility from controller permission, obligation\n      preservation, and admissibility. On that basis seventeen short results are proved. Execu-\n      tion records do not determine authorisation. Maximising estimated benefit does not secure\n      admissibility, and a representation preserves admissibility exactly when admissibility is\n      constant on its fibres. An excluded cut characterises when correction is unreachable, a\n      nominal exit need not be corrective, and added exclusions can only shrink the corrective\n      options measured over a fixed domain. A rendering of the present does not determine the\n      authorisation history behind it, and sustained depletion, in continuous or discrete form,\n      bounds the time for which revision capacity can decline. A person\u2019s sincere endorsement\n      of a purpose is itself a rendering of the history that produced it, so it cannot establish au-\n      thorisation alone. Additional observations refine what can be inferred, and reflection that\n      introduces no new information cannot discriminate histories that its starting report fails\n      to discriminate. Loss of the distinctions needed to judge an arrangement and loss of the\n      paths needed to correct it are shown to be logically independent failures. An interlocutor\u2019s\n      success in examining a purpose is distinguished from the truth of the claim examined and\n      from any authority to select the examined person\u2019s ends, and an exchange whose answers\n      are fixed by the report and the script cannot discriminate the histories behind the report.\n      The results are conditional on stated obligations and authorisation rules, and the mathe-\n      matics does not supply those normative premises. The essay does not claim that Nietzsche\n      held these definitions, that altruistic purposes are inherently suspect, or that delegation is\n      a defect. Its question is what an organisation must preserve so that those who carry out\n      its purposes retain an effective relationship to the authority directing them.\n\n\n1    Four achievements that are not one\nOrdinary life is full of competent action in service of ends chosen elsewhere. A carpenter\nbuilds to a client\u2019s drawings, a pilot flies the route assigned, a clerk applies the rule as written.\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-07T16:13:53-03\nModDate:         2026-10-07T16:13:53-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       270099 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261007161353-03'00'\nModDate:         D:20261007161353-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       270099 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

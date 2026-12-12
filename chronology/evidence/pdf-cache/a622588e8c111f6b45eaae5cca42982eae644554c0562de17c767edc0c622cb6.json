@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a622588e8c111f6b45eaae5cca42982eae644554c0562de17c767edc0c622cb6",
+  "size_bytes": 28206,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:38-03",
+  "modification_date": "2026-08-29T14:07:38-03",
+  "raw_creation_date": "D:20260829140738-03'00'",
+  "raw_modification_date": "D:20260829140738-03'00'",
+  "pages": "3",
+  "first_page_text": " A Photon Count Is Not a Life Force: Mitogenetic Radiation From\n                   Gurwitsch to Kaznacheyev\n                                                  Flyxion\n                                           Independent Researcher\n\n\n\n                                                  Abstract\n           Alexander Gurwitsch proposed in the 1920s that dividing cells emit a form of ultraviolet ra-\n      diation, \u201dmitogenetic radiation,\u201d capable of inducing cell division in nearby tissue, a claim later\n      extended by Vlail Kaznacheyev\u2019s Soviet-era experiments proposing that this radiation could\n      transmit not only mitogenic signals but disease states and even a form of biological information\n      between physically separated, optically coupled cell cultures. This paper distinguishes the now\n      well-established, much more modest phenomenon of ultra-weak biophoton emission, a genuine\n      and independently confirmed byproduct of cellular metabolic oxidative processes, from the spe-\n      cific mitogenetic and information-transfer claims built on top of it, arguing that the original\n      mitogenetic radiation experiments were never independently replicated to a standard ruling out\n      chemical rather than radiative signal transmission between cultures, and that Kaznacheyev\u2019s\n      later \u201dmirror cytopathic effect\u201d experiments, in particular, suffer from a documented and spe-\n      cific chemical volatile-compound confound that fully accounts for the reported transmission\n      without requiring any exotic radiative or informational mechanism.\n\n\n1   Introduction\nAlexander Gurwitsch reported in 1923 that onion root tip cells actively undergoing division could\ninduce division in a separate, physically isolated but optically coupled group of root tip cells,\nproposing that a weak ultraviolet emission, mitogenetic radiation, carried a division-inducing signal\nacross the optical coupling. This work, largely set aside in Western biology after inconsistent\nreplication attempts through the mid-twentieth century, was extended in the Soviet Union by\nVlail Kaznacheyev and colleagues from the 1960s onward, whose experiments reported that quartz-\nseparated cell cultures could transmit not just mitogenic effects but a \u201dcytopathic mirror effect,\u201d\nin which damage or infection induced in one culture appeared to be reproduced in an adjacent,\noptically coupled but physically isolated culture, interpreted as evidence of a biological information-\ntransfer channel with implications extending, in later popular and some academic Russian-language\nliterature, toward broader claims about consciousness, healing, and subtle energy fields.\n\n\n2   What Is Actually Well Established\nUltra-weak photon emission from living cells, now more commonly called biophoton emission, is\na genuine and independently confirmed phenomenon, arising from oxidative metabolic processes,\nparticularly reactions involving reactive oxygen species, that occasionally produce electronically\nexcited molecules which relax by emitting a photon, typically at rates of a few to a few hundred\nphotons per second per square centimeter of tissue, several orders of magnitude weaker than or-\ndinary bioluminescence and requiring highly sensitive photomultiplier equipment to detect at all.\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:38-03\nModDate:         2026-08-29T14:07:38-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28206 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140738-03'00'\nModDate:         D:20260829140738-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28206 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

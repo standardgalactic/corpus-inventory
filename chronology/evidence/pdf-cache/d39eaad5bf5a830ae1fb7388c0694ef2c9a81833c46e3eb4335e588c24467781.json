@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d39eaad5bf5a830ae1fb7388c0694ef2c9a81833c46e3eb4335e588c24467781",
+  "size_bytes": 77277,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.09.12:1218",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-09-12T12:18:11Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250912121811-00'00'",
+  "raw_modification_date": null,
+  "pages": "5",
+  "first_page_text": " Memory as Generative Influence: Unifying Cognition,\n Cosmology, and Spectroscopy Through Autoregressive\n                      Dynamics\n                                            Flyxion\n\n                                       September 2025\n\n\nAbstract                                               with continuous influences (attention, entropy\n                                                       flows, equilibria).\nThis paper advances the thesis that memory\nis not a system of episodic storage but a pro-\n                                                       1.2   Description\ncess of generative influence, where past states\nexert weighted, continuous effects on future           We propose memory as generative influ-\nconfigurations without requiring discrete re-          ence, where past states shape future ones via\ntrieval. Drawing on cognitive science (?), cos-        weighted, non-Markovian dynamics. This uni-\nmology (?), and spectroscopy (?), we demon-            fies cognitive autoregression (?), RSVP cosmol-\nstrate that non-Markovian autoregression pro-          ogy (?), and thermodynamic spectroscopy (?),\nvides a unifying framework for understand-             replacing modal storage with recursive gener-\ning these domains. Anchored in the Rapid               ation.\nSerial Visual Presentation (RSVP) paradigm\nreinterpreted cosmologically, Barenholtz\u2019s au-\ntoregressive cognition (?), and Cecilia Payne-         1.3   Explanation\nGaposchkin\u2019s thermodynamic spectroscopy (?),\n                                                       Mischaracterizing memory as storage leads to\nwe argue that cognition, galaxy formation, and\n                                                       flawed models: cognitive buffers fail to explain\nspectral features exemplify history-dependent\n                                                       amnesia (?); primordial spins miss dynami-\ndynamics. Contributions include a novel en-\n                                                       cal quenching (?); static compositions obscure\ntropic damping model for little red dots (LRDs),\n                                                       entropy-driven spectra (?). Non-Markovian au-\ndiscriminative predictions against \u039bCDM mod-\n                                                       toregression resolves these, explaining phe-\nels (?), and extensions to cognitive pathol-\n                                                       nomena like working-memory span, LRD com-\nogy and enhancement. Predictions encom-\n                                                       pactness, and Balmer breaks.\npass halo-spin decoupling, filament entropy\nalignment, and spectral-entropy correlations,\ntestable with JWST (?) and neuroimaging.               1.4   Mathematical Formalisms\n                                                       A non-Markovian process is:\n1     Introduction: Memory as a                                 xt = f (xt\u22121 , xt\u22122 , . . . ; \u03b8) + \u03f5t ,   (1)\n      Universal Problem\n                                                       where f encodes historical influences, \u03b8 param-\n                                                       eters, and \u03f5t noise, contrasting Markovian mod-\n1.1   Background                                       els (?).\nMemory underpins human cognition, cosmic\nevolution, and spectroscopic analysis. In cog-\nnitive science, memory is traditionally mod-\n                                                2 Modal Memory and Its Dis-\neled as storage and retrieval (?), a metaphor        contents\nmirrored in cosmology where initial conditions\n\u201dstore\u201d structure outcomes (?). Spectroscopy, 2.1 Background\nfollowing Payne-Gaposchkin (?), treats spectral\nlines as reflections of thermodynamic histo- The Atkinson-Shiffrin (1968) model posits sen-\nries. These fields share a challenge: recon- sory, short-term (STM), and long-term mem-\nciling discrete events (episodes, halos, lines) ory (LTM) stores (?). It shaped research on se-\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.09.12:1218\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-09-12T12:18:11Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       77277 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.09.12:1218\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250912121811-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       77277 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

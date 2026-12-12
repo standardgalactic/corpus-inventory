@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fcb2060a3938cd2463225e82960cebfcaeb52abb50d116cad348a0999c29d69b",
+  "size_bytes": 143360,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-25T00:32:07-03",
+  "modification_date": "2026-06-25T00:32:07-03",
+  "raw_creation_date": "D:20260625003207-03'00'",
+  "raw_modification_date": "D:20260625003207-03'00'",
+  "pages": "25",
+  "first_page_text": "          Observability Is Restorability\nRestorable Distinctions and the Geometry of Perceptual Access\n\n                                    Flyxion\n                             Independent Researcher\n\n\n                                  June 25, 2026\n\n\n\n                                    Abstract\n\n  Standard theories of observation treat the observer as a receiver: a system\n  that acquires, records, or represents information from an external world.\n  This paper proposes an alternative foundation. A distinction that cannot\n  be restored after perturbation is operationally indistinguishable from a dis-\n  tinction that never existed. Observation therefore depends not on recep-\n  tion but on restorability. We introduce a pre-theoretic notion of stable ob-\n  servability and prove that it coincides exactly with finite-cost restorability\n  under admissible perturbation\u2014making the title thesis a theorem rather\n  than a definition. An observer is then defined as a repair process whose\n  distinction space is induced by its repair repertoire, and the algebra of re-\n  pair spaces is developed: monotonicity, repair equivalence, subadditivity,\n  the interference functional, the repair pseudometric, and the Reachability\u2013\n  Restorability inclusion. The boundary of the observer-relative admissibil-\n  ity manifold \ud835\udc9c\ud835\udc42 is characterised as the divergence locus of minimal repair\n  cost \ud835\udc36\ud835\udc45 \u2014the Repair Boundary Theorem, grounded in a lemma on lower\n  semi-continuity of repair cost. Applications are developed for blindsight\n  and perceptual filling-in, quantum measurement as repair-or-collapse, and\n  institutional observers. The framework unifies distinction theory, the ad-\n  missibility program, and repair-theoretic accounts of memory and under-\n  standing into a single foundational identification.\n\n\n\n\n                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-25T00:32:07-03\nModDate:         2026-06-25T00:32:07-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       143360 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260625003207-03'00'\nModDate:         D:20260625003207-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       143360 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

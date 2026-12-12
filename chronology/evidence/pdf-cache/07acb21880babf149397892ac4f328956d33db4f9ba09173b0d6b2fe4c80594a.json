@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "07acb21880babf149397892ac4f328956d33db4f9ba09173b0d6b2fe4c80594a",
+  "size_bytes": 46001,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-12-11T14:01:06-04",
+  "modification_date": null,
+  "raw_creation_date": "D:20261211140106-04'00'",
+  "raw_modification_date": null,
+  "pages": "4",
+  "first_page_text": "         The Accounting Traps Secretly Driving Modern Waste\n                  Five Insights from the Catalogue of Purple People Eaters\n\n\n\n\n                                          December 2026\nTech companies make it nearly impossible to replace a dead battery in a handheld device, and a\nfunctioning gadget is discarded. Commercial developers leave storefronts empty for years while\nrefusing to lower the rent. Corporate departments and government agencies spend frantically at\nthe end of the \ufb01scal year on items nobody needs. To the average observer these behaviors look like\nsenseless extravagance, corporate greed, or institutional incompetence.\nIn his December 2026 paper A Catalogue of Purple People Eaters, the independent researcher\nFlyxion argues that these absurdities are not random missteps. They are the logical output of\naccounting mechanisms that reward resource-heavy activity over sensible alternatives. The paper\no\ufb00ers a precise diagnostic, the purple people eater, named after a capstone concept in an earlier\nseries on structural waste. A purple people eater is not waste in the casual sense. It is an activity\nthat scores higher on an operative accounting instrument than a feasible alternative, carries a\nmaterially greater burden, and delivers little or no additional capability.\n\n1. Waste Is an Activity the System Rewards\nOrdinary speech labels anything expensive, grand, or frivolous as wasteful. The framework rejects\nthat usage: high expenditure, large physical scale, luxury, or destruction is not enough on its own\nto qualify an activity. To diagnose a purple people eater, an activity P is set against a feasible\nalternative A under an accounting boundary B, a valuation rule \u03bd, and a declared burden basis S0 ,\nusing three quantities.\nThroughput instrument (\u03a0T ). The governing metric or ledger that tracks activity.\nBurden (M ). The material, energy, or economic cost evaluated on the basis S0 .\nDelivered capability (C). The functional utility the activity actually provides.\nAn activity is a purple people eater relative to A when three conditions hold together:\n      \u03a0T (P ; B, \u03bd) \u2212 \u03a0T (A; B, \u03bd) > 0,    M (P ; S0 ) \u2212 M (A; S0 ) > \u00b5,   C(P ) \u2212 C(A) \u2264 \u03b5,\nwhere \u00b5 > 0 is a declared material-di\ufb00erence threshold for burden and \u03b5 \u2265 0 is the maximum\ncapability tolerance.\nIn plain terms, the accounting system rewards the choice with the heavier burden, even though\nthe delivered capability is essentially the same. If an activity burdens its sponsor without being\nrewarded, it is not a purple people eater. It is ordinary ine\ufb03ciency, and the sponsor\u2019s own accounts\npenalize it.\n     The classi\ufb01cation is easily abused, since extravagance, scale, and apparent frivolity are\n     each compatible with a genuine capability purchase.\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-12-11T14:01:06-04\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       46001 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20261211140106-04'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       46001 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

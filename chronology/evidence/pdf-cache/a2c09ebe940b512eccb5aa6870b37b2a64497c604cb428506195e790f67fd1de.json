@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a2c09ebe940b512eccb5aa6870b37b2a64497c604cb428506195e790f67fd1de",
+  "size_bytes": 290989,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-24T23:57:15-03",
+  "modification_date": "2026-06-24T23:57:15-03",
+  "raw_creation_date": "D:20260624235715-03'00'",
+  "raw_modification_date": "D:20260624235715-03'00'",
+  "pages": "112",
+  "first_page_text": "          Conservation of Ambiguity\n         Repair Budgets, Distinction Sharpness,\n   and the Geometry of Cognitive Resource Allocation\n\n                                  Flyxion\n\n                           Independent Researcher\n\n\n                                 June 2026\n\n\n\n                                 Abstract\n\n    Observability Is Restorability established that observation is possible\nonly through repair, Admissibility Before Truth showed that truth predi-\ncates are defined only over repair-stable distinctions, and The Geometry of\nReconstruction demonstrated that repair operators themselves persist only\nthrough higher-order maintenance. One question nevertheless remains unan-\nswered: how is finite repair capacity distributed across the distinctions an\nobserver seeks to preserve? This paper develops a repair-theoretic con-\nservation law showing that ambiguity is not itself the conserved quantity.\nRather, finite observers possess a conserved repair budget whose allocation\ndetermines distinction sharpness, evaluability, and the geometry of admis-\nsibility.\n    Distinction sharpness is identified with repair cost, while ambiguity emerges\nas the operational consequence of limited investment in maintaining a dis-\ntinction under perturbation. A repair budget functional combining ambi-\nguity, repair cost, and repair interference is introduced as the fundamental\nconserved quantity governing finite observers. The central Redistribution\nTheorem proves that increasing the sharpness of any distinction necessarily\nredistributes repair resources throughout the remaining distinction space\naccording to the observer\u2019s interference geometry. Local increases in pre-\ncision therefore require compensating changes elsewhere; ambiguity is not\neliminated but displaced.\n    This framework resolves several open problems left by the earlier pa-\npers. The admissibility manifold acquires a graded geometry determined\n\n\n                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-24T23:57:15-03\nModDate:         2026-06-24T23:57:15-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           112\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       290989 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260624235715-03'00'\nModDate:         D:20260624235715-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           112\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       290989 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

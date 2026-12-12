@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "18a909dbf27b46ed9bdccd7a3181277bf64e073a34aae1a24346dd0eda1aeae6",
+  "size_bytes": 459237,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Foundations of Distinction Geometry",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-23T09:28:02-03",
+  "modification_date": "2026-06-23T09:28:02-03",
+  "raw_creation_date": "D:20260623092802-03'00'",
+  "raw_modification_date": "D:20260623092802-03'00'",
+  "pages": "108",
+  "first_page_text": "Foundations of Distinction\n       Geometry\nA Unified Catalogue of the Flyxion Research Program\n\n\n                             Flyxion\n                     Independent Researcher\n\n\n\n                           June 23, 2026\n\n\n\n\n   A unified framework showing how distinctions, admissibility,\nrepair, projection, and coordination arise from a single architecture.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Foundations of Distinction Geometry\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-23T09:28:02-03\nModDate:         2026-06-23T09:28:02-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           108\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       459237 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Foundations of Distinction Geometry\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260623092802-03'00'\nModDate:         D:20260623092802-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           108\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       459237 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

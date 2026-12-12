@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a5a14466b9a95c0ae556f5d4ec9f679e16801807e353d30518ac8c52b636feb2",
+  "size_bytes": 703718,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "MiKTeX pdfTeX-1.40.25",
+  "creation_date": "2026-07-27T14:54:31+01",
+  "modification_date": "2026-07-27T14:54:31+01",
+  "raw_creation_date": "D:20260727145431+01'00'",
+  "raw_modification_date": "D:20260727145431+01'00'",
+  "pages": "31",
+  "first_page_text": "    Hyperspherical Bessel functions in CAMB: Olver mapping,\n  recurrence fallback, shifted-\u03bd, and Numerov source integration\n                Implementation note for CAMB non-flat Bessel calculations\n\n                                               June 2026\n\n\n                                                Abstract\n          This note explains how CAMB evaluates the regular hyperspherical Bessel functions (also\n      called ultraspherical Bessel functions) used in non-flat source integration. The mathematical\n      object is the curved-space radial function \u03d5\u03bdl (K, \u03c7), whose flat limit is the spherical Bessel\n      function jl (\u03bd\u03c7). The main fast point approximation is a leading-order Olver, or uniform\n      Liouville-Green, mapping: the curved radial equation is transformed into a flat spherical-\n      Bessel equation at an effective radius z(\u03c7), with a transport amplitude A(\u03c7). This makes\n      the calculation exact in the flat limit and smooth through the turning point, but it does\n      not evaluate the higher Olver correction terms. The note also compares this with earlier\n      Langer/Airy WKB and CLASS flat-rescaling approaches, explains the stable recursive\n      fallback phi_recurs and the rare open small-\u03bd fallback, the closed-space Gegenbauer Miller\n      start, how CAMB obtains nearby Bessel values by Numerov integration during source\n      integration, and how the current shifted-\u03bd shortcut is the constant-map, fastest small-\u03c7 limit\n      of the Olver expansion.\n\n\nContents\n1 What is the function and why does CAMB need it?                                                       2\n\n2 Differential equation and normalization                                                                3\n\n3 The turning point and the qualitative regimes                                                         4\n\n4 What \u201cOlver\u201d means in this calculation                                                                 5\n\n5 The flat comparison equation                                                                          6\n\n6 The Olver action map                                                                                  6\n\n7 Small-\u03c7 Olver expansion                                                                               9\n\n8 Shifted-\u03bd: the constant-map small-\u03c7 shortcut                                                          9\n\n9 Accuracy gates and approximation hierarchy                                                            11\n  9.1 What the full action-map Olver error estimate is based on . . . . . . . . . . . . .               11\n  9.2 Pointwise Bessel calls . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        12\n  9.3 Source-integration gates . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          13\n\n10 Stable recursive fallback: exact seeds, upward recurrence and Miller recur-\n   rence                                                                                       14\n   10.1 The logarithmic derivative used to start downward recurrence . . . . . . . . . . . 16\n   10.2 Closed-space Gegenbauer Miller start . . . . . . . . . . . . . . . . . . . . . . . . . 16\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        MiKTeX pdfTeX-1.40.25\nCreationDate:    2026-07-27T14:54:31+01\nModDate:         2026-07-27T14:54:31+01\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           31\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       703718 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        MiKTeX pdfTeX-1.40.25\nCreationDate:    D:20260727145431+01'00'\nModDate:         D:20260727145431+01'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           31\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       703718 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

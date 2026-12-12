@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ca7ac05c5f7758c033cfe720cc417cea4ac7a30ba9543d40ac85621af4c04453",
+  "size_bytes": 45706,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-04-19T10:42:12Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260419104212-00'00'",
+  "raw_modification_date": null,
+  "pages": "7",
+  "first_page_text": "Appendix: Upwork Solicitations                                                                   1\n\n\nAppendix A: Collected Solicitations Offering Use of Third-Party Upwork Accounts\n\n\nThis appendix reproduces, verbatim and in chronological order, a representative sample of\nunsolicited messages received via GitHub (and associated contact channels) by the author.\nEach message proposes some variant of the same scheme: a blocked or otherwise restricted\nUpwork account-holder seeks access to a third party\u2019s legitimate Upwork account, offering\nrevenue sharing in exchange. The messages are presented without editorial alteration be-\nyond light formatting for legibility. Pseudonymous contact handles and externally-supplied\nURLs have been retained as received.\n\n\n\nMessage 1\n\n\nFrom: Roman                                                                     Date: 2026-04-18\n\n   Thank you for your reply.\n   I would like to discuss the possibility of collaboration with you. I have primarily been\n   active on the Upwork platform. Recently, I have been unable to use my Upwork plat-\n   form due to an issue. Therefore, if you possess or can create Upwork platforms, we can\n   collaborate to acquire projects together. I have extensive technical experience with any\n   task, so I can handle it. You can secure the project, and I will take full responsibility\n   for its execution.\n   I can also technically assist you in getting a job at a company. Once you get hired, I will\n   help you with all the work tasks. Alternatively, if you grant me access to the platform\n   via AnyDesk, I can manage the platform securely. Upon acquiring and completing the\n   project, I will give you 20\u201350% of the earnings.\n   I am looking forward to hearing from you.\n\n   You can set the schedules here. https://calendar.app.google/wgk8Zw1ZExEJKAR76\n   You can also reach me on Telegram: @jareddmartin\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-04-19T10:42:12Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       45706 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260419104212-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       45706 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

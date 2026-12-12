@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9f8b22b6645dbf60639c2f7d9d5d22ee1037d020dd1d556bc3e04452419b61dc",
+  "size_bytes": 113246,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-10-20T09:23:58Z",
+  "modification_date": "2025-10-20T09:23:58Z",
+  "raw_creation_date": "D:20251020092358Z",
+  "raw_modification_date": "D:20251020092358Z",
+  "pages": "10",
+  "first_page_text": "          Simulated Danger: The Ontogenetic\n                                Function of Fear\n\n                                              Flyxion\n\n                                          October 2025\n\n\n                                              Abstract\n\n           This essay reconstructs fear as the entropic gradient of learning. Drawing upon\n\n        the frameworks of the Ontogenetic Parade, Prioritizing Shoggoths, and the Rela-\n\n        tivistic Scalar\u2013Vector Plenum (RSVP), it argues that the monotonic mastery of\n\n        childhood fears functions as an inoculation against surprise\u2014and therefore against\n\n        learning itself. Play emerges as a corrective simulation of danger: a recursive rein-\n\n        troduction of uncertainty that sustains ontogenetic and cultural growth. Across\n\n        psychological, architectural, and cosmological levels, fear acts not as an error to be\n\n        minimized but as a necessary oscillation between coherence and entropy.\n\n\n\n1       Introduction\n\nThe developmental literature has long noted that human fears appear in an ordered se-\nquence and yield to graded exposure. Isaac Marks framed this sequence as the Ontogenetic\nParade, a phylo- and ontogenetically tuned ordering of anxieties (darkness, separation,\nanimals, strangers, injury) mastered through controlled confrontation.1 In parallel, con-\ntemporary theories of predictive processing treat learning as a regulated dance between\n    1\n    The term Ontogenetic Parade originates with Isaac Marks in behavioral exposure theory (6; 7). In\nthis essay, the concept is generalized from a specific hierarchy of fear stimuli to a recursive model of\nlearning itself, wherein cognition repeatedly exposes itself to bounded uncertainty, stabilizes through\nhabituation and play, and reorganizes coherence across levels of the plenum.\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-10-20T09:23:58Z\nModDate:         2025-10-20T09:23:58Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       113246 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251020092358Z\nModDate:         D:20251020092358Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       113246 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

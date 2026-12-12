@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "78617f3f8248c689f09aefc17966d19064d4db90368b96af95e2b5a85b19cf01",
+  "size_bytes": 311989,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-06T02:41:02-04",
+  "modification_date": "2026-11-06T02:41:02-04",
+  "raw_creation_date": "D:20261106024102-04'00'",
+  "raw_modification_date": "D:20261106024102-04'00'",
+  "pages": "15",
+  "first_page_text": "                       Differential Calculus for Datatypes\n                                            Flyxion\n                                     Independent Researcher\n\n                                          November 2026\n\n\n                                              Abstract\n          Differentiating a datatype describes the information needed to replace a selected oc-\n      currence while preserving its surroundings. The argument begins with a pair, derives the\n      representation for a list, and uses containers to explain why the same construction works\n      across a broad class of datatypes. A final development applies the zipper to expression\n      syntax with variable binding, where reconstruction, scope, and typing are shown to be three\n      separate layers of information. The mathematical construction is kept distinct from the\n      editing operations it makes possible, and no appeal is made to rates of change or limits.\n\n\nSummary of Results and Scope\nThroughout, \u223c = denotes isomorphism of types, a prime denotes the formal derivative with\nrespect to X, \u2202Z denotes the formal derivative with respect to a named variable Z, List(A)\ndenotes the type of finite sequences of A, and L(X) is the type of finite lists with elements of\ntype X. The essay establishes the following, each with a derivation in the body. Differentiation\nof sums, products, and compositions obeys\n\n      (F + G)0 \u223c\n               = F 0 + G0 ,      (F \u00d7 G)0 \u223c\n                                          = F 0 \u00d7 G + F \u00d7 G0 ,         (F \u25e6 G)0 \u223c\n                                                                                = F 0 (G) \u00d7 G0 .\n\nFor a least fixed point \u00b5F of a polynomial expression F (X, Z), the derivative is a local factor\npaired with a stack of steps,\n\n                         \u2202X (\u00b5F ) \u223c\n                                                                      \u0001\n                                  = (\u2202X F )[\u00b5F/Z] \u00d7 List (\u2202Z F )[\u00b5F/Z] .\n\nFor lists this gives L0 \u223c\n                        = L \u00d7 L, and repeated differentiation gives L(k) \u223c\n                                                                         = k! Lk+1 . For expression\nsyntax with variable binding, the essay separates reconstruction, scope, and typing as three\nlayers of information, and illustrates the separation with the replacement of the domain of a\ndependent function type. That separation is the organizing claim of the essay and is supported\nby a worked example, whereas the formulas above are derived.\n    The essay is an exposition, and its results are not new. The identification of the derivative\nof a regular type with its type of one-hole contexts is due to McBride, its categorical account\nto Abbott, Altenkirch, Ghani, and McBride, its implementation as a program on datatype\ncodes to Morris, Altenkirch, and McBride, and the zipper to Huet. The contribution lies in the\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-06T02:41:02-04\nModDate:         2026-11-06T02:41:02-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       311989 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261106024102-04'00'\nModDate:         D:20261106024102-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       311989 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

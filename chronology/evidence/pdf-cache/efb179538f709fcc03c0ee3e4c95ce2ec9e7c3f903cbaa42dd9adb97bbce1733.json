@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "efb179538f709fcc03c0ee3e4c95ce2ec9e7c3f903cbaa42dd9adb97bbce1733",
+  "size_bytes": 243675,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.22",
+  "creation_date": "2025-08-18T07:45:58-03",
+  "modification_date": "2025-08-18T07:45:58-03",
+  "raw_creation_date": "D:20250818074558-03'00'",
+  "raw_modification_date": "D:20250818074558-03'00'",
+  "pages": "8",
+  "first_page_text": "    Incompleteness, Null Signals, and the Cosmological\n                         Plenum\n\n                                           August 18, 2025\n\n                                                 Abstract\n         This paper explores incompleteness as a unifying principle across logic, computation, cog-\n     nition, thermodynamics, and cosmology. Beginning with Go\u0308del\u2019s incompleteness theorems,\n     it examines how formal systems are inherently limited by their inability to encompass their\n     embedding supersets. Karl Fant\u2019s null convention logic (NCL) operationalizes this in hard-\n     ware, using null states to signal incompletion, with parallels in everyday life such as learner\u2019s\n     permits and amber traffic lights. Monica Anderson\u2019s critiques of Good Old-Fashioned Artifi-\n     cial Intelligence (GOFAI) highlight similar limitations in symbolic systems, advocating for sub-\n     symbolic adaptability. Functional programming\u2019s monadic deferral of side-effects mirrors Ilya\n     Prigogine\u2019s dissipative structures, which export entropy to maintain order. The Relativistic\n     Scalar-Vector-Potential (RSVP) model reframes cosmic expansion as an entropic \u201cfalling out-\n     ward,\u201d constrained by Cosmic Microwave Background (CMB) dipole observations to disfavor\n     multiverse scenarios with varying Friedmann-Robertson-Walker-Lema\u0131\u0302tre (FRW) parameters.\n     A categorical framework, the Law of Superset Entropy, unifies these domains: order requires\n     exporting incompleteness to a superset or internalizing it via structural reorganization. The\n     synthesis posits that the cosmos, like logic and computation, is a plenum of null signals, perpet-\n     ually incomplete yet coherent within a greater whole.\n\n\n\n1   Introduction\nKurt Go\u0308del\u2019s incompleteness theorems revealed a profound limitation: any formal system suffi-\nciently expressive to encode arithmetic contains true propositions that cannot be proven within\nits axioms [Go\u0308del, 1931]. This structural feature of categoricity\u2014defining a domain excludes its\nembedding metalevel\u2014extends beyond mathematics to computation, cognition, thermodynam-\nics, and cosmology. This paper traces the theme of incompleteness across these domains, link-\ning Go\u0308del\u2019s logical insights, Karl Fant\u2019s null convention logic (NCL), Monica Anderson\u2019s critiques\nof Good Old-Fashioned Artificial Intelligence (GOFAI), functional programming\u2019s monadic struc-\ntures, Ilya Prigogine\u2019s dissipative structures, and the Relativistic Scalar-Vector-Potential (RSVP)\ncosmological model.\n    The argumentative arc progresses as follows: Section 2 establishes Go\u0308delian incompleteness\nas a foundational limit; Section 3 details NCL as its computational embodiment, with prerequi-\nsites and everyday analogues; Section 4 connects functional programming and Prigogine\u2019s en-\ntropy export; Section 5 introduces RSVP\u2019s entropic cosmology; Section 6 applies CMB dipole con-\nstraints to reject multiverse variability; Section 7 unifies these under a Law of Superset Entropy;\nand two appendices provide technical details on RSVP constraints and the \u201cfalling outward\u201d anal-\nogy. The synthesis argues that incompleteness is not a flaw but an architectural necessity, with\nnull signals ensuring continuity across domains, as exemplified by the scriptural metaphor of\nMatthew 26:29.\n\n\n2   Go\u0308delian Incompleteness and the Limits of Categories\nGo\u0308del\u2019s incompleteness theorems (1931) demonstrate that any formal system capable of encod-\ning arithmetic contains propositions that are true but unprovable within its axioms [Go\u0308del, 1931].\nThrough a process of self-reference, Go\u0308del constructs a statement that asserts its own unprovabil-\nity, which is true if and only if it is not provable, exposing the system\u2019s limits. This phenomenon,\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.22\nCreationDate:    2025-08-18T07:45:58-03\nModDate:         2025-08-18T07:45:58-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       243675 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.22\nCreationDate:    D:20250818074558-03'00'\nModDate:         D:20250818074558-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       243675 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

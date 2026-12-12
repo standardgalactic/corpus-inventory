@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6334d77c4a796d1560d9454becdff9e334ebaef2e3aadc97b2740c154c4b342c",
+  "size_bytes": 29613,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:09-03",
+  "modification_date": "2026-08-29T14:07:09-03",
+  "raw_creation_date": "D:20260829140709-03'00'",
+  "raw_modification_date": "D:20260829140709-03'00'",
+  "pages": "3",
+  "first_page_text": "    A Single Author\u2019s Sources Are Not a Documentary Record: Die\n                  Glocke and the Nazi Bell Legend\n                                                 Flyxion\n                                          Independent Researcher\n\n\n                                                  Abstract\n          The \u201dNazi Bell,\u201d or Die Glocke, legend describes a purported secret German wartime de-\n      vice, bell-shaped and containing rapidly rotating cylinders of mercury or an unspecified exotic\n      substance, claimed to have produced antigravity effects, time distortion, and severe radiation-\n      like injuries to nearby personnel and test animals, entering public circulation almost entirely\n      through the work of a single author, Polish journalist Igor Witkowski, and later popularized by\n      Nick Cook\u2019s 2001 book. This paper argues that Witkowski\u2019s account rests on claimed access to\n      interrogation transcripts and documents he has stated he saw but did not retain copies of and\n      cannot produce for independent verification, that no other independent historian working in the\n      extensively documented and researched field of Nazi wartime weapons and research programs,\n      including the well-studied V-weapon and nuclear research programs, has identified independent\n      corroborating documentation for the device\u2019s existence, and that the specific technical descrip-\n      tion, an antigravity or time-distorting effect from rotating mercury, has no established physical\n      mechanism and no surviving hardware, blueprint, or facility remnant that has been indepen-\n      dently authenticated as connected to the claimed program.\n\n\n1    Introduction\nThe Die Glocke legend describes a purported top-secret Nazi German research device, developed at a\nfacility in occupied Silesia under the alleged supervision of SS officer Hans Kammler, consisting of a\nbell-shaped casing containing rotating cylinders of mercury or a substance sometimes called \u201dXerum\n525,\u201d claimed to produce a field with antigravity, time-distortion, and severe biological effects on\nnearby personnel, several of whom are said in the legend to have died or suffered radiation sickness-\nlike symptoms from exposure. The claim entered public awareness principally through Polish\ninvestigative journalist Igor Witkowski\u2019s writing, beginning in the late 1990s, and was substantially\npopularized in English-language audiences through defense journalist Nick Cook\u2019s 2001 book The\nHunt for Zero Point.\n\n\n2    The Sourcing Problem at the Claim\u2019s Origin\nWitkowski has stated that his account derives substantially from Polish and Soviet-era interrogation\ntranscripts of a specific German officer, materials he has described accessing but not retaining copies\nof, and which he has not been able to produce for independent examination by other historians or\nresearchers, leaving the claim\u2019s foundational documentary basis entirely dependent on one author\u2019s\naccount of having once seen now-unavailable source material, a sourcing structure that, regardless\nof Witkowski\u2019s own sincerity, does not permit independent verification of the documents\u2019 existence,\ncontent, or authenticity by any other researcher, a specific and significant gap distinct from and\nmore severe than merely disputed interpretation of an available document.\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:09-03\nModDate:         2026-08-29T14:07:09-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       29613 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140709-03'00'\nModDate:         D:20260829140709-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       29613 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "059a2966ced1390c3be15be5766cc5f47f485888edde80392a097295696a004e",
+  "size_bytes": 67443,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-04T17:27:53-03",
+  "modification_date": "2026-09-04T17:27:53-03",
+  "raw_creation_date": "D:20260904172753-03'00'",
+  "raw_modification_date": "D:20260904172753-03'00'",
+  "pages": "9",
+  "first_page_text": "Address Before Operator: How the Physical Line Became\n                     a Grammar\n                                             Flyxion\n                                      Independent Researcher\n\n                                                2026\n\n\n                                               Abstract\n     A text editor\u2019s grammar is downstream of what its hardware makes visible. This essay traces\n     one line of that dependency from Rasmus Malling-Hansen\u2019s writing ball, whose earliest\n     prototype was built into a table with a foot pedal driving the paper carriage, through Ottmar\n     Mergenthaler\u2019s Linotype, which cast that same line as a single manufactured slug of metal,\n     through the teleprinter and into ASCII, and a second, parallel line from ed\u2019s blind command\n     language into vim\u2019s two grammars. The writing ball\u2019s single return button, which turned\n     the carriage back and stepped the paper down in one stroke, was later split into two separate\n     signals by the teleprinter and encoded as the adjacent ASCII control characters that still\n     delimit the \u201dlines\u201d every line-oriented editor operates on; Nietzsche, who owned one of the\n     machines and wrote a short verse about it, made a version of this essay\u2019s argument himself,\n     in a letter to Heinrich K\u00f6selitz, about how the instrument was shaping his prose. Between\n     the typewriter and the teleprinter, the Linotype made the line into something stronger\n     than a visible row of text: an indivisible unit of production, assembled from brass matrices\n     and cast whole, so that an error condemned an entire line rather than a single character, a\n     constraint memorialized in the nonsense string ETAOIN SHRDLU. Ed inherited a line that\n     had already been a unit of carriage movement, of cast metal, and of transmitted timing,\n     and built a language around a constraint of its own: editing without a persistent display.\n     Its single grammatical rule, address before command, sets the target first because nothing\n     else on a blind terminal can. Vim inherited ed\u2019s grammar into its Ex mode essentially\n     unchanged, address before command, while its normal-mode operators invert the order,\n     command before address, once a persistent screen makes the address available for free. The\n     claim advanced here is an interpretation of design affordance rather than a strict operational\n     necessity: vim did not choose one grammar over the other, it kept both, sorted by whether\n     the interface already supplies the location or the command still has to.\n\n\n1   Before the Grammar: What the Machine Physically Did\nBefore any of this was syntax, it was furniture. The first machine to earn the name writing ball,\ninvented by the Danish clergyman and educator Rasmus Malling-Hansen and first shown to\nthe public in 1870, was not the sleek brass hemisphere museums now display; that came later.\nIts earliest working prototype, built between 1867 and 1869, was set into a table, and a foot\npedal, not a key, drove the paper cylinder beneath the keys [9]. The production models that\nfollowed kept the pedal\u2019s job but moved it onto the machine itself: a hemisphere of over fifty\nspring-loaded typebars converged on a single printing point above a curved or cylindrical paper\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-04T17:27:53-03\nModDate:         2026-09-04T17:27:53-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       67443 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260904172753-03'00'\nModDate:         D:20260904172753-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       67443 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

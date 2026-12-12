@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f8af288c1d7f5bdef5eec6ba90127dbc6db4815e15c13a5e2b4a6cac59f12de9",
+  "size_bytes": 327418,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-15T00:19:54-04",
+  "modification_date": "2026-11-15T00:19:54-04",
+  "raw_creation_date": "D:20261115001954-04'00'",
+  "raw_modification_date": "D:20261115001954-04'00'",
+  "pages": "15",
+  "first_page_text": "              Sufficiency of Local Exchange:\nContinuation and Admissibility in Distributed Computation\n\n                                        Flyxion\n                                 Independent Researcher\n\n                                      November 2026\n\n\n                                           Abstract\n\n Agreement between locally evolving parts at the moment they exchange information is\n easily mistaken for the ability to continue together. The essay makes the difference precise\n as a relation between an exchange and a target. An exchange is sufficient for a target when\n each part\u2019s required output can be decoded from its own state, the messages it received, and\n its random inputs, and it is insufficient when two joint states give some part identical inputs\n while requiring different outputs. The same exchange can therefore be sufficient for one\n target and insufficient for another. The relation is applied to four settings. In coordinate\n formation on an amorphous computer, local coordinate systems fitted pairwise on their\n overlaps can match on every overlap and still fail to assemble, because errors accumulate\n around loops, and a defect that survives better observations must be traced either to the\n fitted model or to the space. In local gradient steps with averaging, a quadratic example\n separates two targets: a gradient correction restores the pooled fixed point for every number\n of local steps, while exact agreement with the pooled trajectory is guaranteed only through\n two. In tiled denoising, agreement on an overlap is guaranteed to persist on a core whose\n width is the overlap width minus twice the distance information travels between exchanges,\n and a shared coarse representation extends the guarantee only if the update factors through\n it. In growing-point construction, a failure erases both built structure and the state of\n the processes building it, and repair is possible exactly when the survivors determine an\n acceptable completion. The essay closes by asking what the smallest sufficient message\n or record costs for a fixed target, tolerance, and interval, and holds that the cost of an\n exchange is measured by what it carries and not by how much agreement it displays when\n it is sent.\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-15T00:19:54-04\nModDate:         2026-11-15T00:19:54-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       327418 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261115001954-04'00'\nModDate:         D:20261115001954-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       327418 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

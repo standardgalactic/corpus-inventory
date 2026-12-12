@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a87360548889fdcc1bba1b307024bf61554321dd6b8321ca883041aa75a311e8",
+  "size_bytes": 93969,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-07-12T23:43:25Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250712234325-00'00'",
+  "raw_modification_date": null,
+  "pages": "10",
+  "first_page_text": "Mathematical Structures and Applications of the RSVP\n                    Framework\n                                             Flyxion\n\n                                         July 12, 2025\n\n                                             Abstract\n          The Relativistic Scalar Vector Plenum (RSVP) framework offers a unified field-\n      theoretic approach to modeling semantic, attentional, and entropic dynamics across\n      physical and cognitive domains. By integrating scalar potential (\u03a6), vector flow (\u20d7v ),\n      and entropy (S) fields, RSVP provides a mathematical foundation for understand-\n      ing consciousness, narrative structures, and cinematic semantics through principles of\n      thermodynamics and differential geometry. This paper presents a comprehensive ex-\n      position of RSVP\u2019s mathematical structures, their theoretical implications, and their\n      applications in interdisciplinary fields, including cognitive science, narrative analysis,\n      and cinematic visualization. The accompanying Mathematical Appendix formalizes\n      these structures, offering detailed equations and computational methods for empiri-\n      cal validation, supporting applications in simulation, narrative analytics, and media\n      analysis.\n\n\n1    Introduction\nThe Relativistic Scalar Vector Plenum (RSVP) theory introduces a novel paradigm for uni-\nfying physical and cognitive phenomena through a field-theoretic framework. By modeling\nsemantic potential (\u03a6), referential flow (\u20d7v ), and interpretive entropy (S) as interacting fields\nover a spacetime domain, RSVP bridges the dynamics of physical systems (e.g., structure\nformation in cosmology) with interpretive processes (e.g., consciousness, narrative arcs).\nThis unified approach leverages principles from thermodynamics, differential geometry, and\ninformation theory to provide a mathematical language for complex emergent phenomena.\n    RSVP\u2019s significance lies in its ability to model diverse systems\u2014ranging from physical\nstructures like galaxies to cognitive processes like attention and narrative tension\u2014within a\nsingle framework. The fields \u03a6, \u20d7v , and S interact through diffusive, advective, and torsional\nmechanisms, enabling the quantification of interpretive processes in terms analogous to phys-\nical dynamics. Applications span cognitive science (e.g., modeling consciousness), narrative\nanalysis (e.g., quantifying plot tension), and cinematic visualization (e.g., reconstructing 3D\nscenes from camera motion), making RSVP a versatile tool for interdisciplinary research.\n    This document provides a detailed exploration of RSVP\u2019s mathematical structures, their\ntheoretical foundations, and their applications across cognitive science, narrative analysis,\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-07-12T23:43:25Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       93969 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250712234325-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       93969 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "819948d96b09c5702d8b9d26e72c5119127d67403f3c41c0a8cf2b835ddffdee",
+  "size_bytes": 24023,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.1, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.1",
+  "creation_date": "2026-10-04T18:04:21-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261004180421-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "             Label rule flips at q = 0.5, value rule at q = 0.3                                   Regret vs executed-path value\n       10                                                                                                    rank by expected best-in-mode gain\n                                                                                     0.25                    rank by P(mode holds the best path)\n       8                                                                             0.20\n\n\n\n\n                                                                       mean regret\n       6                                                                             0.15\ngain\n\n\n\n\n       4                                                                             0.10\n       2                                                                             0.05\n                                               expected gain of east\n       0                                       west (certain)                        0.00\n            0.0      0.2    0.4       0.6     0.8               1.0                         0.0   0.2     0.4       0.6              0.8\n                      probability east is open q                                                    reranker resolution \u03c1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.1, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.1\nCreationDate:    2026-10-04T18:04:21-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       518.4 x 201.6 pts\nPage rot:        0\nFile size:       24023 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.1, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.1\nCreationDate:    D:20261004180421-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       518.4 x 201.6 pts\nPage rot:        0\nFile size:       24023 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1154596015e23bd89e42bb226258062f1ab6f8b34527bcf34b4748abf1d791d9",
+  "size_bytes": 211104,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Distinction Reorganization and the Geometry of Understanding",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-22T19:42:15-03",
+  "modification_date": "2026-06-22T19:42:15-03",
+  "raw_creation_date": "D:20260622194215-03'00'",
+  "raw_modification_date": "D:20260622194215-03'00'",
+  "pages": "21",
+  "first_page_text": "Flyxion                           Distinction Reorganization and the Geometry of Understanding\n\n\n\n\n              Distinction Reorganization and the\n                    Geometry of Understanding\n                                        Flyxion\n\n                                          2026\n\n\n                                        Abstract\n\n      Scientific revolutions, memory reconsolidation, archive rematching, rep-\n      resentation learning, mechanistic interpretability, and ontology repair are\n      customarily treated as distinct problems belonging to different disciplines.\n      This paper argues that they are manifestations of a single underlying process:\n      the reorganization of admissible distinctions into a structure with greater\n      reachability and recoverability. The central claim is that understanding is\n      not the accumulation of descriptions but a trajectory of distinction reorga-\n      nization: a sequence of structures D0 \u2192 D1 \u2192 \u00b7 \u00b7 \u00b7 in which each transition\n      expands reachability, reduces residual density, and retroactively remaps the\n      accumulated observational archive. We introduce a formal framework \u2014\n      distinction geometry \u2014 in which distinctions are organized as dependency\n      graphs, reachability is defined via recovery operators, and residual structure\n      density \u03a6 is given both an ideal formulation (via Kolmogorov complexity)\n      and a computable operational proxy (via distance to the learned admissi-\n      bility manifold). The framework is used to formalize Kuhnian paradigm\n      change as a quantitative dynamical process (revolution = \u2206\u03a6\u0304 \u001c 0), to\n      state the World-Model Crossover and Directionality Principle as the for-\n      mal boundary between observation-centered and model-centered episte-\n      mology, to introduce the Representational Revision Principle as a guard\n      against conflating epistemological and ontological revision, and to prove the\n      Observational\u2013Interventional Separation Theorem as the formal foundation\n      for the interpretability reframing. The framework unifies six independent\n      research programs \u2014 Frozen Processes, Persistent Anomalies, Waves of Col-\n      lapse, Admissibility Geometry, Distinguishability Geometry, and RSVP \u2014\n      as cross-sections of a single geometric object.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Distinction Reorganization and the Geometry of Understanding\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-22T19:42:15-03\nModDate:         2026-06-22T19:42:15-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       211104 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Distinction Reorganization and the Geometry of Understanding\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260622194215-03'00'\nModDate:         D:20260622194215-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       211104 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

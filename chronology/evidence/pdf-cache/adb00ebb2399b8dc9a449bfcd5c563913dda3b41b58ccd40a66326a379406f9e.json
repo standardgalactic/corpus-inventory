@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "adb00ebb2399b8dc9a449bfcd5c563913dda3b41b58ccd40a66326a379406f9e",
+  "size_bytes": 1229706,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "GPL Ghostscript 10.02.1",
+  "creation_date": "2026-10-20T18:44:39-03",
+  "modification_date": "2026-10-20T18:44:39-03",
+  "raw_creation_date": "D:20261020184439-03'00'",
+  "raw_modification_date": "D:20261020184439-03'00'",
+  "pages": "26",
+  "first_page_text": "       The Vanity Press Economy: From Subsidized\n              Publication to Monetized Uselessness\n\n                                         Flyxion\n\n                                     October 2025\n\n\n                                        Abstract\n\n         This treatise examines the evolution of knowledge economies from seventeenth-\n\n     century royal vanity presses to AI-driven platforms, arguing that modern systems\n\n     monetize user-generated noise through computational seigniorage, inverting his-\n\n     torical subsidies. Integrating Mario Biagioli\u2019s historical analysis, Ed Zitron and\n\n     Cory Doctorow\u2019s platform critiques, J\u00fcrgen Schmidhuber\u2019s compression epistemol-\n\n     ogy, and the Relativistic Scalar\u2013Vector Plenum (RSVP) framework, we formalize\n\n     this shift through game-theoretic models, entropic field equations, and empirical\n\n     platform studies. We propose a Deccelerationist framework with a Compression\n\n     Commons to reward semantic novelty, penalize redundancy, and preserve agency,\n\n     addressing objections and exploring tokenized patronage as a new censorship mech-\n\n     anism.\n\n\n   Keywords: vanity press, AI economy, data compression, entropy, Deccelerationism,\nRSVP framework, platform feudalism, computational seigniorage, Kolmogorov complex-\nity, tokenized patronage\n\n\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        GPL Ghostscript 10.02.1\nCreationDate:    2026-10-20T18:44:39-03\nModDate:         2026-10-20T18:44:39-03\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       1229706 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        GPL Ghostscript 10.02.1\nCreationDate:    D:20261020184439-03'00'\nModDate:         D:20261020184439-03'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       1229706 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

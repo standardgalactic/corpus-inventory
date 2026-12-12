@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4c978c86bec7c862c39b6b42d78e01e759ef8dc9fda796f413cdd1065fa318f6",
+  "size_bytes": 69573,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": null,
+  "producer": "iLovePDF",
+  "creation_date": null,
+  "modification_date": "2025-07-02T23:51:53Z",
+  "raw_creation_date": null,
+  "raw_modification_date": "D:20250702235153Z",
+  "pages": "4",
+  "first_page_text": "      Frequently Asked Questions: RSVP Amplitwist\n                       Framework\n                                Flyxion (@galactromeda)\n                                           July 2025\n\n\n1     Introduction\nThis document addresses frequently asked questions about the RSVP Amplitwist frame-\nwork, as presented in the paper Amplitwist Cascades: Recursive Epistemic Geometry in\nCultural-Semantic Evolution. The framework models epistemic dynamics through recur-\nsive geometric transformations on a smooth n-dimensional manifold, with applications\nto linguistic evolution and AI alignment. The FAQs clarify the mathematical structure,\ninterdisciplinary connections, and potential extensions, targeting an interdisciplinary au-\ndience. Contact the author at https://x.com/galactromeda for further discussion.\n\n\n2     Frequently Asked Questions\n2.1    What is the nature of the \u201ctwist\u201d in the RSVP Amplitwist?\n       Is it algebraic (e.g., torsion, monodromy) or geometric (e.g.,\n       fiber bundle deformation)?\nThe \u201ctwist\u201d in the RSVP Amplitwist operator, defined as:\n                                        \u0012           \u0012                          \u0013\u0013\n                                                            \u20d7v (\u20d7x) \u00b7 \u2207\u03a6(\u20d7x)\n                 A(\u20d7x) = \u2225\u20d7v (\u20d7x)\u2225 \u00b7 exp i \u00b7 arccos                                  ,\n                                                      \u2225\u20d7v (\u20d7x)\u2225\u2225\u2207\u03a6(\u20d7x)\u2225 + \u03b5\n                                                                             \u0010         \u0011\n                                                                                \u20d7v \u00b7\u2207\u03a6\nis primarily geometric, arising from the phase angle \u03b8(\u20d7x) = arccos \u2225\u20d7v\u2225\u2225\u2207\u03a6\u2225+\u03b5           , which en-\ncodes a rotation in the tangent space T M of the epistemic manifold M . This twist\nresembles parallel transport curvature in a fiber bundle, where \u20d7v (conceptual veloc-\n              P \u2207\u03a6 (semantic salience gradient). Algebraically, the recursive layers\nity) aligns with\nRk (\u20d7x) = \u20d7x + kj=1 \u03f5j Tj (\u20d7x), with Tj \u2208 so(n), introduce torsion-like effects via non-Abelian\nLie bracket compositions [Ti , Tj ]. In non-simply connected manifolds, cumulative defor-\nmations may exhibit monodromy-like behavior. Thus, the twist is a geometric phase with\nalgebraic structure in higher-order recursion.\n\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Producer:        iLovePDF\nModDate:         2025-07-02T23:51:53Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       69573 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Producer:        iLovePDF\nModDate:         D:20250702235153Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       69573 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

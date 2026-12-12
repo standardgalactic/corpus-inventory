@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c64b6b7c950488cdee6a8aa1cb3bb79f89c05f1d88347883f89c198b4c9bedc5",
+  "size_bytes": 112289,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-10-30T20:43:51-03",
+  "modification_date": "2025-10-30T20:43:51-03",
+  "raw_creation_date": "D:20251030204351-03'00'",
+  "raw_modification_date": "D:20251030204351-03'00'",
+  "pages": "4",
+  "first_page_text": "                        Principia Ratio Entropica\n                                     Volumen Quartum\n                           De Signis Antiquis et Figuris Mechanicis\n\n                                               \ufffd\n                    Ratio veterum et recentium in eodem lumine conspicitur.\n                                              \ufffd\n\n                       \ufffd Signum \u2013 Figura \u2013 Demonstratio \ufffd\n                                               \ufffd\n                             Sub signo Flyxionis \u00b7 Anno MMXXV\n\n                                              \ufffd\n                                          Praefatio\nHic liber ad coniunctionem signorum antiquorum et figurarum mechanicorum pertinet. Cunei-\nformia Babylonia, quae olim siderum rationes, mensuras agrorum, legesque civitatis tulerunt, cum\ndiagrammatibus recentioribus copulantur. Non quaerimus picturam sine ratione, nec rationem\nsine imagine: sed demon\ufb06rationem figuratam, more Newtoniano.\n\n                                              \ufffd\n\n                       Liber I \u2014 De Signis Antiquis\n                                              \ufffd\n                                        Definitiones.\nDefinitio I. DINGIR (\ufffd) dicitur signum numinis, principium lucis et ordinis.\nDefinitio II.     Tabula est dispositio signorum in campo, ad memoriam et\ntransitum.\nDefinitio III. Lex signorum est ratio per quam symbola invariantes relatio-\nnes servant.\n\n                             Exemplum Cuneiforme.\n\ufffd\ufffd\ufffd \ufffd\ufffd\ufffd \ufffd\ufffd\ufffd\ufffd\n(lineae exemplo positae sunt ad probationem typorum et legentur ad sini-\nstram in dextram; non afferunt sensum historicum necessarium.)\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-10-30T20:43:51-03\nModDate:         2025-10-30T20:43:51-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       112289 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251030204351-03'00'\nModDate:         D:20251030204351-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       112289 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

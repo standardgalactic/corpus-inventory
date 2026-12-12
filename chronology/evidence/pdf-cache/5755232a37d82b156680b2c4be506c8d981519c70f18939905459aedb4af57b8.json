@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5755232a37d82b156680b2c4be506c8d981519c70f18939905459aedb4af57b8",
+  "size_bytes": 201675,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-19T20:32:41-03",
+  "modification_date": "2026-08-19T20:32:41-03",
+  "raw_creation_date": "D:20260819203241-03'00'",
+  "raw_modification_date": "D:20260819203241-03'00'",
+  "pages": "15",
+  "first_page_text": " Sparse Recursion for Holographic Steganography\n       Distributed Secret Fields Under Adaptive Computational Depth\n\n                                       Flyxion\n                                Independent Researcher\n\n                                             2026\n\n\n                                           Abstract\n\n    Conventional steganography assigns payload symbols to fixed carrier locations. This lo-\ncal accounting is fragile: cropping removes symbols outright, compression corrupts selected\ncoefficients, and an adversary can search for the statistical residue of a spatially concentrated\nembedding policy. We formalize Sparse Recursive Holographic Steganography (SRHS),\nan architecture in which a payload is first transformed into a redundant distributed field\nand then embedded through a short, adaptively selected sequence of carrier revisions. Un-\nder this construction every sufficiently informative view of the carrier carries degraded ev-\nidence about the entire payload, and no single carrier location is uniquely responsible for\na fixed payload fragment. A recurrent controller with parameters shared across steps esti-\nmates local embedding capacity, modifies only a sparse active set of carrier regions, decodes\nthe resulting intermediate carrier, and reallocates its remaining distortion budget accord-\ningly. This separates representational reach, governed by recursion depth, from parameter\ncount, which stays fixed.\n    SRHS replaces the standard one-pass map from message bits to carrier coefficients with\nthree coupled operations: holographic payload projection, sparse carrier routing, and re-\ncursive residual correction. We state the system as constrained channel coding, give explicit\nassumptions under which partial-view recovery degrades gracefully rather than failing at\nfixed boundaries, and show why recursive correction weakly dominates one-shot embed-\nding at equal distortion whenever the carrier response is uncertain in advance. We specify\na complete training objective, a decoding procedure, a three-observer threat model, and\na falsifiable experimental program with preregistered success and failure conditions. The\nclaim advanced here is deliberately narrow: distributed payload evidence combined with\nsparse adaptive revision improves the achievable robustness-detectability-distortion fron-\ntier relative to localized or uniformly dense embedding, at matched budget. It is not a claim\nthat channel capacity can be circumvented. If the stated hypotheses survive the proposed\nablations, steganographic design shifts from the placement of secret symbols toward the\nsynthesis of recoverable secret fields.\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-19T20:32:41-03\nModDate:         2026-08-19T20:32:41-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       201675 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260819203241-03'00'\nModDate:         D:20260819203241-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       201675 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

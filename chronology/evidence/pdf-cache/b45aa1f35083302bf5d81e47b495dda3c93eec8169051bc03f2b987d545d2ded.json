@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b45aa1f35083302bf5d81e47b495dda3c93eec8169051bc03f2b987d545d2ded",
+  "size_bytes": 408703,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-21T16:44:20-04",
+  "modification_date": "2025-12-21T16:44:20-04",
+  "raw_creation_date": "D:20251221164420-04'00'",
+  "raw_modification_date": "D:20251221164420-04'00'",
+  "pages": "41",
+  "first_page_text": "              Causal Mechanistic Interpretability:\n        From Inspection to Event-Historical Structures,\n Two-Channel Mediation, and Resilience in Neural and Knowledge\n                           Systems\n                                                 Flyxion\n\n                                            December 2025\n\n\n                                                Abstract\n         Recent advances in mechanistic interpretability have reframed the study of neural networks\n     around causal reasoning, progressing from descriptive inspection toward interventions, coun-\n     terfactuals, and algorithmic abstraction. However, most current approaches remain implicitly\n     state-centric, treating internal values as the sole carriers of causal influence while overlooking\n     irreversibility, history sensitivity, and regime change. This essay develops a unified causal\n     framework that distinguishes texture-nodes, which carry instantaneous values, from event-nodes,\n     which encode regime-selecting and future-constraining commitments. We formalize a two-channel\n     mediation theory separating value-level and event-level causal effects, introduce graph rewrite\n     semantics for regime change, and clarify the structural meaning of substitution failure and\n     algorithmic mixture. Finally, we extend the framework beyond neural networks to large-scale\n     knowledge systems, showing that resilience in such systems depends critically on event-level\n     structure rather than redundancy of content alone. The resulting account reconceives mechanistic\n     understanding as event-historical causal reverse engineering, preserving empirical rigor while\n     incorporating time, constraint, and irreversibility as first-class explanatory elements.\n\n\nContents\n\n1    Introduction\nThe rapid deployment of large neural networks across scientific, economic, and cultural domains has\nintensified the demand for explanations of how these systems work. Early interpretability efforts\nfocused on visualization, attribution, and pattern discovery: neurons were associated with concepts,\nattention maps were inspected for semantic alignment, and representations were probed for linear\nstructure. While informative, these approaches struggled to distinguish correlation from causation,\noften leaving unanswered whether an observed internal pattern was functionally responsible for\nbehavior or merely an epiphenomenal trace.\n    Mechanistic interpretability emerged in response to this limitation, proposing that genuine\nunderstanding requires identifying internal mechanisms whose manipulation produces predictable\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-21T16:44:20-04\nModDate:         2025-12-21T16:44:20-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           41\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       408703 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251221164420-04'00'\nModDate:         D:20251221164420-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           41\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       408703 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

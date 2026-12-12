@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f67c5ef617dcea61ea41089855dad07bb75fa14e8d2fe91586a9a04b60588701",
+  "size_bytes": 4801890,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Adobe InDesign CC 2015 (Windows)",
+  "producer": "Adobe PDF Library 15.0",
+  "creation_date": "2016-07-11T10:04:13+05:30",
+  "modification_date": "2016-07-11T10:08:40+05:30",
+  "raw_creation_date": "D:20160711100413+05'30'",
+  "raw_modification_date": "D:20160711100840+05'30'",
+  "pages": "285",
+  "first_page_text": "Statistics and Computing\n\n\n\n\nThomas Haslwanter\n\n\nAn Introduction\nto Statistics\nwith Python\nWith Applications in the Life Sciences\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Adobe InDesign CC 2015 (Windows)\nProducer:        Adobe PDF Library 15.0\nCreationDate:    2016-07-11T10:04:13+05:30\nModDate:         2016-07-11T10:08:40+05:30\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           285\nEncrypted:       no\nPage size:       439.42 x 683.15 pts\nPage rot:        0\nFile size:       4801890 bytes\nOptimized:       yes\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Adobe InDesign CC 2015 (Windows)\nProducer:        Adobe PDF Library 15.0\nCreationDate:    D:20160711100413+05'30'\nModDate:         D:20160711100840+05'30'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           285\nEncrypted:       no\nPage size:       439.42 x 683.15 pts\nPage rot:        0\nFile size:       4801890 bytes\nOptimized:       yes\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

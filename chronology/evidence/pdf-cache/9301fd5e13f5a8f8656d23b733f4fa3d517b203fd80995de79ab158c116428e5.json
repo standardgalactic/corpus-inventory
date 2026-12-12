@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9301fd5e13f5a8f8656d23b733f4fa3d517b203fd80995de79ab158c116428e5",
+  "size_bytes": 26932,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:35-03",
+  "modification_date": "2026-08-29T14:07:35-03",
+  "raw_creation_date": "D:20260829140735-03'00'",
+  "raw_modification_date": "D:20260829140735-03'00'",
+  "pages": "3",
+  "first_page_text": "        Borrowing Against a Universe That Is Not a Bank: The\n                  Woodward-Mach Effect Thruster\n                                                 Flyxion\n                                         Independent Researcher\n\n\n\n                                                 Abstract\n         The Woodward-Mach Effect thruster proposes that transient fluctuations in an oscillating\n     capacitor\u2019s rest mass, predicted from a particular application of Mach\u2019s principle to general\n     relativity, can be exploited by carefully timed internal mass acceleration to produce net thrust\n     without propellant. This paper argues that the effect, unlike most claims surveyed in this series,\n     is grounded in a legitimate and derivable theoretical starting point, but that the magnitude\n     of predicted thrust depends on an unusually aggressive reading of Mach\u2019s principle that most\n     working relativists do not accept, that measured thrust levels reported to date remain within\n     the range plausibly explained by thermal and electromagnetic interference artifacts common to\n     the testing apparatus, and that the theoretical mechanism, even taken at face value, does not\n     evade momentum conservation so much as relocate the reaction mass to the distant matter of the\n     universe, a bookkeeping move that has never been shown to license the practical, controllable\n     thrust the device claims.\n\n\n1   Introduction\nJames Woodward proposed, beginning in the 1990s, that general relativity combined with Mach\u2019s\nprinciple, the idea that inertia arises from a body\u2019s gravitational interaction with all the other\nmass-energy in the universe, predicts that a mass undergoing simultaneous acceleration and inter-\nnal energy fluctuation will experience a transient fluctuation in its own rest mass, and that this\nfluctuating mass, if oscillated at the right phase relative to a mechanical acceleration cycle, could\nproduce a net unidirectional force. Small-scale laboratory devices built on this principle, colloqui-\nally called Mach effect thrusters, have reported measured thrust on the order of micronewtons to\ntens of micronewtons in several independent laboratories, a somewhat more favorable independent-\nreplication record than most devices surveyed in this series.\n\n\n2   Why This Deserves a More Careful Treatment Than Most Entries Here\nUnlike the Dean Drive or the Searl Effect Generator, the Mach effect thruster\u2019s proposed mechanism\nfollows from an actual, if contested, derivation within general relativity rather than from an ad hoc\nappeal to unspecified subtle fields, and several of the researchers reporting positive results have\npublished in peer-reviewed venues with reasonably detailed descriptions of their test apparatus\nand error budgets. This puts the claim in a meaningfully different evidentiary category, and the\nappropriate critique is correspondingly more specific than \u201dno mechanism is proposed.\u201d\n\n\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:35-03\nModDate:         2026-08-29T14:07:35-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26932 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140735-03'00'\nModDate:         D:20260829140735-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26932 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

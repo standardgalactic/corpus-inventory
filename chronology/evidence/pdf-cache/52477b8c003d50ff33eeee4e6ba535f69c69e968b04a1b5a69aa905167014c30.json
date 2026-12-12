@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "52477b8c003d50ff33eeee4e6ba535f69c69e968b04a1b5a69aa905167014c30",
+  "size_bytes": 4852138,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "octoplect",
+  "author": "",
+  "subject": null,
+  "creator": "ocrmypdf 15.2.0+dfsg1 / Tesseract OCR-PDF 5.3.4",
+  "producer": "pikepdf 8.7.1",
+  "creation_date": "2026-06-01T23:47:31Z",
+  "modification_date": "2026-06-01T23:47:51Z",
+  "raw_creation_date": "D:20260601234731",
+  "raw_modification_date": "D:20260601234751+00'00'",
+  "pages": "15",
+  "first_page_text": "  SOME TRUTHS DON'T CHANGE.\nTHEY JUST WAIT TO BE UNDERSTOOD:\n   4\n\n\n\n\n                                               :\n                 Zi    i       oo\n        al\n\n                        S    T  H A T     H O L D   T H E\n       SE THE RULE                    N D E R  S  T A N   D T H E M . \u2014\n         QUEST I O N T H E M .      U\n                              i\n                             a3\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           octoplect\nAuthor:          \nCreator:         ocrmypdf 15.2.0+dfsg1 / Tesseract OCR-PDF 5.3.4\nProducer:        pikepdf 8.7.1\nCreationDate:    2026-06-01T23:47:31Z\nModDate:         2026-06-01T23:47:51Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       1046 x 1503 pts\nPage rot:        0\nFile size:       4852138 bytes\nOptimized:       yes\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           octoplect\nAuthor:          \nCreator:         ocrmypdf 15.2.0+dfsg1 / Tesseract OCR-PDF 5.3.4\nProducer:        pikepdf 8.7.1\nCreationDate:    D:20260601234731\nModDate:         D:20260601234751+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       1046 x 1503 pts\nPage rot:        0\nFile size:       4852138 bytes\nOptimized:       yes\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

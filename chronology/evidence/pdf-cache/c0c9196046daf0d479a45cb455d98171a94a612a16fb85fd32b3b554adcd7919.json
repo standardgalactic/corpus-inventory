@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c0c9196046daf0d479a45cb455d98171a94a612a16fb85fd32b3b554adcd7919",
+  "size_bytes": 170554,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-10-20T12:11:08Z",
+  "modification_date": "2025-10-20T12:11:08Z",
+  "raw_creation_date": "D:20251020121108Z",
+  "raw_modification_date": "D:20251020121108Z",
+  "pages": "16",
+  "first_page_text": "    Negative Utilitronium, an Economics of\n                     Universal Basic Income\n\n                                          Flyxion\n\n                                      October 2025\n\n\n                                          Abstract\n\n         This paper develops the concept of Negative Utilitronium, a theoretical eco-\n\n     nomic state in which maximal well-being arises from minimal physical and infor-\n\n     mational activity. We propose a Spatial Subsistence Allocation (SSA) system where\n\n     immobility is financially incentivized: individuals receive tiered payments propor-\n\n     tional to their confinement radius ($200 for home-bound, $100 within 1 km, $50\n\n     within 100 km). Framed within thermodynamic, cybernetic, and degrowth litera-\n\n     tures, this model treats expenditure and entropy as conjugate variables. Through\n\n     differential formalization and simulation, we show how compensated stillness min-\n\n     imizes cost spiraling, stabilizes inflation, and converges toward a steady-state ne-\n\n     gentropic economy. Negative Utilitronium is not an abolition of utility but its\n\n     inversion: pleasure as rest, agency as restraint, and motion as externality.\n\n\n\n1    Introduction: From Growth to Stillness\n\nModern economies remain tethered to the ideology of perpetual motionmeasured through\nGDP, consumption velocity, and supply-chain throughput. Yet, empirical crises ecolog-\nical overshoot, inflationary bubbles, and psychosocial exhaustion suggest that activity\nitself has become the principal cost center.\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-10-20T12:11:08Z\nModDate:         2025-10-20T12:11:08Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       170554 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251020121108Z\nModDate:         D:20251020121108Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       170554 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

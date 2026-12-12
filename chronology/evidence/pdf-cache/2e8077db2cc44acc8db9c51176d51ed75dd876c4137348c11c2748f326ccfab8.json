@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2e8077db2cc44acc8db9c51176d51ed75dd876c4137348c11c2748f326ccfab8",
+  "size_bytes": 414404,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-23T13:26:00Z",
+  "modification_date": "2025-12-23T13:26:00Z",
+  "raw_creation_date": "D:20251223132600Z",
+  "raw_modification_date": "D:20251223132600Z",
+  "pages": "32",
+  "first_page_text": "                       Event\u2013Historical Aggregation:\n                  Map\u2013Reduce as Commitment in Spherepop\n                                               Flyxion\n\n\n\nAbstract\nThis essay develops an event\u2013historical semantics for distributed aggregation, recasting the classical\nmap\u2013reduce paradigm as a process of irreversible commitment rather than value computation.\nWorking within the Spherepop calculus, computation is understood as a history of authorized,\nreplayable transformations whose meaning lies in the constraints they impose on future possibilities.\nMapping corresponds to the construction of local event histories that culminate in committed\nsummaries, while reduction is realized as a sequence of merge events that irreversibly bind these\nlocal commitments into a durable global object.\n     The paper introduces a formal semantics for event\u2013historical aggregation, derives algebraic\ncorrectness properties for provenance\u2013guarded reducers, and shows how associativity, commutativity,\nand idempotence emerge only after quotienting histories by authorized collapse. Refusal is treated as\na first\u2013class semantic operator, rendering invalid aggregations ontologically inadmissible rather than\nmerely erroneous. The resulting framework subsumes classical map\u2013reduce and CRDT semantics as\nspecial cases while extending them with auditability, policy enforcement, and controlled forgetting.\n\n\n1    Introduction\nMap\u2013reduce occupies a foundational role in distributed systems. Its enduring appeal lies in a simple\nabstraction: large computations can be decomposed into local mappings over shards of data and\na reduction that aggregates partial results. Correctness, scalability, and parallelism are achieved\nby requiring the reducer to satisfy algebraic properties such as associativity and, in many settings,\ncommutativity and idempotence.\n    Despite its practical success, the classical formulation of map\u2013reduce is conceptually thin.\nAggregation is treated as a function from values to values, and the identity of the result is exhausted\nby its final numerical or symbolic content. Provenance, policy constraints, and correctness conditions\nbeyond pure algebra are relegated to informal assumptions or external mechanisms.\n    This paper argues that this value\u2013centric framing obscures what aggregation actually does\nin practice. Real distributed aggregation is not merely the calculation of a number; it is the\nconstruction of a durable commitment about which inputs have been accepted, which combinations\nare permitted, and which alternatives have been ruled out. These commitments persist across time,\nshape future computation, and often carry normative or policy significance.\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-23T13:26:00Z\nModDate:         2025-12-23T13:26:00Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           32\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       414404 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251223132600Z\nModDate:         D:20251223132600Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           32\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       414404 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

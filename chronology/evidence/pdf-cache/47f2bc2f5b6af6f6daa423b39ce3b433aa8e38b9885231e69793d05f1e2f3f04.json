@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "47f2bc2f5b6af6f6daa423b39ce3b433aa8e38b9885231e69793d05f1e2f3f04",
+  "size_bytes": 259872,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-30T16:42:41-03",
+  "modification_date": "2026-09-30T16:42:41-03",
+  "raw_creation_date": "D:20260930164241-03'00'",
+  "raw_modification_date": "D:20260930164241-03'00'",
+  "pages": "13",
+  "first_page_text": "         Signed Identi\u001ccations and the Obstruction Region\n                                               Flyxion\n                                       Independent Researcher\n\n                                        30 September 2026\n\n\n                                              Abstract\n     Separately maintained pages that each identify their subject with, or distinguish it from,\n     the subject of another page can be pairwise compatible and still impossible to assemble.\n     For identi\u001ccations modelled as signed binary constraints this is classical: a satisfying\n     assignment exists exactly when every cycle has an even number of negative edges (Harary's\n     balance theorem). We state that theorem in the form needed when each identi\u001ccation\n     holds only over a region of a space of units: the set of units on which the pages cannot be\n     assembled is the union, over negative simple cycles, of the intersections of the edge regions,\n     and it is itself a region. We separate what is classical from what is new. The criterion is\n     not new. Its use to localize the failure of scoped identi\u001ccation claims, the treatment of\n     distinctness under identity semantics (where the relevant condition is weak balance, not\n     balance), the generalization to parity constraints with arbitrarily many variables, and an\n     NP-completeness result for deciding whether the obstruction region is nonempty when\n     regions are boxes over many dimensions, are stated with proofs. We then show how the\n     ordinary acts of a public claim graph (an objection that stands, a declared distinction\n     between senses, or leaving the problem open) act on the region, and we state exactly\n     where the cohomological reading is valid and where it is not. The contribution is an\n     exact localization layer and its integration with an argumentative repair calculus, and\n     not a new graph theorem.\n\n\n1    Introduction\nReference works are written in modules. A page treats one topic, one tradition or one language\nedition, and its authors check it against the sources they know. When several pages discuss\na \u001cgure under a common name and each says how its \u001cgure relates to the \u001cgure discussed\non another, every pair of pages may be compatible while the collection is not. The smallest\nexample is three pages: the \u001crst identi\u001ces its \u001cgure with the second's, the second with the\nthird's, and the third distinguishes its \u001cgure from the \u001crst's. No two of these are in con\u001dict,\nand no editor of any one page is placed to notice.\n\nThe mathematics needed to state this exactly is old.          Identi\u001ccations with signs are signed\ngraphs, and the condition under which they can all hold is Harary's balance theorem [1]. Its\nswitching formulation is due to Zaslavsky [4]. Over the two-element \u001celd it is the special case\nof solvability of a linear system with two variables per equation.          The contribution of this\npaper is not in that part.\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-30T16:42:41-03\nModDate:         2026-09-30T16:42:41-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       259872 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260930164241-03'00'\nModDate:         D:20260930164241-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       259872 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

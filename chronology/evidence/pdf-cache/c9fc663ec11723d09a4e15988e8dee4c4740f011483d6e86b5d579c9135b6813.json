@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c9fc663ec11723d09a4e15988e8dee4c4740f011483d6e86b5d579c9135b6813",
+  "size_bytes": 115728,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-26T20:52:17-03",
+  "modification_date": "2026-08-26T20:52:17-03",
+  "raw_creation_date": "D:20260826205217-03'00'",
+  "raw_modification_date": "D:20260826205217-03'00'",
+  "pages": "13",
+  "first_page_text": "                     Preservation Without Collapse:\n    Distinction Holonomy, Silence, and Reorientation in\n                   Biological and Artificial Memory\n\n                                            Flyxion\n\n\n                                            Abstract\n\n        A system that preserves information must solve a structural problem: how to main-\n\n     tain a complete record without forcing that record to have compulsory consequences\n\n     for every decision. This paper synthesizes three frameworks to show how this prob-\n\n     lem admits a unified solution. Distinction holonomy, a geometric principle about\n\n     what persists across transformation, provides the conceptual foundation. Silence and\n\n     reorientation, two paired computational operations, implement the framework. The\n\n     cerebellar architecture, as recently characterized in neuroscience, demonstrates that\n\n     biological systems have already solved this problem. We conclude by deriving impli-\n\n     cations for artificial systems designed to preserve contradictory, contextually variable,\n\n     or ambiguous information.\n\n\n\n1    The Core Problem\n\nConsider a system that must preserve information across diverse contexts: a memory system\nthat retains past experiences, a learning system that maintains historical data, a judicial\nsystem that preserves precedents, or an artistic system that preserves its own prior work.\nThese systems face a fundamental tension.\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-26T20:52:17-03\nModDate:         2026-08-26T20:52:17-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       115728 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260826205217-03'00'\nModDate:         D:20260826205217-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       115728 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

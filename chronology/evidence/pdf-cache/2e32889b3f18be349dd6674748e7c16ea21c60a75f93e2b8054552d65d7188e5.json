@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2e32889b3f18be349dd6674748e7c16ea21c60a75f93e2b8054552d65d7188e5",
+  "size_bytes": 18492543,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "ABBYY FineReader",
+  "producer": "Unknown",
+  "creation_date": "2006-12-17T00:00:31+01",
+  "modification_date": "2006-12-17T00:00:31+01",
+  "raw_creation_date": "D:20061217000031+01'00'",
+  "raw_modification_date": "D:20061217000031+01'00'",
+  "pages": "362",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nAuthor:          \nCreator:         ABBYY FineReader\nProducer:        Unknown\nCreationDate:    2006-12-17T00:00:31+01\nModDate:         2006-12-17T00:00:31+01\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           362\nEncrypted:       no\nPage size:       408 x 638 pts\nPage rot:        0\nFile size:       18492543 bytes\nOptimized:       yes\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nAuthor:          \nCreator:         ABBYY FineReader\nProducer:        Unknown\nCreationDate:    D:20061217000031+01'00'\nModDate:         D:20061217000031+01'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           362\nEncrypted:       no\nPage size:       408 x 638 pts\nPage rot:        0\nFile size:       18492543 bytes\nOptimized:       yes\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b371f0d4b1c693fe5b63861ff7d04812c74085ed06d0638c7ad0236684597bf3",
+  "size_bytes": 5662241,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Order Out of Chaos",
+  "author": "Ilya Prigogine,Isabelle Stengers & Isabelle Stengers",
+  "subject": null,
+  "creator": "calibre 7.4.0",
+  "producer": "calibre 7.4.0",
+  "creation_date": "2025-08-25T15:06:58Z",
+  "modification_date": "2025-08-25T15:06:58Z",
+  "raw_creation_date": "D:20250825150658+00'00'",
+  "raw_modification_date": "D:20250825150658+00'00'",
+  "pages": "350",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Order Out of Chaos\nAuthor:          Ilya Prigogine,Isabelle Stengers & Isabelle Stengers\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    2025-08-25T15:06:58Z\nModDate:         2025-08-25T15:06:58Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           350\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       5662241 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Order Out of Chaos\nAuthor:          Ilya Prigogine,Isabelle Stengers & Isabelle Stengers\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    D:20250825150658+00'00'\nModDate:         D:20250825150658+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           350\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       5662241 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

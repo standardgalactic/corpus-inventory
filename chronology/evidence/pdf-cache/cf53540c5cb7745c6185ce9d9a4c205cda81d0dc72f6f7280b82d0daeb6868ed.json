@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "cf53540c5cb7745c6185ce9d9a4c205cda81d0dc72f6f7280b82d0daeb6868ed",
+  "size_bytes": 282094,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-07T10:03:03-04",
+  "modification_date": "2026-11-07T10:03:03-04",
+  "raw_creation_date": "D:20261107100303-04'00'",
+  "raw_modification_date": "D:20261107100303-04'00'",
+  "pages": "24",
+  "first_page_text": "    Warranted Passage: Capability, Authority, Evidence, and\n                   Commitment in Institutional Action\n                                          Flyxion\n                                   Independent Researcher\n\n                                      November 7, 2026\n\n\n                                            Abstract\n\n     This essay develops a theory of institutional failure centred on unwarranted passage be-\n     tween different kinds of judgment. Establishing a fact, possessing a capability, holding\n     authority, and undertaking a commitment are distinct achievements. Each can con-\n     tribute to the justification of another, but only through an applicable warrant whose\n     conditions have been satisfied. The central concept, relational substitution, names\n     the error of treating a result achieved under one relation as sufficient for a further\n     judgment when the connecting warrant is unavailable, inapplicable, or conditionally\n     unsatisfied. The argument proceeds through a recurring hypothetical case, a reliably\n     identified structural defect in an occupied building, and introduces a small formal vo-\n     cabulary only after the reader has met the problems it is meant to clarify. Applications\n     to science, security, organizational governance, and artificial intelligence test whether\n     the distinctions survive outside the initial setting. The essay does not claim that one\n     formal scheme settles domain-specific questions. It claims that institutions can contain\n     accurate information, competent participants, and individually valid procedures while\n     producing a decision that their combination does not warrant, and that understanding\n     this possibility requires attention to the passages between achievements.\n\n\n1    Introduction: The Sentence That Has Already Decided\nConsider an ordinary institutional statement: \u201cThe evidence establishes that we may pro-\nceed.\u201d The sentence reads as a report, yet it has already performed a considerable amount of\nwork. Evidence may establish that a building contains a dangerous defect. It may establish\nthat a particular repair would address that defect, that a named person holds relevant au-\nthority, or that a standing emergency procedure applies to the situation. These are different\nconclusions, and establishing one does not automatically establish the others. The sentence\ncompresses several determinations into a single declaration of readiness, and it does so in a\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-07T10:03:03-04\nModDate:         2026-11-07T10:03:03-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       282094 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261107100303-04'00'\nModDate:         D:20261107100303-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       282094 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

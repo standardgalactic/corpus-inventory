@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8cc59608dc9db65ee45b57596d6a1939ef3b6ed7e475ca228892e3dc95eece92",
+  "size_bytes": 65748,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-25T20:50:13-03",
+  "modification_date": "2026-08-25T20:50:13-03",
+  "raw_creation_date": "D:20260825205013-03'00'",
+  "raw_modification_date": "D:20260825205013-03'00'",
+  "pages": "5",
+  "first_page_text": "Interlude: Move, Copy, and\nClone\n\n   Opening Question\n\n   Why does assigning one value to another name sometimes invalidate\n   the first name, sometimes preserve it automatically, and sometimes\n   require an explicit method call?\n\n\n\n1. Assignment does not have one universal meaning\nConsider two assignments that look identical in shape and behave nothing\nalike.\nlet a = 5;\nlet b = a;\nprintln!(\"{a}\"); // valid\n\n\nlet a = String::from(\"signal\");\nlet b = a;\n// println!(\"{a}\"); // invalid\n\n    In the first case, writing a after the assignment is unremarkable. In the\nsecond, the compiler refuses the same syntactic move. Nothing about the\nsyntax let b = a; changed between the two examples. What changed is\nwhat the value on the right-hand side actually is: an interchangeable quan-\ntity in the first case, and a handle to an external allocation in the second.\nBefore naming the mechanisms, it is worth sitting with the phenomenon\nitself: identical code produces opposite consequences depending on what\nkind of value is being assigned.\n\n                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-25T20:50:13-03\nModDate:         2026-08-25T20:50:13-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       65748 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260825205013-03'00'\nModDate:         D:20260825205013-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       65748 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b1e408d6e65879a73b184a473a70d9fb3863f6f8b6bbfe130977a703078b5a25",
+  "size_bytes": 203980,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-07T10:02:52-04",
+  "modification_date": "2026-11-07T10:02:52-04",
+  "raw_creation_date": "D:20261107100252-04'00'",
+  "raw_modification_date": "D:20261107100252-04'00'",
+  "pages": "11",
+  "first_page_text": " Gaps That Observation Cannot Close: Distributed Relations\n                              and Institutional Facts\n                                          Flyxion\n                                   Independent Researcher\n\n                                      November 7, 2026\n\n\n                                            Abstract\n\n     Institutions and the people who design them habitually treat every shortage of knowl-\n     edge as a shortage of information, to be remedied by observing more, recording more,\n     auditing more, or asking more. This essay argues that the assumption is false for an\n     important class of cases. Not knowing a proposition and being unable to know it are\n     different conditions, and they call for different action. Some gaps are closable by an\n     actor through operations within that actor\u2019s reach. Others are structural: the propo-\n     sition concerns a relation among several parties, and either no operation available to\n     any single party can settle it, or it is not settled until the parties act. The argument\n     separates hidden, dispersed, and constitutive gaps, shows that well-known impossibility\n     results in distributed computing are structural gaps in a precise sense, and explains\n     why escalating observation is the wrong remedy where the gap is structural. It then\n     considers how action should proceed under each kind of gap, with particular attention\n     to the rationality of waiting, which is sound for closable gaps and futile for structural\n     ones. The essay does not claim that structural gaps are common in every domain. It\n     claims that the distinction must be drawn before a remedy is chosen.\n\n\n1    Introduction: Two Ways of Not Knowing\nAn officer asks whether a payment has been authorized. The question sounds like a request\nfor information, and in many cases it is: the approval exists in a file somewhere, and a\ndiligent search will find it. In other cases the same question has no such answer waiting\nto be found. The payment requires the concurrence of two signatories, one of whom has\nsigned, and the other of whom has not yet decided. The fact that the officer is asking\nabout does not exist in any file, and no further searching, however thorough, will turn it\nup, because it will not exist until the second signatory acts. The officer, the auditor, and\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-07T10:02:52-04\nModDate:         2026-11-07T10:02:52-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       203980 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261107100252-04'00'\nModDate:         D:20261107100252-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       203980 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

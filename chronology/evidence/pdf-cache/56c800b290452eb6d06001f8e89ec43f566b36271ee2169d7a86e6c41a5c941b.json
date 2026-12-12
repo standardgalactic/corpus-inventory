@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "56c800b290452eb6d06001f8e89ec43f566b36271ee2169d7a86e6c41a5c941b",
+  "size_bytes": 426264,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-30T09:23:18-03",
+  "modification_date": "2026-10-30T09:23:18-03",
+  "raw_creation_date": "D:20261030092318-03'00'",
+  "raw_modification_date": "D:20261030092318-03'00'",
+  "pages": "48",
+  "first_page_text": "     Proof Terms and Exponential Bounds on Perpetual Motion\n                                                 Flyxion\n                                          Independent Researcher\n\n                                                 October 2026\n\n\n                                                     Abstract\n      Two topics that seem to belong to different worlds are examined with one proof discipline: the claim\n      that Socrates is mortal, and the limits on cyclic work extraction from a single heat reservoir. The first\n      is a single deductive term, closed relative to its two hypotheses. The second is a theorem only relative\n      to a probabilistic model, and bounds on it are developed by four routes: counting microstates under\n      a measure-preserving dynamics, a martingale argument under explicit hypotheses, an information-\n      theoretic accounting of feedback and memory, and a dynamic programming formulation in which the\n      exponential bound is a Bellman supersolution. The routes bound different quantities under different\n      hypotheses. A computational thread, consisting of Church numerals, Fibonacci computation as\n      dynamic programming with a rolling state, functional completeness, a NAND adder, balanced\n      ternary encodings and four layers of correctness, supplies the common method of generalizing the\n      carried state, proving one step for every state and transporting along index equalities. It also shows\n      that no layer of formal correctness yields a thermodynamic bound without physical premises. A\n      closing section separates closed derivations from empirically accountable models.\n\n\n1    Introduction\nA proof assistant makes one fact about proofs unusually visible: a proof is an object, and the shape of\nthe object can make visible what the argument needed. A proof that two Fibonacci implementations\nagree, for instance, does not close by direct induction on the statement one actually wants, since the\ninduction hypothesis does not handle the successor case without an auxiliary result. The tail-recursive\nimplementation carries two accumulators, and the induction hypothesis is useless unless the starting pair\nis allowed to vary. The statement that works says that for every starting index k, running the accumulator\nfor n steps from the pair (Fk , Fk+1 ) returns Fn+k . The recursive case then applies the hypothesis at k + 1,\nrewrites the new second accumulator using commutativity of addition, and finally transports the result\nalong the arithmetic equality n + (k + 1) = (n + k) + 1. Three techniques are in play: generalization\nof the carried quantity, a one-step lemma quantified over every starting state, and transport along an\nequality of indices.\n     The sequence is catalogued as A000045 in the On-Line Encyclopedia of Integer Sequences [26],\nwith the indexing used here, and the entry\u2019s combinatorial comments show what the carried pair is\ncounting. The number Fn+2 counts the binary sequences of length n with no two consecutive zeros.\nSplitting on the first symbol, a sequence beginning with 1 is followed by any admissible sequence of\nlength n \u2212 1, and one beginning with 0 must continue with 1 and then any admissible sequence of length\nn \u2212 2, which is the recurrence. A second interpretation, credited in the entry to Emeric Deutsch, is that\nFn+1 counts the matchings of a path graph on n vertices: the last vertex is either unmatched, leaving a\n\n                                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-30T09:23:18-03\nModDate:         2026-10-30T09:23:18-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           48\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       426264 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261030092318-03'00'\nModDate:         D:20261030092318-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           48\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       426264 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

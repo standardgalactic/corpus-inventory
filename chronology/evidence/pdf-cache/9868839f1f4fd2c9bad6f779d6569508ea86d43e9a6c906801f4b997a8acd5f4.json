@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9868839f1f4fd2c9bad6f779d6569508ea86d43e9a6c906801f4b997a8acd5f4",
+  "size_bytes": 29147,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:08:09-03",
+  "modification_date": "2026-08-29T14:08:09-03",
+  "raw_creation_date": "D:20260829140809-03'00'",
+  "raw_modification_date": "D:20260829140809-03'00'",
+  "pages": "3",
+  "first_page_text": " A Vacuum With Everything In It Explains Nothing In Particular:\n         Gennady Shipov\u2019s Physical Vacuum Theory\n                                                Flyxion\n                                         Independent Researcher\n\n\n\n                                                 Abstract\n         Gennady Shipov, extending and formalizing the torsion field concept addressed elsewhere in\n     this series in connection with Anatoly Akimov, proposed a \u201dTheory of Physical Vacuum\u201d de-\n     scribing a seven-dimensional geometric structure, Ricci-flat and incorporating torsion alongside\n     curvature, from which he claimed all known physical phenomena, and a range of additionally\n     claimed antigravity and psychophysical effects, could in principle be derived. This paper argues\n     that Shipov\u2019s mathematical formalism, while genuinely more developed and more extensively\n     published than most claims surveyed in this series, has not been shown by independent theo-\n     retical physicists to reduce to or reproduce standard general relativity and the Standard Model\n     of particle physics in their well confirmed domains, a precondition any candidate unification\n     framework must satisfy, that the theory\u2019s practical application in Akimov\u2019s commercial torsion\n     generator devices inherits the same absence of independent experimental confirmation addressed\n     in the earlier torsion field entry, and that a mathematically elaborate framework capable of ac-\n     commodating an unusually broad range of claimed effects, from gravity control to biological\n     and consciousness-related phenomena, is for that very breadth harder rather than easier to test,\n     since a formalism flexible enough to fit almost any claimed result affords correspondingly little\n     power to rule any particular result out.\n\n\n1   Introduction\nGennady Shipov, a Russian theoretical physicist, developed from the 1980s a mathematical frame-\nwork describing physical reality as emerging from a higher-dimensional geometric structure he\ntermed the physical vacuum, incorporating both curvature, as in standard general relativity, and\ntorsion, the differential-geometric quantity discussed in relation to Einstein-Cartan theory in the\nearlier torsion field entry in this series, into a unified seven-dimensional formalism from which\nShipov argued both known physics and a variety of additional, more exotic effects, including the\ntorsion-field-based antigravity and information-transfer claims associated with Akimov\u2019s commer-\ncial devices, could be derived as special cases.\n\n\n2   The Formalism Is More Developed Than Most Entries in This Series,\n    Which Raises the Bar Rather Than Lowering It\nShipov\u2019s published mathematical work, unlike the informal vocabulary-borrowing common to sev-\neral other claims surveyed in this series, constitutes a genuine, internally elaborated geometric\nformalism with specific field equations and derivations, a degree of mathematical development that\nin principle makes the framework more amenable to rigorous evaluation than a purely qualitative\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:08:09-03\nModDate:         2026-08-29T14:08:09-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       29147 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140809-03'00'\nModDate:         D:20260829140809-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       29147 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

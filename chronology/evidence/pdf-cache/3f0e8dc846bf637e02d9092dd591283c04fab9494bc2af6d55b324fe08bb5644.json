@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3f0e8dc846bf637e02d9092dd591283c04fab9494bc2af6d55b324fe08bb5644",
+  "size_bytes": 1551926,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Constraint, Projection, and Reachability",
+  "author": "Flyxion",
+  "subject": "Geometric Theory of Cognition, Meaning, and Complex Systems",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-17T11:02:53Z",
+  "modification_date": "2026-06-17T11:02:53Z",
+  "raw_creation_date": "D:20260617110253Z",
+  "raw_modification_date": "D:20260617110253Z",
+  "pages": "435",
+  "first_page_text": "Constraint, Projection,\nand Reachability\nA Geometric Theory of Cognition, Meaning, and Complex Systems\n\n\n\n\nFlyxion\nIndependent Researcher\n2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Constraint, Projection, and Reachability\nSubject:         Geometric Theory of Cognition, Meaning, and Complex Systems\nKeywords:        admissibility geometry, reachability, constraint, RSVP, HYDRA, cognition, information geometry, compression\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-17T11:02:53Z\nModDate:         2026-06-17T11:02:53Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           435\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       1551926 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Constraint, Projection, and Reachability\nSubject:         Geometric Theory of Cognition, Meaning, and Complex Systems\nKeywords:        admissibility geometry, reachability, constraint, RSVP, HYDRA, cognition, information geometry, compression\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260617110253Z\nModDate:         D:20260617110253Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           435\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       1551926 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

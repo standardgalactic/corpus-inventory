@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d7f806bf7f8c914581d1444a70e165ea73bcc5a271de1f8d4fbd1abe1be55c45",
+  "size_bytes": 26697,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:06:59-03",
+  "modification_date": "2026-08-29T14:06:59-03",
+  "raw_creation_date": "D:20260829140659-03'00'",
+  "raw_modification_date": "D:20260829140659-03'00'",
+  "pages": "3",
+  "first_page_text": " A Discharge Tube Is Not a New State of Matter: The Chernetsky\n                       Plasma Generator\n                                                   Flyxion\n                                           Independent Researcher\n\n\n\n                                                   Abstract\n          Alexander Chernetsky, a Soviet-era researcher, claimed from the 1970s that a self-sustaining\n      electrical discharge in a specially configured plasma tube could produce a self-generating current\n      exceeding the energy required to initially ionize the gas, describing the effect as tapping a form of\n      \u201dfree energy\u201d latent in ionized plasma structures he termed \u201derzion\u201d plasma or ball-lightning-like\n      formations. This paper argues that self-sustaining or negative-differential-resistance discharge\n      behavior, in which a plasma tube exhibits complex, oscillating, or apparently self-driving current\n      behavior after an external circuit provides the initial ionization and sustaining bias voltage, is\n      a well documented and entirely conventional phenomenon in plasma physics and gas discharge\n      engineering, occurring in devices as mundane as neon signs and fluorescent lights, and that no\n      independently verified measurement of a Chernetsky-type device has demonstrated electrical\n      energy output exceeding total electrical energy input, including the continuously applied bias\n      voltage the claim\u2019s description of \u201dself-sustaining\u201d behavior tends to obscure.\n\n\n1   Introduction\nAlexander Chernetsky reported experiments beginning in the 1970s in which a gas discharge tube,\nconfigured with a particular electrode geometry and initial ionizing pulse, exhibited complex, self-\nsustaining oscillatory current behavior that continued after the initiating pulse, which Chernetsky\ninterpreted as evidence the plasma had entered a distinct, stable energetic configuration capable of\nsupplying more electrical energy to an external load than had been supplied to establish it, a claim\nthat circulated in Soviet-era and later post-Soviet fringe physics literature and has since been cited\nin Western free-energy compilations as an example of plasma-based over-unity technology.\n\n\n2   Self-Sustaining Discharge Behavior Is Ordinary Plasma Physics\nGas discharge tubes commonly exhibit complex nonlinear electrical behavior, including negative dif-\nferential resistance regions, current oscillation, and apparent self-sustaining current flow at reduced\napplied voltage after an initial higher-voltage ionizing breakdown, phenomena well documented and\nquantitatively explained by conventional plasma physics and gas discharge theory dating to well\nbefore Chernetsky\u2019s work, and exploited in entirely conventional devices including neon and fluo-\nrescent lighting, which similarly require a higher striking voltage to initiate the discharge and then\nsustain at a lower operating voltage, a behavior that can appear, to an observer unfamiliar with\ngas discharge physics, as though the tube has become self-powering, when in fact a continuously\napplied external bias voltage, however reduced from the initial striking voltage, remains necessary\nthroughout to sustain the discharge and supplies the energy dissipated in the plasma and delivered\nto any connected load.\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:06:59-03\nModDate:         2026-08-29T14:06:59-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26697 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140659-03'00'\nModDate:         D:20260829140659-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26697 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

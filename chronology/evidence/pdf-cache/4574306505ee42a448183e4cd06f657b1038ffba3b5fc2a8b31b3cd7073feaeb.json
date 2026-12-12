@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4574306505ee42a448183e4cd06f657b1038ffba3b5fc2a8b31b3cd7073feaeb",
+  "size_bytes": 199927,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-13T20:04:23-03",
+  "modification_date": "2026-06-13T20:04:23-03",
+  "raw_creation_date": "D:20260613200423-03'00'",
+  "raw_modification_date": "D:20260613200423-03'00'",
+  "pages": "32",
+  "first_page_text": "  Motor Phonology and Symbolic Reachability:\nKeyboards, Scripts, and the Generative Minimum\n                                    Flyxion\n\n                                   June 2026\n\n\n                                     Abstract\n\n   Keyboard layouts are conventionally understood as spatial maps: twenty-six\n   physical locations, one per letter, organized to minimize finger travel or\n   optimize frequency-weighted input. This paper argues that the conventional\n   understanding is too shallow and proposes an alternative theoretical frame-\n   work in which keyboard layouts are better understood as motor phonologies\u2014\n   structured systems that partition a continuous space of bodily movements\n   into stable symbolic categories, in a manner directly analogous to the way\n   natural languages partition acoustic or articulatory space into phonemes.\n      The argument proceeds through three connected claims. First, skilled\n   typists represent letters not primarily as spatial addresses but as motor\n   categories organized around finger identity and directional trajectory. The\n   finger is the place of articulation; the direction is the manner. Second,\n   learning a new keyboard layout is therefore not merely learning new locations\n   but acquiring a new motor phonology: carving a distinct set of contrastive\n   categories from the space of possible hand movements. Third, the design of\n   keyboard interfaces can be understood as a problem of symbolic reachability:\n   given a fixed motor vocabulary, how large and how structured can the space\n   of accessible distinctions be made?\n      These three claims are developed through an analysis of a family of\n   keyboard projects\u2014the Eight-Letter Keyboard, and a set of script-projection\n   keyboards mapping the learned QWERTY motor geometry onto Arabic,\n   Phoenician, Unicode Italic, and Standard Galactic scripts\u2014that collectively\n   instantiate a recurring design principle: preserve the generative path, change\n   the destination. The paper situates this principle within a broader the-\n   oretical framework connecting motor compression, distributed cognition,\n   and accessibility geometry, and proposes that the same question underlies\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-13T20:04:23-03\nModDate:         2026-06-13T20:04:23-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           32\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       199927 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260613200423-03'00'\nModDate:         D:20260613200423-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           32\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       199927 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

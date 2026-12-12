@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5dda497c06d9425a3aee4fd0dacf53c97771244661d0d0a5dfcd75b7661582be",
+  "size_bytes": 189904,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Collected Works",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-29T11:40:18Z",
+  "modification_date": "2026-06-29T11:40:18Z",
+  "raw_creation_date": "D:20260629114018Z",
+  "raw_modification_date": "D:20260629114018Z",
+  "pages": "103",
+  "first_page_text": "collected works\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Collected Works\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-29T11:40:18Z\nModDate:         2026-06-29T11:40:18Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           103\nEncrypted:       no\nPage size:       432 x 648 pts\nPage rot:        0\nFile size:       189904 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Collected Works\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260629114018Z\nModDate:         D:20260629114018Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           103\nEncrypted:       no\nPage size:       432 x 648 pts\nPage rot:        0\nFile size:       189904 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b22f50d334ca414ae002aab74a531a59df351d95049a375e915540cb4a2c8f64",
+  "size_bytes": 27532,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:08:03-03",
+  "modification_date": "2026-08-29T14:08:03-03",
+  "raw_creation_date": "D:20260829140803-03'00'",
+  "raw_modification_date": "D:20260829140803-03'00'",
+  "pages": "3",
+  "first_page_text": "Digital Root Is Not a Field Equation: Marko Rodin\u2019s Vortex-Based\n                      Mathematics and Coil\n                                                Flyxion\n                                        Independent Researcher\n\n\n\n                                                Abstract\n         Marko Rodin has since the 1980s promoted \u201dVortex-Based Mathematics,\u201d a numerologi-\n     cal system centered on the repeating digital root pattern of doubling sequences modulo nine,\n     and a resulting toroidal coil winding pattern, the Rodin Coil, claimed to produce anomalous\n     electromagnetic and, in some promotional contexts, energy-generating or propulsion-relevant\n     effects distinct from and superior to conventional coil windings. This paper argues that the\n     numerical pattern underlying Vortex-Based Mathematics is a well understood and mathemati-\n     cally unremarkable property of digital roots under doubling, following directly from elementary\n     modular arithmetic rather than revealing any hidden physical structure, that no independent,\n     peer-reviewed electromagnetic measurement has demonstrated a Rodin Coil producing field\n     characteristics or efficiency gains beyond what conventional toroidal winding theory already\n     predicts for a comparable geometry, and that the coil\u2019s promotional claims of energy generation\n     or propulsion relevance have not been distinguished, in any independently published measure-\n     ment, from the well understood conventional electromagnetic behavior of any similarly shaped\n     toroidal winding.\n\n\n1   Introduction\nMarko Rodin developed and has promoted since the 1980s a system he calls Vortex-Based Mathe-\nmatics, centered on the observation that the sequence of digital roots, the repeated summing of a\nnumber\u2019s digits until a single digit remains, of successive powers of two follows a specific repeating\npattern, 1, 2, 4, 8, 7, 5, cycling indefinitely, which Rodin interprets as revealing a fundamental\nunderlying vortex structure to numbers and, by extension, to physical reality, leading to a specific\ntoroidal coil winding pattern, the Rodin Coil, based on mapping this numerical sequence onto the\ncoil\u2019s winding path, claimed by Rodin and promoters to produce superior or anomalous electro-\nmagnetic properties relevant to energy generation and antigravity propulsion applications.\n\n\n2   The Numerical Pattern Is an Elementary and Unremarkable Property of\n    Modular Arithmetic\nThe specific digital root pattern Rodin identifies as significant is a direct and mathematically unre-\nmarkable consequence of doubling under modulo nine arithmetic, since digital roots are equivalent\nto values modulo nine, and the doubling sequence\u2019s repeating cycle length and specific digit pattern\nfollow immediately from standard modular arithmetic applied to powers of two, a fact discoverable\nby elementary number theory with no connection to physical vortex structures, energy fields, or\nany established physical phenomenon; comparable, similarly patterned cycles exist for digital roots\nof other simple arithmetic sequences under modulo nine and are considered elementary recreational\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:08:03-03\nModDate:         2026-08-29T14:08:03-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27532 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140803-03'00'\nModDate:         D:20260829140803-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27532 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

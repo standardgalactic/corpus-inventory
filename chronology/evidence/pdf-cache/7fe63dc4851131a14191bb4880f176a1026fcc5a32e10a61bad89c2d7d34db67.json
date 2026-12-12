@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7fe63dc4851131a14191bb4880f176a1026fcc5a32e10a61bad89c2d7d34db67",
+  "size_bytes": 344490,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-08T07:27:57-04",
+  "modification_date": "2026-11-08T07:27:57-04",
+  "raw_creation_date": "D:20261108072757-04'00'",
+  "raw_modification_date": "D:20261108072757-04'00'",
+  "pages": "15",
+  "first_page_text": "      Exact Integer Execution of a Small Transformer:\n     Specification, Conformance, and Number Formats\n                                       Flyxion\n                                Independent Researcher\n\n                                      November 2026\n\n\n                                          Abstract\nMost work on integer inference for transformers asks how much speed or memory can\nbe recovered at an acceptable loss of accuracy. This essay asks a different question of\nthe same arithmetic: whether the computation of a pretrained language model can be\nwritten as a specification so complete that independent implementations on different\nhardware must agree on every intermediate integer. The specification developed here covers\nHuggingFaceTB/SmolLM2-135M, a 30-layer decoder with 135 million parameters. Every\nstored value is an integer with a declared format, every rounding point and saturation\nis named, every nonlinear function is a table or an exact integer procedure, and every\naccumulation in a matrix product or reduction is carried out in 64-bit integers, with the\nsingle exception of the normalization total, which needs a wider integer, so that no reduction\norder can change a result. A numpy prototype defines the semantics, and a scalar C program\nand a CUDA program reproduce every recorded checkpoint exactly on the tested inputs:\nthe embedding output, the residual stream after each of the thirty blocks, and every logit,\nfor three test sets of 24, 128 and 160 tokens. The number formats were chosen from a\nmeasured activation profile, and that profile produced the most consequential finding: a\nsingle sink token per window carries a value near 20,500 in one residual channel for layers 12\nthrough 28, against a median magnitude between 1.6 and 10.9, which explains why a single\n16-bit residual scale is inadequate. Narrowing the residual stream and the flagged sites\ntogether to 16-bit per-tensor grids costs about 0.12 nats per token against the float baseline,\nnearly twenty times the entire cost of quantizing the weights to eight bits. A three-way\nablation on the same eight windows attributes about 82 percent of that excess over the\neight-bit-weight reference to the residual stream, 11 percent to the flagged sites (all of it in\nthe gated product of the feed-forward layer), and the remainder to their interaction, and\ngiving channel 507 alone its own exponent removes 99 percent of the residual\u2019s share, while\none exponent per channel, evaluated as a storage grid, removes essentially all of it. With a\n32-bit residual and 32-bit storage at flagged sites, the integer engine scores 3.1585 nats per\ntoken on eight validation windows against 3.1587 for the same eight-bit weights evaluated\nin floating point, so the integer arithmetic itself contributes almost nothing beyond the\nweight representation. The essay sets out the concepts, the evidence, and the limits of what\nagreement between implementations establishes.\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-08T07:27:57-04\nModDate:         2026-11-08T07:27:57-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       344490 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261108072757-04'00'\nModDate:         D:20261108072757-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       344490 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

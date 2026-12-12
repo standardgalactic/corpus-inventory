@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "69e0bc69c81fb9e8f6770151255c8e691594f60989776d6f0ed8c1c41afd5afc",
+  "size_bytes": 269806,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2026.10.17:1624",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-10-17T16:25:05-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20261017162505-02'00'",
+  "raw_modification_date": null,
+  "pages": "47",
+  "first_page_text": "                     BOOK 3\n\n\n\n     Two Boxes,\n     One Answer\nBoxes that sound right, and boxes that are right\n\n\n\n\n     MULTIX // HELLO\n     I am Multix. I ride along in every chapter. Watch my\n     readout: it shows what is owed, what is paid, and what\n     is only a guess.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2026.10.17:1624\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-10-17T16:25:05-02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           47\nEncrypted:       no\nPage size:       504 x 720 pts\nPage rot:        0\nFile size:       269806 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2026.10.17:1624\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20261017162505-02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           47\nEncrypted:       no\nPage size:       504 x 720 pts\nPage rot:        0\nFile size:       269806 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

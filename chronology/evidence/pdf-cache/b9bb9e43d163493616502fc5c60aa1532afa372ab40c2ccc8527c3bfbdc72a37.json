@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b9bb9e43d163493616502fc5c60aa1532afa372ab40c2ccc8527c3bfbdc72a37",
+  "size_bytes": 34424,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-10-30T20:26:31-03",
+  "modification_date": "2025-10-30T20:26:31-03",
+  "raw_creation_date": "D:20251030202631-03'00'",
+  "raw_modification_date": "D:20251030202631-03'00'",
+  "pages": "6",
+  "first_page_text": "                          Principia Ratio Entropica\n                                       Volumen Secundum\n                              De Natura Cognitionis et Legibus Vivis\n\n                                                  \ufffd\n                    Mente et mundo idem ordo; recursus unus, formae variae.\n                                             \ufffd\n\n                            \ufffd Mens \u2013 Memoria \u2013 Motus \ufffd\n                                                  \ufffd\n                              Sub signo Flyxionis \u00b7 Anno MMXXV\n\n                                                  \ufffd\n\n                                             Praefatio\nTransitio fit a cosmologia exteriori ad interiorem rationis geometriam. Mens non est umbra corporis,\nsed plenum internum, ubi temperies ordinis cum fluxu vectoriali componitur. Quod in primo\nvolumine de relaxatione universi positum est, hic de relaxatione interiori, id est de resolutione\nvinculatorum cognitionis, demonstratur. Non disiungimus naturam et intellectum: nam idem leges,\nqui mundum aequant, animum quoque formant.\n\n                                                  \ufffd\n\n\n        Liber I \u2014 De Forma Mentis et Speculo Interno\n                                                  \ufffd\n\n                                          Definitiones.\nDefinitio I. Mens dicitur plenum locale in quo signa, species, et voluntates per recursum ad\naequalitatem ordinis diriguntur.\nDefinitio II. Speculum est dispositio interior per quam formae externae in rationem convertuntur\nsine detrimento nexus.\nDefinitio III. Reflectio est regressus motus in seipsum, quo discretio in concordiam redigitur.\n\n                                            Axiomata.\nAxioma I. Nihil in mente datur quod non per transitum ab ingratis ad aequabilem rationem\nprobetur.\nAxioma II. Ubi curvatura ordinis augetur, ibi intentio fit acutior; ubi relaxatur, ibi memoria latior.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-10-30T20:26:31-03\nModDate:         2025-10-30T20:26:31-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       34424 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251030202631-03'00'\nModDate:         D:20251030202631-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       34424 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2e8b355b468ad07b616d5fb045188d3b6328dfefcf9b142f34062547ec116fec",
+  "size_bytes": 127670,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-10T18:33:43-03",
+  "modification_date": "2026-09-10T18:33:43-03",
+  "raw_creation_date": "D:20260910183343-03'00'",
+  "raw_modification_date": "D:20260910183343-03'00'",
+  "pages": "10",
+  "first_page_text": "             The Word Problem Before the Path Problem\n Underdetermined Meaning, Bounded Memory, and Corpus Selection for World-Model\n                                  Training\n\n                                              Flyxion\n                                       Independent Researcher\n\n                                           September 2026\n\n\n                                                Abstract\n          World-model training is often treated as a problem of selecting, ordering, and traversing\n      information, but those operations presuppose that the informational objects have already been\n      identified. In heterogeneous archives of notes, prompts, and conceptual fragments, the units\n      are not stable: two inscriptions may express the same structure, one inscription may activate\n      several incompatible structures, and a partially formulated phrase may deliberately preserve\n      possibilities that later processing prematurely resolves. This essay argues that world-model\n      training therefore confronts a word problem before it confronts a path problem. Authentica-\n      tion, hashing, ledgers, graph search, and bounded-context mechanisms solve important aspects\n      of custody and access, but none by itself establishes semantic identity or authorizes concep-\n      tual binding. A viable architecture must preserve underdetermination, distinguish inscription\n      identity from semantic equivalence, and treat corpus selection as an adaptive intervention on\n      a changing learner rather than traversal through a fixed graph. The argument is illustrated\n      throughout with concrete cases: a symbol-fan-out episode in which a hedge-heavy prompt was\n      distributed to several completion agents; a 1985 memory-dump cartridge that separates snap-\n      shot from commitment in hardware; a signal-processing pipeline whose peripheral clipping\n      risks discarding exactly the material most worth keeping; and analog media, telescopes and\n      the infinite canvas, that store possibility without ever forcing it to resolve.\n\n\n1   Introduction: Selection Presupposes Individuation\n\nA system that possesses more material than it can process at once must decide what to present\nto a bounded learner. The familiar vocabulary for this problem is search, retrieval, prioritization,\ncurriculum construction, or graph traversal, all of which assume that the thing being searched for,\nretrieved, prioritized, or traversed is already a well-formed node.\n    That assumption is the one this essay contests. A Markdown file is an identifiable inscription:\nit has a byte sequence, a hash, a location. Its semantic role, by contrast, may be entirely unresolved.\nA phrase in that file can be a hypothesis, an analogy, a placeholder, a cross-domain collision, an\ninstruction, a title, or simply an invitation to think further, and nothing about the file\u2019s identity as\nan inscription settles which of these it is. Before a system can optimize a path through a concep-\ntual archive, it must determine which distinctions in that archive are meaningful, which expres-\nsions may be equivalent, and which apparent meanings remain unlicensed. World-model training\ntherefore contains a word problem prior to its path problem.\n    \u201cWord problem\u201d is used here in two senses at once. Formally, it names the question of whether\ntwo expressions denote the same object under an available system of relations and transformations,\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-10T18:33:43-03\nModDate:         2026-09-10T18:33:43-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       127670 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260910183343-03'00'\nModDate:         D:20260910183343-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       127670 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "aa377d477d21b54316f4a1c9a4b125f52fe900b0e6253cc75a5e569533280ea3",
+  "size_bytes": 216789,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-21T16:44:56-04",
+  "modification_date": "2025-12-21T16:44:56-04",
+  "raw_creation_date": "D:20251221164456-04'00'",
+  "raw_modification_date": "D:20251221164456-04'00'",
+  "pages": "5",
+  "first_page_text": "                 Event-Nodes and Texture-Nodes:\n    Extending Causal Mechanistic Interpretability with Irreversible\n                            Structure\n                                                 Flyxion\n\n                                             December 2025\n\n\n                                                 Abstract\n\n         Mechanistic interpretability has increasingly converged on a causal paradigm in which neural\n     networks are analyzed through interventions, counterfactuals, and causal abstractions. While\n     this framework successfully distinguishes correlation from mechanism, it remains implicitly\n     state-centered and treats irreversibility as a contingent byproduct of information loss. This essay\n     proposes a minimal, formal extension of the causalmechanistic framework by introducing two\n     typed classes of causal nodes: texture-nodes, which carry instantaneous values, and event-nodes,\n     which record regime selections that irreversibly constrain future admissible behavior. Drawing\n     an explicit analogy to procedural material systemswhere generator selection and parameter\n     ratios play distinct roleswe develop typing rules, a generalized causal tracing method, and graph\n     rewrite semantics that preserve causal rigor while accounting for history sensitivity, structural\n     irreversibility, and algorithmic regime switching. The result is a unified account in which causal\n     abstraction remains valid, but is explicitly temporal, plural, and constraint-aware.\n\n\n1    Introduction\nRecent work in mechanistic interpretability has emphasized the necessity of causal reasoning for\nunderstanding neural networks. Interventions, rather than mere inspection, are taken as the\ncriterion for distinguishing true mechanisms from correlational artifacts. Within this paradigm,\nunderstanding a model means reverse-engineering the algorithm it implements by demonstrating\nsystematic interventional correspondence between low-level components and high-level computational\nstructure.\n    Despite its success, this framework implicitly privileges instantaneous internal states and treats\nhistory as relevant only insofar as it manifests in present activations. Irreversibility appears\nprimarily as epistemic degradation caused by noise or ablation, rather than as a constitutive feature\nof mechanism itself. As a result, several phenomenacommitment, collapse, regime switching, and\nsubstitution failureremain awkward to express within a purely state-based causal graph.\n    This essay introduces a minimal extension that resolves these limitations without abandoning\ncausal rigor. The core move is a typed distinction between two kinds of causal nodes: texture-nodes,\nwhich carry values, and event-nodes, which select generative regimes and irreversibly constrain\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-21T16:44:56-04\nModDate:         2025-12-21T16:44:56-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       216789 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251221164456-04'00'\nModDate:         D:20251221164456-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       216789 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

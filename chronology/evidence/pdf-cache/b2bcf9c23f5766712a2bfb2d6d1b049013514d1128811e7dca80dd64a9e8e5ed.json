@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b2bcf9c23f5766712a2bfb2d6d1b049013514d1128811e7dca80dd64a9e8e5ed",
+  "size_bytes": 215817,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-09T00:28:14-03",
+  "modification_date": "2026-10-09T00:28:14-03",
+  "raw_creation_date": "D:20261009002814-03'00'",
+  "raw_modification_date": "D:20261009002814-03'00'",
+  "pages": "22",
+  "first_page_text": "                                  Shared Omissions:\n          Attribution When Information Losses Interact\n\n                                           Flyxion\n                                    Independent Researcher\n\n                                           October 2026\n\n\n                                              Abstract\n     When several agents each hold part of the means of learning something that none of them\n     learned, the loss that followed cannot be divided by asking what each omission added\n     on its own, because the contributions interact. This paper takes the interaction seriously.\n     It distinguishes the incremental contribution of an omission, which is what adding the\n     corresponding investigation would have changed given a particular configuration of\n     the others, from its intrinsic contribution, which averages over configurations, and it\n     shows that the former depends on the order in which omissions are considered whenever\n     investigations are complements or substitutes. In a pipeline of stages that each preserve\n     or attenuate information, the dependence grows exponentially with the number of stages.\n     The paper then argues that neither measure is a measure of responsibility. An intrinsic\n     contribution assigns shares to agents whose omissions were excused, and an incremental\n     contribution depends on a baseline of other agents\u2019 conduct that the standard of care has\n     not fixed. It defines an attribution restricted to the agents whose omissions were deficient,\n     shows that it divides exactly the loss that deficient conduct could have avoided and leaves\n     a residual that no one answers for, and shows that the residual moves to the source of an\n     excuse when the excuse was itself produced by another agent\u2019s decision. It then shows that\n     when the baseline is taken to be the actual conduct of the others, an inefficient equilibrium\n     of mutual non-investigation contains no deficient agent, and when it is taken to be reliance\n     on the others, redundant protection contains none; and it proves that a baseline fixed by an\n     efficient assignment of roles removes both gaps. The results are illustrated by a hospital\n     case with a two-stage pipeline and a three-check defense in depth. The paper identifies\n     which of these results follow from mathematics and which parameters a standard of care\n     must supply.\n\n\n\n1   Introduction\n\nThe parent essay in this series, The Domain and Its Establishment [1], makes an agent answerable\nfor the admissible acquisition of information, and its companions apply that account to\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-09T00:28:14-03\nModDate:         2026-10-09T00:28:14-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       215817 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261009002814-03'00'\nModDate:         D:20261009002814-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       215817 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

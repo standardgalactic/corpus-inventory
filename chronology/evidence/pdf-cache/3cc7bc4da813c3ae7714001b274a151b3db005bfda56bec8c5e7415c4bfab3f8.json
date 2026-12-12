@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3cc7bc4da813c3ae7714001b274a151b3db005bfda56bec8c5e7415c4bfab3f8",
+  "size_bytes": 4930648,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "octoplect",
+  "author": "",
+  "subject": null,
+  "creator": "ocrmypdf 15.2.0+dfsg1 / Tesseract OCR-PDF 5.3.4",
+  "producer": "pikepdf 8.7.1",
+  "creation_date": "2026-06-08T21:18:00Z",
+  "modification_date": "2026-06-08T21:18:49Z",
+  "raw_creation_date": "D:20260608211800",
+  "raw_modification_date": "D:20260608211849+00'00'",
+  "pages": "15",
+  "first_page_text": "                                                                                     \u2014\u2014\n        i WORLDS        OF      :                                      Summer 2026*;\n\n\n\n\n                               THE GEOMET, RY\n    ie\n\n\n\n\n                               OF PREFERENCE\n         WHY SEARCH IS\n         REALLY NAVIGATION\nTAREE\n\n\n\n\n         HOW BOUNDARIES\n         SAVE US FROM\n         OURSELVES\n\n\n\n\n         THE INVISIBLE\n         INFRASTRUCTURE OF\n         PROGRESS\n\n\n\n\n         HIESURPRISING ORDER\n         THE                   |.   *\n                                2\n         HIDDEN IN HIGH                     :   ;\n                                        s           Random Geometric Gra\n                                                                         iphs.\n                                                    + Spectral Admissibility\n                                                    Phase Transitions of Mea\n                                                    he Geometry of Explorat\n                                                                               ion\n                                                            yf\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           octoplect\nAuthor:          \nCreator:         ocrmypdf 15.2.0+dfsg1 / Tesseract OCR-PDF 5.3.4\nProducer:        pikepdf 8.7.1\nCreationDate:    2026-06-08T21:18:00Z\nModDate:         2026-06-08T21:18:49Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       1024 x 1536 pts\nPage rot:        0\nFile size:       4930648 bytes\nOptimized:       yes\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           octoplect\nAuthor:          \nCreator:         ocrmypdf 15.2.0+dfsg1 / Tesseract OCR-PDF 5.3.4\nProducer:        pikepdf 8.7.1\nCreationDate:    D:20260608211800\nModDate:         D:20260608211849+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       1024 x 1536 pts\nPage rot:        0\nFile size:       4930648 bytes\nOptimized:       yes\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

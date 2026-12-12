@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "93e655ff468d23bd163f02dbb216d1d904ae87eeac94ff6e4def302bb04cf669",
+  "size_bytes": 841803,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Spherepop: Geometry, Cognition, and the Transparency of Computation",
+  "author": "Flyxion",
+  "subject": "Philosophy of Computation, Cognitive Science, Theoretical Computer Science",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-20T20:52:04-03",
+  "modification_date": "2026-05-20T20:52:04-03",
+  "raw_creation_date": "D:20260520205204-03'00'",
+  "raw_modification_date": "D:20260520205204-03'00'",
+  "pages": "369",
+  "first_page_text": "            Spherepop\nGeometry, Cognition, and the Transparency\n            of Computation\n\n                Flyxion\n\n                  2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Spherepop: Geometry, Cognition, and the Transparency of Computation\nSubject:         Philosophy of Computation, Cognitive Science, Theoretical Computer Science\nKeywords:        Spherepop, RSVP, constraint, topology, computation, cognition, thermodynamics\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-20T20:52:04-03\nModDate:         2026-05-20T20:52:04-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           369\nEncrypted:       no\nPage size:       468 x 684 pts\nPage rot:        0\nFile size:       841803 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Spherepop: Geometry, Cognition, and the Transparency of Computation\nSubject:         Philosophy of Computation, Cognitive Science, Theoretical Computer Science\nKeywords:        Spherepop, RSVP, constraint, topology, computation, cognition, thermodynamics\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260520205204-03'00'\nModDate:         D:20260520205204-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           369\nEncrypted:       no\nPage size:       468 x 684 pts\nPage rot:        0\nFile size:       841803 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

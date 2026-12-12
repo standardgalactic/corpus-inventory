@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "aff51be0672710b76197c2e50df20fba27162bf5f3a1f7b965484a893dd62979",
+  "size_bytes": 268984,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Visions of a Spirit-Seer: Critical Edition",
+  "author": "Flyxion (Editor)",
+  "subject": "Kant, Swedenborg, Philosophy, Critical Edition",
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-03T13:11:12Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251203131112-00'00'",
+  "raw_modification_date": null,
+  "pages": "68",
+  "first_page_text": "             V                    S         -S\n    AC              E                    M\n\n\n          Compil\u2019d, Edited, \uefa7d with Schol\uefaaly A\ueed6\uefaaatus\n                              by\n                            Fly\u217aon\n\n\n\n\n  Printed in the Old Style with Ligatures and Archaick Orthography\n           According to the Cu\ufb06oms of the La\ufb06 Century\n\n\n\n\nK\u00f6nigsberg | M DCCLXV III(Re \u2212 impress\u2019dinM odernT imes)\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Visions of a Spirit-Seer: Critical Edition\nSubject:         Kant, Swedenborg, Philosophy, Critical Edition\nAuthor:          Flyxion (Editor)\nCreator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-03T13:11:12Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           68\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       268984 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Visions of a Spirit-Seer: Critical Edition\nSubject:         Kant, Swedenborg, Philosophy, Critical Edition\nAuthor:          Flyxion (Editor)\nCreator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251203131112-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           68\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       268984 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "201222c56282ed38724869d2ea7f662e881a24436d65625123a68d5c228df0f8",
+  "size_bytes": 434631,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Programs as Histories",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-25T17:29:57-04",
+  "modification_date": "2026-11-25T17:29:57-04",
+  "raw_creation_date": "D:20261125172957-04'00'",
+  "raw_modification_date": "D:20261125172957-04'00'",
+  "pages": "138",
+  "first_page_text": "     Programs as Histories\n    Projection, Admissibility, and the\n       Geometry of Computation\nA Case Study in Ontology-Driven Language Design\n\n\n\n                    Flyxion\n               Independent Research\n\n\n\n\n                  November 2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Programs as Histories\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-25T17:29:57-04\nModDate:         2026-11-25T17:29:57-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           138\nEncrypted:       no\nPage size:       468 x 684 pts\nPage rot:        0\nFile size:       434631 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Programs as Histories\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261125172957-04'00'\nModDate:         D:20261125172957-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           138\nEncrypted:       no\nPage size:       468 x 684 pts\nPage rot:        0\nFile size:       434631 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8464c797c4f0608a82795202cbc58b7852f2114be096540449325272f449da95",
+  "size_bytes": 162032,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-09T20:50:21-03",
+  "modification_date": "2026-10-09T20:50:21-03",
+  "raw_creation_date": "D:20261009205021-03'00'",
+  "raw_modification_date": "D:20261009205021-03'00'",
+  "pages": "4",
+  "first_page_text": "     Corrections to the Washout Bound in Axial Holonomy and\n              Visibility-Weighted Coherence (draft 03)\n\n                                    Audit note prepared for Flyxion\n\n                                              9 October 2026\n\n\n                                                  Abstract\n          This note re-derives the washout inequality of draft 03 with every stochastic quantity defined,\n      sets each corrected statement beside the original, and records which results were checked ana-\n      lytically, which numerically, and which remain open. Four statements in the draft change: the\n      small-amplitude expansion of the Bessel product, the asymptotic scaling of the phase variance,\n      the definition of the correlated field in the Ising section, and the amplitude of the layer-averaged\n      order parameter. The boxed bound survives with a modified prefactor and an explicit validity\n      condition. The Ising section and the XY section are shown to describe different stochastic ob-\n      jects, and the claim that large correlation length is the coherent regime holds only for the XY\n      form. The note does not assess the observational inputs or the physical interpretation.\n\n\n1   Definitions\nLet \u03b8(\u03b7) be a stationary Gaussian field with mean \u03b8\u0304, variance \u03c3 2 and correlation \u03c1(\u2206) = e\u2212|\u2206|/\u03be . Let\nW (\u03b7) be a normalized Gaussian visibility kernel whose standard deviation is \u2206\u03b7. This choice of \u2206\u03b7\nmatters: the prefactors below change for a kernel with a different shape or with \u2206\u03b7 defined as a full\nwidth. In the XY form the accumulated rotation from emission time \u03b7 is \u03b2(\u03b7) = \u03ba0 [\u03b8(\u03b7obs ) \u2212 \u03b8(\u03b7)].\nThe observable is              Z                        Z\n                        |W| =      d\u03b7 W (\u03b7) e 2i\u03b2(\u03b7)\n                                                     =     d\u03b7 W (\u03b7) e\u22122i\u03ba0 \u03b8(\u03b7) ,\n\nbecause theR observer-end term is a phase common to all \u03b7. Write \u03b8W = W \u03b8 for the kernel average\n                                                                            R\n\nand VW = W (\u03b8 \u2212 \u03b8W )2 for the realized variance of \u03b8 inside the   RR kernel. Two different objects are\nin play. The variance of the kernel average is Var(\u03b8W ) = \u03c3 2          W \u03c1W , which rises with \u03be. The\nexpected within-kernel variance is\n                                                     ZZ\n                           2\n                 E[VW ] = \u03c3 S(\u03be/\u2206\u03b7),       S =1\u2212          W (\u03b7)W (\u03b7 0 ) \u03c1(\u03b7 \u2212 \u03b7 0 ) d\u03b7 d\u03b7 0 ,\n\nwhich falls with \u03be. Washout is controlled by the second object.\n\n\n2   Statements compared with the draft\n\n3   Derivation of the corrected bound\nExpanding e\u22122i\u03ba0 \u03b8 about the kernel average and keeping second order gives\n\n                          |W| \u2243 1 \u2212 2\u03ba20 VW ,        E|W| \u2243 1 \u2212 2\u03ba20 \u03c3 2 S(\u03be/\u2206\u03b7).\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-09T20:50:21-03\nModDate:         2026-10-09T20:50:21-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       162032 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261009205021-03'00'\nModDate:         D:20261009205021-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       162032 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

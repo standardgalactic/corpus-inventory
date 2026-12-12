@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "77689920fb5b87dd1a14145f80ecdb7dbded27f32c6cc33def7a2174c5c6afda",
+  "size_bytes": 61742,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-31T15:44:59-03",
+  "modification_date": "2026-08-31T15:44:59-03",
+  "raw_creation_date": "D:20260831154459-03'00'",
+  "raw_modification_date": "D:20260831154459-03'00'",
+  "pages": "16",
+  "first_page_text": "       SPROLL 02\nWhat Happened First?\n\n\n\n\n   order and the growing history\n\n  The Sproll Curriculum \u00b7 Cycle I: Pops\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-31T15:44:59-03\nModDate:         2026-08-31T15:44:59-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       576 x 576 pts\nPage rot:        0\nFile size:       61742 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260831154459-03'00'\nModDate:         D:20260831154459-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       576 x 576 pts\nPage rot:        0\nFile size:       61742 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

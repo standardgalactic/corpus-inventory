@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "428c4c6868f1423f833b9d8c29149806fa7c017a024328d759897a3163469ecf",
+  "size_bytes": 185598,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-02-18T08:31:05Z",
+  "modification_date": "2026-02-18T08:31:05Z",
+  "raw_creation_date": "D:20260218083105Z",
+  "raw_modification_date": "D:20260218083105Z",
+  "pages": "26",
+  "first_page_text": "                         Hallucination Is Normal:\n       A Geometric Theory of Manifold-Aligned Semantic Dynamics\n\n\n                                        Flyxion\n\n                                  February 18, 2026\n\n\n                                        Abstract\n\n    This paper develops a unified framework for semantic cognition, generative mod-\nelling, and distributed hyperstructural systems grounded in a single philosophical and\ngeometric principle: lawful structure occupies constrained submanifolds of possibility,\nand coherent inference must remain tangent to those constraints. We begin with a\nphilosophical investigation of explanation, hallucination, and the limits of prediction\nin high-dimensional spaces, arguing that successful cognition is not the modelling of\narbitrary variation but the disciplined navigation of structured manifolds embedded\nwithin vast ambient spaces of noise.\n    Contemporary socio-technical systems are organized around performance metrics,\nmanagerial abstractions, and algorithmic optimization loops that presuppose a tractable,\nfully observable space of human value. This presupposition generates pathologiesmer-\nitocratic overfitting, proxy substitution, and progressive intersubjective collapsethat\narise from the attempt to model and optimize full-dimensional noise rather than lawful,\nlow-dimensional structure.\n    From this background we derive a geometric formulation in which semantic states\ninhabit a smooth or stratified manifold and meaningful updates correspond to tangent-\nconstrained gradient flows. Cognitive iteration is modeled as Morse-theoretic descent\non semantic potentials, while contextual coherence is expressed sheaf-theoretically as\ncompatibility across overlapping domains of interpretation. These constructions are\nintegrated into an operational system model in which content graphs, embeddings, and\nfield dynamics are governed by a unified variational principle.\n    The resulting framework establishes a single invariant across philosophical, geometric,\ncategorical, and computational layers: coherent semantic evolution must avoid normal-\ndirection drift and preserve gluing constraints across contexts. Tangency and coherence\njointly define the structural conditions for epistemic stability.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-02-18T08:31:05Z\nModDate:         2026-02-18T08:31:05Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       185598 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260218083105Z\nModDate:         D:20260218083105Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       185598 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

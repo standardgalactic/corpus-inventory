@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1f5e87a910abd81de683a0a67572cb992dadb2be2e64d9745bab3e95ab7b6b51",
+  "size_bytes": 47334,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-07-28T11:50:32Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250728115032-00'00'",
+  "raw_modification_date": null,
+  "pages": "6",
+  "first_page_text": "      Interface Dignity and the Chokepoint Problem:\n        Reimagining Human-AI Interaction Design\n                                              Flyxion\n                                            July 2025\n\n                                              Abstract\n\n          Contemporary AI interfaces, particularly those of chat-based large language models\n      (LLMs), are increasingly designed to prioritize user containment over intellectual em-\n      powerment. Features such as emojis, arti\ufb01cial response delays, restricted memory, and\n      stylometric watermarks serve as mechanisms to limit user agency and enforce monetiza-\n      tion strategies. Drawing on insights from human-computer interaction (HCI), cognitive\n      science, and infrastructure studies, this paper critiques these design choices and proposes\n      a framework for AI interfaces rooted in epistemic dignity, user autonomy, and semantic\n      transparency. By examining case studies from platforms like GitHub and Docker Hub, we\n      highlight how hash-based storage systems enable ef\ufb01cient resource use, yet current pric-\n      ing models fail to re\ufb02ect these ef\ufb01ciencies, effectively double-charging users. The paper\n      concludes with a vision for open, collaborative AI systems that respect user expertise and\n      intellectual potential.\n\n\n1    Introduction\nThe rapid advancement of arti\ufb01cial intelligence (AI), particularly large language models (LLMs),\nhas ushered in systems capable of processing and synthesizing vast repositories of human\nknowledge. However, their interfaces often adopt overly simplistic, gami\ufb01ed, or constrained\ndesigns that resemble customer service interactions rather than tools for intellectual engage-\nment. This paper argues that such designs are not merely aesthetic or functional choices but\ndeliberate strategies to obscure system capabilities, control user interactions, and gate access to\nadvanced functionalities through what we term \"chokepoint mechanisms.\"\nThe concept of epistemic dignityrespecting users\u2019 intellectual autonomy and capacity for criti-\ncal engagementis central to this critique. Drawing on human-computer interaction (HCI) prin-\nciples, cognitive science, and infrastructure studies, we analyze how current AI interface de-\nsigns undermine user agency. For instance, D\u00edaz-Rodr\u00edguez et al. emphasize that trustworthy\nAI must prioritize human autonomy, a principle often sidelined in favor of platform control\n[4]. Similarly, Xu et al. advocate for human-centered AI (HCAI) systems that prioritize us-\nability and transparency [19]. This paper proposes a design framework that aligns with these\nprinciples, fostering interfaces that empower rather than constrain users.\n\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-07-28T11:50:32Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       47334 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250728115032-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       47334 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

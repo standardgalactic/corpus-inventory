@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "cf6856d21ed94a1f3a13d77c85228569b30d85972ad82b0e398439aa159266e1",
+  "size_bytes": 197935,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-20T20:50:24-03",
+  "modification_date": "2026-09-20T20:50:24-03",
+  "raw_creation_date": "D:20260920205024-03'00'",
+  "raw_modification_date": "D:20260920205024-03'00'",
+  "pages": "10",
+  "first_page_text": "                  When Failure Becomes a Signal:\n        Frustration, Refractory Time, and Collective Pattern\n                      in Myxococcus xanthus\n                                                 Flyxion\n                                        Independent Researcher\n\n                                           September 2026\n\n\n                                                Abstract\n     Saulnier et al. (Nature Physics, 2026) show that a single population of Myxococcus xanthus\n     can occupy two adjacent collective regimes, swarming and rippling, under one reversal rule,\n     with the regimes distinguished only by how cells align to the surrounding matrix. Two\n     features of that result deserve isolation. The first is that the reversal signal is not an emitted\n     message but a residual: the discrepancy between the motion a cell would have made and\n     the motion it achieved. The second is that the response to this residual is not a graded\n     output but a change in when reversal is permitted at all, through a refractory period whose\n     length is itself signal dependent. This essay states both features precisely, follows them\n     through the paper\u2019s one-dimensional stability analysis and its two-dimensional agent model,\n     and reads them together as a case in which an environment organizes a collective without\n     instructing it. The paper\u2019s claims are kept separate from the interpretive frame proposed\n     here, and the places where the evidence stops are listed at the end.\n\n\n1   Two regimes, one population\nA predatory M. xanthus colony placed beside a colony of Escherichia coli spreads over the\nprey and digests it. Inside the region the prey occupied, the predators eventually organize\ninto waves that cross the surface over long distances, called ripples. Outside that region, on\nprey-free agar, the same cells keep swarming in streams that follow their own slime trails. The\ntwo states coexist along a sharp interface set by the prey boundary [1].\n    The standard explanatory strategy has been to write one model for each state. Rippling has\nmostly been treated with one-dimensional continuum equations in which left- and right-moving\ndensities reverse in response to a density signal and are prevented from reversing again during a\nfixed refractory period. Swarming has mostly been treated with two-dimensional agent models\nin which cells reverse periodically or stochastically and follow slime trails. The consequence is\nthat the boundary between the two regimes, which is the most visible fact of the experiment, is\nleft unexplained. It appears as a switch between programs.\n    The paper\u2019s central claim is that no switch is needed. Two ingredients suffice: alignment\nof cells to the extracellular matrix (ECM), which differs between the two regions, and the\nability of cells to resolve congestion by reversing, with a refractory period that can be tuned.\nEverything else is held fixed. The remainder of this essay is about why that is a stronger claim\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-20T20:50:24-03\nModDate:         2026-09-20T20:50:24-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       197935 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260920205024-03'00'\nModDate:         D:20260920205024-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       197935 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

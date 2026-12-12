@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6116a3683e0ca680e004b5fe6acfbc98dc43d546be5ebcf30fd6b2fe90a347c0",
+  "size_bytes": 305695,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-29T05:20:40-04",
+  "modification_date": "2026-11-29T05:20:40-04",
+  "raw_creation_date": "D:20261129052040-04'00'",
+  "raw_modification_date": "D:20261129052040-04'00'",
+  "pages": "15",
+  "first_page_text": " On the Reception of the Study of Pseudo-Profound Bullshit:\nDefinitions, Elementary Results, and an Empirical Programme\n         for the Measurement of Unwarranted Disbelief\n                                           Flyxion\n                                    Independent Researcher\n\n                                       November 2026\n\n\n\n\n                                          Abstract\n\n     Pennycook and colleagues asked whether people will attribute profundity to sen-\n     tences assembled at random from impressive vocabulary, and established that\n     many will, to a degree. The present paper asks the neighbouring question of\n     whether people will attribute vacuity to sentences whose meaning lies beyond their\n     preparation, and establishes nothing whatever about this. It supplies definitions,\n     several propositions whose principal virtue is that they cannot be false, an arith-\n     metical observation concerning the original measure of discernment, explanations\n     at three levels of preparation, and an experimental programme of considerably\n     greater ambition than the evidence warrants, there being no evidence. Meaning is\n     separated from the feeling of comprehension, from correctness and from evidential\n     support, so that a verdict on one is not silently collected as a verdict on the others,\n     and suspension of judgment is admitted as a third response beside acceptance and\n     rejection. Further definitions concern verdicts which persist after their objects have\n     changed and items which are dismissed before any verdict is reached. The proposed\n     experiments vary meaning independently of accessibility, examine what instruction\n     and provenance do to judgment, ask participants to produce the defects they claim\n     to detect, and turn the instrument upon those who administer it. None of them\n     has been performed. The central hypothesis is that rejection and acceptance of\n     obscure statements can proceed from one and the same limitation. This paper\n     does not support that hypothesis. It does not test it, and it does not establish the\n     occurrence, prevalence or causes of anything it describes. The reader who finishes\n     the paper believing that it has done so has made an error which the paper would\n     be interested in studying, although it has not done so.\n\n\nKeywords: incomprehension; profundity; suspension of judgment; stimulus validity; epistemic\nclosure; research that remains to be done\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-29T05:20:40-04\nModDate:         2026-11-29T05:20:40-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       305695 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261129052040-04'00'\nModDate:         D:20261129052040-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       305695 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

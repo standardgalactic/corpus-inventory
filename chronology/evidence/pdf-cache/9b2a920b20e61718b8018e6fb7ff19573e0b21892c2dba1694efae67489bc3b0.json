@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9b2a920b20e61718b8018e6fb7ff19573e0b21892c2dba1694efae67489bc3b0",
+  "size_bytes": 226184,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-02T17:28:17Z",
+  "modification_date": "2025-12-02T17:28:17Z",
+  "raw_creation_date": "D:20251202172817Z",
+  "raw_modification_date": "D:20251202172817Z",
+  "pages": "42",
+  "first_page_text": "    Deep Learning Solvers as Lamphrodynamic\n                     Flows\n             in RSVP Field Theory\n                                            Flyxion\n\n\n                                            Abstract\n\n         Deep learning methods for solving high-dimensional dynamic economic models have\n     recently gained attention for their ability to \u201cunbend\u201d complex solution manifolds and\n     overcome the curse of dimensionality. This essay presents a unified geometric and\n     variational interpretation of Jess Fernndez-Villaverdes deep learning solvers through\n     the lens of the Relativistic Scalar Vector Plenum (RSVP) field theory. By identifying\n     value functions, policy rules, and informational structures with scalar potentials, vector\n     flows, and entropy fields in RSVP, we show that deep networks implement a lamphro-\n     dynamic smoothing flow that discovers the natural coordinate charts of the economic\n     equilibrium manifold. We derive a free-energy functional whose minimization is equiv-\n     alent to satisfying equilibrium conditions, formalize the associated gradient flow, and\n     prove equivalence theorems linking economic equilibrium with RSVP stationary field\n     configurations.\n\n\n1    Introduction\nIn recent work, Fernndez-Villaverde has argued that deep neural networks provide a power-\nful and flexible method for solving dynamic economic models, especially in high-dimensional\nsettings where traditional numerical approaches become intractable. He emphasizes the geo-\nmetric role of deep networks as machines that \u201cunbend\u201d complex high-dimensional solution\nmanifolds into simpler latent representations.\n    This geometric perspective aligns naturally with the Relativistic Scalar Vector Plenum\n(RSVP), a field-theoretic framework in which economic objects are embedded as scalar, vec-\ntor, and entropy fields living on a curved manifold. RSVP provides an intrinsic geometric\nand variational interpretation of deep learning solvers as lamphrodynamic flows\u2014curvature-\nsmoothing, entropy-reducing transformations that evolve field configurations toward equilib-\nrium.\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-02T17:28:17Z\nModDate:         2025-12-02T17:28:17Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           42\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       226184 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251202172817Z\nModDate:         D:20251202172817Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           42\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       226184 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

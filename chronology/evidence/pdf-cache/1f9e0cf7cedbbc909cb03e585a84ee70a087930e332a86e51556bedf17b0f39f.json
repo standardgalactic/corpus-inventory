@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1f9e0cf7cedbbc909cb03e585a84ee70a087930e332a86e51556bedf17b0f39f",
+  "size_bytes": 10660155,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Neuronal Dynamics From Single Neurons to Networks and Models of Cognition",
+  "author": "Wulfram Gerstner, Werner M. Kistler, Richard Naud, Liam Paninski",
+  "subject": null,
+  "creator": "Arbortext Advanced Print Publisher 9.0.223/W Unicode",
+  "producer": "Adobe Acrobat Pro 10.0.0",
+  "creation_date": "2014-11-20T23:31:38Z",
+  "modification_date": "2014-11-20T23:45:56Z",
+  "raw_creation_date": "D:20141120233138Z",
+  "raw_modification_date": "D:20141120234556Z",
+  "pages": "590",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Neuronal Dynamics From Single Neurons to Networks and Models of Cognition\nKeywords:        Online ISBN: 9781107447615 \nHardback ISBN: 9781107060838\nPaperback ISBN: 9781107635197\nAuthor:          Wulfram Gerstner, Werner M. Kistler, Richard Naud, Liam Paninski\nCreator:         Arbortext Advanced Print Publisher 9.0.223/W Unicode\nProducer:        Adobe Acrobat Pro 10.0.0\nCreationDate:    2014-11-20T23:31:38Z\nModDate:         2014-11-20T23:45:56Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           590\nEncrypted:       no\nPage size:       352 x 500 pts\nPage rot:        0\nFile size:       10660155 bytes\nOptimized:       yes\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Neuronal Dynamics From Single Neurons to Networks and Models of Cognition\nKeywords:        Online ISBN: 9781107447615 \nHardback ISBN: 9781107060838\nPaperback ISBN: 9781107635197\nAuthor:          Wulfram Gerstner, Werner M. Kistler, Richard Naud, Liam Paninski\nCreator:         Arbortext Advanced Print Publisher 9.0.223/W Unicode\nProducer:        Adobe Acrobat Pro 10.0.0\nCreationDate:    D:20141120233138Z\nModDate:         D:20141120234556Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           590\nEncrypted:       no\nPage size:       352 x 500 pts\nPage rot:        0\nFile size:       10660155 bytes\nOptimized:       yes\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

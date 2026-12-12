@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b22e31b04142f45b0bbe0003b30d111c97872e13df70ca81f66e3bf595ac0b7a",
+  "size_bytes": 292097,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-30T17:59:27-03",
+  "modification_date": "2026-09-30T17:59:27-03",
+  "raw_creation_date": "D:20260930175927-03'00'",
+  "raw_modification_date": "D:20260930175927-03'00'",
+  "pages": "9",
+  "first_page_text": "                                Transport and Gluing\n\n                                             Flyxion\n                                     Independent Researcher\n\n\n                                      30 September 2026\n\n\n                                            Abstract\n\n     Two mechanisms of the claim graph specified in the monograph Adversaria: A Specifi-\n     cation for a Public Claim Graph both carry a statement across an overlap. Ontology\n     transport carries a finding from one vocabulary to another through a mapping claim.\n     Page gluing asks whether separately written local accounts, which agree wherever they\n     overlap pairwise, can be assembled into one. This essay states plainly that, in general,\n     the connection between them is an analogy: each has a region over which it applies,\n     each composes by intersecting regions along a chain, and each fails where a route that\n     should be independent of its path is not. It then proves one precise statement and no\n     more. If the mapping claims are equivalences, and distinctness claims are the negations\n     of equivalences, then a family of them is jointly satisfiable at a unit exactly when the\n     signed graph of its standing edges at that unit is balanced, so the obstruction region of\n     Chapter 8 is exactly the set of units at which some claim of the family must fail in every\n     model. Transport along a positive route is then the transport of a truth value along the\n     edges of that graph, and the failure of commutation is a negative cycle. Outside the\n     equivalence-and-distinctness case, including mappings that are implications and pages\n     with larger vocabularies, no precise statement is made.\n\n\n\n1   Two problems that look alike\n\nA reader holding a finding stated in one vocabulary wants to know what it says in another.\nA reader holding several local accounts wants to know whether they describe one world.\nIn the claim graph of the monograph the first question is answered by transport (Chapter\n15) and the second by gluing (Chapter 8). Both involve a statement that has to cross an\noverlap between two places where it was not originally made. In transport the overlap is\nthe region over which a mapping between two vocabularies has been argued. In gluing it is\nthe set of units and the shared vocabulary on which two pages speak.\nThe resemblance invites a stronger claim: that the two are one problem. This essay does not\nmake that claim in general. It states an analogy, says where it is informative and where it\nstops, and then proves the single exact statement that the monograph\u2019s definitions support,\nin the case where the overlap is an equivalence claim. The result is both: an analogy in\ngeneral, and a theorem in one case.\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-30T17:59:27-03\nModDate:         2026-09-30T17:59:27-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       292097 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260930175927-03'00'\nModDate:         D:20260930175927-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       292097 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

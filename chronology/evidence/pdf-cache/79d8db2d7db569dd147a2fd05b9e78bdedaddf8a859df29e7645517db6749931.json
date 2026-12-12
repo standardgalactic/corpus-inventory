@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "79d8db2d7db569dd147a2fd05b9e78bdedaddf8a859df29e7645517db6749931",
+  "size_bytes": 37514,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-31T15:44:54-03",
+  "modification_date": "2026-08-31T15:44:54-03",
+  "raw_creation_date": "D:20260831154454-03'00'",
+  "raw_modification_date": "D:20260831154454-03'00'",
+  "pages": "16",
+  "first_page_text": "     SPROLL 00\n   A Difference\n\n\n\n  a book before the beginning\n\nThe Sproll Curriculum \u00b7 Cycle I: Pops\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-31T15:44:54-03\nModDate:         2026-08-31T15:44:54-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       576 x 576 pts\nPage rot:        0\nFile size:       37514 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260831154454-03'00'\nModDate:         D:20260831154454-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       576 x 576 pts\nPage rot:        0\nFile size:       37514 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "484b409e65f25e6a590ae22129e21b97d1f9acd5083936391573ff63f49bfb74",
+  "size_bytes": 385906,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-12-05T07:49:06-04",
+  "modification_date": "2026-12-05T07:49:06-04",
+  "raw_creation_date": "D:20261205074906-04'00'",
+  "raw_modification_date": "D:20261205074906-04'00'",
+  "pages": "38",
+  "first_page_text": "                 The Preservation of Corrective Processes:\n                   Selection, Evidence, and the Transmission of Inquiry\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                          December 2026\n\n\n                                              Abstract\n     A process of selection preserves a property only to the extent that the property influences\n     which configurations persist. Two recent bodies of argument examine failures of this rela-\n     tion at very different scales. In reinforcement learning, Bengio, Metger, and Baum analyze\n     agents rewarded for credited success and penalized for detected violation, and show that\n     a reward defined over what a monitor can see favors violations the monitor cannot see\n     whenever they pay. In cultural evolution, Hanson argues that civilization has weakened\n     the processes that once kept cultures adaptive, by merging many independent cultures into\n     few, weakening and delaying the penalties for error, accelerating change, and making de-\n     liberate cultural change prestigious. This essay treats the two as failures of a verification\n     channel, one observational and one temporal, and asks what a training pipeline or a civ-\n     ilization must retain in order to remain correctable. It argues that a scalar evaluation of\n     epistemic standing that treats unlike routes to standing alike discards the distinctions on\n     which correction depends; that an append-only argumentative ledger of the kind specified\n     in Adversaria retains those distinctions and permits retrospective reassessment without\n     falsification of the past; and that the transmissible unit of inquiry is a claim together with\n     the records that bear on its standing, not the claim alone. The distinction is developed\n     through the concept of retrieval-augmented adjudication, in which previously retained in-\n     tellectual commitments are consulted not merely to supply material for generation but to\n     determine whether proposed inferences are warranted; versioned public repositories provide\n     a practical precursor to this architecture, while the claim graph supplies a candidate repre-\n     sentation for the epistemic relations that documentary version control does not ordinarily\n     retain. The same asymmetry between generating possibilities and refusing inappropriate\n     ones is examined in aesthetic and mathematical production, where a short positive specifi-\n     cation can conceal a large body of negative knowledge. The analysis is then turned on the\n     ledger itself, whose integrity depends on insulating its rules of admission from the rewards\n     obtainable by corrupting them, and on the difference between aggregating judgments and\n     adjudicating them.\n\n\n\nKeywords: selection; reward optimization; cultural evolution; claim graphs;\nretrieval-augmented adjudication; taste; negative specification; transmission of inquiry\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-12-05T07:49:06-04\nModDate:         2026-12-05T07:49:06-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       385906 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261205074906-04'00'\nModDate:         D:20261205074906-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       385906 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4de9218f5923fb2ecad4d1091204126acbb5726bf29d5ef9be7108a574458529",
+  "size_bytes": 376669,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-21T16:44:59-04",
+  "modification_date": "2025-12-21T16:44:59-04",
+  "raw_creation_date": "D:20251221164459-04'00'",
+  "raw_modification_date": "D:20251221164459-04'00'",
+  "pages": "35",
+  "first_page_text": "       Event-Nodes, Texture-Nodes, and Causal Structure:\nFrom State Intervention to Event-Historical Mechanistic Explanation\n                                              Flyxion\n\n                                          December 2025\n\n\n\n1    Introduction\nRecent advances in mechanistic interpretability have emphasized causal reasoning as the criterion\nseparating genuine understanding from descriptive inspection. Interventions, counterfactuals, and\ncausal abstractions offer a disciplined way to test whether a hypothesized algorithm is truly\nimplemented by a system rather than merely correlated with its behavior.\n    However, standard causalmechanistic approaches remain implicitly state-centric. Interventions\nare typically defined as instantaneous value substitutions, and irreversibility enters only through\naccidental information loss (e.g. noise or ablation). This essay argues that a minimal extension of\nthe framework is required to account for history-sensitive structure, irreversible commitments, and\nthe emergence of constraints that persist beyond any single state.\n    To this end, we introduce two complementary causal primitives: event-nodes and texture-nodes.\nThese notions allow causal graphs to represent not only values and pathways, but also the historical\nprocesses and structural textures that shape future behavior.\n    \u2014\n\n\n2    Causal Graphs and State-Based Intervention\nLet a system be represented as a directed acyclic graph\n\n                                            G = (V, E),\n\nwhere vertices V correspond to internal variables and edges E represent causal influence. Traditional\ninterventions replace the value of a node v \u2208 V with an externally supplied value v 0 , breaking\nincoming edges while preserving outgoing ones.\n    This formalism excels at identifying mediating variables and testing necessity or sufficiency\nwithin a fixed causal structure. However, it treats causal nodes as temporally atomic: values are\nswapped, tested, and restored without regard to how those values were produced.\n    Such a framework can identify paths of influence, but not paths of becoming.\n    \u2014\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-21T16:44:59-04\nModDate:         2025-12-21T16:44:59-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           35\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       376669 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251221164459-04'00'\nModDate:         D:20251221164459-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           35\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       376669 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

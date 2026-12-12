@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5bd5e5030a1b27e3d8e1f8dc65dda0c471e63cf4eea1528cdd59edf8afcecbeb",
+  "size_bytes": 24395,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.2",
+  "creation_date": "2026-10-24T12:59:54-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261024125954-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "weight w1 on the cued trace   1.0\n\n                              0.8\n\n                              0.6\n\n                              0.4                                                   P=3\n                                                                                    P=6\n                              0.2                                                   P = 21\n                                                                                    P = 101\n                              0.0\n                                    0   10   20     30      40     50     60   70       80\n                                                  inverse temperature \u03b2\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    2026-10-24T12:59:54-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       388.8 x 194.4 pts\nPage rot:        0\nFile size:       24395 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    D:20261024125954-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       388.8 x 194.4 pts\nPage rot:        0\nFile size:       24395 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

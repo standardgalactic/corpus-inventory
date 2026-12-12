@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "bcbc9f1d4f94ac637ff9e202ae9f3758c76038c24ac7df2339aa92af0dcf833f",
+  "size_bytes": 344627,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-07T10:01:30-04",
+  "modification_date": "2026-11-07T10:01:30-04",
+  "raw_creation_date": "D:20261107100130-04'00'",
+  "raw_modification_date": "D:20261107100130-04'00'",
+  "pages": "20",
+  "first_page_text": "Position-Dependent Admissibility in Combinatory Reduction:\n           Confluence with Replayable Evidence\n              and the Limits of Supervision\n                                         Flyxion\n                                  Independent Researcher\n\n                                       November 2026\n\n\n                                           Abstract\n  Safe execution of untrusted computation is usually bought with a supervising process: a\n  monitor that holds the authority to permit or refuse each transformation, watches the worker,\n  and keeps the record. This essay examines a small system in which part of that authority\n  lives in the term being reduced instead. The system is the circle calculus of SpherePOP, a\n  combinatory reduction system whose structural combinators (contraction W, weakening\n  K, exchange C) are gated by permissions attached to bracketed scopes, together with a\n  reference implementation in Go and an independent checker for the records it produces. The\n  essay draws together two earlier technical results and one body of implementation evidence.\n  From the first, on duplication and universality, it takes the facts that the unrestricted\n  calculus does not terminate, that termination under a given strategy is a separate matter\n  from agreement of results, and that the halting direction of Turing completeness is proved\n  while its converse remains conditional. From the second, on scoped structural rules, it takes\n  the separation of the availability of a structural rule from its admissibility at a redex, the\n  exact condition under which boundary rules preserve confluence, the descent of effective\n  permission under reduction, and the comparison of copying with sharing in term graphs.\n  From the implementation it takes a confluence theorem for a restricted scope constructor,\n  the independent replay of traces, scheduler logs and effect logs, and a conformance corpus on\n  which two implementations must agree. The thesis is then stated in a narrower form than\n  the one with which the project began. Authority to transform is carried by the position of a\n  step in the term, read against a table from scope labels to permissions that belongs to the\n  agreed configuration and not to the term, and the effective permission only shrinks along a\n  reduction; together with confluence this makes the result independent of evaluation order.\n  Authority to accept a result and authority to act on it are deliberately not carried by the\n  term, and remain with the host. Several guarantees that a supervisor is usually asked to\n  supply are shown to follow from the rule table, a fuel bound and a replayable record, and\n  the places where a supervisor is still needed are listed with the same care. A supervised\n  baseline built on the same rule-application routine, with a flat worker, an independently\n  written policy and a hash-chained audit log, is compared with the scoped design on 184,860\n  runs: the two never disagree about admissibility, the supervised checker that matches the\n  detection power of the scoped one needs about a third more trusted code, it detects nothing\n  that replay of the scoped record misses, and the supervised run costs between 1.06 and 2.0\n  times as much per step. What the scoped design offers is economy and a record with fewer\n  places to tamper, not additional detection, and it gives up the record of refused attempts\n  that a supervisor keeps. The confluence of the safe scope constructor is open, and the proof\n  offered for the settled constructor is a paper proof that has not been reviewed.\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-07T10:01:30-04\nModDate:         2026-11-07T10:01:30-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       344627 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261107100130-04'00'\nModDate:         D:20261107100130-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       344627 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

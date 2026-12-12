@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "53d5a2cb0d5ab5d30c10fb87d1131ac61043fb3f430b5e1771d7ef50ee7cd2f9",
+  "size_bytes": 217949,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-12T12:08:13-03",
+  "modification_date": "2026-10-12T12:08:13-03",
+  "raw_creation_date": "D:20261012120813-03'00'",
+  "raw_modification_date": "D:20261012120813-03'00'",
+  "pages": "33",
+  "first_page_text": "         The Room and the Ecosystem:\nPersonal Maintenance and the Standing to Object\n                                      Flyxion\n                           Independent Researcher\n\n                                October 12, 2026\n\n\n                                      Abstract\n Popular psychological advice often tells people to put their own lives in order before\n criticizing the arrangements around them. This essay asks when advice about\n personal responsibility increases a person\u2019s capacity to change their circumstances,\n and when it redirects attention inward so that the circumstances escape scrutiny.\n It answers the familiar injunction to order one\u2019s house before criticizing the world\n with the counterproposal, \u201cFirst fix the ecosystem, then clean your room,\u201d and\n argues that the counterproposal is best read as a claim about explanatory priority,\n not temporal sequence. Its central argument is that the usefulness of personal\n maintenance does not establish that an untidy person\u2019s objection is false, and\n that public action need not wait for domestic perfection. That argument survives\n without any claim that conditions always dominate conduct. Eleven tests for\n advice of this kind are developed in general form: whether the purpose is examined\n or supplied, whether fear is read as information, whether competence is confused\n with authorization, whether rules register their own failure, whether the adviser\n manufactures the evidence he interprets, whether professional standing is borrowed\n to carry claims it cannot support, whether the advice is judged by lasting change\n and a preserved path to correction instead of by how it feels, whether findings\n from small experiments are carried to individual readers without stated limits,\n whether the generality of the prose and the work done by metaphor stand in for\n evidence, whether the position the advice presumes is stated as a condition of its\n use, and whether foreseeable uptake, including private enforcement and unintended\n signalling, is addressed. A further section proposes design principles drawn by\n analogy from circuit theory, control theory, and functional programming, under\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-12T12:08:13-03\nModDate:         2026-10-12T12:08:13-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       217949 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261012120813-03'00'\nModDate:         D:20261012120813-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       217949 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "43b2ed3e207b5ef94f14d379fe588ecdec5a3b3cdc2ba75977c488c33105a5c8",
+  "size_bytes": 23982,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:54-03",
+  "modification_date": "2026-08-29T14:07:54-03",
+  "raw_creation_date": "D:20260829140754-03'00'",
+  "raw_modification_date": "D:20260829140754-03'00'",
+  "pages": "2",
+  "first_page_text": "    Nothing Shields What Isn\u2019t a Field: A Critique of Podkletnov\u2019s\n                   Rotating Superconductor Claims\n                                                Flyxion\n                                         Independent Researcher\n\n\n                                                 Abstract\n         Eugene Podkletnov\u2019s reported observation of a small weight loss above a rapidly rotating\n     superconducting disc has circulated for three decades as evidence that gravitational effects can\n     be locally shielded by a rotating quantum condensate. This paper argues that the claim rests\n     on a category error, treating gravitation as a field with a shieldable flux analogous to elec-\n     tromagnetism, when on an entropic and geometric account gravity is instead the large-scale\n     organization of an ordered configuration with no local flux for any material, superconducting\n     or otherwise, to intercept. The failure of independent replication is read here not as an experi-\n     mental shortfall but as the expected outcome of an experiment built on a mechanism that was\n     never available.\n\n\n1   Introduction\nIn 1992, Eugene Podkletnov reported that objects suspended above a rotating type-II supercon-\nducting disc, levitated in a magnetic field and spun at high speed, lost a small fraction of their\nweight, on the order of one to two percent. The claim, published informally and later in a physics\npreprint, was that the rotating superconductor was shielding the region above it from gravity in a\nmanner loosely analogous to a Meissner effect for gravitation rather than magnetism. No indepen-\ndent laboratory has reproduced the effect at the claimed magnitude under controlled conditions,\nincluding well-funded attempts by NASA and by several European groups with substantially better\ninstrumentation than the original setup.\n\n\n2   The Category Error\nThe shielding analogy borrows its plausibility from electromagnetism, where a superconductor\ngenuinely does expel magnetic flux and can meaningfully be said to shield a region from a magnetic\nfield, because the magnetic field is a local, sourced quantity with field lines that a material can\nintercept, redirect, or exclude. Gravitation, on the account assumed here, is not this kind of object.\nIt is the geometry induced by the large-scale redistribution of an ordered configuration, tracked\nthrough coupled scalar, vector, and entropy fields whose curvature effects emerge at scales where\nmass-energy content is significant relative to the surrounding structure. A superconducting disc\na few centimeters across, however exotic its internal quantum state, does not carry enough mass-\nenergy to source a locally significant curvature in the first place, and more importantly has no flux\nof the relevant kind to expel, because gravitational curvature is not carried as a local flux through\na material the way magnetic field lines are.\n    Asking a rotating superconductor to shield gravity is, on this account, not asking it to do\nsomething difficult; it is asking it to do something that has no available mechanism, in the same\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:54-03\nModDate:         2026-08-29T14:07:54-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       23982 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140754-03'00'\nModDate:         D:20260829140754-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       23982 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

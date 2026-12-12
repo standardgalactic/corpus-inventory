@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4655e97a9686d8ce74c092c2fd0f97f8694e0c5e33c833f0514512b41f2de8b4",
+  "size_bytes": 153078,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-16T08:01:21-03",
+  "modification_date": "2026-09-16T08:01:21-03",
+  "raw_creation_date": "D:20260916080121-03'00'",
+  "raw_modification_date": "D:20260916080121-03'00'",
+  "pages": "11",
+  "first_page_text": "                                    The Reversibility Gate\n                      Evidence, Delay, and Action Under Unsettled Claims\n\n\n                                                  Flyxion\n\n                                             September 2026\n\n\n                                                  Abstract\n          A claim can be admissible to memory before it is admissible to action. This essay distin-\n      guishes three times relevant to a claim under pressure: when evidence is first observed, when\n      a declared evidential process becomes capable of returning a settlement status, and when a\n      particular action stops being forbidden by the joint cost of delay, error, and irreversible commit-\n      ment. Streaming-memory architectures commonly track only the first two, treating maturity\n      as though it were sufficient warrant for action. This conflates two properties that belong to\n      different objects: a claim\u2019s readiness for judgment, which is a property of evidence, and an\n      action\u2019s permissibility, which is a property of that action\u2019s own reversibility, consequences, and\n      delay sensitivity, evaluated against whatever response has already been fixed. We introduce a\n      reversibility gate that adjudicates the pair rather than reading permission off maturity alone,\n      and we separate four operations routinely compressed into a single act of \u201cupdating a belief\u201d:\n      revision, retraction, rollback, and repair. The result is a general vocabulary for systems that\n      must act inside time, rather than after it.\n\n\n1   Introduction\nEvery system that reasons under time pressure faces a structural problem that has nothing to do\nwith the sophistication of its inference. The problem is that evidence, judgment, and action do not\narrive together. A sensor can register a signal before the process that would confirm or disconfirm\nits meaning has run its course. A witness can report an event before the corroborating record\nexists. A diagnostic test can return a value before the clinical picture it is meant to inform has\nstabilized. In each case, something enters the system\u2019s field of consideration well before the system\nis entitled to treat it as settled, and often before the system is entitled to act on it at all.\n     Systems organized primarily around belief update or streaming sufficiency often leave the tran-\nsition from epistemic settlement to action implicit. Decision theory has long separated credence\nfrom consequence: expected-utility theory weighs an action against its consequences under uncer-\ntainty [1], value-of-information analysis compares acting now against acquiring more evidence first\n[2], optimal-stopping theory addresses when further delay becomes worse than commitment [3], and\noption-value theory studies the asymmetric cost of foreclosing future choices under irreversibility\n[4]. None of this is new. What streaming-memory architectures commonly lack is not a theory\nof action under uncertainty but an explicit representation connecting claim maturity, dependency\nlineage, action reversibility, and the later repair of states formed under a claim that is subsequently\nwithdrawn. This essay argues that the resulting failures are separable into two distinct modes:\nacting too early, on evidence that has not matured, and waiting too long, past the point where\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-16T08:01:21-03\nModDate:         2026-09-16T08:01:21-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       153078 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260916080121-03'00'\nModDate:         D:20260916080121-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       153078 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

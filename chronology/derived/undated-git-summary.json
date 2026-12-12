@@ -1,0 +1,15 @@
+{
+  "version": "undated-git-evidence-v1",
+  "counts": {
+    "structural_records_skipped": 1,
+    "source_artifacts_examined": 123,
+    "with_git_evidence": 54,
+    "with_blob_history": 54,
+    "without_git_evidence": 69,
+    "non_source_artifacts": 2
+  },
+  "repositories_examined": 12,
+  "distinct_path_searches": 54,
+  "distinct_blob_searches": 54,
+  "output_sha256": "14fa8fec0c5a50b8e4533235385b465441da2b60f31f35654f94b19801fa436b"
+}

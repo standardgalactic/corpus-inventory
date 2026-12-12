@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ee1dfb8aacc26e3e78c8926efa5ca7df8aaa2e14783587558da2522b45dd9aa8",
+  "size_bytes": 21510,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.2",
+  "creation_date": "2026-10-04T16:16:32-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261004161632-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "                        Same gap, order-dependent increments                                    Portfolio effect scales with heterogeneity\n                        tools first                                                      0.10    portfolio over best single (tools off)\n                        portfolio first                                                          portfolio over best single (tools on)\n                  0.3                                                                    0.08\nscore increment\n\n\n\n\n                                                                      portfolio effect\n                  0.2                                                                    0.06\n\n                                                                                         0.04\n                  0.1\n                                                                                         0.02\n                  0.0\n                        tools             dev selection   portfolio                               0.04 0.06 0.08 0.10 0.12\n                                                                                                instance-specific heuristic variation \u03c3v\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    2026-10-04T16:16:32-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       518.4 x 201.6 pts\nPage rot:        0\nFile size:       21510 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    D:20261004161632-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       518.4 x 201.6 pts\nPage rot:        0\nFile size:       21510 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

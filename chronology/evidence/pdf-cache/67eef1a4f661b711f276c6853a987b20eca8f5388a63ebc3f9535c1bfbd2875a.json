@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "67eef1a4f661b711f276c6853a987b20eca8f5388a63ebc3f9535c1bfbd2875a",
+  "size_bytes": 250719,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-03-01T13:10:08Z",
+  "modification_date": "2026-03-01T13:10:08Z",
+  "raw_creation_date": "D:20260301131008Z",
+  "raw_modification_date": "D:20260301131008Z",
+  "pages": "43",
+  "first_page_text": "                      Identity After Authenticity:\nPhysiological Realism, Invariant Structure, and the Social Representation\n\n\n                                         Flyxion\n\n\n                                     March 1, 2026\n\n\n                                        Abstract\n\n   This essay begins with a moral injunction encountered in adolescence: Esse quam\nvideri \u2014to be rather than to seem. What initially appears as a character ideal is\nreinterpreted as a structural problem that anticipates a central tension in modern social\ntheory. In The Society of the Spectacle, Guy Debord diagnoses a historical condition\nin which being is displaced by appearing and social relations are mediated by images.\nHis critique unfolds across semiotics, political economy, and ontology, culminating in a\nnarrative of lost authenticity.\n   The present study reframes that diagnosis by grounding the distinction between\nbeing and seeming in the physiology of perception and the mathematics of invariance.\nThe visual system does not passively record images but learns to detect transformation-\ninvariant structure\u2014curvature, depth, shadow geometry, and material reflectance. Sparse\ncoding renders cognition metabolically efficient yet structurally vulnerable to camouflage\nand mimicry. Under this interpretation, the spectacle functions as a socio-cognitive\nanalogue of biological camouflage: it exploits compression constraints to simulate\ninvariants without preserving generative substrate.\n   By introducing a divergence functional that measures the gap between social signals\nand their structural or energetic basis, the argument shifts from moral exhortation to\nformal constraint. The imperative to be rather than to seem becomes a demand for\nstructural congruence between representation and generative process. The essay then\nderives a program of institutional, technological, and personal interventions directly\nfrom this formalism. The argument concludes by situating this framework alongside the\ntheory of profilicity, which rejects nostalgia for an unmediated past while recognizing that\nidentity is technologically scaffolded. The aim is not a recovery of pre-representational\nimmediacy, but the preservation of coherence under transformation\u2014and the engineering\nof systems that make such preservation structurally rewarded.\n\n\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-03-01T13:10:08Z\nModDate:         2026-03-01T13:10:08Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           43\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       250719 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260301131008Z\nModDate:         D:20260301131008Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           43\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       250719 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

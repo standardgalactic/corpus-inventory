@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "810e7b99f27c91c0ee1ce173185c70d59a3a27e5b2702b8818d277b793d15d7b",
+  "size_bytes": 71482,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-08-07T14:29:48Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250807142948-00'00'",
+  "raw_modification_date": null,
+  "pages": "6",
+  "first_page_text": "  Semantic Infrastructure: Entropy-Respecting\n     Computation in a Modular Universe\n\n\n                                  August 2025\n\n\n                                     Abstract\n    This monograph proposes a foundational framework for semantic modular com-\nputation grounded in the principles of the Relativistic Scalar Vector Plenum (RSVP)\ntheory, category theory, and sheaf-theoretic structure. Moving beyond file-based\nversion control systems like GitHub, we define a symmetric monoidal \u221e-category\nof semantic modules, equipped with a homotopy-colimit-based merge operator that\nresolves computational and conceptual divergences through higher coherence.\n    Each semantic module is modeled as an entropy-respecting construct, encoding\nfunctions, theories, and transformations as type-safe, sheaf-gluable, and obstruction-\naware structures. We introduce a formal merge operator derived from obstruction\ntheory, cotangent complexes, and mapping stacks, capable of resolving multi-way\nsemantic merges across divergent forks. The system integrates deeply with RSVP\nfield logic, treating code and concept as flows within a plenum of semantic energy.\n    We propose implementations in Haskell using dependent types, lens-based traver-\nsals, and type-indexed graphs, along with potential extensions to blockchain-based\nidentity tracking, Docker-integrated module deployment, and a latent space knowl-\nedge graph for semantic traversal.\n    This monograph provides the formal infrastructure for a new kind of open,\nmodular, intelligent computation\u2014where meaning composes, entropy flows, and\nsemantic structure becomes executable.\n\n\n\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-08-07T14:29:48Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       71482 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250807142948-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       71482 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

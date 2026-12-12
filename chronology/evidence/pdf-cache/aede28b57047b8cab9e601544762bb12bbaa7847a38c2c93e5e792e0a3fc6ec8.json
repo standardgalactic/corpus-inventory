@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "aede28b57047b8cab9e601544762bb12bbaa7847a38c2c93e5e792e0a3fc6ec8",
+  "size_bytes": 140191,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-31T15:44:51-03",
+  "modification_date": "2026-08-31T15:44:51-03",
+  "raw_creation_date": "D:20260831154451-03'00'",
+  "raw_modification_date": "D:20260831154451-03'00'",
+  "pages": "10",
+  "first_page_text": "Beyond Prediction Error: Warrant, Repair, and Refusal in\n               Predictive Architectures\n\n                                           Flyxion\n                                    Independent Researcher\n\n                                          August 2026\n\n\n                                             Abstract\n       Predictive coding organizes perception and inference around a recurring cycle of predic-\n   tion, comparison, error, precision weighting, and model update. A separate framework, built\n   from admissibility, warrant, and repair, organizes inference around a structurally similar cy-\n   cle: commitment, witness, mismatch, warrant, and an outcome drawn from repair, refusal, or\n   continuation. The two architectures are frequently mistaken for restatements of one another.\n   This essay shows that they are not. Precision weighting, however small, is a transformation\n   over a fixed space of hypotheses; constitutive refusal is a transformation of that space. The\n   distinction is proved rather than asserted: no operator that acts only by reweighting can, by\n   reweighting alone, instantiate the operator that removes an element from the admissibility\n   space. The broader claim that follows is that inference within a space is not equivalent to\n   revision of the space, and that a predictive architecture requires additional structure, of a\n   kind this essay makes explicit, in order to represent the latter.\n\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-31T15:44:51-03\nModDate:         2026-08-31T15:44:51-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       140191 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260831154451-03'00'\nModDate:         D:20260831154451-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       140191 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

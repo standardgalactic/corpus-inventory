@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e90e3d5dc9ef0dc383abcabc5cd0daf89e3ddb577cb9eb273412b90b83417894",
+  "size_bytes": 142318,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-01-04T23:52:15Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260104235215-00'00'",
+  "raw_modification_date": null,
+  "pages": "30",
+  "first_page_text": "                  VineRail Unipurpose Ball-Bots:\n      Ceiling-Brachiated Relay Robotics for Recursive Sorting,\n                Dismantling, and Material Recovery\n                                                    Flyxion\n\n                                               January 4, 2026\n\n\n                                                     Abstract\n           Automation in warehouse and recycling environments remains constrained by a persistent\n      mismatch between environmental heterogeneity and the assumptions embedded in contemporary\n      robotic systems. Floor-based autonomous mobile robots, fixed gantry installations, and humanoid\n      manipulators each rely on degrees of spatial regularity, object uniformity, or perceptual complete-\n      ness that are rarely satisfied in mixed-material facilities such as recycling plants, reverse logistics\n      centers, and waste handling warehouses.\n           This paper introduces VineRail Unipurpose Ball-Bots, an automation architecture that replaces\n      floor-based navigation and general-purpose manipulation with ceiling-mounted brachiated loco-\n      motion, task-specialized robotic agents, and relay-based material processing. The system consists\n      of spherical robots equipped with dual telescoping arms that traverse a suspended cable lattice and\n      execute narrowly defined operations using single-purpose tool modules. Rather than requiring any\n      individual robot to perform end-to-end handling, materials are progressively transformed through\n      a recursive pipeline of sorting, partial dismantling, reassembly, washing, and fluidized material\n      separation.\n           By externalizing locomotion structure into the environment and constraining task identity at\n      the level of individual traversal cycles, the proposed architecture reduces manipulation complex-\n      ity, improves safety, and enables scalable parallelism in cluttered and continuously reconfigured\n      industrial settings. The paper presents the system architecture, mechanical design principles, relay\n      processing model, safety considerations, and an incremental deployment strategy, and argues that\n      the integration of constrained robotics with recursive material processing constitutes a non-obvious\n      advance over existing automation paradigms.\n\n\n1   Introduction\nDespite decades of progress in industrial robotics, large classes of warehouse and recycling tasks remain\nresistant to automation. Facilities handling mixed materials, damaged goods, or post-consumer waste\ncontinue to rely heavily on human labor, not because suitable robotic components are unavailable, but\nbecause prevailing automation architectures fail to align with the structural realities of these environ-\nments. Objects arrive in unpredictable states, spatial layouts change frequently, and the distinction\nbetween sorting, dismantling, and disposal is often fluid rather than fixed.\n\n                                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-01-04T23:52:15Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           30\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       142318 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260104235215-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           30\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       142318 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

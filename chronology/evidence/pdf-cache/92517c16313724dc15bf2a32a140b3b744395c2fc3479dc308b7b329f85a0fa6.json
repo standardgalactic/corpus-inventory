@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "92517c16313724dc15bf2a32a140b3b744395c2fc3479dc308b7b329f85a0fa6",
+  "size_bytes": 17176,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-13T14:54:20Z",
+  "modification_date": "2026-09-13T14:54:20Z",
+  "raw_creation_date": "D:20260913145420Z",
+  "raw_modification_date": "D:20260913145420Z",
+  "pages": "1",
+  "first_page_text": "                                  We Take This Seriously\n\n                                                 Flyxion\n\n                                            September 2026\n\n\nFollowing an incident, the company takes the matter seriously.\n\nSeriousness has a fixed set of components: concern, a commitment to learning, gratitude toward whoever\nsurfaced the problem, and confidence that the existing safeguards were basically sound all along. What\nit does not require, and what never appears alongside it, is a specific account of what happened, a name\nfor who is responsible, a remedy with a date attached, or a stated consequence if the date is missed. A\nrecall notice has all four. A consent decree has all four. This sentence is built, with some craft, to have\nnone of them, because a sentence with none of them cannot later be shown to have been broken.\n\nIt borrows the grammar of an apology without the machinery that makes an apology cost anything. \"I\napologize\" only functions as a performative, an act accomplished by the saying of it, when the speaker\nremains answerable for it afterward against some standard outside their own say-so. Remove that and\nthe sentence collapses back into what it always was underneath the grammar, a report on the speaker\u2019s\npresent facial expression, filed with no expiration date and no one positioned to check it against anything\nat all. It persists across unrelated companies and unrelated harms not because they share a culture but\nbecause they share a target: not the people affected, who get nothing checkable from it, but the news\ncycle covering the story, which needs a quote and will accept one that promises nothing as readily as one\nthat promises something specific and later gets held to it. The matter, having now been taken seriously,\nis no longer available for anyone to ask what, exactly, was done about it.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-13T14:54:20Z\nModDate:         2026-09-13T14:54:20Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       17176 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260913145420Z\nModDate:         D:20260913145420Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       17176 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

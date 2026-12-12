@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d7c7c9ae77c3c8c46ff09b6cdf2136a174b95ecaf7655dc700ad770cbbe070c6",
+  "size_bytes": 839306,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": null,
+  "producer": "Acrobat Distiller 4.0 for Windows",
+  "creation_date": "2000-10-21T18:23:11Z",
+  "modification_date": "2000-10-21T18:23:11+03",
+  "raw_creation_date": "D:20001021182311",
+  "raw_modification_date": "D:20001021182311+03'00'",
+  "pages": "188",
+  "first_page_text": "The unix programming environment\n                                       Edition 2.1, Feb 1999\n\n\n\n\nMark Burgess\nCentre of Science and Technology\nFaculty of Engineering, Oslo College\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Producer:        Acrobat Distiller 4.0 for Windows\nCreationDate:    2000-10-21T18:23:11Z\nModDate:         2000-10-21T18:23:11+03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           188\nEncrypted:       no\nPage size:       595 x 822 pts\nPage rot:        0\nFile size:       839306 bytes\nOptimized:       yes\nPDF version:     1.3\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Producer:        Acrobat Distiller 4.0 for Windows\nCreationDate:    D:20001021182311\nModDate:         D:20001021182311+03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           188\nEncrypted:       no\nPage size:       595 x 822 pts\nPage rot:        0\nFile size:       839306 bytes\nOptimized:       yes\nPDF version:     1.3\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

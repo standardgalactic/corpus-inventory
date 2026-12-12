@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "aaa1876bf5bfd22197549deaca49fc4320cd8c5cac98f18ca12b402524ce5cda",
+  "size_bytes": 70965,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-07-15T07:24:42Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250715072442-00'00'",
+  "raw_modification_date": null,
+  "pages": "8",
+  "first_page_text": "          Rarely Needed Protocols\n                                  By Flyxion\n                                   July 15, 2025\n\n\n\n\n1. Introduction to Rarely Needed Protocols and Its Con-\n   nection to Relativistic Scalar Vector Plenum Theory\n\n1.1 Opening Hook \u2014 Concept Overview\n\nRarely Needed Protocols is a science fiction story that blends the rediscovery of\nancient technology with the preservation of cultural heritage. It follows Kael Re-\nnar, a stranded pilot who unlocks a hidden starbase on Verdis Prime through a\ncryptic simulation tied to local myths. The film explores the balance between\ntechnological power and cultural memory in a world recovering from collapse,\nwhere ethical choices shape the fate of a dormant galactic fleet.\n\nThe narrative reflects the Relativistic Scalar Vector Plenum (RSVP) theory, a math-\nematical framework modeling cognition and meaning as scalar-vector fields evolv-\ning through relativistic transformations. This introduction outlines the film\u2019s\nplot, themes, and connections to RSVP theory, showing how storytelling can bring\ncomplex mathematical ideas to life.\n\n1.2 Narrative Synopsis \u2014 The Movie\u2019s Three Acts\n\n1.2.1   Act I: Descent and Discovery\nKael Renar, a pilot, crash-lands on Verdis Prime, where locals revere ancient \u201cSky-\nfire\u201d terminals as sacred relics linked to their myths. Exploring a hidden starbase,\nKael activates a galactic conquest simulation in the terminals, uncovering a tech-\nnological legacy woven into the planet\u2019s oral traditions.\n\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-07-15T07:24:42Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       70965 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250715072442-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       70965 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

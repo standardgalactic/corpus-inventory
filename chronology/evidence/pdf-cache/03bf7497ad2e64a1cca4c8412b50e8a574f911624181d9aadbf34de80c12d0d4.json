@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "03bf7497ad2e64a1cca4c8412b50e8a574f911624181d9aadbf34de80c12d0d4",
+  "size_bytes": 287025,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-12-06T10:51:43-04",
+  "modification_date": "2026-12-06T10:51:43-04",
+  "raw_creation_date": "D:20261206105143-04'00'",
+  "raw_modification_date": "D:20261206105143-04'00'",
+  "pages": "17",
+  "first_page_text": "                        Representation Is Not Execution\n          Exact Arithmetic, Language Design, and the Costs of Computation\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                          December 2026\n\n\n                                              Abstract\n\n         Proposals for new computational architectures frequently begin from a representational\n     idea: a numerical alphabet with unusual symbols, a bounded rational arithmetic that\n     promises exactness, a language that humans can speak and machines can execute, a graph\n     that stores structure compactly without a stated account of what is preserved, or a physical\n     medium that holds symbols passively. Each idea addresses a real difficulty, yet each is\n     an answer at one layer of a system and is often credited with properties that belong to\n     another. This essay separates four layers, namely representation, semantics, execution, and\n     physical implementation, and asks what must be specified, proved, or measured before a\n     representational proposal becomes a credible architecture. It distinguishes exactness from\n     determinism and from accuracy, shows through reduced rational arithmetic that unrestricted\n     exact rational arithmetic cannot be confined to fixed registers and that resource limits\n     therefore belong to the semantics, and separates a three-symbol alphabet from a ternary\n     number system, a three-valued logic, and a three-state device. It treats controlled natural\n     languages as a question about grammar, types, binding, reference, and ambiguity rather\n     than about vocabulary, and treats graph compression as a question about which property\n     a transformation preserves for which class of queries. It then examines the obligations\n     of a portable intermediate language, the difference between policy enforcement and error\n     detection, and the full accounting that physical efficiency claims require. The thesis is that\n     an architecture earns its claims through explicit operations, preservation guarantees, and\n     measured costs, and that a limited system with inspectable guarantees is a firmer foundation\n     than an expansive one whose essential mechanisms remain unspecified.\n\n\n\nKeywords: exact arithmetic; rational numbers; balanced ternary; controlled natural language;\ncut decomposition; intermediate representation; error detection; resource accounting.\n\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-12-06T10:51:43-04\nModDate:         2026-12-06T10:51:43-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       287025 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261206105143-04'00'\nModDate:         D:20261206105143-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       287025 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

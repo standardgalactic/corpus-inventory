@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d0635c0627ab17ca25aa834ddf6e3524f15b841b72d7d8cf05e0d832d3a4e7ed",
+  "size_bytes": 265328,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-27T17:29:19-04",
+  "modification_date": "2026-11-27T17:29:19-04",
+  "raw_creation_date": "D:20261127172919-04'00'",
+  "raw_modification_date": "D:20261127172919-04'00'",
+  "pages": "9",
+  "first_page_text": "             Fluency and Feasibility in Human Computing\n                                             Flyxion\n                                      Independent Researcher\n\n                                         November 2026\n\n\n                                             Abstract\n     A universal model of computation can in principle carry out any computable procedure,\n     although a physical machine realizes it only within finite time and memory. This fact says\n     little about whether a particular person can state the procedure precisely, run it within a\n     useful period, or check what it returns. This essay examines that distance through input\n     devices, command habits, programming languages, mobile assistants, and large calculations.\n     It first separates input that transmits a symbol fixed by a known configuration from input\n     that infers a probable one, and argues that this difference affects which motor skills can\n     be relied upon. It then describes how recall, text expansion, shell scripts, and temporary\n     key mappings move recurring effort into reusable structures, and how those structures can\n     be lost when the systems supporting them change. Language-model services have brought\n     many desktop tasks to the phone, where a sequence performed once may need little typing,\n     while repeated work still calls for a stored procedure with access to the relevant files.\n         The essay next argues that general-purpose programming paradigms can share the\n     same computational power while differing greatly in what they make easy to express and\n     verify, and that this breadth shifts difficulty from construction toward the selection of\n     worthwhile work. Estimates for a galactic gravity calculation and a recording from one\n     hundred cameras show how briefly described tasks can exceed any practical schedule. Such\n     tasks become approachable through decisions about what to leave out. Exact abbreviation\n     and approximate reduction both lower cost but carry different obligations: the first must\n     recover the intended instruction, whereas the second must preserve the answer to a stated\n     question, exactly or within a stated tolerance. Natural-language interfaces reduce the cost\n     of first expression while leaving meaning to be settled and results to be judged.\n\n\n\n\nKeywords: human\u2013computer interaction; text entry; end-user programming; expressiveness;\ncomputational complexity; approximation\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-27T17:29:19-04\nModDate:         2026-11-27T17:29:19-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       265328 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261127172919-04'00'\nModDate:         D:20261127172919-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       265328 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

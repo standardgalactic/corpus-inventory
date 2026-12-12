@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c0d423096862660a35d05270050b61cff5be1b477ae9dfdc29dc5e1d5a5a63e5",
+  "size_bytes": 741935,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3",
+  "creation_date": "2023-07-04T07:56:40-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20230704075640-03'00'",
+  "raw_modification_date": null,
+  "pages": "425",
+  "first_page_text": "Critical Hermeneutics\nGalactromeda,\nJuly 4, 2023\nCan you explain how EDM compares to\nother methods for matching\nexperimental data? How does EDM\nhandle cases where experimental\ndata is limited or incomplete? Can you\nprovide an example of how EDM has\nbeen used in a real-world\napplication?\nChatGPT\nEDM, which stands for Empirical\nDynamic Modeling, is a method used to\nanalyze and model complex systems\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    2023-07-04T07:56:40-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           425\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       741935 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    D:20230704075640-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           425\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       741935 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e39df57626862d9cbb1528e3cc539461373c2a3045cdae3fd1f29249a8f2d504",
+  "size_bytes": 467253,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-26T07:33:30-03",
+  "modification_date": "2026-10-26T07:33:30-03",
+  "raw_creation_date": "D:20261026073330-03'00'",
+  "raw_modification_date": "D:20261026073330-03'00'",
+  "pages": "25",
+  "first_page_text": "         Scoped Structural Rules in Combinatory Reduction\n                                            Flyxion\n                                     Independent Researcher\n\n                                            October 2026\n\n                                               Abstract\n     Combinatory logic turns the structural rules of logic into ordinary reduction rules: W\n     duplicates an argument, K discards one, and C exchanges two. This essay studies reduc-\n     tion systems in which each of these combinators may act at an occurrence only when the\n     bracketed scopes enclosing that occurrence jointly permit it. Five groups of results are\n     established, listed in the order of the text. First, the availability of a structural rule in a\n     system is separated from its admissibility at a particular redex, and the independence of\n     contraction and weakening from the remaining combinators is proved by invariants of the\n     lambda translation. Second, reduction that never moves terms across scope boundaries\n     is confluent for every assignment of permissions, while the addition of a rule by which an\n     argument enters a scope yields a confluent system exactly when no scope restricts anything.\n     Absorption can be restricted: for an abstract base relation of a stated spine-based form,\n     absorbing only arguments that are normal for the base relation does not preserve conflu-\n     ence, by an explicit counterexample in which a pending absorption inside the argument\n     creates a redex that is then evaluated under the wrong permissions, while absorbing only\n     arguments that are normal for the combined relation, or normal arguments containing no\n     permission-sensitive constant, does preserve it. Third, in scoped term graphs the equiva-\n     lence of copying and sharing holds under a coherence condition on the permissions seen by\n     shared nodes; the condition is sufficient and not necessary, and an explicit example shows\n     that once it fails the tree system and the two graph policies, one admitting a step when\n     some access path permits it and one when every access path does, produce three different\n     sets of normal forms. Fourth, admissibility cannot grow along a reduction: the effective\n     permission of every surviving constant occurrence descends, so the scope structure of the\n     initial term bounds the structural fragment that is ever realized without determining it.\n     Fifth, in a more general account of boundary-governed transition systems, erasing bound-\n     aries preserves every admissible reduction, fails to reflect admissibility exactly when some\n     scope restricts the root permission, and fails to lift reductions even when no permission is\n     restricted, because erasure can expose redexes that the boundaries interrupt; loss of per-\n     mission and loss of exposure are independent obstructions. In scoped term graphs, core\n     steps under the universal policy, path-local absorption, and in-place absorption authorized\n     along every access path are sound with respect to the tree relation, and a counterexample\n     shows that each condition cannot be removed from the statement. Weaker semantic condi-\n     tions for absorption and the sheaf-theoretic reading of the local-to-global question are left\n     as proposals.\n\n\n1   Introduction\nThe structural rules of a logic say what may be done with assumptions without regard to\nwhat the assumptions say: an assumption may be used twice, may be left unused, and may be\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-26T07:33:30-03\nModDate:         2026-10-26T07:33:30-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       467253 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261026073330-03'00'\nModDate:         D:20261026073330-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       467253 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

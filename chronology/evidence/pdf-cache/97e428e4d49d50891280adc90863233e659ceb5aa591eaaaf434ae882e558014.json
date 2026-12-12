@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "97e428e4d49d50891280adc90863233e659ceb5aa591eaaaf434ae882e558014",
+  "size_bytes": 130489,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-21T21:33:09-03",
+  "modification_date": "2026-04-21T21:33:09-03",
+  "raw_creation_date": "D:20260421213309-03'00'",
+  "raw_modification_date": "D:20260421213309-03'00'",
+  "pages": "16",
+  "first_page_text": "Ledger Without Value                                                            Flyxion\n\n\n                        Ledger Without Value\n      On the Extractive Structure of Cryptocurrency Systems\n\n                                         Flyxion\n                                 Independent Researcher\n                                       April 2026\n\n\n                The ledger is admissible. The value may still be absent.\n\n\n\n\n     Abstract. This essay develops a structural critique of cryptocurrency systems\n     by distinguishing two properties that economic systems may or may not\n     satisfy: log-admissibility, which requires consistency with a recorded history\n     of transactions, and positive productivity, which requires that the system\u2019s\n     dynamics reduce a work functional over time. We argue that dominant\n     cryptocurrency implementations satisfy the first while systematically failing\n     the second. This failure is not incidental but intrinsic: systems organized\n     around redistribution under asymmetric information cannot in general pro-\n     duce net reductions in required work. They function instead as extraction\n     mechanisms, concentrating gains through timing and informational advan-\n     tage while dispersing losses and material costs across populations that often\n     do not participate in the system at all. The critique connects to a broader\n     framework in which the absence of obstruction is insufficient for coherence:\n     a system may preserve a consistent record while remaining degenerate at the\n     level of the value it purports to represent.\n\n\n\n\nThe Primitive and Its Application\n\n\nBlockchain technology introduced a genuine innovation: an append-only, dis-\ntributed ledger capable of maintaining a shared history without centralized\nauthority. Each entry in the ledger is cryptographically linked to its prede-\ncessors, making the record tamper-resistant and verifiable by any participant\nin the network. This is a meaningful primitive. It solves a real problem\u2014the\ncoordination of trust among parties who have no prior relationship and no\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-21T21:33:09-03\nModDate:         2026-04-21T21:33:09-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       130489 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260421213309-03'00'\nModDate:         D:20260421213309-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       130489 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

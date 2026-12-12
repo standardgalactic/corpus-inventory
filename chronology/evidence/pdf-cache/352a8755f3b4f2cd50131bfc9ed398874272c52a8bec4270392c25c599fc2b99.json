@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "352a8755f3b4f2cd50131bfc9ed398874272c52a8bec4270392c25c599fc2b99",
+  "size_bytes": 183691,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-11-02T01:40:34Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251102014034-00'00'",
+  "raw_modification_date": null,
+  "pages": "37",
+  "first_page_text": "                  Desire as Field Dynamics:\n      The RSVP Interpretation of the Free Energy Principle\n\n                                             Flyxion\n\n                                        November 2025\n\n                                              Abstract\n\n           The Free Energy Principle (FEP) asserts that any persisting system must minimize\n      surprisal or variational free energy. The Relativistic Scalar\u2013Vector Plenum (RSVP) re-\n      frames this as a field-theoretic property of existence itself: the scalar potential \u03a6, vec-\n      tor flow v, and entropy field S form a coupled system that resists unbounded entropy\n      by rhythmic redistribution. By integrating Lacanian symbolic theory and Panksepp\u2019s\n      SEEKING instinct, this essay reconstrues the FEP as an ontological rather than merely\n      biological statement. Desire, in this framework, is the oscillatory curvature of entropic\n      flow in the plenum\u2014a dynamic equilibrium between prediction, uncertainty, and repe-\n      tition that keeps the cosmos\u2014and consciousness\u2014alive.\n\n\n\nThe Free Energy Principle Reconsidered\n\nThe Free Energy Principle (FEP) [1, 2] proposes that any self-organizing system that main-\ntains a boundary with its environment must minimize a quantity F that upper-bounds sur-\nprise:\n                               F = Eq [ln q(s) \u2212 ln p(s, o)],\nwhere q(s) denotes an internal (recognition) density over hidden states s, and p(s, o) repre-\nsents the generative model relating hidden states to observations o. Minimizing F entails\nupdating internal beliefs so that predictions about sensory input align with external causes.\nIn its biological formulation, this principle describes how organisms persist by continuously\ninferring the causes of their sensations\u2014how they remain within a narrow region of viable\nstates despite entropic pressure toward disorder.\n\n\n1.1. From Helmholtz to Friston: The Genealogy of Inference\n\nThe roots of the Free Energy Principle lie in nineteenth-century theories of perception. Her-\nmann von Helmholtz described perception as an unconscious inference, an automatic process\nby which the nervous system infers hidden causes from ambiguous sensory data. This idea\nwas revived a century later in the framework of predictive coding [? ], where cortical hi-\nerarchies are modeled as recurrent networks minimizing prediction error between incoming\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-11-02T01:40:34Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           37\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       183691 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251102014034-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           37\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       183691 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

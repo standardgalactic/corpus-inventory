@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "66b338418367df3c8d314667663b252edb38ac4069876698c1d16f62c0667168",
+  "size_bytes": 247813,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-02T20:02:36-03",
+  "modification_date": "2026-06-02T20:02:36-03",
+  "raw_creation_date": "D:20260602200236-03'00'",
+  "raw_modification_date": "D:20260602200236-03'00'",
+  "pages": "25",
+  "first_page_text": "                            HYDRA\n               Architecture, Geometry, and the\n                Problem of Coherent Agency\n\n\n\n\n                                 Flyxion\n                          Independent Researcher\n\n\n\n\nA critical reconstruction tracing the development of HYDRA from a hybrid\n  cognitive architecture (2025) through a geometric theory of admissible\n                                                                          2026\ncomputation (2026), incorporating the full source texts and situating the\nframework within the RSVP\u2013MEM|8\u2013Simulated Agency research program.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-02T20:02:36-03\nModDate:         2026-06-02T20:02:36-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       247813 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260602200236-03'00'\nModDate:         D:20260602200236-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       247813 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

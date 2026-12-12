@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "cfa348830b3cb4a806015c7d9c2f2c4518556934525010fa47efc4622064e896",
+  "size_bytes": 77409,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-05T01:46:13Z",
+  "modification_date": "2025-12-05T01:46:13Z",
+  "raw_creation_date": "D:20251205014613Z",
+  "raw_modification_date": "D:20251205014613Z",
+  "pages": "4",
+  "first_page_text": "          Cortical Columns as Amplitwistor Cascades:\n                  A Preview of the Framework\n                                            Flyxion\n                                     December 5, 2025\n\n\n                                           Abstract\n\n          This short preview introduces the central idea of the Amplitwistor Cascades frame-\n      work: cortical columns behave as localized nonlinear transformations acting on contin-\n      uous fields defined across the cortical manifold. Each column implements an amplist-\n      wistor \u2014a structured combination of amplification, twisting, and projection\u2014whose\n      effects propagate through the surrounding neural tissue according to the dynamics of\n      the RSVP semigroup. Discrete events (pops) and continuous field evolution jointly\n      produce cascades of spatiotemporal waves that match empirical signatures of corti-\n      cal computation. This document summarizes the conceptual structure, mathematical\n      principles, and neural interpretation of this model.\n\n\n1     Overview\nCortical computation can be interpreted as a hybrid dynamical system in which:\n\n    \u2022 Local columns apply nonlinear transformations to neural activity;\n\n    \u2022 Global geometry imposes spectral and spatial constraints;\n\n    \u2022 Punctate events inject structured perturbations;\n\n    \u2022 Continuous evolution diffuses and transports these perturbations.\n\n    Amplistwistor Cascades unify these components. Local transformations (amplistwistors)\noperate pointwise on RSVP fields, while their effects propagate through the cortex via semi-\ngroup evolution. Cascades of such events generate traveling waves, modal interactions, and\nhierarchical temporal processing.\n\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-05T01:46:13Z\nModDate:         2025-12-05T01:46:13Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       77409 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251205014613Z\nModDate:         D:20251205014613Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       77409 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

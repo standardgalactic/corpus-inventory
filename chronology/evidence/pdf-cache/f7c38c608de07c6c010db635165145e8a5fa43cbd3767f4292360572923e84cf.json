@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f7c38c608de07c6c010db635165145e8a5fa43cbd3767f4292360572923e84cf",
+  "size_bytes": 217762,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20210609)",
+  "creation_date": "2025-09-20T20:06:44-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20250920200644-02'00'",
+  "raw_modification_date": null,
+  "pages": "25",
+  "first_page_text": "                                         Spherepop Calculus\n                                                     Flyxion\n                                             September 20, 2025\n\n\n                                                     Abstract\n          The Spherepop Calculus (SPC) is a novel functional language and type-theoretic framework that uni-\n      fies abstraction, concurrency, and probabilistic choice within a single geometric model of computation.\n      SPC extends the \u03bb-calculus by reinterpreting abstraction and application as Sphere and Pop, visualizing\n      scope as nested spheres rather than syntactic parentheses. It introduces Merge as a categorical parallel\n      operator with tensorial semantics, and Choice as a primitive for probabilistic branching, expressible ei-\n      ther internally or via a distribution monad. The type system extends the Calculus of Constructions with\n      dependent types, while the denotational semantics is given in a presheaf topos enriched with the Giry\n      distribution monad. We establish meta-theoretic properties of SPC, including preservation, progress,\n      and adequacy of the probabilistic semantics, together with a formal Independent Channels Lemma that\n      quantifies aggregated risk across merged probabilistic branches. Historical analysis positions SPC at the\n      intersection of \u03bb-calculus, \u03c0-calculus, probabilistic \u03bb-calculi, and dependent type theory, while trans-\n      lations demonstrate that SPC strictly subsumes these calculi up to natural fragments. The result is\n      a language that serves both as a foundation for probabilistic and concurrent computation and as a\n      categorical framework for reasoning about structured scope, uncertainty, and interaction.\n\n\nContents\n1 Introduction                                                                                                    3\n  1.1 Motivation and Overview . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         3\n  1.2 Structure of the Paper . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      4\n\n2 Related Work                                                                                                    4\n\n3 Overview of the Language                                                                                        5\n      3.0.1 1. Core Primitives . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        6\n      3.0.2 2. Type Discipline . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        6\n      3.0.3 3. Operational Semantics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          6\n      3.0.4 4. Denotational Semantics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         6\n      3.0.5 5. Meta-Theory . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        7\n      3.0.6 6. Conceptual Role . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        7\n\n4 Syntax and Typing                                                                                               7\n  4.1 Grammar of Terms . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        7\n  4.2 Types and Contexts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        7\n  4.3 Typing Rules . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      7\n  4.4 Dependent Types and Extensions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          8\n\n\n\n\n                                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20210609)\nCreationDate:    2025-09-20T20:06:44-02\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       217762 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20210609)\nCreationDate:    D:20250920200644-02'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       217762 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

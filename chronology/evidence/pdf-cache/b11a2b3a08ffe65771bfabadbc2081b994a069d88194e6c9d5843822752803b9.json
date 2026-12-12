@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b11a2b3a08ffe65771bfabadbc2081b994a069d88194e6c9d5843822752803b9",
+  "size_bytes": 180414,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-20T20:50:21-03",
+  "modification_date": "2026-09-20T20:50:21-03",
+  "raw_creation_date": "D:20260920205021-03'00'",
+  "raw_modification_date": "D:20260920205021-03'00'",
+  "pages": "9",
+  "first_page_text": "                  The Waste Is in the Boundary:\n    Residuals, Admissibility, and the Architecture of Continuation\n                                               Flyxion\n                                       Independent Researcher\n\n                                          September 2026\n\n\n                                              Abstract\n      Jiang et al. (Nature Energy, 2026) couple alkaline water electrolysis to low-temperature\n      vacuum desalination, so that the electrolyser\u2019s low-grade waste heat evaporates the seawater\n      that supplies it. A 20 kW pilot and a 250 kW demonstration unit operated for 100 and 40\n      days respectively, and a controlled comparison against the same desalination process run\n      separately shows a 17.7 % lower energy consumption. The engineering is straightforward\n      to summarize. The conceptual content is that \u201cwaste\u201d is treated as a property of an\n      architecture and not of a stream. This essay states that idea precisely: a residual is waste\n      relative to a system boundary, a set of available operations, and a time. It separates three\n      reasons a residual can fail to be used, shows how the paper attacks the second and third\n      by changing the sink\u2019s admissibility conditions through pressure instead of upgrading the\n      heat, describes the change as a rewiring of a residual graph, and works out a consequence\n      the paper flags in one sentence: the value of a coupling built on an inefficiency shrinks\n      as the inefficiency is removed. The claims of the paper are kept apart from the essay\u2019s\n      formalization, and the limits of the evidence, including several that concern the efficiency\n      accounting itself, are listed at the end.\n\n\n1    An inefficiency that desalinates\nAn alkaline electrolyser converts electricity to hydrogen with an electrical efficiency of roughly\n70 to 78 %. The remainder, 1.0 to 1.5 kWh per normal cubic metre of hydrogen at the paper\u2019s\nstated industrial consumption of 4.5 to 5.0 kWh Nm\u22123 , appears as heat at 80 to 90 \u25e6 C. In\nconventional practice this heat is an obligation. The electrolyser must be held near its operating\ntemperature, so the heat has to be removed, usually with a cooling tower or chiller, which\nconsumes further energy and, if the coolant evaporates, fresh water.\n    The same electrolyser consumes water: 0.8 kg per normal cubic metre of hydrogen. When\nthe water source is the sea, a desalination unit has to be added, and desalination by evaporation\nneeds heat.\n    The paper\u2019s system joins these facts. The heat that had to be removed is sent to a vacuum\nevaporator, which produces the water that had to be supplied. What was a cooling load\nand a heating load becomes one exchange. The outcome is stated as three numbers: the\npilot produced 3.8 Nm3 h\u22121 of hydrogen and 1.2 kg h\u22121 of net fresh water over 100 days, the\ndemonstration unit produced 48 Nm3 h\u22121 and 31.6 kg h\u22121 over 40 days, and the coupled design\nused 17.7 % less energy than a tandem control that ran the same desalination process apart\nfrom the electrolyser.\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-20T20:50:21-03\nModDate:         2026-09-20T20:50:21-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       180414 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260920205021-03'00'\nModDate:         D:20260920205021-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       180414 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

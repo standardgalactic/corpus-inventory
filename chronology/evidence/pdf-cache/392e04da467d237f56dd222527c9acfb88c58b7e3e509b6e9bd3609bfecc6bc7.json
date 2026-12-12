@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "392e04da467d237f56dd222527c9acfb88c58b7e3e509b6e9bd3609bfecc6bc7",
+  "size_bytes": 165520,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-21T16:45:07-04",
+  "modification_date": "2025-12-21T16:45:07-04",
+  "raw_creation_date": "D:20251221164507-04'00'",
+  "raw_modification_date": "D:20251221164507-04'00'",
+  "pages": "4",
+  "first_page_text": "                 From Inspection to Intervention:\n    Causal Mechanisms and Algorithmic Understanding in Neural\n                           Networks\n                                                 Flyxion\n\n                                             December 2025\n\n\n                                                 Abstract\n\n         Recent advances in mechanistic interpretability have shifted attention from descriptive\n     inspection of neural networks toward causal analysis of their internal operations. This essay\n     synthesizes a causal paradigm in which mechanistic understanding is defined not by access\n     to internal states, but by the ability to perform interventions, evaluate counterfactuals, and\n     recover algorithmic structure through interventional equivalence. We examine the progression\n     from activation-level analysis to causal mediation and abstraction, and we argue that genuine\n     understanding requires sensitivity to history, irreversibility, and responsibility rather than mere\n     correlational control. The resulting framework reframes interpretability as a problem of reverse-\n     engineering algorithms implemented by dynamical systems under constraint.\n\n\n1    Introduction\nThe problem of understanding neural networks has long been framed as one of visibility. If the\ninternal weights, activations, or attention patterns could be made sufficiently transparent, then\nthe systems behavior would become intelligible. This intuition has motivated a wide range of\nvisualization and probing techniques that aim to \u201copen the black box.\u201d\n    However, visibility alone does not constitute understanding. Observing that a component\nactivates in the presence of a behavior does not establish that the component is responsible for\nthat behavior, nor does it explain how the behavior would change under alternative conditions.\nThe gap between observation and explanation motivates a more demanding notion of mechanistic\nunderstanding, one rooted in causality rather than correlation.\n    This essay develops such a notion. Mechanistic understanding is taken to mean the ability to\nidentify internal components whose manipulation predictably and systematically alters behavior in\na way that corresponds to an intelligible algorithm. On this view, interpretability becomes a causal\nscience.\n\n\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-21T16:45:07-04\nModDate:         2025-12-21T16:45:07-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       165520 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251221164507-04'00'\nModDate:         D:20251221164507-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       165520 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

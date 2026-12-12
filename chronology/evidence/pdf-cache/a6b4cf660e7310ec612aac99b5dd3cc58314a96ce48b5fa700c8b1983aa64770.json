@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a6b4cf660e7310ec612aac99b5dd3cc58314a96ce48b5fa700c8b1983aa64770",
+  "size_bytes": 581654,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-12-01T22:04:31-04",
+  "modification_date": "2026-12-01T22:04:31-04",
+  "raw_creation_date": "D:20261201220431-04'00'",
+  "raw_modification_date": "D:20261201220431-04'00'",
+  "pages": "61",
+  "first_page_text": "                 The Geometry of Concealment\nInformation-Theoretic Irrecoverability, Novel Cryptographic Constructions, and the\n                           Limits of Formal Verification\n\n                                          Flyxion\n                                 Independent Researcher\n                                      December 2026\n\n\n\n\n                                         Abstract\n\n     Cryptography is usually presented as a contest between increasingly sophisti-\n     cated constructions and increasingly powerful computational adversaries. This\n     monograph develops a complementary account in which security is a property\n     of the set of originals that remain compatible with an observation, and in which\n     computational hardness is one of several ways of making that set difficult to\n     search. We define reconstruction classes, adversarial evidence, and the informa-\n     tional advantage of authorized observers, and concealment relative to a question.\n     We prove a conservation result showing that exact authorized reconstruction\n     requires secret information at least as large as the ambiguity it removes, and\n     we show that deterministic derivation of transformation parameters from public\n     substrates, such as literary corpora, contributes no secret entropy. Five families\n     of exploratory constructions are analysed, none of which is offered as a deployable\n     primitive. The theory is then applied to three boundary questions: the gap\n     between an asymptotic quantum algorithm and an operational cryptanalytic\n     capability, using the lattice papers released on 30 November 2026 and the public\n     discussion that preceded them as a case study drawn from secondary reports; the\n     guarantees and limits of machine-checked proofs and repository hashes; and the\n     ethics of disclosure when withholding technical detail is justified but withholding\n     interpretive context is not. A computational appendix reports exact calculations\n     of ambiguity under averaging and of its refinement by evidence. The unifying\n     claim is that inference cannot manufacture evidence that an observation does\n     not contain, that mathematical possibility does not entail physical capability,\n     and that formal verification cannot certify the adequacy of its own premises.\n\n\n\nKeywords: reconstruction class; conditional entropy; secret-conditioned transformation;\nperfect secrecy; lattice cryptography; formal verification; disclosure.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-12-01T22:04:31-04\nModDate:         2026-12-01T22:04:31-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           61\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       581654 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261201220431-04'00'\nModDate:         D:20261201220431-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           61\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       581654 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

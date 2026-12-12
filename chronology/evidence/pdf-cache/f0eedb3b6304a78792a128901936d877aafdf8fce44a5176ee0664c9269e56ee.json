@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f0eedb3b6304a78792a128901936d877aafdf8fce44a5176ee0664c9269e56ee",
+  "size_bytes": 362330,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-17T10:18:55-03",
+  "modification_date": "2026-05-17T10:18:55-03",
+  "raw_creation_date": "D:20260517101855-03'00'",
+  "raw_modification_date": "D:20260517101855-03'00'",
+  "pages": "56",
+  "first_page_text": "          Constraint Geometry Across Scales:\n Field-Space Autoencoders, Spin\u2013Valley Modes,\nand the RSVP / CLIO / TARTAN Research Program\n             Convergent Structure in Climate Compression,\n       Condensed Matter Physics, and Constraint-First Field Theory\n\n\n                                       Flyxion\n                               Independent Researcher\n\n\n                                       May 2026\n\n\n\n  Abstract. Two recent papers, arriving from entirely different empirical domains, inde-\n  pendently converge on a shared structural principle: stable physical organization is\n  carried by hidden dynamical manifolds, and observable outputs are secondary projec-\n  tions of that deeper constraint geometry. The Field-Space Autoencoder demonstrates\n  this computationally, in climate emulation: geometry-aware, hierarchically explicit,\n  constraint-preserving compression dramatically outperforms flat representational ap-\n  proaches. A contemporaneous study of spin\u2013valley collective modes in twisted WSe2\n  moir\u00e9 superlattices demonstrates it physically: the physically meaningful excitations\n  of the system propagate through charge-decoupled hidden modes that are invisible\n  to standard local observables and require direct space-time imaging to detect. This\n  essay examines both convergences in relation to the RSVP (Relativistic Scalar-Vector\n  Plenum), CLIO (Constraint-Leveraged Inference and Optimization), and TARTAN\n  (Trajectory-Aware Recursive Tiling with Annotated Noise) frameworks \u2014 not as di-\n  rect empirical confirmation, but as evidence of a broader structural pressure forcing\n  multiple independent research lines toward a geometry-first, admissibility-preserving\n  ontology. We develop the formal correspondences, generalize their consequences, and\n  identify the conceptual gap that separates operationally sophisticated systems from a\n  fully field-theoretic account of constraint-geometry propagation.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-17T10:18:55-03\nModDate:         2026-05-17T10:18:55-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           56\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       362330 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260517101855-03'00'\nModDate:         D:20260517101855-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           56\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       362330 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

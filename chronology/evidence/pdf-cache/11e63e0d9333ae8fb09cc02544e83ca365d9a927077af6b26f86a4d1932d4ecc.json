@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "11e63e0d9333ae8fb09cc02544e83ca365d9a927077af6b26f86a4d1932d4ecc",
+  "size_bytes": 382383,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-21T17:16:53-04",
+  "modification_date": "2026-11-21T17:16:53-04",
+  "raw_creation_date": "D:20261121171653-04'00'",
+  "raw_modification_date": "D:20261121171653-04'00'",
+  "pages": "21",
+  "first_page_text": " Burdens of Proof in Claims about Recursive Self-Improvement\n   and Institutional Control: An Evidentiary Analysis of the\n                      Tegmark Interview\n\n                                             Flyxion\n                                      Independent Researcher\n\n                                           November 2026\n\n\n                                                Abstract\n\n     An interview with Max Tegmark on the trajectory of advanced artificial intelligence and\n     the conduct of Anthropic combines three kinds of claims that require separate evidence:\n     claims about what existing systems demonstrably do, claims about what future systems\n     may become capable of, and claims about what developers privately intend. This analysis\n     works from an automatically generated transcript of the interview and treats each claim by\n     the evidence the transcript itself supplies. Its central finding is that the burden of proof is\n     symmetric with respect to the speed of capability growth. Claims that capability growth\n     is already accelerating and claims that it will saturate each require a growth model, an\n     estimate of its governing parameters, and observations that would discriminate it from\n     rivals. The interview supplies milestones and an appeal to the absence of evidence against\n     feasibility, and a reply that merely lists countermechanisms supplies neither. The interview\u2019s\n     closing remarks reject inevitability, so the object of analysis is the evidential standing of its\n     claims of imminence and intention, not a thesis of inevitable takeover. A forecast that by\n     the end of 2027 the national security community will recognize a third superpower of AI\n     agents is shown to be underdetermined by the stated evidence, which neither supports nor\n     refutes it. Two arguments survive the removal of every speculative premise: the distinction\n     between aligning a system and retaining the capacity to intervene in it, and the requirement\n     that consequential authority over such systems be legitimate, which applies equally to\n     corporations and to the national security institutions proposed as their replacement. The\n     requirement of institutional justification is independent of the growth regime and does not\n     wait on resolving it.\n\n\n\nKeywords: recursive self-improvement; burden of proof; growth models; alignment and control;\ninstitutional legitimacy; forecasting\n\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-21T17:16:53-04\nModDate:         2026-11-21T17:16:53-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       382383 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261121171653-04'00'\nModDate:         D:20261121171653-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       382383 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

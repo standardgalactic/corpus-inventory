@@ -1,0 +1,24 @@
+{
+  "version": "unified-chronology-v1",
+  "artifact_records": 3220,
+  "counts": {
+    "latex_documents": 1632,
+    "latex_with_pdf_candidates": 1445,
+    "latex_without_pdf_candidates": 187,
+    "manual_opening_date_candidate": 15,
+    "manual_titlepage_date_candidate": 39,
+    "manual_explicit_calendar_context": 1,
+    "manual_explicit_authorial_date": 7,
+    "manual_ambiguous_year": 23,
+    "pdf_artifacts": 1588
+  },
+  "input_sha256": {
+    "registry": "e483e8454135c1d3cbfb1376b7243707f0a60824647a9d4138e7d71660f654a8",
+    "provenance": "b09a4f993b57f33a2601c457aef33be4390b4b1b011a85b9bbe49ecb82ee1b22",
+    "manual_dates": "b36e46f67f0d776af726d562f5541111169613f7db3828ffb0f406c642e2470d",
+    "pdfs": "dbf1319791f2c7958891397451e3ae1d260f6104612fbac5f371f93de9480d1a"
+  },
+  "output_sha256": "a7de7b5294ce9af8943d157062386813f1293d30b90d22d75131a28ae0acbe48",
+  "unique_bibliographic_works": "not_yet_determined",
+  "composition_dates_verified": false
+}

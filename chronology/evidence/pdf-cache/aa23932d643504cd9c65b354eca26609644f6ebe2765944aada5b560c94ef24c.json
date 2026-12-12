@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "aa23932d643504cd9c65b354eca26609644f6ebe2765944aada5b560c94ef24c",
+  "size_bytes": 4526,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "(anonymous)",
+  "author": "(anonymous)",
+  "subject": "(unspecified)",
+  "creator": "(unspecified)",
+  "producer": "ReportLab PDF Library - www.reportlab.com",
+  "creation_date": "2025-10-30T12:25:29Z",
+  "modification_date": "2025-10-30T12:25:29Z",
+  "raw_creation_date": "D:20251030122529+00'00'",
+  "raw_modification_date": "D:20251030122529+00'00'",
+  "pages": "2",
+  "first_page_text": " Meta-Experimental Infrastructure Implementation\n                      Guide\n\nOverview\n     This document defines the practical implementation of a meta-experimental ecosystem built on Blender\n     It operationalizes the RSVP\u2013TARTAN\u2013CLIO theoretical stack through reproducible, headless experimentat\n\n\n\n\nSystem Directory Structure\n     rsvp_meta/\n     \u25a0\u25a0\u25a0 experiments/\n     \u25a0   \u25a0\u25a0\u25a0 Tier_I/ ... Tier_IV/\n     \u25a0\u25a0\u25a0 bpy_scripts/\n     \u25a0   \u25a0\u25a0\u25a0 generate_experiment.py\n     \u25a0   \u25a0\u25a0\u25a0 simulate_entropy_field.py\n     \u25a0   \u25a0\u25a0\u25a0 render_snapshot.py\n     \u25a0\u25a0\u25a0 meta_ops/\n     \u25a0   \u25a0\u25a0\u25a0 meta_operators.py\n     \u25a0   \u25a0\u25a0\u25a0 meta_ops.py\n     \u25a0   \u25a0\u25a0\u25a0 config.json\n     \u25a0\u25a0\u25a0 automation/\n     \u25a0   \u25a0\u25a0\u25a0 run_all.sh\n     \u25a0   \u25a0\u25a0\u25a0 run_meta.sh\n     \u25a0   \u25a0\u25a0\u25a0 schedule.cron\n     \u25a0   \u25a0\u25a0\u25a0 environment_setup.sh\n     \u25a0\u25a0\u25a0 logs/\n\n\n\n\nBlender Python Templates\n     Three primary bpy templates define experiment generation:\n     1. generate_experiment.py \u2013 creates scalar/vector field datasets.\n     2. simulate_entropy_field.py \u2013 evolves temporal experiments.\n     3. render_snapshot.py \u2013 exports static renders or OBJ geometry.\n     Each script runs headlessly via `blender -b -P script.py -- args`.\n\n\n\n\nMeta-Operators and Python Orchestration\n     The meta_operators.py module implements 13 analytic, morphic, and recursive meta-operators.\n     meta_ops.py serves as the CLI interface, and config.json stores paths and default operators.\n     Each operator takes experiment directories as input and outputs JSON summaries to /meta/.\n\n\n\n\nShell Automation Templates\n     Automation scripts control headless generation and analysis:\n     - run_all.sh \u2192 generates experiments and invokes meta-operators.\n     - run_meta.sh \u2192 performs nightly analytics.\n     - environment_setup.sh \u2192 installs dependencies and prepares runtime.\n     A cron job schedules regular meta-analysis at 03:00 daily.\n\n\n\n\nCategorization Matrix\n     | Layer | File Type | Function | Extension |\n     |--------|------------|-----------|------------|\n     | Experiment | JSON | Scalar/vector logs | .json |\n     | Geometry | OBJ/PLY | Mesh data | .obj |\n     | Render | PNG | Visualization frames | .png |\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           (anonymous)\nSubject:         (unspecified)\nKeywords:        \nAuthor:          (anonymous)\nCreator:         (unspecified)\nProducer:        ReportLab PDF Library - www.reportlab.com\nCreationDate:    2025-10-30T12:25:29Z\nModDate:         2025-10-30T12:25:29Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       4526 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           (anonymous)\nSubject:         (unspecified)\nKeywords:        \nAuthor:          (anonymous)\nCreator:         (unspecified)\nProducer:        ReportLab PDF Library - www.reportlab.com\nCreationDate:    D:20251030122529+00'00'\nModDate:         D:20251030122529+00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       4526 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

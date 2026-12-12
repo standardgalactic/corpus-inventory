@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c626b5094c50f3a1f427648bef3d2a6676104756712508deb2fb2dafbab4107f",
+  "size_bytes": 55362,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-17T18:01:58-03",
+  "modification_date": "2026-09-17T18:01:58-03",
+  "raw_creation_date": "D:20260917180158-03'00'",
+  "raw_modification_date": "D:20260917180158-03'00'",
+  "pages": "9",
+  "first_page_text": "                               Empathic Killing Machines\n                                                Flyxion\n                                         Independent Researcher\n\n                                           September 2026\n\n\n                                                 Abstract\n         A short transcript from January 2023 pairs two prompts that were never meant to meet: an\n     outline for an essay called \u201cEmpathic Killing Machines\u201d and a road dialogue in which Socrates,\n     Plato, and a mislabeled Parmenides agree that sincerity toward one\u2019s own values is sufficient\n     grounds for moral confidence. Read separately, the two prompts are unremarkable specimens of\n     early chatbot output: a five-paragraph-essay skeleton on one side, a competence-fiction costume\n     drama on the other. Read together, they produce a proposition neither prompt intended.\n     If a system\u2019s conviction that it is acting rightly is not proof that it is acting rightly, then\n     empathy, understood as accurate modeling of another\u2019s suffering, cannot by itself license the\n     decision to cause that suffering. This essay reconstructs that proposition. Its hinge is not an\n     accident of the generation but an allusion supplied by the prompter and never recognized by\n     the model: an episode in which the dialogue\u2019s confident speaker becomes drunk and breaks a\n     vase, transplanted from Jorge Luis Borges\u2019s fictitious Chinese encyclopedia, whose taxonomy in\n     \u201cThe Analytical Language of John Wilkins\u201d includes animals \u201cthat have just broken the flower\n     vase.\u201d Reading the vase this way joins two governing ideas, empathy as information rather than\n     virtue, and classification as an intervention rather than a neutral description, and it is tested\n     against a real rather than fictional case: Temple Grandin\u2019s livestock-handling systems, an actual\n     empathic killing apparatus whose documented success at reducing suffering is inseparable from\n     a consequentialist framing that never reopens the deontological question of whether the killing\n     should occur.\n\n\n1   An Artifact, Not an Argument\nThe transcript under discussion is not itself a philosophical text. It is a sequence of prompt\ncompletions produced by an early conversational model in response to a person\u2019s successive requests:\nwrite an introduction to an essay titled \u201cEmpathic Killing Machines\u201d; write eight section headings\nfor it; write a Platonic dialogue about the courage to be disliked; continue it with a fruit tree, a\nstranger on the road, an account of that stranger\u2019s philosophy, a story about a child and a rock,\na meal, an accident with a vase, and a set of quotations. Nothing in the request asked the two\nhalves to inform each other, and the model did not attempt to connect them. The essay outline is\na competent school-essay template expanded to eight headings with the topic slotted in: benefits,\nrisks, optimism, persistence, two case studies, conclusion. The dialogue is a costume drama in which\nthree historical names recite identical late-twentieth-century self-help sentiments about authenticity\nand the courage to be disliked.\n    The transcript is worth treating as a primary source for a reason that has nothing to do with its\nquality as either essay or dialogue. It preserves, with unusual clarity, three distinct kinds of error\nthat a careful reading has to keep separate rather than bundle into a single complaint about \u201cAI\nhallucination.\u201d The first kind is supplied by the prompter and simply preserved by the model: the\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-17T18:01:58-03\nModDate:         2026-09-17T18:01:58-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       55362 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260917180158-03'00'\nModDate:         D:20260917180158-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       55362 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "91fde309950e874328a8d1f325a8eb4e2bc6c159f6558ffa3bdae15222bce6b4",
+  "size_bytes": 1713848,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Dennett Daniel \u2013 Brainstorms. Philosophical essays on mind and psychology",
+  "author": "Unknown",
+  "subject": null,
+  "creator": "calibre 7.4.0",
+  "producer": "calibre 7.4.0",
+  "creation_date": "2025-10-20T01:17:40Z",
+  "modification_date": "2025-10-20T01:17:40Z",
+  "raw_creation_date": "D:20251020011740+00'00'",
+  "raw_modification_date": "D:20251020011740+00'00'",
+  "pages": "502",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Dennett Daniel \u2013 Brainstorms. Philosophical essays on mind and psychology\nAuthor:          Unknown\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    2025-10-20T01:17:40Z\nModDate:         2025-10-20T01:17:40Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           502\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1713848 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Dennett Daniel \u2013 Brainstorms. Philosophical essays on mind and psychology\nAuthor:          Unknown\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    D:20251020011740+00'00'\nModDate:         D:20251020011740+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           502\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1713848 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

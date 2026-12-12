@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f99be8c25f87786283a113001012ed444c723dbb6b1d9442dc08590f97d7d299",
+  "size_bytes": 309946,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-12-09T07:29:20-04",
+  "modification_date": "2026-12-09T07:29:20-04",
+  "raw_creation_date": "D:20261209072920-04'00'",
+  "raw_modification_date": "D:20261209072920-04'00'",
+  "pages": "17",
+  "first_page_text": "             Intelligence as Structural Compression:\n  Construction Cost, Reuse, and Recovery in Generated Systems\n                                                Flyxion\n\n                                           December 2026\n\n\n                                               Abstract\n     Structural compression is the hypothesis that some forms of intelligence consist in acquiring\n     reusable organization that preserves the distinctions needed for continued action while lowering\n     the cost of constructing and repairing that organization. A construction cost with free reuse is\n     a compression measure of the same family as description length, and critics of assembly theory\n     are correct on that point. The remaining question is empirical: whether a profile of structural\n     quantities predicts the capacity of a system to retain and restore function under damage better\n     than its size and the length of its compressed description. A testbed of generated Boolean\n     circuit systems is used to examine that question, with sharing, identical duplication, reserve\n     implementations, recruitment of reserves, and the independence of reserves from a common\n     vulnerability varied separately. Assembly cost is blind to sharing, which appears instead in\n     a trace-based reuse estimator and in a reduction of repair cost by a factor of 3.6. Identical\n     duplication raises retention under random lesions and leaves retention under whole-type lesions\n     unchanged. Reserve implementations are useful only when they are recruited and when they\n     do not depend on the same gate types as the primary, so that a plain count of alternatives\n     misleads. In a population of 1500 generated systems, linear models built from size, description\n     length, and depth explain at most 0.18 of held-out variance in any outcome, while linear\n     models that add a support-aware degeneracy estimator reach 0.51 for type-lesion retention\n     and 0.61 for repair cost, and recovery coherence estimated from single lesions reaches 0.39 for\n     random-lesion retention. The advantage over the baseline models is between 0.34 and 0.62\n     in held-out variance, with bootstrap intervals that exclude zero, under random folds, under\n     withholding of whole design configurations, and under withholding of a whole family of motif\n     functions, although absolute values fall when configurations are withheld. Two candidate\n     scalar indices that discount assembly cost by reuse, parallelism, and degeneracy do not track\n     any outcome consistently. The results describe the performance of specified linear predictors\n     in a testbed that contains no learning and no transfer and whose estimators share a source\n     with its outcomes. They bear on what structural estimators can and cannot detect, not on\n     how much information size and description length carry in general, and not on the recognition\n     of minds.\n\n\nKeywords: structural compression, assembly cost, reuse, degeneracy, intervention, recovery\n\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-12-09T07:29:20-04\nModDate:         2026-12-09T07:29:20-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       309946 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261209072920-04'00'\nModDate:         D:20261209072920-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       309946 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

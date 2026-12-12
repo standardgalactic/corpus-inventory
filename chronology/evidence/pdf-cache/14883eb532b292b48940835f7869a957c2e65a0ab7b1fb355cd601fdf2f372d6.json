@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "14883eb532b292b48940835f7869a957c2e65a0ab7b1fb355cd601fdf2f372d6",
+  "size_bytes": 265830,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-14T22:15:18-03",
+  "modification_date": "2026-09-14T22:15:18-03",
+  "raw_creation_date": "D:20260914221518-03'00'",
+  "raw_modification_date": "D:20260914221518-03'00'",
+  "pages": "24",
+  "first_page_text": "                  Continuity Without Capability:\n  Recurrent State, Exact Replay, and the Limits of a Proven Path\n                                              Flyxion\n                                       Independent Researcher\n\n                                            September 2026\n\n\n                                                 Abstract\n         The Recurrent Looped Transformer (RLT) is most usefully read not merely as a novel archi-\n     tecture but as an operational baseline for replay-exact recurrent computation: a precise account\n     of what must be preserved to reproduce one specified state transition, against which stronger\n     claims about historical persistence, memory, and reasoning can be measured. Continuous de-\n     scent, in which every token, prompt, response, tool return, and later turn, passes through the\n     same recurrent decoder transition without an undeclared reset, is demonstrated exactly; faithful\n     preservation, the survival of task-relevant distinctions across that descent, is not presumed, and\n     this separation organizes what follows. Four propositions are routinely collapsed in discussions\n     of recurrent and looped architectures: that a path exists, that influence survives along it, that\n     the histories it distinguishes remain distinguishable, and that a capability results. RLT estab-\n     lishes the first exactly within its reference mathematical computation and leaves the remaining\n     three open by design; what follows develops what would have to be true, and what would\n     have to be measured, for the second, third, and fourth to hold, including a contraction crite-\n     rion, a finite-state capacity bound, and a concrete probing protocol that constrain parts of this\n     program analytically or experimentally without settling it outright. By formalizing the exact\n     conditions required for current-policy replay, the paper exposes a common analytical shortcut:\n     conflating structural continuity with cognitive capability. Its treatment of administrative ver-\n     sus constitutive boundaries is extended into a broader account of continuation in which some\n     discontinuities are declared operators rather than accidents of implementation, with two com-\n     plementary formal criteria: a persistent-noninterference condition for operators that must leave\n     some projection of the state entirely untouched, and a write-isolation and read-transparency\n     pair for operators whose purpose is to revise the protected content itself, illustrated with one\n     possible state-level realization. RLT is neither an implementation of stronger memory architec-\n     tures such as MEM|8 nor a competitor to them, and it is not the exclusive standard either; the\n     essay treats RLT\u2019s replay-exact recurrent state, MEM|8\u2019s dynamic associative accessibility, and\n     a history-first account of provenance and admissible continuation as three intersecting rather\n     than nested standards, and separating their respective claims from one another matters as much\n     as what is proved about any one of them.\n\n\n1 The Path Is Real\n\nMost discussion of recurrent and looped language models moves quickly to the interesting question,\nwhether the recurrence produces better reasoning, and passes over a prior question that is rarely\nspecified with any rigor: what, exactly, is being carried forward, and under what conditions is it the\nsame thing being carried forward twice. Zhang\u2019s Recurrent Looped Transformer (RLT) is notable\nfor refusing to skip that step [1].\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-14T22:15:18-03\nModDate:         2026-09-14T22:15:18-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       265830 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260914221518-03'00'\nModDate:         D:20260914221518-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       265830 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

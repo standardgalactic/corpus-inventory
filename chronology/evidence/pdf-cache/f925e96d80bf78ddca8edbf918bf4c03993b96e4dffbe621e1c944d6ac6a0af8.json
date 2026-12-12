@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f925e96d80bf78ddca8edbf918bf4c03993b96e4dffbe621e1c944d6ac6a0af8",
+  "size_bytes": 107624,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-02T17:36:38-04",
+  "modification_date": "2026-11-02T17:36:38-04",
+  "raw_creation_date": "D:20261102173638-04'00'",
+  "raw_modification_date": "D:20261102173638-04'00'",
+  "pages": "15",
+  "first_page_text": "     Easy Consciousness and Its Unpaid Premises\n\n                                     Flyxion\n                              Independent Researcher\n\n                                   November 2026\n\n\n                                        Abstract\nIt has been proposed that experience may be a comparatively simple achievement of self-\norganizing systems, realizable in architectures not much more elaborate than present lan-\nguage models, and that simplicity should therefore be the default expectation. This essay\nexamines one prominent statement of that view, an extended interview with Joscha Bach,\nand reads it through its transcript, which is more qualified than the accompanying title\nand description. Bach concedes that the relevant organization may have been discovered\nover evolutionary time and inherited, that language models may report experience with-\nout having it, and that his proposal is an interpretation and not a test. The essay argues\nthat the position nonetheless leaves five connections unspecified: between infant develop-\nment and consciousness as a learning mechanism, between the simplicity of a procedure\nand the simplicity of what it yields, between an account of self-modeling and an account\nof experience, between emulation and the preservation of whatever matters for experi-\nence, and between behavioral convergence and shared causal structure. It then sets out\nwhat a discriminating test would require and identifies the architectural conjecture that\nsurvives scrutiny.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-02T17:36:38-04\nModDate:         2026-11-02T17:36:38-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       107624 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261102173638-04'00'\nModDate:         D:20261102173638-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       107624 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

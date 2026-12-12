@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "70b7dac6bfe7fa29d7e47a4ebd6e8245fd37f7fdf57ba6db40c28068d59ed018",
+  "size_bytes": 175259,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-19T21:40:10-03",
+  "modification_date": "2026-09-19T21:40:10-03",
+  "raw_creation_date": "D:20260919214010-03'00'",
+  "raw_modification_date": "D:20260919214010-03'00'",
+  "pages": "13",
+  "first_page_text": "                               Rehearsable Abstraction:\n       Editable Expansion as a Regime of Implementation\n                                             Visibility\n                                                 Flyxion\n                                         Independent Researcher\n\n                                            September 2026\n\n\n                                                 Abstract\n      Programming culture treats abstraction as the art of hiding implementation: a good abstrac-\n      tion lets its user forget how the thing works. This essay isolates a different regime. In a re-\n      hearsable abstraction, invoking an abbreviation does not execute the operation it stands for. It\n      yields an editable textual representation of that operation, which the human may read, mod-\n      ify, and only then evaluate. The distinguishing structure is an intermediate quoted term that\n      remains inside the interaction loop. The essay separates two properties usually conflated,\n      compression of action and occlusion of implementation, and shows that expansion-based\n      abbreviations compress without occluding. It gives an interventional criterion for when an\n      expansion is actually being rehearsed rather than merely displayed, describes a lifecycle in\n      which successful use makes the abstraction optional, catalogues prior art (fish abbrevia-\n      tions, readline expansion, Vim and Emacs abbreviations, AutoHotkey hotstrings, snippet\n      engines), and states the claims that remain empirical. It then extends the interventional\n      criterion, explicitly as analogy, to rendered parameterizations of experience and to interper-\n      sonal interpretation.\n\n\n1   The default view of abstraction\nThe standard account of abstraction says that its purpose is to relieve the user of detail. A func-\ntion name stands for a procedure; once the name is trusted, the procedure can be forgotten.\nParnas\u2019s information hiding, encapsulation, and the black-box ideal all express the same aim:\nthe more completely the implementation disappears from the user\u2019s working attention, the bet-\nter the abstraction has done its job.\n    That aim is well suited to operations one has mastered and no longer wishes to think about.\nIt is poorly suited to operations one is still learning, because for a learner the implementation is\nexactly the material to be acquired. A shell alias for a long media-conversion command is a typ-\nical case. The alias saves keystrokes and, in the same stroke, removes the command from view.\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-19T21:40:10-03\nModDate:         2026-09-19T21:40:10-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       175259 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260919214010-03'00'\nModDate:         D:20260919214010-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       175259 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

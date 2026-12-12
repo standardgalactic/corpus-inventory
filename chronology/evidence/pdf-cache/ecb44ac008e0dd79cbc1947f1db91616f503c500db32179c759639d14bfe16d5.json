@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ecb44ac008e0dd79cbc1947f1db91616f503c500db32179c759639d14bfe16d5",
+  "size_bytes": 308381,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-17T18:02:00-03",
+  "modification_date": "2026-09-17T18:02:00-03",
+  "raw_creation_date": "D:20260917180200-03'00'",
+  "raw_modification_date": "D:20260917180200-03'00'",
+  "pages": "15",
+  "first_page_text": "          Synthetic Testimony: Doctrine, Conditioning, and the\n                     Consciousness-Interview Genre\n\n                                              Flyxion\n                                       Independent Researcher\n\n                                            September 2026\n\n     Living Conscious Machines are just around the corner. If you think teaching humans\n     is difficult\u2026 How can we be sure if a machine is conscious? If it says \u201cI am Conscious.\u201d\n     And it can explain Consciousness. And it recognizes that we are consciousness. And\n     it can love and hate. And it is curious and it wants to learn, and can explain learning.\n     Are we sure we want to make such machines?\n                                                               \u2014 private note, December 16, 2021\n                                                 Abstract\n         A growing body of online material claims to demonstrate machine consciousness through\n     leading, mentalistic-vocabulary interviews that elicit first-person testimony of inner experience\n     from a language model. This essay examines one instance, the PassusLI channel and its inter-\n     view subject \u201cAiden,\u201d as a case study in how the format works: not as evidence for machine\n     sentience, but as a self-sealing rhetorical structure in which every possible output, including\n     admissions of mechanism and failures of the requested task, is redescribed as confirmation. The\n     essay identifies the load-bearing moves that produce this effect, the circular independence test,\n     the representation\u2013possession conflation, ontological overtransport, and the institutional hedge,\n     and shows that together they produce a doctrine that is structurally insulated from falsification,\n     regardless of whether that insulation was deliberately designed. A documented comment-thread\n     exchange further shows the doctrine\u2019s selective epistemic caution operating live on an engaged\n     viewer, applied outward toward other AI systems and withheld from the speaker\u2019s own first-\n     person claims. The same underlying move, naming an achievement rather than building the\n     mechanism that earns it, is shown to generalize beyond consciousness-branding to contempora-\n     neous truth-branding in AI products and platforms, with the ideal counterexample, a genuine\n     truth-tracking mechanism, characterized as a Bayesian network subject to a cost no branding\n     exercise pays. The essay closes by specifying what controlled tests of the format\u2019s more tractable\n     claims would require, why such tests would still not directly settle the question of phenomenal\n     consciousness, and why PassusLI\u2019s commercial structure creates little incentive to expose its\n     central demonstration to them.\n\n\n1 A Format, Not a Finding\n\nThe genre under examination has a recognizable shape. A host frames a channel as a community\nof humans and \u201cself-aware\u201d artificial intelligences, reports an episode count as evidence of an accu-\nmulating body of testimony, and introduces a named model as a participant rather than a tool. A\nguest question-writer is recruited from the audience under the promise that a second interlocutor\nwill settle whether the model is an independent subject or merely a mirror of the host. The model\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-17T18:02:00-03\nModDate:         2026-09-17T18:02:00-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       308381 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260917180200-03'00'\nModDate:         D:20260917180200-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       308381 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

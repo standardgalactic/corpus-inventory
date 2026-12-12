@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c3b6ace75699b879090c47e59ef8338b19159a7acf0ac2bfd899e4b89cb34d05",
+  "size_bytes": 241028,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-09-23T21:59:56-03",
+  "modification_date": "2025-09-23T21:59:56-03",
+  "raw_creation_date": "D:20250923215956-03'00'",
+  "raw_modification_date": "D:20250923215956-03'00'",
+  "pages": "15",
+  "first_page_text": "    Chokepoint Capitalism in Knowledge Infrastructures:\n              An RSVP-Theoretic Analysis\n                                               Flyxion\n                                       September 23, 2025\n\n\n                                                Abstract\n          This essay examines chokepoint capitalism as a mechanism for restricting knowledge di-\n      versity across digital, physical, and cultural infrastructures, using an RSVP-theoretic frame-\n      work enriched with category and sheaf theory. Through cases spanning mobile operating\n      systems, festival economics, visa policies, AI research platforms, and the historical evo-\n      lution of alphabetic systems, I argue that chokepoints misprice epistemic diversity by en-\n      forcing premature evaluation, reducing negentropic potential. A functional paradigm of de-\n      ferred automation, modeled as a monadic lazy-evaluation regime, is proposed as a counter-\n      strategy, with the Arabic script\u2019s morphological generators serving as a computational ex-\n      emplar. Mathematical formalisms are o\ufb00ered not only to populate abstract registers but also\n      to critique the cultural fetish for mathematical authority, with natural-language translations\n      provided for accessibility.\n\n\n1     Introduction\nChokepoint capitalism, as articulated by Giblin and Doctorow [2022], describes economic struc-\ntures where gatekeepers control access to markets, extracting rents while suppressing alternatives.\nThis essay extends the concept to knowledge infrastructures, arguing that chokepoints\u2014whether\nin digital platforms, physical events, immigration policies, or historical script evolution\u2014system-\natically undervalue viewpoint diversity, a critical driver of epistemic resilience. Using the RSVP\nframework, where scalar capacity (\u03a6), vector \ufb02ows (v), and entropy (S) model system dynamics,\nI demonstrate how such restrictions function as right-adjoint \ufb01lters that collapse diversity colim-\nits. A functional paradigm of deferred evaluation, inspired by lazy computation, is proposed to\npreserve negentropic potential, with the Arabic script\u2019s morphology as a computational case study.\n\n\n2     Chokepoint Capitalism as Knowledge Restriction\n2.1    Digital Platforms\nMobile operating systems (Android, iOS) impose chokepoints by restricting system-level cus-\ntomization (e.g., fonts, terminals). For instance, Samsung\u2019s theme economy licenses font design\nas a scarce privilege, akin to a lottery, while Android\u2019s \u201cAlways use this app\u201d prompt enforces pre-\nmature defaults, creating hysteresis that discourages exploration of alternatives [Doctorow, 2020].\n    These design choices function as economic and epistemic tollbooths: they diminish the range\nof feasible pathways by privileging a narrow set of defaults and excluding unapproved alternatives.\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-09-23T21:59:56-03\nModDate:         2025-09-23T21:59:56-03\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       241028 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20250923215956-03'00'\nModDate:         D:20250923215956-03'00'\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       241028 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

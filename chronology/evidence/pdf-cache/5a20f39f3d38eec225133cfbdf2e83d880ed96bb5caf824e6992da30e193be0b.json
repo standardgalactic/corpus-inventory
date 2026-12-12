@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5a20f39f3d38eec225133cfbdf2e83d880ed96bb5caf824e6992da30e193be0b",
+  "size_bytes": 398418,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-20T18:39:41-04",
+  "modification_date": "2026-11-20T18:39:41-04",
+  "raw_creation_date": "D:20261120183941-04'00'",
+  "raw_modification_date": "D:20261120183941-04'00'",
+  "pages": "23",
+  "first_page_text": "Question-Relative Sufficiency in Learned World Models\n                    From Safe Control to Independent Audit\n\n\n                                      Flyxion\n                               Independent Researcher\n\n                                  November 20, 2026\n\n\n                                         Abstract\nLearned world models compress observations into representations from which future\nstates, action consequences, or task outcomes can be predicted. Predictive accuracy,\nhowever, does not establish that the representation preserves the distinctions required\nfor safe control. Two physical states may admit the same abstract description while\ndiffering in the actions that can be executed without violating a constraint. No planner\noperating exclusively on that description can recover a distinction eliminated by the\nrepresentation.\n    This paper develops a formal account of question-relative sufficiency for learned world\nmodels. It distinguishes predictive sufficiency, safe-action sufficiency, authorization suffi-\nciency, and evidentiary sufficiency, and establishes conditions under which each property\nis preserved by a state projection. A safe-action indistinguishability theorem identifies\nan elementary obstruction to exact latent-space safety classification. The analysis is\nextended to multistep viability, uncertain dynamics, and conservative projections that\npreserve safety at the cost of rejecting some permissible actions.\n    The framework further distinguishes learned semantic safety judgments from in-\ndependently enforced constraints, provisional computational state from authoritative\nverification, and successful task completion from authorization to execute the actions\nused. Four recent public reports on learned world models, formal proof verification,\nadversarial safety training, and agentic execution motivate these distinctions without\nbeing offered as evidence for the theorems.\n    The central result is that predictive compression and the preservation of what safe\ncontrol requires are distinct requirements, neither of which implies the other. A repre-\nsentation adequate for forecasting may be inadequate for control, and a representation\nadequate for control may still be insufficient for independent audit. The appropriate\nrepresentation therefore depends not only on what a system must predict, but also on\nwhich distinctions its decisions and subsequent verification must preserve.\n\n\nKeywords: world models, representation learning, sufficiency, safe control, viability,\nauthorization, verification, auditability\n\n\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-20T18:39:41-04\nModDate:         2026-11-20T18:39:41-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       398418 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261120183941-04'00'\nModDate:         D:20261120183941-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       398418 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "93aec1678dc157f3e213059f73f15285a041a2b6dc9d072be2bfb4b49e4744dc",
+  "size_bytes": 219054,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-11T22:19:04-03",
+  "modification_date": "2026-08-11T22:19:04-03",
+  "raw_creation_date": "D:20260811221904-03'00'",
+  "raw_modification_date": "D:20260811221904-03'00'",
+  "pages": "21",
+  "first_page_text": "                   Executable Monotonic Continuation\nRuntime Data Structures, Steering Absorption, and Benchmarking Trajectory Adequacy\n\n                                               Flyxion\n                                        Independent Researcher\n\n                                              August 2026\n\n\n                                                  Abstract\n    Monotonic Continuation: Intelligence Across Unequal Timescales develops a theoretical account of\n    multi-timescale cognitive architecture organized around a single ordering relation,\n\n                                                 St \u0016 St+1 ,\n\n    read as continuational adequacy rather than sequential execution, monotonic accumulation\n    of facts, or byte-for-byte preservation of state. A later state is adequate when it preserves the\n    distinctions, commitments, unresolved questions, and admissible continuations that remain\n    relevant from the earlier state while allowing those structures to be transformed, compressed,\n    translated, or repaired. The source theory therefore treats intelligence not principally as the\n    production of correct answers at isolated moments, but as the capacity to continue without\n    unnecessarily destroying what remains worth continuing.\n        That account is deliberately a work of formal ontology rather than systems engineering.\n    It distinguishes presently known states K, unresolved but reachable states UR , and presently\n    unreachable states UP ; defines steering as a trajectory-conditioned intervention; distinguishes\n    explicit steering from steering absorbed into a transition rule; introduces hierarchical memory\n    and cross-model translation; and treats repair as a family of nested processes operating on\n    unequal temporal horizons. It does not, however, specify what an unresolved-but-reachable state\n    looks like in memory, how a runtime determines that such a state has become reachable, how\n    repeated steering is safely converted into standing authorization, how continuational adequacy\n    can be approximated when the full reachable set is computationally inaccessible, or how the\n    resulting architecture should be compared experimentally with conventional agents.\n        This companion paper addresses those questions by treating the ontology as an implemen-\n    tation specification. We introduce persistent Epistemic Frames for representing unresolved\n    computation across asynchronous cycles; a category-indexed authorization lattice for recording\n    steering history without collapsing trust into a scalar; an executable steering-absorption algo-\n    rithm in which repeated approval is necessary but not sufficient for promotion; and a hierarchical\n    repair pipeline corresponding to the theoretical budgets\n\n                                              R\u00b5 \u2286 Rm \u2286 RL .\n\n    Because the exact relation St \u0016 St+1 is generally undecidable or computationally intractable\n    for realistic systems, the implementation does not claim to test continuational adequacy di-\n    rectly. Instead it maintains operational surrogates: prerequisite graphs, invariant sets, reversible\n    checkpoints, reachable-set summaries, provenance records, and delayed validation results. This\n    distinction between the theoretical object and its runtime proxy is central. An implementa-\n    tion that silently identifies its proxy with R(St ) would reproduce, at the engineering level, the\n    premature-resolution error the theory was introduced to avoid.\n        We then propose a trajectory-oriented benchmark suite. Its principal measures are foreclosure\n    rate, epistemic-state retention, steering leverage, steering-absorption safety, repair efficiency, and\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-11T22:19:04-03\nModDate:         2026-08-11T22:19:04-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       219054 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260811221904-03'00'\nModDate:         D:20260811221904-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       219054 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

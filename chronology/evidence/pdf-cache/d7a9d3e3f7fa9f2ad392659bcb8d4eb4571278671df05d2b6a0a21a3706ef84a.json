@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d7a9d3e3f7fa9f2ad392659bcb8d4eb4571278671df05d2b6a0a21a3706ef84a",
+  "size_bytes": 200888,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-05-16T12:18:51Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260516121851-00'00'",
+  "raw_modification_date": null,
+  "pages": "54",
+  "first_page_text": "           From Classifier to Inverse Engine:\nGesture Recognition as Latent Embodied Semantic Reconstruction\n\n\n                                     Flyxion\n                             Independent Researcher\n\n\n                                    May 2026\n\n                                     Abstract\n\n   Gesture recognition is conventionally framed as a classification problem over\nsegmented motion events: given an observed hand configuration or trajectory, re-\nturn the most probable label from a predefined vocabulary. This framing has pro-\nduced substantial engineering progress, but it systematically misrepresents the struc-\nture of the underlying problem. Gesture streams are continuous, coarticulated,\nuser-variable, and semantically underdetermined from any single observational\nprojection. The label is not contained in the gesture; it is reconstructed from the\ngesture through constraint-compatible inference over learned priors. This review\nargues that the field is undergoing a deeper structural transformation \u2014 from sym-\nbolic recognition toward latent embodied semantic reconstruction \u2014 and that this\ntransformation is visible simultaneously across wearable inertial systems, vision-\nlanguage models, swipe keyboard decoding, musical gesture cognition, and multi-\nmodal sensor fusion. Drawing on recent advances in ring-type wireless wearables,\nfoundation-model-based gesture classification, and embodied cognition theory, we\ndevelop a unified account in which gesture systems are better understood as se-\nmantic inverse engines: systems that reconstruct latent embodied intention from\npartial, temporally extended, multimodal projections over constrained motor man-\nifolds. We interpret the convergence of these subfields through the lens of con-\nfigurational accessibility and admissibility geometry, and argue that the problem\nof user-independent generalization \u2014 one of the central open challenges in wear-\nable gesture systems \u2014 is formally analogous to a sheaf-theoretic gluing problem:\nthe task of constructing coherent global semantic sections from locally variable,\nsigner-specific fiber data. The same structural logic, we argue, underlies swipe\nkeyboard personalization, musical mimetic inference, and trajectory-level tool-use\nunderstanding.\n\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-05-16T12:18:51Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           54\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       200888 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260516121851-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           54\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       200888 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

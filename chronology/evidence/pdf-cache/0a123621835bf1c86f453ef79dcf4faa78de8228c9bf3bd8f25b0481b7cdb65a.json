@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0a123621835bf1c86f453ef79dcf4faa78de8228c9bf3bd8f25b0481b7cdb65a",
+  "size_bytes": 196009,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-10T19:49:13-03",
+  "modification_date": "2026-09-10T19:49:13-03",
+  "raw_creation_date": "D:20260910194913-03'00'",
+  "raw_modification_date": "D:20260910194913-03'00'",
+  "pages": "16",
+  "first_page_text": "                                    The Stigmergic Berm\n    Residual Deposition, Boundary Formation, and the Inheritance of Collective Work\n\n                                                  Flyxion\n                                          Independent Researcher\n\n                                             September 2026\n\n\n                                                  Abstract\n          Boundaries are often represented as lines imposed upon a previously continuous territory.\n      Yet many enduring boundaries originate differently: as accumulations of material displaced\n      from adjacent interiors. Farmers clearing fields push stones and brush toward their margins;\n      travelers add stones to established cairns; neighboring occupants reinforce the same edge from\n      opposing sides. Through repeated local acts, residual matter becomes morphology, morphol-\n      ogy becomes a constraint on later movement, and constraint becomes an inherited territorial\n      distinction. This essay calls such structures stigmergic berms. A stigmergic berm is a boundary,\n      landmark, or intellectual substrate produced when local agents deposit material or informa-\n      tion preferentially along an existing distinction, thereby increasing the probability that later\n      agents will recognize and reinforce it. The concept joins ancient field boundaries, cairns, terra\n      preta, version-controlled repositories, scientific literatures, and multi-agent research systems\n      within one account of distributed historical construction. A single operational criterion, ex-\n      pected future cost reduction, is used to classify berms into three domains (territorial, epistemic,\n      computational) and to distinguish two generative mechanisms (expulsion and attraction) that\n      combine in almost every mature case. The framework is then applied to the attribution prob-\n      lem surrounding claims that artificial intelligence systems have \u201csolved\u201d long-standing sci-\n      entific problems: an automated system may traverse and extend a berm built by generations\n      of human deposits while receiving narrative credit for the structure it merely occupied last.\n      Collective intelligence, on this account, resides neither in an isolated individual nor in an an-\n      thropomorphized swarm, but in the recurrence relation between agents and the terrain their\n      predecessors have made easier to traverse.\n\n\nContents\n1   Introduction                                                                                            2\n\n2   Expulsion: Field Clearance and the Moraine                                                              3\n\n3   Attraction: The Cairn and Positive Feedback                                                             5\n\n4   The Operational Criterion: From Accumulation to Affordance                                              6\n\n5   A Taxonomy of Three Domains Under One Criterion                                                         8\n    5.1 Territorial Berms . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     8\n    5.2 Epistemic Berms . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     8\n    5.3 Computational Berms . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         8\n    5.4 The Common Criterion as the Basis of Classification . . . . . . . . . . . . . . . . . . .           9\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-10T19:49:13-03\nModDate:         2026-09-10T19:49:13-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       196009 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260910194913-03'00'\nModDate:         D:20260910194913-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       196009 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

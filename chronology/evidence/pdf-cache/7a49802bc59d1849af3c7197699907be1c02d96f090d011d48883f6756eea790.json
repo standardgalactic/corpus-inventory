@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7a49802bc59d1849af3c7197699907be1c02d96f090d011d48883f6756eea790",
+  "size_bytes": 62076,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-11-14T21:44:57Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251114214457-00'00'",
+  "raw_modification_date": null,
+  "pages": "4",
+  "first_page_text": "                  Axioms for a Falling Universe:\n    The Uniqueness of the RSVP Lagrangian and the Emergence\n             of Einstein Gravity from Entropic Flow\n\n                                               Flyxion\n\n                                           November 2025\n\n\n                                               Abstract\n          We derive the Relativistic Scalar\u2013Vector Plenum (RSVP) Lagrangian from seven trans-\n      parent physical axioms. These axioms fix, up to higher-order corrections, the unique local,\n      rotationally invariant, stable, two-derivative effective field theory describing a dynamical\n      medium of scalar density \u03a6, vector flow v, and configurational entropy S in which gravity\n      is entropic descent and \u201cspace falls outward\u201d.\n          We then demonstrate that Jacobson\u2019s 1995 thermodynamic derivation of the Einstein\n      equation [1] arises naturally within RSVP as the coarse-grained thermodynamics of local\n      causal horizons formed by the entropic flow itself. The appendices supply the complete Euler\u2013\n      Lagrange equations, Hamiltonian and Dirac-bracket formulation in the stiff limit [3, 4], and\n      a precise mapping to Verlinde\u2019s entropic gravity [2].\n\n\n1    Introduction\nThe RSVP theory posits that spacetime and gravity are emergent from the irreversible relax-\nation dynamics of a physical medium \u2014 a plenum \u2014 characterised by density inhomogeneities\n(\u03a6), bulk flow (v), and configurational entropy (S). This perspective aligns with emergent-\nspacetime and induced-gravity programs originating with Sakharov [5], analogue-gravity models\n[13, 9, 14], and condensed-matter-inspired emergent effective metrics [15]. It also extends the\nthermodynamic interpretation of gravitational dynamics initiated by Bekenstein [6], Hawking\n[7], Padmanabhan [11, 12], and contemporarily developed by Jacobson [1], Verlinde [2], and\nothers [16].\n    The central claim of this paper is that, once a minimal and physically motivated set of axioms\nis accepted, the effective Lagrangian governing this medium at long wavelengths is uniquely\ndetermined. This follows the logic of effective field theory for continuous media [18, 19, 20] and\ncosmological EFT [21].\n\n\n2    Fields\n      \u2022 \u03a6(x, t)     scalar plenum potential (\u201cmass/meaning density\u201d)\n\n      \u2022 v(x, t)     lamphrodyne flow velocity of the medium\n\n      \u2022 S(x, t)     configurational entropy density field\n\n   All fields live on a preferred 3+1 foliation, consistent with medium-based EFTs [15] and\nhydrodynamic gravity analogues [13].\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-11-14T21:44:57Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       62076 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20251114214457-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       62076 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

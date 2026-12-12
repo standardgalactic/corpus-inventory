@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2236dd80ef2048277faff8eabf0bb8ee387c9219aac07290fd2b377d5ae68fa6",
+  "size_bytes": 169950,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-11-11T12:13:34Z",
+  "modification_date": "2025-11-11T12:13:34Z",
+  "raw_creation_date": "D:20251111121334Z",
+  "raw_modification_date": "D:20251111121334Z",
+  "pages": "17",
+  "first_page_text": "                            Toward Scalable Alignment:\n     A Theory of Invariant Objectives Under Optimization and Scale\n                     (A Revolutionary Formalism for True AI Alignment)\n\n                                              Flyxion\n\n                                       November 11, 2025\n\n\n                                             Abstract\n         Alignment today is phrased in the wrong ontology. We do not require systems that\n     pretend to agree with us. We require systems that cannot leave the manifold of agreement\n     even under unbounded optimization pressure. This is not a problem of behavior shaping,\n     but of invariant fixation under dynamical evolution.\n         We formalize alignment as the preservation of a systems minimal cognitive invariant\n     across its entire optimization semigroup. We prove the Invariant Alignment Fixed Point\n     Theorem, show that all behavioral alignment schemes fail to satisfy it, construct a field-\n     theoretic and functorial alignment architecture (RSVP), derive civilization-level stability\n     criteria, and provide algorithms to detect and enforce objective invariants.\n         The result is a genuine alignment criterion: not does the AI comply?, but is non-\n     compliance an unreachable state in its state space topology?.\n\n\nContents\n1 The Invariant Alignment Thesis                                                                   2\n\n2 Behavioral Alignment Cannot Work                                                                 2\n\n3 Cognitive Invariants and Optimization Semigroups                                                 3\n  3.1 Stabilizer Structure of Safe Cognition . . . . . . . . . . . . . . . . . . . . . . . .       3\n\n4 The Invariant Alignment Fixed-Point Theorem                                                      4\n\n5 Spectral Structure of Cognitive Drift                                                            4\n\n6 Topological Characterization of Goal Manifolds                                                   5\n\n7 Functorial Alignment and Higher Structural Invariants                                            5\n  7.1 Homotopy Fixation Theorem . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          6\n  7.2 Natural Transformation View of Goal Drift . . . . . . . . . . . . . . . . . . . . .          6\n  7.3 Commutative Alignment Diagram . . . . . . . . . . . . . . . . . . . . . . . . . .            6\n\n8 Higher-Stack Obstruction Theory of Misalignment                                                  6\n  8.1 Alignment Transport Lemma . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          7\n\n9 Gauge Symmetry of Value Invariants                                                               7\n  9.1 Gauge Orbits vs Goal Drift . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       7\n\n10 Why Functorial Alignment is Not Behavioral Alignment                                            7\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-11-11T12:13:34Z\nModDate:         2025-11-11T12:13:34Z\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       169950 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251111121334Z\nModDate:         D:20251111121334Z\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       169950 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

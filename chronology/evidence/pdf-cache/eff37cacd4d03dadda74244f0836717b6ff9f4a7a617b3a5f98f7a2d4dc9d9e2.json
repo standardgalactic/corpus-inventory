@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "eff37cacd4d03dadda74244f0836717b6ff9f4a7a617b3a5f98f7a2d4dc9d9e2",
+  "size_bytes": 1107674,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Semantic Infrastructure",
+  "author": "Flyxion",
+  "subject": "Constraint, Projection, and Accessibility",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-30T14:21:49-03",
+  "modification_date": "2026-05-30T14:21:49-03",
+  "raw_creation_date": "D:20260530142149-03'00'",
+  "raw_modification_date": "D:20260530142149-03'00'",
+  "pages": "336",
+  "first_page_text": "Semantic Infrastructure\n    Constraint, Projection, and Accessibility\n Across Computation, Cognition, and Cosmology\n     Gesture \u00b7 Symbol \u00b7 Logic \u00b7 Language \u00b7 Learning \u00b7 Civilization\n\n\n\n\n                            Flyxion\n                    Independent Researcher\n\n\n\n\n                       Draft \u2014 May 30, 2026\n\n\n\n\n                           (\u03a6, v, \ud835\udc46)\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Semantic Infrastructure\nSubject:         Constraint, Projection, and Accessibility\nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-30T14:21:49-03\nModDate:         2026-05-30T14:21:49-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           336\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       1107674 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Semantic Infrastructure\nSubject:         Constraint, Projection, and Accessibility\nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260530142149-03'00'\nModDate:         D:20260530142149-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           336\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       1107674 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

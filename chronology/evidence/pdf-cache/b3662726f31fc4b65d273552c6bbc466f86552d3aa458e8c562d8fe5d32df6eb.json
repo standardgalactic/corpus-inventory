@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b3662726f31fc4b65d273552c6bbc466f86552d3aa458e8c562d8fe5d32df6eb",
+  "size_bytes": 23916,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T10:07:11-03",
+  "modification_date": "2026-08-29T10:07:11-03",
+  "raw_creation_date": "D:20260829100711-03'00'",
+  "raw_modification_date": "D:20260829100711-03'00'",
+  "pages": "2",
+  "first_page_text": "      Rollers Without Rails: The Searl Effect Generator and the\n               Standard of Evidence It Has Never Met\n                                                Flyxion\n                                        Independent Researcher\n\n\n\n                                                Abstract\n         The Searl Effect Generator, a proposed arrangement of magnetized rollers orbiting a mag-\n     netized central ring, has been claimed since the 1940s by its inventor John Searl to generate\n     electrical power, self-levitate, and reduce the weight of nearby objects through magnetic field\n     interactions unrecognized by conventional physics. This paper reviews the device\u2019s public ev-\n     identiary record, notes the near-total absence of any independent, controlled demonstration\n     despite eight decades of claims, and argues that the proposed mechanism, insofar as it can\n     be reconstructed from the available descriptions, does not identify any interaction capable of\n     coupling to gravitation on any account of the field, entropic or otherwise.\n\n\n1   Introduction\nJohn Searl described, from the 1940s onward, a device consisting of a fixed, magnetized central ring\nsurrounded by several magnetized rollers free to orbit around it, claiming that once set in motion\nthe rollers would accelerate without further input, generate substantial electrical current through\ninduction, and eventually cause the entire assembly to lift off the ground, with witnesses reportedly\nalso reporting weight reduction in nearby unconnected objects. No working version of the device\nhas ever been demonstrated under independently controlled and verified conditions, despite decades\nof claims that a functioning prototype exists or has previously existed and been lost, damaged, or\nconfiscated.\n\n\n2   The Evidentiary Pattern\nA recurring feature of the Searl Effect Generator\u2019s history is the specific and repeated absence of\nthe device at the moment independent verification becomes available: working units are reported\nto have existed in the past, to have been destroyed by unspecified failures, seized by unspecified au-\nthorities, or otherwise rendered unavailable precisely when a controlled demonstration would settle\nthe question. This pattern, an extraordinary device that is always historical or imminent rather\nthan present and testable, is common across fringe propulsion claims and functions, whether by de-\nsign or by the accumulation of genuinely unfortunate circumstance, to place the device permanently\noutside the reach of the kind of scrutiny that could confirm or disconfirm it.\n\n\n3   What the Proposed Mechanism Would Need to Do\nSearl\u2019s own explanations for the device\u2019s operation invoke a self-sustaining magnetic interaction\nbetween the rollers and the central ring that extracts energy from an unspecified source, sometimes\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T10:07:11-03\nModDate:         2026-08-29T10:07:11-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       23916 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829100711-03'00'\nModDate:         D:20260829100711-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       23916 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

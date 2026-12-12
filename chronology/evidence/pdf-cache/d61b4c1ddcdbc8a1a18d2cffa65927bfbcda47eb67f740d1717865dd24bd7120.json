@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d61b4c1ddcdbc8a1a18d2cffa65927bfbcda47eb67f740d1717865dd24bd7120",
+  "size_bytes": 322766,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-14T07:43:18-03",
+  "modification_date": "2026-05-14T07:43:18-03",
+  "raw_creation_date": "D:20260514074318-03'00'",
+  "raw_modification_date": "D:20260514074318-03'00'",
+  "pages": "73",
+  "first_page_text": "                The Semantic State:\nMEMNET, Institutional Routing, and the Governance of\n                     Meaning\n\n                                            Flyxion\n\n                                             2026\n\n\n                                            Abstract\n\n     Modern civilization increasingly governs not merely through territorial control, industrial\n throughput, or military projection, but through the regulation of semantic visibility itself.\n The infrastructures that shape interpretation, admissibility, legitimacy, and salience have\n become central components of political and technological power. This essay examines\n the emergence of semantic governance through the conceptual framework of MEMNET, a\n proposed meaning-oriented networking architecture that attempts to replace address-centric\n communication with semantic routing and contextual coordination.\n     The argument developed throughout this work is that MEMNET is philosophically\n significant not primarily because of its technical implementation details, but because it exter-\n nalizes a deeper civilizational transition already underway across institutions, algorithmic\n systems, scientific infrastructures, swarm architectures, and distributed AI coordination\n systems. Modern societies increasingly function through semantic routing systems that\n determine which realities become reachable, authoritative, and actionable. Recommendation\n engines, scientific credentialing structures, media platforms, intelligence institutions, and\n computational infrastructures now participate in the governance of interpretive topology\n itself.\n     The essay further argues that semantic infrastructures predate computation. Institutions\n have long functioned as semantic routers by stabilizing admissible interpretations and coor-\n dinating collective ontology. Digital semantic systems merely formalize and accelerate these\n preexisting processes. MEMNET therefore becomes emblematic of a broader historical tran-\n sition from material logistics toward semantic logistics, where power increasingly depends\n upon the ability to regulate discoverability, salience, contextual relevance, and epistemic\n legitimacy.\n     Finally, the essay examines the dangers and possibilities inherent in semantic coordination\n systems. While semantic infrastructures may permit unprecedented forms of distributed\n cognition, adaptive coordination, and contextual intelligence, they also risk producing\n centralized ontological monopolies in which interpretive diversity collapses into recursively\n self-validating legitimacy structures. The central political problem of advanced civilization\n may therefore become the problem of semantic sovereignty itself: how societies coordinate\n meaning without monopolizing ontology.\n\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-14T07:43:18-03\nModDate:         2026-05-14T07:43:18-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           73\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       322766 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260514074318-03'00'\nModDate:         D:20260514074318-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           73\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       322766 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

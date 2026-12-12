@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1b8e94afd91afd001d18974fbf005baf06b0d17dba252360854c625ecb782f58",
+  "size_bytes": 123037,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-25T08:14:57Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251225081457-00'00'",
+  "raw_modification_date": null,
+  "pages": "27",
+  "first_page_text": "              Irreversible Dynamics of Entropic Manifolds\n                                                  Flyxion\n\n                                           December 25, 2025\n\n\n                                                  Abstract\n\n          This essay develops a unified architectural perspective on a family of entropic and geomet-\n      ric frameworks for modeling physical, informational, and semantic systems under constraint.\n      Rather than proposing an additional fundamental ontology, the work synthesizes scalar en-\n      tropy fields, vectorial flow structures, and geometric constraint formalisms into a single descrip-\n      tive language. The central methodological commitment is constraint-first reasoning: admissi-\n      ble structure is specified prior to dynamics, and evolution arises as a secondary consequence\n      of compatibility, conservation, and dissipation bounds. This perspective replaces expansionist\n      and substance-centered ontologies with a view grounded in smoothing, descent, and relational\n      flow, offering a common explanatory substrate across physics, cosmology, and cognition.\n\n\n1   Motivation: From Objects to Fields of Constraint\nAcross contemporary theoretical physics, information theory, and cognitive modeling, explana-\ntory frameworks remain implicitly object-centered. Systems are typically described as collections\nof entities endowed with intrinsic properties, acted upon by forces, and embedded in backgrounds\nthat are taken as ontologically primitive. Constraint, dissipation, and context are then introduced\nas secondary corrections to otherwise free dynamics. While this methodology has proven em-\npirically powerful, it exhibits persistent conceptual strain when confronted with non-equilibrium\nphenomena, emergent structure, and cross-domain unification (Jaynes, 1957; Prigogine, 1980).\n    The framework developed here reverses this hierarchy. Constraint is treated as primitive, while\nobjects, forces, and even geometry are understood as stabilized patterns within constrained fields\nof variation. What exists, on this view, is not primarily substance but admissible transformation.\nFields do not represent material stuff distributed over space; rather, they encode the degrees of\nfreedom locally available without violating global or local constraints. Structure is what remains\nwhen entropy is allowed to flow, but not arbitrarily.\n    This inversion aligns naturally with constraint-based interpretations of statistical mechanics\nand thermodynamics, in which macroscopic regularities arise from admissibility conditions rather\nthan microscopic laws (Jaynes, 2003; Callen, 1985). It also resonates with philosophical accounts of\nemergence that treat higher-level structure as stabilized under compatibility relations rather than\nreducible to constituent dynamics (Butterfield, 2014).\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-25T08:14:57Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       123037 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251225081457-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       123037 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

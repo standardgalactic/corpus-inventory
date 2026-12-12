@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "552c477f3831f488fb68319f8191eff132babffdc3284a998c01d7e6d4664014",
+  "size_bytes": 71043,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-17T14:31:39-03",
+  "modification_date": "2026-10-17T14:31:39-03",
+  "raw_creation_date": "D:20261017143139-03'00'",
+  "raw_modification_date": "D:20261017143139-03'00'",
+  "pages": "7",
+  "first_page_text": "                     Averaging and Correcting:\n    Explicit Transformations in Mathematical Problem Solving\n                                               Flyxion\n                                        Independent Researcher\n\n                                            October 2026\n\n\n                                               Abstract\n      Mental multiplication of two numbers that sit symmetrically about a round value is usually\n      taught as a single trick: replace 48 \u00d7 52 by 502 \u2212 22 . The trick bundles two decisions that\n      behave differently. Choosing a reference value is a decision about representation, and its\n      correctness is guaranteed for every choice by an elementary identity, \ud835\udc4e\ud835\udc4f = \ud835\udc5a2 +\ud835\udc5a(\ud835\udc62+\ud835\udc63)+\ud835\udc62\ud835\udc63\n      with \ud835\udc4e = \ud835\udc5a + \ud835\udc62 and \ud835\udc4f = \ud835\udc5a + \ud835\udc63. Whether a particular choice is useful depends on which\n      quantities the person doing the arithmetic can evaluate comfortably, and that is a fact about\n      the person and not about the numbers. This essay states the identity and its midpoint\n      specialization, separates validity from serviceability relative to a stated repertoire, and\n      describes a small tool that verifies each equality in exact arithmetic, refuses a proposed\n      transformation that fails, and reports the residual together with a short list of slips that\n      would produce it. It then outlines an experiment on how people choose references. No\n      educational benefit is claimed, and the experiment is presented as a set of questions.\n\n\n1   Two decisions\nA learner who multiplies 48 by 52 by writing 502 \u2212 22 has done two things that instruction\ntends to present as one. The first is to notice that 48 and 52 lie at equal distances from 50,\nand to introduce 50 as a reference value. The second is to keep the bookkeeping that makes\nthe result exact: the departures \u22122 and +2 from the reference are not discarded but carried\nforward, and their effect on the product is accounted for in the term \u221222 . The first act is a\nchoice among representations of the same problem. The second is a verification that the chosen\nrepresentation still describes the original problem. Because the two are bundled in a single\nmemorized pattern, a learner who has the pattern can fail in two different ways: by applying it\nwhere it is not useful, and by applying it where it is not valid, for instance to a pair that is not\nsymmetric, so that a correction term which happened to vanish before is silently dropped.\n    The aim here is to pull the two decisions apart in a form that can be stated precisely,\nchecked mechanically, and examined experimentally. The mathematical content is elementary\nand is not offered as new. What is offered is a way of describing the choice of reference so\nthat its correctness and its usefulness are separate questions, a record format, called a trace, in\nwhich the obligations incurred by a transformation stay attached to it, and a tool that enforces\nthose obligations without repairing a learner\u2019s mistakes on their behalf. The essay makes no\nclaim that learners who work this way do better on any outcome. That is a question for the\nexperiment sketched in Section 6.\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-17T14:31:39-03\nModDate:         2026-10-17T14:31:39-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       71043 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261017143139-03'00'\nModDate:         D:20261017143139-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       71043 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b2c435866a674fe35c85977384b9265c53eb4bdb34bc6f3ffb37c50f7d59d9c0",
+  "size_bytes": 177183,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-29T13:07:59-04",
+  "modification_date": "2026-11-29T13:07:59-04",
+  "raw_creation_date": "D:20261129130759-04'00'",
+  "raw_modification_date": "D:20261129130759-04'00'",
+  "pages": "13",
+  "first_page_text": "           The Retrospective Collapse of Anonymity:\n    Environmental Side Channels and the Relational Nature of\n                           Privacy\n                                                     Flyxion\n                                             Independent Researcher\n\n                                                November 2026\n\n\n                                                     Abstract\n      Privacy is commonly secured through restrictions on the acquisition, disclosure, retention and\n      distribution of information. This essay argues that anonymity also depends on a changing relation\n      among a record, auxiliary observations, available computation and the analyses that people are\n      permitted to perform. A recent demonstration that located the site of a security camera from the\n      faint Doppler signatures of passing aircraft indicates that, under favourable conditions, an apparently\n      uninformative recording can disclose a place when read against independently maintained flight\n      data. Electrical network frequency analysis, video magnification and remote pulse measurement\n      show related ways in which traces already present in a record acquire new uses. The account\n      distinguishes what can be inferred from what a particular record adds to that inference. It separates\n      what a collection of data determines in principle from what can be recovered with a stated reliability\n      under a stated budget, and gives conditions under which an unchanged record can cease to be\n      anonymous. Because other people\u2019s recordings can supply the missing reference points, exposure\n      is partly collective. These results lend support to Shoshana Zuboff\u2019s objection that data protection\n      intervenes too late, while showing that retrospective identification requires neither a commercial\n      motive nor deliberate extraction of personal data. The essay concludes that the ability to infer a\n      fact confers no permission to infer, keep, share or act upon it, and examines the evidentiary and\n      institutional conditions for reanalyzing archives. It further argues that forecasts of individual conduct\n      require separate restraint, since scrutiny directed by a profile can generate the records that appear to\n      confirm it.\n\n\nKeywords: privacy; anonymity; side channels; audio forensics; mutual information; predictive policing;\nsurveillance capitalism; archival reanalysis\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-29T13:07:59-04\nModDate:         2026-11-29T13:07:59-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       177183 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261129130759-04'00'\nModDate:         D:20261129130759-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       177183 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

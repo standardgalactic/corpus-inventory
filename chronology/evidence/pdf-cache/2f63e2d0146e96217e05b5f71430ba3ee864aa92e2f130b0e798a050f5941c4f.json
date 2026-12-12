@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2f63e2d0146e96217e05b5f71430ba3ee864aa92e2f130b0e798a050f5941c4f",
+  "size_bytes": 87368,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-20T22:00:43-03",
+  "modification_date": "2026-10-20T22:00:43-03",
+  "raw_creation_date": "D:20261020220043-03'00'",
+  "raw_modification_date": "D:20261020220043-03'00'",
+  "pages": "13",
+  "first_page_text": "              Galactic Lettering as a Reading Environment\n          Hand drawing, character encodings, and procedural transformation\n                            in Flyxion\u2019s font collection\n\n                                              Flyxion\n                                      Independent Researcher\n\n                                           October 2026\n\n\n                                              Abstract\n     The font collection in the standardgalactic/fonts repository contains hand-drawn faces\n     for Standard Galactic and several related scripts, together with a procedural laboratory\n     that turns those faces into thousands of transformed variants. This essay inventories the\n     faces, separates what can be measured from the files from what rests on the maker\u2019s ac-\n     count, and argues that the collection is best read through one distinction: the intensity of\n     a process does not determine the state it leaves behind. A reader\u2019s familiarity with a script\n     accumulates along a path of exposure, and a degraded font is the product of either an inde-\n     pendent sweep or a cumulative sequence. Treating both as paths, and keeping geometric,\n     recognition, and provenance measures apart, yields a set of reader-side experiments that\n     the repository is unusually well placed to support.\n\n\n1   Introduction\nStandard Galactic is a substitution alphabet that originated in the Commander Keen games of\nid Software and has since gathered a community of users and a block of positions in the Under-\nConScript Unicode Registry [1, 2]. Flyxion\u2019s Galactic fonts have become ordinary instruments\nof reading in that community\u2019s sense of the word. SGA Regular has served as a system font\non two computers, and Cursive Galactic is used on a newer machine and for subtitles in VLC.\nThese uses place the designs in conditions quite different from those of an alphabet chart or\na decorative specimen. A system interface demands repeated recognition of familiar labels,\nfilenames, numbers, and punctuation, and subtitles demand that recognition take place while\nspeech, images, and narrative continue. The fonts therefore deserve analysis as parts of a\nworking reading environment. Their unusual appearance is only the beginning of the subject.\nWhat the files supply, and what can be checked in them, are the conditions under which that\nappearance can become familiar.\n    The collection supports a more specific claim, and the essay is organized around it. Fa-\nmiliarity with a script is cumulative. A reader who has met a letterform ten thousand times\nin menus and subtitles occupies a position reached by a particular path of exposure, and two\nreaders at the same nominal level of practice need not have followed the same path. The\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-20T22:00:43-03\nModDate:         2026-10-20T22:00:43-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       87368 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261020220043-03'00'\nModDate:         D:20261020220043-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       87368 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

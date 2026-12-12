@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5baa451b9abeaf6be04e005105c86aa5ab9eae4af31c97f83b0d1357e77e6d60",
+  "size_bytes": 174576,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-10T16:00:37-03",
+  "modification_date": "2026-10-10T16:00:37-03",
+  "raw_creation_date": "D:20261010160037-03'00'",
+  "raw_modification_date": "D:20261010160037-03'00'",
+  "pages": "10",
+  "first_page_text": "                                       Shuffled Decks\n                                           Flyxion\n                                    Independent Researcher\n\n                                           October 2026\n\n\n                                              Abstract\n         A learner who studies a deck of cards in a fixed order can answer correctly for two\n     reasons that the score does not distinguish: the cue on the card evokes the target, or the\n     preceding card evokes it. This essay separates the claims that can be made about such\n     order dependence into three grades, observational, interventional, and simulated, and states\n     what each licenses. Conditional mutual information between response and order context,\n     given the item, is shown to be degenerate under any fixed schedule and, where it is defined,\n     to establish dependence and not acquisition. The accuracy gap between a fixed and a\n     shuffled test is shown to equal an order-contingent share of performance plus a disruption\n     term minus a help term, so that it is neither a lower nor an upper bound in general; an\n     isolated-item probe identifies the order-contingent share under an explicit assumption, and\n     the difference between the two gaps measures the artifact introduced by shuffling. A gap\n     between fixed-schedule and shuffled-schedule training is shown not to be decomposable into\n     learning and order effects. The decisive experiment is a reorder after mastery, with a design\n     given in full. A toy simulation with planted mechanisms shows the estimators recovering the\n     planted quantities and shows the naive gap failing in the ways the propositions predict. The\n     simulation is a demonstration of the estimators and is not evidence about human learners.\n     A closing section states the analogous design for benchmark order effects without claiming\n     that the mechanisms are the same.\n\n\n1   Introduction\nFlashcard study offers a clean example of a problem that appears wherever a performance is\nmeasured on a sequence. A learner works through a deck of cue and target pairs, and the\ndeck is nearly always presented in the same order. When the learner answers a card correctly,\nthe ordinary interpretation is that the cue has been associated with the target. There is a\ncompeting interpretation, available whenever the order is stable, according to which the learner\nhas associated the target with the position of the card, or with the card that came before it,\nso that the answer is produced by the sequence and not by the cue. The two interpretations\nmake the same prediction for as long as the deck is presented in the familiar order, and they\ndiverge the moment it is not. Many learners who have shuffled a deck after a period of apparent\nmastery will be familiar with the sudden loss of competence that is sometimes the result.\n    The educational question has a counterpart in the evaluation of machine learning systems,\nwhere benchmark items are often presented in a fixed order, few-shot prompts have a fixed\narrangement of examples, and a system may have encountered the benchmark, or its ordering,\nduring training. The counterpart is stated here only as an analogy in a late section, because\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-10T16:00:37-03\nModDate:         2026-10-10T16:00:37-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       174576 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261010160037-03'00'\nModDate:         D:20261010160037-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       174576 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

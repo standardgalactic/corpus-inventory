@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f3aa86eb0754489ef3a14d6ad3d135634ea60d02e0842fb4e2a7685a2ed6cf38",
+  "size_bytes": 201878,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-03-22T14:54:00Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260322145400-00'00'",
+  "raw_modification_date": null,
+  "pages": "44",
+  "first_page_text": "                           Text as Substrate:\n On Semantic Compression and the Emergence\n      of a Universal Representational Medium\n                                     Flyxion\n\n                                 March 22, 2026\n\n\n                                      Abstract\n\n     Contemporary compression theory is grounded in the statistical structure of sig-\nnals: redundancy within waveforms, frequency-domain regularities, and inter-frame\ncorrelations are exploited to reduce bitrate while preserving fidelity. This essay pro-\nposes and develops a categorically distinct paradigm, in which compression is achieved\nnot through signal approximation but through semantic reduction. Multimodal data\nis translated into structured textual representations capable of regenerating perceptu-\nally equivalent output via a shared generative substrate. Audio is encoded as lexical\ncontent augmented by prosodic and vocal metadata; video is represented as struc-\ntured scenario descriptions composed of agents, actions, environments, and camera\ndynamics. The result is a universal representational medium in which text functions\nas a compact, interpretable, and generative interface between raw sensation and struc-\ntured meaning.\n     The theoretical development proceeds across three registers. First, an information-\ntheoretic analysis demonstrates how semantic compression redistributes entropy be-\ntween the description and the generative model, recovering a generalized rate\u2013distortion\nframework in which model expressiveness replaces channel capacity as the primary\nresource. Second, a categorical formalization treats compression and reconstruction\nas adjoint functors between a category of multimodal signals and a category of struc-\ntured textual descriptions, with natural transformations enforcing cross-modal co-\nherence, fibered categories capturing hierarchical template structure, and sheaf con-\nditions governing the local-to-global assembly of descriptions. Third, a constructive\naccount introduces prototype libraries, structured deviation encoding, and iterative\nmulti-scale refinement as the mechanisms through which this framework becomes\ncomputationally feasible.\n     This convergence of information theory, category theory, and generative modeling\nredefines compression as an interpretive act rather than a purely numerical one. Its\nimplications extend beyond storage and transmission to touch the foundations of\nrepresentation, cognition, and the ontology of media itself.\n\n\n\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-03-22T14:54:00Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           44\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       201878 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260322145400-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           44\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       201878 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

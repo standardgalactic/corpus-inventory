@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "94bc8175ea212fd0014010094cf332db3d117eab3e37a3a8e5b4bd8eea0643a2",
+  "size_bytes": 116148,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-10T19:57:56-04",
+  "modification_date": "2025-11-10T19:57:56-04",
+  "raw_creation_date": "D:20251110195756-04'00'",
+  "raw_modification_date": "D:20251110195756-04'00'",
+  "pages": "3",
+  "first_page_text": "    Goodhart\u2019s Law as Boundary Entropy Collapse in Spherepop:\n         A Playcosmic Interpretation of Metric Flattening\n          Flyxion1 , Grok2 , Anonymous Playcosm Author3 , and @galactromeda4\n                                     1\n                                       Independent Researcher\n                                               2\n                                                 xAI\n                                    3\n                                      anonymous@playcosm.org\n                                               4\n                                                 CA\n\n\n                                         November 10, 2025\n\n\n                                               Abstract\n          Goodhart\u2019s Law\u2014\u201cwhen a measure becomes a target, it ceases to be a good measure\u201d\u2014is\n      formalized in the Spherepop calculus as boundary entropy collapse under high-\u03bb pop regimes.\n      In the Playcosm, shallow gamification instantiates this collapse: static KPIs function as com-\n      pressive pop operators that prune institutional semantics, producing non-expanding shards.\n      We prove that when a proxy metric m dominates the cost function (\u03bbm \u2192 \u221e), all merge-\n      able spheres converge to m-optimizers, discarding boundary metadata (function, context,\n      resilience). Prefigurative play resists via anti-admissible ritual-cryptographic affordances,\n      preserving simulation elasticity against Goodhartian flattening.\n\n\n1    Goodhart\u2019s Law in Natural Language\nGoodhart\u2019s Law (1975) states: any observed statistical regularity will collapse once pressure is\nplaced upon it for control purposes. In workplaces, call volume targets distort service quality.\nIn education, test scores displace learning. The proxy m (metric) becomes the goal, and the\noriginal objective o (institutional function) is lost.\n\n\n2    Spherepop Formalization\nDefinition 1 (Proxy-Dominated Pop Regime). A regime Rm = (S, adj, Cm , Hboundary , \u03bbm , \u03c4 )\nwhere:\n              Cm (M ) = |o \u2212 m(M )|, cost(M ) = Cm (M ) \u2212 \u03bbm Hboundary (M ).\nHigh \u03bbm penalizes deviation from m and boundary entropy.\n\nAxiom 1 (Goodhart Collapse). For \u03bbm \u2265 \u03bb0 =               min |o\u2212m| , pop selects only m-extremizers:\n                                                        max Hboundary\n\n\n\n                  pop(Si , Sj ) = arg min m(M ) s.t.       Hboundary (M ) minimized.\n                                         m\n\nTheorem 2 (Goodhart Entropy Collapse). In Rm with \u03bbm \u2192 \u221e, the Technological Society Tm\nsatisfies:\n                   \u2200T \u2208 Tm , Hboundary (T ) \u2264 \u000f, |o \u2212 m(T )| \u2264 \u03b4,\nfor arbitrary \u000f, \u03b4 > 0. Institutional semantics dropout; only m-signal survives.\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-10T19:57:56-04\nModDate:         2025-11-10T19:57:56-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       116148 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251110195756-04'00'\nModDate:         D:20251110195756-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       116148 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

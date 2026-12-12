@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e1d4e37a43d99d4c5283c8a512774a355b0b5e3254bce5050915ad1660283707",
+  "size_bytes": 225796,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-10-18T14:48:31-03",
+  "modification_date": "2026-10-18T14:48:31-03",
+  "raw_creation_date": "D:20261018144831-03'00'",
+  "raw_modification_date": "D:20261018144831-03'00'",
+  "pages": "11",
+  "first_page_text": "               Proof Spine for Distinction and Continuation and The Shape of Possibility\n                                                                               Flyxion\n                                                                        Independent Researcher\n                                                                      Working ledger, October 2026\n\n\nEach load-bearing result of the two volumes appears below with its status. E marks an established result, to be attributed to its source; N marks a new\nresult to be proved in full under the listed assumptions; O marks a proof obligation. A result with status O may not be cited as a theorem by any later\nchapter. Volume 1 is Distinction and Continuation and Volume 2 is The Shape of Possibility.\n\n     ID     Statement                                                  St.   Where                  Assumptions / source                        Depends on\n     S1     A decision factors through a representation iff equal       E    V1 Ch. 2; both Ch. 1   Standard quotient factorization.            none\n            representations force equal decisions.\n     S2     If \u03c3(h1 ) = \u03c3(h2 ) and P (h1 ) \u0338= P (h2 ), no procedure     E    both Ch. 1             Corollary of S1.                            S1\n            receiving \u03c3 alone is correct on both histories.\n     S3     Under a sound gate that consults \u03c3 alone, a contin-         N    both Ch. 1             Soundness over all of H; gate depends       S1\n            uation admissible at h1 is refused whenever some                                        on \u03c3(h) only. Elementary.\n            h2 with the same representation is inadmissible.\n     S4     Representational obstruction can be inherited from          N    both Ch. 1             Example, not a theorem.                     S3\n            an obligation obstruction at a different history.\n     S5     Coarsest representation deciding a fixed policy is          E    V1 Ch. 5               Standard.                                   S1\n            the kernel of the policy.\n     S6     For a fully separating policy family, every sufficient      N    V1 Ch. 6               Separating means distinct histories         S5\n            representation is injective.                                                            are distinguished by some policy in\n                                                                                                    the family. Elementary.\n     S7     Minimal automaton and continuation equivalence              E    V1 Ch. 7               Nerode (1958); Myhill (1957).               none\n            (Myhill\u2013Nerode).\n     S8     Gap between one-shot and update-maintainable                N    V1 Ch. 7               sone finite for the equality criterion;     S7\n            sufficiency, characterized by the Myhill\u2013Nerode                                         counter-families Pn and qneg given.\n            congruence over the update family.                                                      Proved in full.\n     S9     Tight state complexity mn for the intersection of           E    V1 Ch. 8               Yu, Zhuang, Salomaa (1994); gener-          S7\n            two independent modular counters over disjoint al-                                      alized in S36.\n            phabets.\n     S10    Admissibility decomposes into physical executabil-          N    V1 Ch. 13              Prefix-closed sets; definitional plus el-   none\n            ity, authorization, and obligation satisfaction; the                                    ementary.\n            normative obstruction has four forms, one of them\n            joint.\n\n\n                                                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-10-18T14:48:31-03\nModDate:         2026-10-18T14:48:31-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       792 x 612 pts (letter)\nPage rot:        0\nFile size:       225796 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261018144831-03'00'\nModDate:         D:20261018144831-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       792 x 612 pts (letter)\nPage rot:        0\nFile size:       225796 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

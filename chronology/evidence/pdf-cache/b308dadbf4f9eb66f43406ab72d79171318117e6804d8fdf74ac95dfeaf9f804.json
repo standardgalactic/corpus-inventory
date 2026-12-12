@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b308dadbf4f9eb66f43406ab72d79171318117e6804d8fdf74ac95dfeaf9f804",
+  "size_bytes": 197961,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-25T16:27:45-03",
+  "modification_date": "2026-09-25T16:27:45-03",
+  "raw_creation_date": "D:20260925162745-03'00'",
+  "raw_modification_date": "D:20260925162745-03'00'",
+  "pages": "15",
+  "first_page_text": "                              Task-Sufficient Preservation\n                 Continuation, Compression, and the Limits of Equivalence\n\n                                                Flyxion\n                                        Independent Researcher\n\n                                           September 2026\n\n\n                                               Abstract\n         Preservation is usually understood as keeping something unchanged. That understanding\n     fails for systems whose ordinary operation consists of transformation. This essay argues\n     that preservation is not an intrinsic property of an object, state, or representation, but a\n     relation indexed to a claim, a family of admissible transformations, a reachability domain, and\n     an evidentiary standard. Two recent papers anchor the argument from opposite directions.\n     Desmaison and Bertolin\u2019s review of mitochondrial heterogeneity asks when a difference among\n     organelles persists strongly enough, through fusion, fission, movement, remodeling, and\n     turnover, to count as a class rather than a transient state. The Bellman Policy Optimization\n     (BPO) paper asks how much intermediate information can be eliminated from a policy\n     optimization objective while a specified optimum remains exactly preserved. The first is a\n     problem of persistent distinction; the second is a problem of sufficient elimination. Between\n     them lies a general account: four kinds of preservation (state, history, distinction, task) that\n     do not imply one another; a factorization criterion for task-sufficient compression; a partial\n     order of representations by the claims they leave decidable; a martingale condition under\n     which an endpoint can certify an interior; and five substitution errors by which preservation\n     claims are silently enlarged beyond what was shown.\n\n\n1   Preservation Without Stasis\nThe ordinary picture of preservation is archival. A thing is preserved when it is kept as it was:\nthe document in the drawer, the specimen in the jar, the file on the disk. Change is the enemy,\nand the measure of preservation is how little has changed.\n    This picture works for objects whose relevant properties are carried by an unchanging\nconfiguration. It works badly for anything whose normal operation is transformation. A\nmitochondrion fuses with its neighbors, divides, is transported along the cytoskeleton, remodels\nits cristae, exchanges matrix contents, shifts between metabolic regimes, is sometimes transferred\nto a neighboring cell, and is eventually degraded and replaced. Nearly nothing material about it\nis stable over the timescales that matter to the cell. Yet cell biologists still ask, and need to ask,\nwhether meaningful mitochondrial populations persist within a cell or tissue.\n    An autoregressive language model producing a response passes through thousands of interme-\ndiate states, one per token. A standard formulation of policy optimization assigns each of those\nstates a value and each transition an advantage. Yet the BPO paper shows that for terminal\nrewards the intermediate value estimates can be removed entirely, leaving a trajectory-level\nobjective with the same unique optimum as the statewise Policy Mirror Descent (PMD) objective\nfrom which it was derived [2].\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-25T16:27:45-03\nModDate:         2026-09-25T16:27:45-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       197961 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260925162745-03'00'\nModDate:         D:20260925162745-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       197961 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

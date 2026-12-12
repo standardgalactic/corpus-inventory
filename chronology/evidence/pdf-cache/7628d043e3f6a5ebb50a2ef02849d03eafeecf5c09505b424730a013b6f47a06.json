@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7628d043e3f6a5ebb50a2ef02849d03eafeecf5c09505b424730a013b6f47a06",
+  "size_bytes": 55187,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-05-14T12:38:22Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250514123822-00'00'",
+  "raw_modification_date": null,
+  "pages": "4",
+  "first_page_text": "       Readability Is Freedom: A Case Against\n       Proprietary Math Empires A Philosophical Defense of\n                                       Open-Source Computation\n\n\n\n\nPrologue: The Emperors Equation\nIn 1675, Gottfried Leibniz fought to keep calculus free from Isaac Newtons proprietary grip, knowing\nthat monopolies on mathematics choke progress.1 Today, we face a similar battlenot between men,\nbut between computational languages. Proprietary systems like Wolfram Language and MATLAB\npromise insight but deliver control, locking knowledge behind paywalls and opaque syntax. This\nessay is a case against these math empires and a defense of open-source alternatives like Python,\nwhich embody skepticism, accessibility, and communal progress. Readability is not just a technical\nvirtueits a political act of resistance.\n\n\n1. Python Is a Gift, Not a Gate\nWhen Guido van Rossum released Python in 1991, he didnt just create a languagehe gifted a tool\nto the world.2 Pythons open-source ethos built a community, not a walled economy. Libraries like\nNumPy, SymPy, and SciPy democratized numerical and symbolic computation, o\ufb00ering free, trans-\nparent alternatives to proprietary giants.3 Contrast this with Wolfram Language and MATLAB,\nwhich monetize access to their toolchains, turning science into a subscription service.\nWolframs symbolic algebra and MATLABs matrix operations are powerful, but their price is obe-\ndience. Want to know how DSolve[] works? Good luckyoull need a license and a prayer. Python,\nmeanwhile, invites you to peek under the hood with numpy.source() or fork SymPys symbolic\nengine on GitHub. This isnt just a technical di\ufb00erenceits a philosophy of access. Python says,\nHeres the code. Make it yours. Wolfram and MATLAB say, Pay up and trust us.\n\n\n2. Culture of Parsimony vs. Proprietary Overload\nPython thrives on parsimony. Its libraries are modular, each doing one thing well: NumPy for\narrays, SymPy for algebra, Matplotlib for plots. This simplicity invites participationanyone can\nlearn, tweak, or extend a library.4 Wolfram Language, by contrast, is a monolith, built around\nStephen Wolframs singular vision of computation.5 Its syntax, while English-like, is esoteric, with\n  1\n     Isaac Newton and Gottfried Wilhelm Leibniz, The Calculus Wars, ed. Jason Socrates Bardi (New York: Thunders\nMouth Press, 2006), 4550.\n   2\n     Guido van Rossum, Pythons Design Philosophy, Python Documentation Archive, 1991, https://www.python.\norg/doc/essays/foreword/.\n   3\n     NumPy Developers, NumPy: The Fundamental Package for Scienti\ufb01c Computing, NumPy Documentation, 2023,\nhttps://numpy.org/doc/stable/.\n   4\n     Travis E. Oliphant, NumPy: A Guide to the Scienti\ufb01c Python Ecosystem, Computing in Science & Engineering\n9, no. 3 (2007): 1017.\n   5\n     Stephen Wolfram, A New Kind of Science (Champaign, IL: Wolfram Media, 2002), 1215.\n\n\n\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-05-14T12:38:22Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       55187 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250514123822-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       55187 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

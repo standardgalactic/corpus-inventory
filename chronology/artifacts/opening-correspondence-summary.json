@@ -1,0 +1,10 @@
+{
+  "counts": {
+    "relationships_examined": 134,
+    "strong_opening_agreement": 59,
+    "moderate_opening_agreement": 51,
+    "insufficient_opening_agreement": 24
+  },
+  "distinct_strong_source_candidates": 57,
+  "distinct_strong_pdf_candidates": 56
+}

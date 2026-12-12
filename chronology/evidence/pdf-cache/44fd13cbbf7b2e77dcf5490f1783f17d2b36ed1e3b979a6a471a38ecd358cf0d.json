@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "44fd13cbbf7b2e77dcf5490f1783f17d2b36ed1e3b979a6a471a38ecd358cf0d",
+  "size_bytes": 80777,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-11-22T07:04:14Z",
+  "modification_date": "2025-11-22T07:04:14Z",
+  "raw_creation_date": "D:20251122070414Z",
+  "raw_modification_date": "D:20251122070414Z",
+  "pages": "6",
+  "first_page_text": "           RSVP\u2013Polyxan:\n  A Unified Field Theory of Semantic\n           Hyperstructures\n                                               Flyxion\n\n                                                2025\n\n\n                                              Abstract\n\n        This paper develops a unified theoretical framework coupling the Relativistic Scalar\u2013Vector\n    Plenum (RSVP) field system, defined on a semantic manifold of embeddings, with the Polyxan\n    hypermedia substrate, a typed, bidirectionally linked graph of content atoms and media quines\n    in the Xanadu tradition. We construct an action functional for RSVP fields over semantic space,\n    derive Euler\u2013Lagrange equations, introduce a geometric interpretation of polysemantic clusters,\n    and establish a sheaf-theoretic treatment of galaxy-local worldviews. We then develop a cate-\n    gorical architecture for Polyxan transformations, including a Polycompiler endofunctor and an\n    RSVP-to-field category mapping. Throughout, we present proofs, lemmas, and structural in-\n    variants that guarantee coherence between continuous semantic fields and discrete hypergraphs.\n\n\n\nContents\n\n1 Introduction                                                                                        1\n\n\n2 Semantic Manifold and RSVP Fields                                                                   2\n\n\n3 RSVP Lagrangian Formulation                                                                         2\n\n\n4 Coupling RSVP to the Polyxan Hypergraph                                                             3\n\n  4.1   Topological Curvature from Links . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    3\n\n\n5 Sheaf-Theoretic Interpretation                                                                      3\n\n\n6 Category-Theoretic Architecture                                                                     4\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-11-22T07:04:14Z\nModDate:         2025-11-22T07:04:14Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       80777 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251122070414Z\nModDate:         D:20251122070414Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       80777 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

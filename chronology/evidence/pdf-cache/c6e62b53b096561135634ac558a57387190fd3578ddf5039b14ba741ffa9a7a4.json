@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c6e62b53b096561135634ac558a57387190fd3578ddf5039b14ba741ffa9a7a4",
+  "size_bytes": 62428,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-07-04T06:00:58Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250704060058-00'00'",
+  "raw_modification_date": null,
+  "pages": "6",
+  "first_page_text": "Media Quines and the RSVP Manifold: Modality Reconstruction\n                via Semantic Field Coherence\n\n                                               Flyxion\n\n                                              July 2025\n\n                                               Abstract\n          We introduce Media Quines, cross-modal inferential systems that reconstruct absent me-\n      dia dimensions (e.g., narration from visuals, visuals from transcripts) through semantically\n      coherent projections. These systems are grounded in the Relativistic Scalar Vector Plenum\n      (RSVP) framework, which models information as a manifold of coupled scalar (\u03a6), vector\n      (\u2291),\n       \u20d7 and entropy (S) fields. Media Quines are formalized as modality-specific projection-\n      inverse operators on RSVP field slices, constrained by field coherence and minimal semantic\n      torsion. This approach challenges narratological compression, enabling modality-agnostic\n      reconstructions and epistemic auditability across perceptual forms. We provide a compre-\n      hensive theoretical foundation, detailed mathematical formulations, and empirical strategies\n      for implementation, bridging geometric deep learning, human-computer interaction, and me-\n      dia philosophy.\n\n\n1   Introduction\nModern media artifacts, such as films, podcasts, audiobooks, and transcripts, are typically\nconstrained to a single modality and consumed as linear narratives. This imposes significant\nlimitations: it excludes users with differing cognitive or sensory needs and enforces a uni-\ndirectional compression of meaning, reducing the richness of semantic structures to a single\nperceptual channel. To address these challenges, we propose Media Quines\u2014semantic systems\nthat regenerate consistent representations across modalities, grounded in the Relativistic Scalar\nVector Plenum (RSVP) theory. RSVP conceptualizes information, perception, and cognition\nas structured field configurations over scalar, vector, and entropy fields, inspired by differential\ngeometry and thermodynamic principles (6). Media artifacts are treated as partial projections\nof a higher-dimensional semantic manifold, and Media Quines are operations that restore latent\nstructure through coherent projection inversion.\nThis framework builds on and extends prior work in geometric deep learning (1), embodied AI\n(2), and media theory (3; 4). By formalizing modality transformation as a functorial operation\nover a structured manifold, we enable transformations that preserve semantic topology rather\nthan merely sequential content. Additionally, by quantifying narrative divergence as semantic\ntorsion, we provide a measurable signal for epistemic distortion, applicable to accessibility, AI\ninterpretability, and media analysis. This paper presents a rigorous mathematical formulation,\nempirical implementation strategies, and illustrative diagrams to support the development and\nevaluation of Media Quines.\n\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-07-04T06:00:58Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       62428 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250704060058-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       62428 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

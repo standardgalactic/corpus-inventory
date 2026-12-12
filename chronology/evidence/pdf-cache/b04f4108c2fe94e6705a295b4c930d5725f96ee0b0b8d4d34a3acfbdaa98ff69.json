@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b04f4108c2fe94e6705a295b4c930d5725f96ee0b0b8d4d34a3acfbdaa98ff69",
+  "size_bytes": 365395,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Error as Obstruction",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-21T21:32:55-03",
+  "modification_date": "2026-04-21T21:32:55-03",
+  "raw_creation_date": "D:20260421213255-03'00'",
+  "raw_modification_date": "D:20260421213255-03'00'",
+  "pages": "26",
+  "first_page_text": "                 Error as Obstruction\n                                   Flyxion\n                           Independent Researcher\n\n\n                                 April 21, 2026\n\n\n                                   Abstract\n\nWe develop a unified geometric account of error, learning, and event-sourced\ncomputation in which failure of coherence is identified not with deviation from\na ground-truth value but with a topological impossibility of extension. The\ncentral claim is that an event log, a training dataset, or any preserved his-\ntory generates a constraint sheaf over a domain; admissible states are precisely\nglobal sections of that sheaf; and what is ordinarily called an error is a cohomo-\nlogical obstruction to the existence of such a section. We formalise this claim\nthrough the Error as Obstruction theorem, which equates the convergence of\nstochastic projected relaxation dynamics with the triviality of a derived coho-\nmology class. The framework synthesises the RSVP field-space construction,\nthe Spherepop event-calculus, and the TARTAN sheaf-consistency architecture\ninto a single programme: intelligence is the organisation of an overcomplete\nconstraint manifold under boundary preservation, and error is the failure of\nthat manifold to admit a globally coherent section.\n\n\n\n\n                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Error as Obstruction\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-21T21:32:55-03\nModDate:         2026-04-21T21:32:55-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       365395 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Error as Obstruction\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260421213255-03'00'\nModDate:         D:20260421213255-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       365395 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

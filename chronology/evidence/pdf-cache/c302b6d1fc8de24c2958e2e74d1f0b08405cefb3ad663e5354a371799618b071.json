@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c302b6d1fc8de24c2958e2e74d1f0b08405cefb3ad663e5354a371799618b071",
+  "size_bytes": 260484,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-12-02T17:39:26-04",
+  "modification_date": "2026-12-02T17:39:26-04",
+  "raw_creation_date": "D:20261202173926-04'00'",
+  "raw_modification_date": "D:20261202173926-04'00'",
+  "pages": "18",
+  "first_page_text": " Occupational Suffering and the Priorities of\n         Technological Innovation\n                                   Flyxion\n                        Independent Researcher\n\n                              December 2026\n\n\n                                   Abstract\n\nIndoor comfort is commonly treated as a performance requirement: a fall in\na building from twenty to fifteen degrees Celsius is a defect with a standard\nprocedure for remediation. The person dispatched to repair the failure may\nwork outdoors at minus twenty, and that condition is managed as a hazard\nto be limited rather than a discomfort to be eliminated. This essay uses the\ncomparison to examine how the costs of producing and maintaining comfort-\nable environments are distributed and recorded. Winter workwear serves as the\nprincipal case, because its deficiencies are concrete and technically explicable:\ninsulation conflicts with manual dexterity, moisture generated during exertion\ndefeats insulation when exertion stops, workers differ physiologically while gar-\nments are specified for a representative body, and conventional layering assigns\nthe burden of regulation to the wearer. The essay distinguishes technologi-\ncal progress in the conditions of consumption from progress in the conditions\nof production, defines an assigned experiential cost that exists independently\nof whether it is compensated or recorded, and argues that regulation orga-\nnized around the prevention of injury leaves the prevention of suffering largely\nunaddressed. It then argues that the framework of occupational suffering pre-\nsupposes an institutional recognition, in the form of an employer, a wage and\na classification, that much necessary labour lacks, and it distinguishes three\nlevels at which suffering can be invisible, the last of which includes work that\nenters no record at all. It proposes a normative criterion of progress, the re-\nduction of involuntary suffering per unit of socially necessary production and\n\n                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-12-02T17:39:26-04\nModDate:         2026-12-02T17:39:26-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       260484 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261202173926-04'00'\nModDate:         D:20261202173926-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       260484 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

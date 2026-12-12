@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "96bd6cd6c5c2e3682eeee8ccafcdfaf28322bb005edaad0894038ae0ca6c697c",
+  "size_bytes": 285830,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-30T17:59:23-03",
+  "modification_date": "2026-09-30T17:59:23-03",
+  "raw_creation_date": "D:20260930175923-03'00'",
+  "raw_modification_date": "D:20260930175923-03'00'",
+  "pages": "10",
+  "first_page_text": "                 A Programmed Text on Argued Claims\n\n                                             Flyxion\n                                     Independent Researcher\n\n\n                                      30 September 2026\n\n\n                                             Abstract\n\n     This is a short programmed text: numbered frames that each teach one small step,\n     ask a question, and then give the answer under a rule. It teaches five ideas from the\n     monograph Adversaria: A Specification for a Public Claim Graph: the claim, its scope,\n     the argument, the attack, and the label (stands, defeated or unresolved) computed one\n     unit at a time. A set of exercises follows, and it ends with the labels of the graph in the\n     essay A Contested Effect under that essay\u2019s two policies. The answer key is at the end,\n     and every answer to every exercise was checked by running a small per-unit grounded-\n     labeling script, as the section on checking explains. The booklet covers a small part\n     of the model and does not stand in for the monograph. It has not been tested with\n     students.\n\n\n\n1    How to use this booklet\n\nRead a frame, then cover everything below the short rule and answer the question before\nreading on. Answers are printed under the word ANSWER in capitals. The frames build\non each other, so work through them in order. The exercises come next. Their answers are\nnot printed beside them and are collected in the answer key at the end.\nThe booklet uses three labels for an argument at a unit: IN (it stands), OUT (it is defeated)\nand UND (unresolved). Units are the small cases a claim is asserted over, such as a kind\nof patient in a kind of setting. Examples here are invented and report nothing about the\nworld.\n\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-30T17:59:23-03\nModDate:         2026-09-30T17:59:23-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       285830 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260930175923-03'00'\nModDate:         D:20260930175923-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       285830 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

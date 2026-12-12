@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d29449274d5eaf6863e79cfcf87ccf771824a87274e98bf3d6aeb2a954b6dd4f",
+  "size_bytes": 92243,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-11-02T14:35:46-04",
+  "modification_date": "2026-11-02T14:35:46-04",
+  "raw_creation_date": "D:20261102143546-04'00'",
+  "raw_modification_date": "D:20261102143546-04'00'",
+  "pages": "4",
+  "first_page_text": "The Vacuum Owes You Nothing: Zero-Point Energy Extraction and\n                  Its Antigravity Hybrids\n                                                       Flyxion\n                                               Independent Researcher\n\n\n\n                                                       Abstract\n          Zero-point energy, the residual ground-state energy of a quantum field even in the absence of excita-\n      tions, is a genuine and experimentally supported feature of quantum field theory, most directly evidenced\n      by the Casimir effect. A recurring family of proposals claims that this energy can be extracted in bulk\n      to power devices, and a further subset claims the extraction process itself, or the resulting field configu-\n      ration, can locally suppress or reverse gravitational weight. This paper distinguishes the well-supported\n      but strictly bounded phenomenon from the unconstrained engineering claims built on its name, and ar-\n      gues that the antigravity hybrid versions of these proposals compound a thermodynamic error with a\n      category error about what zero-point energy actually is. It also reviews the one line of theory that does\n      connect zero-point fields to gravity and inertia, the stochastic electrodynamics program, and explains\n      why that program is a hypothesis about the origin of familiar forces and not a licence to engineer them.\n      The paper does not claim that vacuum energy is irrelevant to gravity at cosmological scales; it claims\n      that the laboratory proposals do not connect to it.\n\n\n1    Introduction\nQuantum field theory predicts that even a field in its lowest energy state retains a nonzero, fluctuating\nenergy density, and this prediction is directly supported by the Casimir effect, in which two closely spaced\nuncharged conducting plates experience an attractive force that Casimir derived in 1948 from the exclusion\nof certain vacuum modes between them [1]. The force was measured with a torsion pendulum by Lamoreaux\nin 1997 [2]. This is real, quantitatively well understood, and one of the more elegant confirmed predictions\nof quantum electrodynamics, though it should be added that the interpretation of the force as the effect of\nvacuum fluctuations is not the only one available; Jaffe has argued that the Casimir force can be derived\nwithout reference to zero-point energy as a physical entity, from the relativistic, retarded van der Waals\nforces between the plates [3]. It is also, in a large body of fringe engineering literature, treated as an\nuntapped energy reservoir of effectively unlimited magnitude, awaiting only the right device to draw power\nfrom it, and in a further subset of this literature, treated as a substrate that a sufficiently clever apparatus can\nmanipulate to locally cancel gravitational weight.\n\n\n2    The Thermodynamic Problem With Extraction\nThe Casimir effect demonstrates that vacuum energy differences between configurations can do work, in\nthe sense that the plates move together and release energy as they do so, but this is a one-time release tied\nto a specific change in boundary conditions, not a sustained, cyclable energy source. Once the plates have\nmoved together, extracting further energy requires pulling them back apart, which costs at least as much\nenergy as was released, a completely ordinary application of the first law of thermodynamics to a quantum\nsystem rather than an exception to it. Proposals for continuous zero-point energy extraction generally elide\n\n                                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-11-02T14:35:46-04\nModDate:         2026-11-02T14:35:46-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       92243 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261102143546-04'00'\nModDate:         D:20261102143546-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       92243 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

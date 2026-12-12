@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "555e122bcef3997501f66cafd57e2812521047e9d7f5c7be8d1834ce9175f87a",
+  "size_bytes": 163836,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-02-17T20:00:30Z",
+  "modification_date": "2026-02-17T20:00:30Z",
+  "raw_creation_date": "D:20260217200030Z",
+  "raw_modification_date": "D:20260217200030Z",
+  "pages": "41",
+  "first_page_text": "              Modal Editing:\nCompositional Constraint in Text Interaction\n\n                                  Flyxion\n\n                            February 17, 2026\n\n\n                                  Abstract\n\n    This essay examines the text editor Vim as a constrained interaction system\nwhose modal structure provides a compact laboratory for studying compositional\naction, admissible histories, and entropy reduction in humancomputer interfaces.\nThe first half of the paper proceeds in a tutorial register, introducing Vims\nmodal architecture, operator grammar, and mechanisms for repeatable transfor-\nmation in a manner accessible to readers unfamiliar with the tool. The second\nhalf transitions to a structural interpretation, arguing that Vims design can be\nunderstood as a regime-separating constraint system that reduces degeneracy in\npossible editing futures and thereby stabilizes meaning across action sequences.\nBy embedding modal editing within a broader scalarvectorentropy framework,\nthe essay shows how apparently pragmatic interface decisions instantiate deeper\nprinciples of bounded ambiguity, directional constraint propagation, and per-\nsistence of invariants under transformation. Vim thus serves not merely as a\nsoftware artifact but as a concrete case study in the ontology of constrained\nflow.\n\n\n\n\n                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-02-17T20:00:30Z\nModDate:         2026-02-17T20:00:30Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           41\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       163836 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260217200030Z\nModDate:         D:20260217200030Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           41\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       163836 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

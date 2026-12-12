@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e859608d54fe74d377ac6693c6212401c3a1146e139cb4d538b54ff753f3f40b",
+  "size_bytes": 187014,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-02T17:36:37-04",
+  "modification_date": "2026-11-02T17:36:37-04",
+  "raw_creation_date": "D:20261102173637-04'00'",
+  "raw_modification_date": "D:20261102173637-04'00'",
+  "pages": "19",
+  "first_page_text": "      Consciousness as Constrained Continuation\n     Worldhood, Admissibility, and the Limits of a Structural Account\n\n                                      Flyxion\n                               Independent Researcher\n\n                                    November 2026\n\n\n                                          Abstract\nAccounts of machine consciousness usually ask whether a system has a hidden property\nand then argue about how it could be detected. This essay develops a constraint-first al-\nternative from the admissibility and continuation framework. A system is described by\nconfigurations that include its admissible operations, and the question becomes what that\nstructure does over time: which futures it permanently closes, and whether its operative\ncapacities depend on the path of arrival in ways that a declared task-level description does\nnot capture. From these notions the essay defines loss events, history-sensitive organiza-\ntion, and worldhood relative to a declared boundary and projection, shows that systems\nwhose transitions are all reversible from within have no permanent loss, and shows that\nthe criterion is met by many systems that nobody takes to be conscious. Worldhood is\ntherefore proposed as an enabling condition for historically consequential agency and not\nas a sufficient condition, and its necessity for consciousness is treated as a further hypoth-\nesis. The essay then adds sensitivity to loss and nested repair, argues that selective repair\nof unfamiliar damage favors capacity models of bounded depth, states what the account\nimplies about identity and copying under an explicit convention, and proposes a program\nthat varies irreversibility and restoration cost separately. It states what the account does\nnot settle, namely why any such structure should be accompanied by experience.\n\n\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-02T17:36:37-04\nModDate:         2026-11-02T17:36:37-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       187014 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261102173637-04'00'\nModDate:         D:20261102173637-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       187014 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

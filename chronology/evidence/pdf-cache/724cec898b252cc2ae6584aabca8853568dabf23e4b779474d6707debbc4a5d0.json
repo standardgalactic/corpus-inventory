@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "724cec898b252cc2ae6584aabca8853568dabf23e4b779474d6707debbc4a5d0",
+  "size_bytes": 28170,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:48-03",
+  "modification_date": "2026-08-29T14:07:48-03",
+  "raw_creation_date": "D:20260829140748-03'00'",
+  "raw_modification_date": "D:20260829140748-03'00'",
+  "pages": "3",
+  "first_page_text": "    An Engine That Killed Its Own Witnesses Is Not a Data Point:\n                   The Papp Noble Gas Engine\n                                                 Flyxion\n                                          Independent Researcher\n\n\n\n                                                 Abstract\n         Jozsef Papp claimed from the 1960s onward to have built an internal combustion-style engine\n     powered by a proprietary mixture of noble gases, ionized by an initial electrical charge and\n     claimed to release energy through some unspecified nuclear or subatomic transition rather than\n     through chemical combustion, with no external fuel input required after the initial charge. A\n     1975 public demonstration ended when the engine\u2019s chamber ruptured explosively, killing or\n     injuring several observers, an event Papp attributed to sabotage rather than to a conventional\n     overpressure failure, after which no further public test of a complete, sealed engine was conducted\n     before Papp\u2019s death in 1989. This paper argues the noble gas premise is physically incoherent\n     on its own terms, that no plausible energy release mechanism from noble gases at the modest\n     ionization and pressure conditions described exists that would not itself constitute a discovery\n     vastly larger and more significant than a car engine, and that the 1975 catastrophic failure is far\n     more economically explained as an ordinary overpressure or combustion-contamination accident\n     than as sabotage timed to occur inside a sealed pressure vessel Papp himself had built.\n\n\n1    Introduction\nJozsef Papp, a Hungarian-American engineer, patented and promoted an engine design using a\nmixture of noble gases, helium, argon, xenon, and others, in a modified internal combustion engine\nhousing, claiming that an initial electrical spark ionized the gas mixture and triggered a sustained,\nrepeatable energy release sufficient to drive the engine\u2019s pistons indefinitely without further fuel\nor spark input, attributing the mechanism to an unspecified process at the atomic or nuclear level\ndistinct from ordinary chemical combustion, since noble gases do not undergo conventional combus-\ntion. A 1975 demonstration for investors and press ended when the sealed test chamber ruptured\nwith explosive force, resulting in injuries and at least one reported death among observers, an event\nsurrounded by considerable dispute over its cause that was never resolved by any subsequent engi-\nneering investigation with full access to the device, since Papp did not permit further independent\ninspection of the specific unit involved.\n\n\n2    Why Noble Gases Specifically Make the Claim Harder to Sustain, Not\n     Easier\nNoble gases are chemically inert specifically because their electron configurations are already at a\nstable, low-energy closed-shell state, meaning there is no conventional chemical reaction available\nto release energy from them, a property Papp\u2019s promotional materials cited as evidence that the\nengine\u2019s energy release must therefore come from a deeper, more fundamental physical process.\nThis reasoning inverts the actual implication: the chemical inertness of noble gases does not create\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:48-03\nModDate:         2026-08-29T14:07:48-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28170 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140748-03'00'\nModDate:         D:20260829140748-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28170 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

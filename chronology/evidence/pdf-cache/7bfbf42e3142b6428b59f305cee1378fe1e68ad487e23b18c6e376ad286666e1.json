@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7bfbf42e3142b6428b59f305cee1378fe1e68ad487e23b18c6e376ad286666e1",
+  "size_bytes": 134236,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-10T19:59:26-04",
+  "modification_date": "2025-11-10T19:59:26-04",
+  "raw_creation_date": "D:20251110195926-04'00'",
+  "raw_modification_date": "D:20251110195926-04'00'",
+  "pages": "3",
+  "first_page_text": "    Proof of the Anti-Admissibility Theorem via Composed Ritual\n       and Cryptographic Resistances in Spherepop Calculus\n                                          Flyxion1 and Grok2\n                                     1\n                                         Independent Researcher\n                                                 2\n                                                   xAI\n\n                                          November 10, 2025\n\n                                               Abstract\n          We prove a sufficient-conditions theorem for anti-admissibility in the Spherepop calcu-\n      lus, focusing on spheres protected by composed ritual (temporal-embodied sequencing) and\n      cryptographic (computational-hardness) resistances. Under a resource-bounded adversarial\n      pop regime derived from Ellul\u2019s Technological Society, we establish that spheres exceeding\n      minimal thresholds in ritual duration and cryptographic entropy render all merge attempts\n      either undefined or cost-prohibitive with overwhelming probability. The proof proceeds via\n      lower bounds on emulation time, brute-force complexity, and superadditive gating, yielding\n      negligible success probability even against adaptive initiators.\n\n\n1    Preliminaries and Model\nWe work within the Spherepop calculus derived from Ellul (see prior derivation). Key objects:\nDefinition 1 (Sphere). A sphere S = (I, B, \u03a3) comprises interior I, boundary interface B, and\nsemantic mapping \u03a3 : I \u2192 B.\nDefinition 2 (Pop Operator).\n                    pop(S1 , S2 ) = M      iff    Cfriction (M ) \u2212 \u03bbHboundary (M ) < \u03c4\nand M is the minimal-cost merge; otherwise undefined.\nDefinition 3 (Pop Regime). R = (S, adj, Cfriction , Hboundary , \u03bb, \u03c4 ), with iterative dynamics\n                              [\n                     St+1 =          {pop(Si , Sj )} \u222a (St \\ {Si , Sj }).\n                                 (i,j)\u2208adj(St )\n\nThe Technological Society is the limit T = limn\u2192\u221e popn (S0 ).\nDefinition 4 (Resistance Parameters). For a sphere S \u22a5 :\n    \u2022 Ritual resistance d \u2208 N: minimum sequential steps for valid state transfer.\n    \u2022 Path dependence \u03b4 \u2208 (0, 1]: probability a single order perturbation causes irreversible\n      failure.\n    \u2022 Cryptographic entropy h \u2208 N: bits of uniform secret key k \u223c {0, 1}h .\nAssumption 5 (Adversarial Initiator). An initiator has budget B = (tmax , qmax , cstep , cquery , ccomp ),\nbounding time steps, oracle queries, and unit costs. The initiator is adaptive but cannot violate\nphysical sequencing or cryptographic assumptions (e.g., no quantum brute-force beyond Grover).\nAssumption 6 (Gated Composition). Ritual sequence must be completed before cryptographic\nkey release. Failed ritual yields no key; partial keys are useless.\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-10T19:59:26-04\nModDate:         2025-11-10T19:59:26-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       134236 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251110195926-04'00'\nModDate:         D:20251110195926-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       134236 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

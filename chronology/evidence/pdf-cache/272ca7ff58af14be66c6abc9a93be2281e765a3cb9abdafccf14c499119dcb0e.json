@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "272ca7ff58af14be66c6abc9a93be2281e765a3cb9abdafccf14c499119dcb0e",
+  "size_bytes": 176741,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-24T22:19:51-03",
+  "modification_date": "2026-09-24T22:19:51-03",
+  "raw_creation_date": "D:20260924221951-03'00'",
+  "raw_modification_date": "D:20260924221951-03'00'",
+  "pages": "12",
+  "first_page_text": "                Liquid Light and the Unsupported Nucleus:\n           A 2021 Private Cosmology as a Baseline for Generative Completion\n\n                                               Flyxion\n                                        Independent Researcher\n\n                                          September 2026\n\n\n                                               Abstract\n         A seventeen-page self-published \u201ctheory of everything\u201d written during the 2021 lockdown,\n     together with a condensed restatement posted publicly some months later, is examined as a\n     specimen of private cosmology produced before conversational language models were widely\n     available. The documents propose that light has a gaseous phase (visible light, identified with\n     the wave description) and a liquid phase (dark, identified with the particle description), and\n     that an inward flow of the latter causes gravity and constitutes dark matter. The analysis\n     has three aims. First, it characterizes the method of the documents: analogy promoted\n     to identity, drift of technical categories, and the absence of any second party. Second, it\n     isolates the intuitions that have genuine counterparts in physics (push gravity, condensate\n     dark matter, phases of the vacuum) and formalizes each only far enough to yield a number\n     or a contradiction. The push-gravity reading, for instance, requires an absorbed power per\n     kilogram of Earth exceeding the measured geothermal output by more than twenty orders\n     of magnitude. Third, it uses the specimen as a baseline against which to describe what\n     generative systems change. The central claim is that such systems do not create the appetite\n     for total explanation; they remove the labour that once kept the unsupported inferential\n     nucleus of a private cosmology visible, and they can manufacture apparent corroboration\n     whose evidential weight is exactly zero. A criterion is proposed for distinguishing assisted\n     theorizing from manufactured completion: an output counts as evidence only when it depends\n     on something the premise did not generate.\n\n\n1   The Specimen\nTwo documents are under consideration. The first, titled The Theory of Everything, is a seventeen-\npage essay dated internally only \u201cLockdown 2021\u201d and written in South Africa. It was deposited\non Zenodo on 23 March 2021 under a CC-BY 4.0 licence [14], which fixes its date independently\nof the author\u2019s own dating. The second is a short public post from around September 2021, in\nwhich the author announces that he is redoing an earlier, messier post and addresses the proposal\nspecifically to the problem of \u201cuncertainty\u201d in quantum physics. Both precede the public release\nof conversational language models in late 2022. The author disclaims formal training in physics\nand describes his method, in his own words, as \u201ccommon sense logic and a spooky jump into the\nunknown.\u201d\n    The central inference of both documents can be stated in a sentence. Water vapour rises\nand appears wavelike; raindrops fall and appear particulate; therefore the wave description\ncorresponds to a gas phase and the particle description to a liquid phase, and light, which admits\nboth descriptions, must have both phases. Visible light is the gas. The liquid is dark, flows\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-24T22:19:51-03\nModDate:         2026-09-24T22:19:51-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       176741 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260924221951-03'00'\nModDate:         D:20260924221951-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       176741 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

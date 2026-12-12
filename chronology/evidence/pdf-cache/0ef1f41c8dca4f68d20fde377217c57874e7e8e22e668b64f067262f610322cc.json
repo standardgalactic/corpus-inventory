@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0ef1f41c8dca4f68d20fde377217c57874e7e8e22e668b64f067262f610322cc",
+  "size_bytes": 371577,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-18T13:28:00-03",
+  "modification_date": "2026-10-18T13:28:00-03",
+  "raw_creation_date": "D:20261018132800-03'00'",
+  "raw_modification_date": "D:20261018132800-03'00'",
+  "pages": "35",
+  "first_page_text": "               Distributed Material Archives:\n Multidimensional Optical Encoding, Embedded Manufacture,\n      and the Physical Replication of Public Knowledge\n                                           Flyxion\n                                    Independent Researcher\n\n                                          October 2026\n\n\n                                             Abstract\n    This essay specifies a research program in which digital archives are written into optically\n    distinguishable structures during the fabrication of ordinary manufactured objects, so that\n    bricks, tiles, tabletops, printed components, and textiles could carry replicated public\n    knowledge as a routine by-product of manufacture. The central difficulty is a confusion\n    between three quantities that popular accounts of multidimensional storage tend to merge:\n    the number of possible inscriptions, the amount of information that one inscription can\n    reliably carry, and the number of independently recoverable archives that can share one\n    physical region. The first grows exponentially with the number of adjustable fabrication\n    parameters, the second grows only linearly in the same parameters, and the third is bounded\n    by the second. The essay develops these distinctions as theorems with complete proofs,\n    derives capacity bounds under bounded and Gaussian noise, specifies a reader architecture\n    at the level of its analogue front end, digital controller, and error-correcting back end, and\n    treats the steganographic and cryptographic aspects of an archive that is meant to be\n    both unobtrusive and publicly recoverable. Numerical studies are carried out for twelve,\n    one hundred forty-four, and thirteen thousand adjustable parameters, and the resulting\n    tables are conditional calculations that depend on explicit physical assumptions. Material\n    capacities, endurance, and manufacturing yield remain experimental questions, and the\n    final sections lay out the experimental sequence, the controls, and the conditions under\n    which the program would fail.\n\n\nContents\n1 From Dedicated Storage Devices to Archival Manufacture                                             4\n\n2 Existing Foundations and the Proposed Contribution                                                 5\n\n3 Definitions: What Is Being Counted                                                                 6\n\n4 The Complete Write\u2013Store\u2013Read Model                                                                7\n\n5 The Combinatorial Capacity Theorem                                                                 8\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-18T13:28:00-03\nModDate:         2026-10-18T13:28:00-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           35\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       371577 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261018132800-03'00'\nModDate:         D:20261018132800-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           35\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       371577 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

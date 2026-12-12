@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c5a4b61d3e180edc776841e40bffcded781b8416ad5f215cdb9709f2bf846c56",
+  "size_bytes": 140271,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-24T22:20:06-03",
+  "modification_date": "2026-09-24T22:20:06-03",
+  "raw_creation_date": "D:20260924222006-03'00'",
+  "raw_modification_date": "D:20260924222006-03'00'",
+  "pages": "15",
+  "first_page_text": "                            Precursor Is Not Supply\n       Glutathione, Sulfur, and the Narrative Closure of Supplement Chains\n\n                                              Flyxion\n                                      Independent Researcher\n\n                                       24 September 2026\n\n\n                                              Abstract\n     A short explanatory passage about glutathione, of a kind now routinely produced in\n     conversation with assistants and wellness sources alike, compresses several correct\n     facts and several incorrect inferences into a single persuasive chain: glutathione is the\n     body\u2019s \u201cmaster antioxidant\u201d; its active thiol \u201cgrabs free radicals and heavy metals and\n     escorts them out\u201d; garlic is a sulfur donor; and dietary sulfur therefore flows through\n     cysteine into glutathione, so that an existing supplement habit is revealed to have been\n     \u201calready pointing there.\u201d This essay separates the chain into its links and grades each\n     one. The biochemistry of glutathione is among the best established in physiology. The\n     dietary inferences built on it are mostly not. The central error is the substitution of a\n     precursor relation for a supply relation: the fact that A is made from B does not imply\n     that more B yields more A, since synthesis is regulated, compartmented, and saturable,\n     and since humans cannot build cysteine from arbitrary dietary sulfur at all. The essay\n     then widens the analysis beyond precursors. Using undenatured type II collagen (UC-II)\n     as a contrasting case, it shows that dietary compounds can relate to the body in at least\n     six distinct ways (composition, precursor, supply, induction, signal, and tolerance), each\n     requiring different evidence. A further case, glandular supplements made from thyroid,\n     adrenal, and pituitary tissue, shows the same error operating on risk rather than benefit:\n     what a tissue contains says little about what eating it delivers, because oral activity\n     depends on molecule class. The essay argues that the most common error in supplement\n     reasoning is to establish one relation and claim another. It closes by treating the passage\u2019s\n     rhetorical ending as the most instructive part of it, because a chain that confirms what its\n     reader already does is the chain least likely to be checked.\n\n  Statement of Epistemic Status\n\n  1. This is an essay in the analysis of claims, prepared by an independent researcher without\n     clinical or pharmacological training. It has not been peer reviewed.\n  2. Nothing here is medical advice. It does not recommend starting, stopping, or changing any\n     supplement, food, or medication. N-acetylcysteine in particular is a drug with clinical uses,\n     contraindications, and interactions, and decisions about it belong with a clinician.\n  3. Biochemical claims tagged [E1] reflect textbook physiology. Claims about human supplemen-\n     tation outcomes rest on a smaller and more contested literature and are tagged accordingly.\n  4. References were compiled during drafting and should be verified against the primary litera-\n     ture before citation.\n\nEvidentiary tiers follow the convention of earlier work: [E1] established; [E2] plausible,\nwith adjacent support; [E3] open; [E4] rhetorical or phenomenological, with no evidentiary\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-24T22:20:06-03\nModDate:         2026-09-24T22:20:06-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       140271 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260924222006-03'00'\nModDate:         D:20260924222006-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       140271 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ee7d814b6121f5577eaab14a7111c3ed15ec6e9e70125a7a6c488c7588bbca93",
+  "size_bytes": 57031,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-11-02T14:31:57-04",
+  "modification_date": "2026-11-02T14:31:57-04",
+  "raw_creation_date": "D:20261102143157-04'00'",
+  "raw_modification_date": "D:20261102143157-04'00'",
+  "pages": "4",
+  "first_page_text": "    The Center of Mass Does Not Negotiate: The Dean Drive and the\n           Recurring Appeal of Oscillating-Mass Propulsion\n                                                       Flyxion\n                                               Independent Researcher\n\n\n                                                       Abstract\n          The Dean Drive, patented by Norman Dean in the late 1950s and periodically reinvented under other\n      names since, proposes that an arrangement of eccentrically rotating or vibrating masses within a closed\n      system can produce net unidirectional thrust without expelling any propellant. This paper argues that\n      the device belongs to a broad and recurring family of internal-mass propulsion claims whose common\n      flaw is not a subtle error in a specific gearing scheme but a direct violation of the conservation of linear\n      momentum for an isolated system, a symmetry with no exception carved out for asymmetric timing,\n      mechanical rectification, or any of the variations these devices have proposed across seven decades of\n      reinvention. The paper traces the history of the device through its science fiction publicity, explains\n      the one genuine physical effect that makes such devices appear to work on a table, namely asymmetric\n      friction, and identifies the test that separates the two readings. It makes no claim to have built or tested\n      any such device; its argument is about what the published record permits.\n\n\n1    Introduction\nNorman Dean\u2019s device used a system of rotating eccentric weights coupled through a mechanism intended to\napply a stronger force during one phase of the rotation than the opposite phase, producing, in Dean\u2019s account,\na net thrust in a fixed direction relative to the device housing, with no reaction mass expelled. Dean was\ngranted a patent in 1959 for a system for converting rotary motion into unidirectional motion and another\nin 1965 for a variable oscillator system, and these two were the only occasions on which he published\ndesign details with an explanation, details that are not complete enough to build a working copy [1, 2].\nThe device became famous outside engineering when the editor John W. Campbell took it up in the pages\nof Astounding Science Fiction around 1960 and argued that it showed the limits of established mechanics\n[3]. Dean claimed demonstrations of the device lifting its own weight or reducing effective weight during\noperation, though these demonstrations were never conducted under independently controlled conditions.\nNumerous descendants of the same basic idea, internal masses moved in some cyclic, asymmetric pattern\nintended to produce net motion of the whole system, have appeared under different names in the decades\nsince, including various self-described inertial propulsion and reactionless drive patents.\n\n\n2    Why Internal Asymmetry Cannot Do What Is Claimed\nFor a closed system with no external forces acting on it, the center of mass of the system cannot accelerate,\nregardless of how the masses within the system move relative to each other. This is a direct consequence\nof Newton\u2019s third law applied to the internal forces between the system\u2019s components: every internal force\nhas an equal and opposite reaction internal to the same system, so the vector sum of all internal forces is\nidentically zero, and the system\u2019s total momentum, and therefore the motion of its center of mass, cannot\nchange. This holds regardless of how asymmetric the timing of the internal motion is, how eccentric the\n\n                                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-11-02T14:31:57-04\nModDate:         2026-11-02T14:31:57-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       57031 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261102143157-04'00'\nModDate:         D:20261102143157-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       57031 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e9fa583a97d2dc1c19ee781eb88490e0dd32bf14d30d93e33750ebcbdcecc4a9",
+  "size_bytes": 209144,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Constraint, Trajectory, and Irreversibility",
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-03-29T01:33:39Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260329013339-00'00'",
+  "raw_modification_date": null,
+  "pages": "55",
+  "first_page_text": "Constraint, Trajectory, and Irreversibility\n A Unified Framework Across Language, Computation, and Physics\n\n\n\n                            Flyxion\n\n                      Independent Researcher\n\n\n\n\n                          March 29, 2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Constraint, Trajectory, and Irreversibility\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-03-29T01:33:39Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           55\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       209144 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Constraint, Trajectory, and Irreversibility\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260329013339-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           55\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       209144 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

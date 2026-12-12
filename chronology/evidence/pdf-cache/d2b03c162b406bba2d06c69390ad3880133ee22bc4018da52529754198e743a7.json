@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d2b03c162b406bba2d06c69390ad3880133ee22bc4018da52529754198e743a7",
+  "size_bytes": 39704,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-10T21:17:54Z",
+  "modification_date": "2025-12-10T21:17:54Z",
+  "raw_creation_date": "D:20251210211754Z",
+  "raw_modification_date": "D:20251210211754Z",
+  "pages": "2",
+  "first_page_text": "Spectral Readings: Layer-Separated Glyph Reconstruction\n                                        Spectral Plate S\u20131\n                                Leaf MK\u2013III\u2013A (Queue Obstruction Diagram)\n\nS\u20131: Basal Ink-Lattice ( = 412 nm)\n   U | U | U\n\n       C |c C |c C\n\n   Glyph density uniform; vertical -stem appears intact. Note: microfracture at the interface of .\n\nS\u20131: Overwrite Drift ( = 515 nm)\n   (erased sequence)\n      >>> chk(UU) lost\n      >>> resid {osc ++\n\n   Directional overwrite indicates emergency re-extension attempt.\n\nS\u20131: Margin-Layer Halations ( = 776 nm)\n   ...al-sabl muabbas...\n\nLateral diffusion pattern shows writing done during solvent bloom.\n\n\n                                        Spectral Plate S\u20132\n                                          Doctorow Leaf D\u20137\u2013Hill\u2013B\n\nS\u20132: Core Script Layer ( = 389 nm)\n   _X : (X) (X)\n   \"l yubas al-dawrn.\"\n\n   Stroke regularity suggests a Hill scribe in stable posture.\n\nS\u20132: Scribal Correction Layer ( = 544 nm)\n   fold here\n\n   Arrow curvature identical to those in drift-era manuals.\n\nS\u20132: Deep Residual ( = 823 nm)\nFaint swirl patterns; likely hand-oil penetration. Reads only: \u201cayrra. . . \u201d.\n\n\n                                        Spectral Plate S\u20133\n                                 Morlock Fragment Q (Transition Collapse)\n\nS\u20133: Primary Grid ( = 402 nm)\n   U | U | U\n\n\n                                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-10T21:17:54Z\nModDate:         2025-12-10T21:17:54Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       39704 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251210211754Z\nModDate:         D:20251210211754Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       39704 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "93fe2fb63e0e1c1eac0a0fdad01c5587c63b0027db4c18309a3485d0899ca092",
+  "size_bytes": 26288,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:19-03",
+  "modification_date": "2026-08-29T14:07:19-03",
+  "raw_creation_date": "D:20260829140719-03'00'",
+  "raw_modification_date": "D:20260829140719-03'00'",
+  "pages": "3",
+  "first_page_text": "    A Radio Receiver Is Not a Generator: The Hendershot Fuelless\n                             Generator\n                                                 Flyxion\n                                          Independent Researcher\n\n\n\n                                                 Abstract\n         Lester Hendershot demonstrated a device in 1928, publicized in connection with his acquain-\n     tance Charles Lindbergh, claimed to generate usable electrical power from Earth\u2019s ambient mag-\n     netic field using a specially wound coil arrangement requiring no external fuel or battery, a claim\n     that attracted brief national press attention before independent examiners found the device was,\n     in its most notable public tests, receiving power from a nearby radio broadcast antenna and, in\n     a separate later demonstration, from a concealed battery. This paper treats the case as an early\n     and comparatively well-documented instance of the free-energy demonstration genre, notable\n     for the specific, identified conventional power sources found in two independent examinations\n     of the same claim decades apart, and considers why the claim nonetheless persisted in fringe\n     literature well after both explanations were a matter of public record.\n\n\n1   Introduction\nLester Hendershot claimed in 1928 to have built a device, a specially configured coil and magnet\narrangement, capable of generating usable electrical current directly from Earth\u2019s magnetic field\nwith no battery or external power connection, and gained national attention when Charles Lind-\nbergh, a personal acquaintance, expressed public interest in the claim, leading to press coverage\nand a demonstration arranged before technical examiners at the request of United States Navy and\nother officials.\n\n\n2   The First Examination\nContemporary technical examination of Hendershot\u2019s original demonstration device found that the\ndevice\u2019s apparent output correlated closely with, and was ultimately traced to, a nearby powerful\nradio broadcast transmission being picked up by the device\u2019s coil acting, in effect, as a crude\nradio receiver antenna rather than as a generator producing power from Earth\u2019s magnetic field\nindependent of any external transmission source, a mundane finding that received considerably\nless press attention than the initial announcement had, a pattern common across the free-energy\ndemonstration genre, in which the exciting claim travels further and faster than its subsequent\nquiet correction.\n\n\n3   The Later Demonstration and Concealed Battery\nHendershot continued to promote refined versions of the device in subsequent years, and a later\ndemonstration, examined independently, was found to include a small battery concealed within\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:19-03\nModDate:         2026-08-29T14:07:19-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26288 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140719-03'00'\nModDate:         D:20260829140719-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26288 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

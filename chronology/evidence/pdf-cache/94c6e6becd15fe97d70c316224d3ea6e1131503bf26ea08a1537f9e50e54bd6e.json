@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "94c6e6becd15fe97d70c316224d3ea6e1131503bf26ea08a1537f9e50e54bd6e",
+  "size_bytes": 227420,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-10-18T22:25:07-03",
+  "modification_date": "2026-10-18T22:25:07-03",
+  "raw_creation_date": "D:20261018222507-03'00'",
+  "raw_modification_date": "D:20261018222507-03'00'",
+  "pages": "13",
+  "first_page_text": "          Delayed Correction and Accountable Disposition:\n\n  A Protocol for Testing Whether Required Review Improves\n\n                  Resolution of Correction Consequences\n\n\n                                           Flyxion\n                                    Independent Researcher\n\n                                          October 2026\n\n\n                                             Abstract\n     Agent harnesses that keep evidence and conclusions as separate persistent states, such as\n     LongHarness, \u001dag the conclusions that cite a superseded or retracted evidence entry but do\n     not require that any of them be reviewed. This protocol speci\u001ces a controlled experiment\n     on one question: under the same resource limits, does requiring an accountable disposition\n     for each discovered dependent of a corrected premise improve the independently scored\n     resolution of that correction's consequences? Because a treatment that produces its own\n     records cannot be scored on those records without confounding observability with correc-\n     tion, the protocol separates three things that are easily con\u001dated: the recorded disposition\n     and review coverage, which measure treatment compliance and discovery; the substantively\n     justi\u001ced resolution, which is the common primary outcome and is scored for every arm from\n     the same standardized post-correction assessment by a blinded scorer; and the completion\n     cost of the treatment's gate. Ground truth is a common inventory of task conclusions\n     frozen before any run, with a separate blinded annotation for conclusions outside it. The\n     protocol states hypotheses, de\u001cnitions, arms, controlled conditions, outcome measures and\n     an analysis plan that treats repeated runs explicitly. It reports no results.\n\n\n1 Purpose and Hypothesis\nThe question addressed is narrow. When a premise that an agent has already used is corrected,\nwhat ensures that every conclusion resting on that premise is reconsidered and resolved on an\nadequate basis? Retention of the correction somewhere in the agent's records is a di\u001berent\nproperty from consultation of the correction when later conclusions are formed, and the exper-\niment is built to measure what the resulting state actually re\u001dects, not what the agent chose\nto record about it.\n    The primary hypothesis is that, with model, corpus, retrieval interface and resource limits\n\u001cxed, requiring a recorded disposition for each discovered dependent of a corrected premise\nimproves the independently scored resolution of the correction's consequences relative to main-\ntaining separate evidence and conclusion states without that requirement. The secondary\nhypotheses concern review coverage, the accuracy of the agent's own statement of what it ex-\namined, and the completion cost of the gate. All are stated as directional predictions to be\ntested, not as expectations of any particular magnitude, and any of them may fail.\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-10-18T22:25:07-03\nModDate:         2026-10-18T22:25:07-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       227420 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261018222507-03'00'\nModDate:         D:20261018222507-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       227420 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c891b4d554ca173ac3c478f846e41e5e97dda23d4facb59853bdabdc3b79f0b5",
+  "size_bytes": 447545,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-18T08:29:34-04",
+  "modification_date": "2026-11-18T08:29:34-04",
+  "raw_creation_date": "D:20261118082934-04'00'",
+  "raw_modification_date": "D:20261118082934-04'00'",
+  "pages": "36",
+  "first_page_text": "  Mimesis and Mechanical Coupling in the Bodily Response to\n                          Sound:\n                  An Oscillatory Account\n                                           Flyxion\n                                    Independent Researcher\n\n                                          November 2026\n\n\n                                              Abstract\n     Arnie Cox\u2019s mimetic hypothesis holds that listeners understand music partly by covertly\n     simulating the actions that produce it. Extended to impacts, bass, and engineered film\n     sound, the hypothesis meets bodily responses that begin before any sound source has been\n     identified. This essay distinguishes five partly independent sources of bodily response to\n     sound: mechanical coupling to tissue, the acoustic startle reflex, entrainment to periodic\n     structure, covert mimetic simulation, and learned anticipation. The organism is treated as\n     regulating these sources through antagonist activation and opposed rhythmic units, and\n     the visual route is added because observed action engages overlapping motor circuitry.\n     Associations between sound and bodily state can become shared by common exposure or\n     by copying between individuals, and only copying is called memetic. A compact formal\n     model with five proved propositions shows, among other results, that bracing changes the\n     body\u2019s transfer function without cancelling the stimulus, that a feedback loop between\n     tension and arousal runs away only above unit gain, and that the startle drive cannot be\n     recovered from a gesture projection that discards level and onset rate. Seven experiments are\n     specified together with outcomes that would count against the account. No measurements\n     are reported, and the central hypothesis is not established.\n\n\n\nKeywords: embodied music cognition; mimetic hypothesis; acoustic startle; sensorimotor\nentrainment; mechanical impedance; central pattern generators; sound symbolism; film sound\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-18T08:29:34-04\nModDate:         2026-11-18T08:29:34-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           36\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       447545 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261118082934-04'00'\nModDate:         D:20261118082934-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           36\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       447545 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9087600ad028958de20f6396e7d905fc1f59cf1db7e33194cae46bae1de3bdfe",
+  "size_bytes": 26364,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:08:13-03",
+  "modification_date": "2026-08-29T14:08:13-03",
+  "raw_creation_date": "D:20260829140813-03'00'",
+  "raw_modification_date": "D:20260829140813-03'00'",
+  "pages": "3",
+  "first_page_text": "    The Live Demonstration That Went Live: Steorn\u2019s Orbo and the\n                         Jury That Said No\n                                                  Flyxion\n                                           Independent Researcher\n\n\n\n                                                  Abstract\n          The Irish company Steorn announced in 2006, via a paid advertisement in The Economist,\n      that it had developed a magnetic technology called Orbo capable of producing free, clean energy\n      in violation of the law of conservation of energy, and publicly invited the scientific community to\n      test the claim. This paper reviews the resulting, unusually well-documented sequence of events,\n      an independent jury of scientists convened at Steorn\u2019s own invitation, a public demonstration at\n      the Kinetica Museum in London that failed live on camera and was withdrawn mid-event, and a\n      subsequent jury verdict finding no evidence of the claimed energy production, arguing that this\n      case is valuable precisely because it is one of the few in this genre where the claimant invited\n      rigorous independent scrutiny at the outset and the resulting negative verdict was unambiguous,\n      public, and never seriously disputed on its own procedural terms even by the company itself.\n\n\n1    Introduction\nSteorn, a Dublin-based technology company, took out a full-page advertisement in The Economist in\nAugust 2006 announcing that it had developed a technology, later named Orbo, using arrangements\nof permanent magnets said to produce a net energy gain in violation of the conservation of energy,\nand explicitly invited scientists to apply to an independent jury that would evaluate the technology\nunder controlled conditions, an unusually direct and public invitation to exactly the kind of scrutiny\nmost devices in this series conspicuously avoid.\n\n\n2    The Jury Process\nSteorn convened a jury of physicists and engineers, drawn from applicants responding to its public\ncall, who reviewed technical documentation and test data Steorn provided over an extended evalu-\nation period beginning in 2007. In 2009, the jury issued its verdict: it had found no evidence that\nOrbo produced energy, and it specifically noted that Steorn had not, over more than two years of\nevaluation, provided a test that unambiguously and reproducibly demonstrated the claimed effect\nunder conditions the jury considered adequately controlled, a negative and specific finding rather\nthan an inconclusive or deadlocked one.\n\n\n3    The 2007 Public Demonstration Failure\nIndependent of the jury process, Steorn staged a live public demonstration of an Orbo device at\nthe Kinetica Museum in London in July 2007, intended to run continuously and be viewable in\nperson and via live webcast; the device stopped working during the demonstration itself, and Steorn\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:08:13-03\nModDate:         2026-08-29T14:08:13-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26364 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140813-03'00'\nModDate:         D:20260829140813-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26364 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1185106a2fdd218662eb2b48a158b16513f5b1fdcd24f7eb44c734513b34e6bb",
+  "size_bytes": 313385,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-02-28T12:34:43Z",
+  "modification_date": "2026-02-28T12:34:43Z",
+  "raw_creation_date": "D:20260228123443Z",
+  "raw_modification_date": "D:20260228123443Z",
+  "pages": "54",
+  "first_page_text": "                   The Expiatory Gap:\nCivilizational Incompressibility and the\n                 Limits\n   of Superintelligent Optimization\n\n                                    Flyxion\n\n                             February 28, 2026\n\n                                    Abstract\n\n This essay argues that the long-term safety and legitimacy of advanced artificial\n systems depend less on perfect agent alignment and more on the compressibility\n of the civilizational substrate over which such systems operate. Extending the\n historical logic of technocracy from the management of thermodynamic energy\n to the management of cognitive bandwidth, the paper introduces the Expiatory\n Gap as the structural mismatch between machine representational density and\n bounded human channel capacity. This mismatch produces temporal dilation,\n latency rituals, and governance opacity as necessary interface phenomena rather\n than contingent design deficiencies.\n    Drawing on control theory and information theory, the paper models instru-\n mental convergence as disturbance suppression within open-ended optimization,\n corrigibility as feedback architecture modification, and semantic bandwidth as\n a constrained communication channel subject to Shannon capacity limits. It\n argues that large-scale optimization requires dimensional reduction: civilization\n becomes governable insofar as it can be represented in low-dimensional control\n variables, and that technocratic regimes across history have presupposed and\n enforced precisely such representational tractability.\n    The second half of the essay introduces civilizational incompressibility as a\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-02-28T12:34:43Z\nModDate:         2026-02-28T12:34:43Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           54\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       313385 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260228123443Z\nModDate:         D:20260228123443Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           54\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       313385 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

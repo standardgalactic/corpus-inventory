@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fd6725faee7b3939912d14911ad27164d86b61ce4c4070a875f62b7c14fb4502",
+  "size_bytes": 259617,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-01-24T09:31:39Z",
+  "modification_date": "2026-01-24T09:31:39Z",
+  "raw_creation_date": "D:20260124093139Z",
+  "raw_modification_date": "D:20260124093139Z",
+  "pages": "18",
+  "first_page_text": "                 Complexity without Intelligence\n                                           Flyxion\n\n                                      January 24, 2026\n\n\n                                           Abstract\n\n   Accounts of agent complexity in cognitive science and artificial intelligence have frequently\nconflated complexity with intelligence, treating deliberation, planning, learning capacity, or\nrepresentational sophistication as defining features of complex systems. This paper challenges\nthat assumption by developing an affordance-based account of agent complexity that is explicitly\nindependent of intelligence understood as reflective problem-solving or future-oriented learning.\nComplexity is characterized as a synchronic property of agents, grounded in the organization,\ndiversity, and stability of present modes of activity arising from agent\u2013environment coupling.\n   Drawing on ecological, embodied, and dynamical approaches (Baker Roberts, 2025; Clark\n1997; Chemero 2009), the analysis reconceives complexity as a structural feature of activity\nspaces rather than an internal cognitive achievement. The paper examines the role of constraints,\nabsence, and stabilization in shaping affordance spaces, arguing that principled limitation and\nrelegation of control are enabling conditions for complex behavior rather than impediments to\nit. Robustness is treated as the maintenance of viable activity spaces across perturbation, and\nbreakdown is analyzed as an informative moment that reveals the layered organization of agency.\n   The account further clarifies the status of intentional explanation, treating goal attribu-\ntion as a pragmatic explanatory tool rather than a marker of internal representational states.\nThis permits principled comparison across heterogeneous biological and artificial agents while\naccommodating plurality and indeterminacy where global rankings are inappropriate. By dis-\nentangling complexity from intelligence, the paper provides a framework for analyzing what\nagents can do now, how that capacity is organized, and why rich forms of agency need not be\nintelligent in order to be real.\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-01-24T09:31:39Z\nModDate:         2026-01-24T09:31:39Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       259617 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260124093139Z\nModDate:         D:20260124093139Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       259617 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ef1f50b9ec2e560516de30ff7db86cc92db18e89e3b4ff41056be13028195ffa",
+  "size_bytes": 216985,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-16T14:33:10-03",
+  "modification_date": "2026-05-16T14:33:10-03",
+  "raw_creation_date": "D:20260516143310-03'00'",
+  "raw_modification_date": "D:20260516143310-03'00'",
+  "pages": "33",
+  "first_page_text": " Process, Projection, and Propagative Reality:\nWhiteheadian Occasions, RSVP Fields, and the\n     Geometry of Recursive Stabilization\n                                    Flyxion\n\n                                   May 2026\n\n\n                                     Abstract\n\n       This essay develops a formal bridge between Whitehead\u2019s process on-\n   tology, wave-structural accounts of matter, and the RSVP/CLIO/MEM|8\n   family of frameworks. The central claim is that enduring objects, particles,\n   memories, and observers may be modeled not as primitive substances but as\n   recursively stabilized trajectory structures. Whitehead\u2019s actual occasions are\n   interpreted as local concrescences of causal inheritance; RSVP generalizes\n   this into scalar-vector-entropy field dynamics; CLIO formalizes the projection\n   from high-dimensional trajectory space into compressed representational\n   manifolds; and MEM|8 operationalizes persistence as coherence-maintained\n   propagation. The essay derives a common mathematical language in which\n   persistence becomes attractor stability, abstraction becomes projection, col-\n   lapse becomes accessibility contraction, and matter becomes recursively\n   maintained field coherence. The coupled field systems introduced through-\n   out should be interpreted primarily as structural and variational grammars\n   for process-relational organization rather than as finalized empirical laws of\n   nature.\n\n\n\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-16T14:33:10-03\nModDate:         2026-05-16T14:33:10-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       216985 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260516143310-03'00'\nModDate:         D:20260516143310-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       216985 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

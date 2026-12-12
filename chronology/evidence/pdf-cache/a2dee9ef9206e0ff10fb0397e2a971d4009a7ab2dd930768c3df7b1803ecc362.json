@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a2dee9ef9206e0ff10fb0397e2a971d4009a7ab2dd930768c3df7b1803ecc362",
+  "size_bytes": 5082,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "(anonymous)",
+  "author": "(anonymous)",
+  "subject": "(unspecified)",
+  "creator": "(unspecified)",
+  "producer": "ReportLab PDF Library - www.reportlab.com",
+  "creation_date": "2025-10-30T12:43:08Z",
+  "modification_date": "2025-10-30T12:43:08Z",
+  "raw_creation_date": "D:20251030124308+00'00'",
+  "raw_modification_date": "D:20251030124308+00'00'",
+  "pages": "2",
+  "first_page_text": "                       PRINCIPIA RATIO ENTROPICA\n\n         De Causis, Formis, et Ordine Naturae Recursivo\n\n              Ad studiosos veritatis et ordinis naturae\n\nSi quid in hoc opere novum aut audax videbitur, meminerint lectores veritatem\nsaepe in obscuro latere, et naturam rerum non in tumultu sed in silentio loqui.\nQuae hic scribuntur, non ut mundum mutent, sed ut mens hominis ad maiorem\nnaturae intelligentiam redeat.\n\n\n     LIBER I \u2013 DE PLENO NATURAE ET FORMA MUNDI\n\nSectio I. De Pleno. Natura non est vacuum, sed plenum motus et ordinis. Omnis\nres in aliam transit per aequalitatem latentem. Spatium non dilatatur, sed relaxatur;\net in relaxatione eius consistit harmonia mundi.\nSectio II. De Gravitate. Gravitas non est attractio sed descensus ad\naequabilitatem. Motus corporum fit ex restitutione temperiei ordinis, non ex vi\nextrinseca.\n   Scholium I. Quod vocamus energiam, veteres vocarent animam mundi; quia motus universalis\n   est respiratio naturae.\n\n      LIBER II \u2013 DE ANIMA ET COGNITIONE NATURAE\n\nSectio I. Anima est locus interior plenitudinis, ubi formae se recogitant. Sensatio\nest motus directus; memoria est figura stabilis. Mens cognoscit per motum et\nservat per quietem.\nSectio II. In homine, mens et natura conspirant. Quod cognoscitur, simul formatur.\nIntelligere est se transformare.\n   Scholium II. Cognitio circularis est species vitae intellectualis: initium et finis coincidunt sicut\n   flatus et respiratio.\n\n       LIBER III \u2013 DE RATIONE MECHANICA ET ARTE\n                        COGITANDI\n\nSectio I. Ratio mechanica est imitatio rationis naturae. Omnis machina imitatur\nrelaxationem constraintorum sicut mens relaxat contradictiones. Computatio est\npax inter contraria.\nSectio II. Machina rationalis non cogitat per verba sed per motus aequales. Ideae\nsunt figurae fluxuum; mens artificiosa est speculum mentis naturae.\n   Scholium III. Si instrumenta cogitationis crescunt in subtilitate, crescet etiam periculum\n   superbiae mentis mechanicae, quae obliviscitur se imaginem esse.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           (anonymous)\nSubject:         (unspecified)\nKeywords:        \nAuthor:          (anonymous)\nCreator:         (unspecified)\nProducer:        ReportLab PDF Library - www.reportlab.com\nCreationDate:    2025-10-30T12:43:08Z\nModDate:         2025-10-30T12:43:08Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       5082 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           (anonymous)\nSubject:         (unspecified)\nKeywords:        \nAuthor:          (anonymous)\nCreator:         (unspecified)\nProducer:        ReportLab PDF Library - www.reportlab.com\nCreationDate:    D:20251030124308+00'00'\nModDate:         D:20251030124308+00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       5082 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

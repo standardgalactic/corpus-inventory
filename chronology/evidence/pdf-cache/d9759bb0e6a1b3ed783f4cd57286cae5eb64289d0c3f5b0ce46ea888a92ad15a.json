@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d9759bb0e6a1b3ed783f4cd57286cae5eb64289d0c3f5b0ce46ea888a92ad15a",
+  "size_bytes": 144202,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-14T20:21:43-03",
+  "modification_date": "2026-06-14T20:21:43-03",
+  "raw_creation_date": "D:20260614202143-03'00'",
+  "raw_modification_date": "D:20260614202143-03'00'",
+  "pages": "11",
+  "first_page_text": "         The Suture That Will Not Hold\n                Admissibility, the Real, and the Structural\n\n\n                   Impossibility of the Planning Subject\n\n\n                                       Flyxion\n                                Independent Researcher\n\n                                     June 2026\n\n\n                                       Abstract\n\nThis paper stages an encounter between the formal apparatus of admissibility distortion\u2014\n\na measure of representational failure in planning systems derived from reachability\n\ngeometry\u2014and the theoretical resources of Lacanian psychoanalysis, Deleuzian differ-\n\nence, and the \u017di\u017eekian critique of ideological suture. We argue that the Observational\u2013\n\nInterventional Separation Theorem, which establishes the irreducibility of the reach-\n\nability relation to any observational equivalence class, formalises precisely the gap\n\nthat Lacan designates as the cut between the statement (l\u2019\u00e9nonc\u00e9) and the enunci-\n\nation (l\u2019\u00e9nonciation): the subject who observes is not the subject who acts, and no\n\nrepresentation adequate to the former can be adequate to the latter. Admissibility\n\ndistortion names the objet petit a of machine cognition\u2014the remainder that escapes\n\nevery compressive or predictive suture of the Real and returns, insistently and symp-\n\ntomatically, as planning failure. Against the fantasy of the complete world model,\n\nwhich we read as an instantiation of the Lacanian fantasy of wholeness ($\u2666a), we\n\npropose the admissibility quotient as the non-All of representational space\u2014a Badiouian\n\nvoid-set that names what no positive learning procedure can fill. The paper concludes\n\nby reading the monotonicity theorem\u2014which establishes that compression necessar-\n\nily increases admissibility distortion\u2014as a formalisation of Deleuze\u2019s transcendental\n\nempiricism: the plane of immanence always already exceeds its molar stratifications,\n\nand the deterritorialisation of representational compression is structurally incapable of\n\ncapturing the molecular flows of reachable futures.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-14T20:21:43-03\nModDate:         2026-06-14T20:21:43-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       144202 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260614202143-03'00'\nModDate:         D:20260614202143-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       144202 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

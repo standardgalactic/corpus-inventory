@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a334318f3886a49151824f9faf609e2c9ae05f01d61d9e2ca35080f43ef07acb",
+  "size_bytes": 84517,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Revised Outline for *Deriving Paradigms of Intelligence from the Relativistic Scalar Vector Plenum (",
+  "author": "ChatGPT Deep Research",
+  "subject": null,
+  "creator": "ChatGPT",
+  "producer": "WeasyPrint 65.1",
+  "creation_date": null,
+  "modification_date": null,
+  "raw_creation_date": null,
+  "raw_modification_date": null,
+  "pages": "15",
+  "first_page_text": "Revised Outline for Deriving Paradigms of\nIntelligence from the Relativistic Scalar Vector\nPlenum (RSVP) Framework\nAbstract\n   \u2022 Summary: Presents the expansion of the Paradigms of Intelligence (Pi) hierarchy derived from the\n     Relativistic Scalar Vector Plenum (RSVP) framework. Emphasizes that the paper is structured in four\n     interconnected parts, each developing one or more levels of the Pi hierarchy. Highlights that each\n    part is self-contained yet builds toward a unified view of intelligence as a cascade of symmetry-\n    breaking (thermodynamic phase transitions in an information field). Numerical simulations and\n    theoretical proofs are integrated throughout to ensure rigor and testability.\n\n\nIntroduction\n   \u2022 Background & Motivation: Introduces the need for a unified physical (field-theoretic) foundation\n     for intelligence. Discusses limitations of traditional AI/cognitive models (which often treat\n     intelligence as algorithmic or purely computational) and how RSVP bridges this gap by incorporating\n     principles from statistical physics and thermodynamics into cognitive modeling.\n   \u2022 Relativistic Scalar Vector Plenum (RSVP): Presents RSVP as an effective field theory for emergent\n     cognitive phenomena. Describes intuitively the three fields: $\\Phi(x)$ (scalar informational density), $\n     \\mathbf{v}(x)$ (vector flow of information), and $S(x)$ (entropy or uncertainty field). States that\n     these fields obey coupled dynamics derived from a single energy functional, akin to physical laws,\n     ensuring consistency and emergent behavior.\n   \u2022 Paradigms of Intelligence (Pi) Hierarchy: Defines the five levels of the Pi hierarchy that emerge\n     within the RSVP framework:\n   \u2022 Pi-1: Predictive Equilibrium \u2013 a baseline homogeneous state with no active intelligence\n     (thermodynamic equilibrium in information).\n   \u2022 Pi-2: Adaptive Attention \u2013 focused information processing (attention) emerging as an entropic\n     Green\u2019s function that selects relevant signals.\n   \u2022 Pi-3: Creative Bifurcation \u2013 spontaneous creation of new patterns or ideas via bifurcations (multiple\n     stable states of information).\n   \u2022 Pi-4: Cooperative Synchronization \u2013 group intelligence arising from synchronization and information-\n     sharing among multiple agents or subsystems.\n   \u2022 Pi-5: Reflexive Self-Modeling \u2013 self-awareness level where a system models its own internal state and\n     dynamics (a self-referential loop).\n   \u2022 Contributions: Emphasizes that the paper rigorously derives each Pi level from the RSVP axioms,\n     providing theoretical proofs (e.g. attention as a Green\u2019s function solution, existence of bifurcations,\n     synchronization conditions, and reflexive fixed points) and validates them with numerical\n     simulations. It also outlines testable predictions at each level (e.g. how transformer networks or\n     multi-agent systems should behave if the theory holds).\n\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Revised Outline for *Deriving Paradigms of Intelligence from the Relativistic Scalar Vector Plenum (\nAuthor:          ChatGPT Deep Research\nCreator:         ChatGPT\nProducer:        WeasyPrint 65.1\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       84517 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Revised Outline for *Deriving Paradigms of Intelligence from the Relativistic Scalar Vector Plenum (\nAuthor:          ChatGPT Deep Research\nCreator:         ChatGPT\nProducer:        WeasyPrint 65.1\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       84517 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

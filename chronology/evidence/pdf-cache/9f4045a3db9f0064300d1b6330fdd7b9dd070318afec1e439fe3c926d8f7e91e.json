@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9f4045a3db9f0064300d1b6330fdd7b9dd070318afec1e439fe3c926d8f7e91e",
+  "size_bytes": 83291,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.22",
+  "creation_date": "2025-08-17T20:11:29-03",
+  "modification_date": "2025-08-17T20:11:29-03",
+  "raw_creation_date": "D:20250817201129-03'00'",
+  "raw_modification_date": "D:20250817201129-03'00'",
+  "pages": "4",
+  "first_page_text": "    Clickbait Empire: Robin Hanson and the Tension Between\n           Intellectual Openness and Media Spectacle\n\n                                                   Flyxion\n\n                                              August 17, 2025\n\n\nIntroduction\nIn the digital age, public intellectuals navigate a structural tension between speculative provocation and\npragmatic policy design, shaped by an attention economy that prioritizes spectacle over substance. Robin\nHanson, an economist known for contrarian thought experiments like \u201cgrabby aliens\u201d [Hanson, 2021] and The\nAge of Em [Hanson, 2016], exemplifies this predicament. While Hanson\u2019s public image is that of a cosmic\nprovocateur, he insists his most serious contribution is futarchy, a governance model using prediction markets\nto align policies with societal values [Hanson, 2013, Ash and Hanson, 2021]. This essay argues that Hanson is\ntrapped in a \u201cClickbait Empire,\u201d where media incentives amplify sensationalism at the expense of institutional\nreform. By comparing Hanson to intellectual and technical pioneers\u2014Elinor Ostrom, Paul Romer, Guido\nvan Rossum, Linus Torvalds, Stephen Wolfram, and Bill Gates\u2014this analysis situates his struggle within a\nspectrum of intellectual strategies, from open, polycentric systems to proprietary empire-building.\n\n\n1. The Intellectual Style of Robin Hanson\nHanson\u2019s approach relies on \u201cintuition pumps\u201d [Dennett, 1984], thought experiments that challenge con-\nventional assumptions. His blog, Overcoming Bias, dissects hidden motives [Hanson, 2022], while works\nlike The Age of Em [Hanson, 2016] and the \u201cgrabby aliens\u201d hypothesis [Hanson, 2021] speculate on future\nsocietal and cosmic scenarios. These ideas provoke rather than prescribe, cultivating an audience that craves\nescalating spectacle. As Hanson noted in a discussion on galactic existential risks, \u201cI try to meet people where\nthey are. But the things people want to talk about aren\u2019t always where the levers of change are\u201d [Hanson\nand Stone, 2025]. This dynamic casts him as a futurist provocateur, overshadowing his training as a policy\neconomist.\n\n\n2. Futarchy: A Pragmatic Governance Proposal\nHanson\u2019s futarchy proposal is a practical counterpoint to his speculative work. It posits that democracies\nvote on values (e.g., health-adjusted GDP) while prediction markets select policies to maximize those values\n[Hanson, 2013, Ash and Hanson, 2021]. Unlike cosmic hypotheticals, futarchy is institutionally concrete,\ndesigned for piloting in domains like public health. Hanson emphasizes its feasibility: \u201cA government could\npilot it tomorrow, in limited domains\u201d [Ash and Hanson, 2021]. Yet, its technocratic complexity struggles\nagainst the viral appeal of his extraterrestrial scenarios, which dominate media coverage [BBC Future, 2021].\n\n\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.22\nCreationDate:    2025-08-17T20:11:29-03\nModDate:         2025-08-17T20:11:29-03\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       83291 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.22\nCreationDate:    D:20250817201129-03'00'\nModDate:         D:20250817201129-03'00'\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       83291 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

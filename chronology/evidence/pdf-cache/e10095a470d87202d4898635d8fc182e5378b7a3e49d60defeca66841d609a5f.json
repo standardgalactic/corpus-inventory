@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e10095a470d87202d4898635d8fc182e5378b7a3e49d60defeca66841d609a5f",
+  "size_bytes": 125258,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-30T16:27:54-03",
+  "modification_date": "2026-09-30T16:27:54-03",
+  "raw_creation_date": "D:20260930162754-03'00'",
+  "raw_modification_date": "D:20260930162754-03'00'",
+  "pages": "8",
+  "first_page_text": "                            Standing Without Scores\n\n                                            Flyxion\n                                    Independent Researcher\n\n                                     30 September 2026\n\n                                           Abstract\n\n     Wherever a shared record has to say how well a claim is doing, there is a strong pull\n     toward one number: a score, a grade, a probability of truth. This essay argues that the\n     number should be refused, for reasons that can be stated exactly. A claim's standing\n     has several components that are not derived from one another. They can be compared\n     by dominance, and dominance leaves some pairs incomparable. Any scalar must rank\n     those pairs anyway, and the ranking is an exchange rate between components that the\n     record itself does not contain. Weighted sums make the exchange rate explicit and\n     can also delete a balanced claim that nothing dominates. A published \u001cgure then\n     becomes a target. The design answer is to publish the vector, to show the set of claims\n     that nothing beats, and to allow ranked displays only as named, versioned views whose\n     exchange rates are declared. The formal results are proved in the monograph Adversaria:\n     A Speci\u001ccation for a Public Claim Graph ; this essay states them in words with small\n     numerical examples.\n\n\n1 The pull of one number\nA reader looking at a contested claim wants to know how it stands. The most economical\nanswer is a \u001cgure. Five stars, a grade from A to F, a con\u001cdence of 0.83, a rank of 12 in its\n\u001celd. A \u001cgure is easy to sort, easy to \u001clter, easy to put in a table, and easy to understand\nat a glance. It can be computed once and reused everywhere. For a system that must serve\nmany readers quickly, it is the obvious thing to build.\n\nThe \u001cgure is also always a summary of something, and the question worth asking is what it\nsummarizes and what it throws away. A claim might be well supported by one careful trial\nand poorly replicated.   Another might be supported by many independent observational\nstudies and have no controlled test. A third might be strong in one population and untested\nin another.   A single \u001cgure has to place these relative to one another, and it does so by\nsome rule. The rule is usually invisible to the reader, frequently invisible to the people who\nmaintain the system, and never neutral.\n\nThis essay is about that rule. It argues that the record should not contain it, that there are\nmathematical reasons why no rule can be extracted from what the record does contain, and\nthat there is a workable alternative. The alternative is less convenient than a number and\nmore honest about what is known.\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-30T16:27:54-03\nModDate:         2026-09-30T16:27:54-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       125258 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260930162754-03'00'\nModDate:         D:20260930162754-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       125258 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

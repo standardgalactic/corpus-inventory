@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1fdaf7bc434cb028ca13a3aa023ba864a8d8250be1ce4c27ef422a5015dd4177",
+  "size_bytes": 372322,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Activation Manifolds as Admissibility Fields",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-12T03:21:49-03",
+  "modification_date": "2026-06-12T03:21:49-03",
+  "raw_creation_date": "D:20260612032149-03'00'",
+  "raw_modification_date": "D:20260612032149-03'00'",
+  "pages": "50",
+  "first_page_text": "Activation Manifolds as Admissibility\n               Fields:\n  Reachability Geometry in Large\n          Language Models\n\n\n                                   Flyxion\n                           Independent Research\n\n\n                                  June 2026\n\n\n\n\n                                   Abstract\n\n Three independent empirical results from June 2026 \u2014 normalization-\n revealed activation geometry [22], ICA-recovered non-Gaussian directional\n structure [23], and trajectory-field self-distillation in world models [30] \u2014\n converge on a single geometric picture that has not previously been artic-\n ulated in a unified form. We argue that what these three programs are\n collectively discovering in activation space is not feature geography but an\n emergent shadow of a deeper constraint topology, which we formalize as\n an admissibility field A : M \u2192 R\u22650 defined over the activation manifold.\n This object is not imported as a prior theoretical framework; it emerges\n from the empirical observations as the minimal geometric entity capable of\n simultaneously explaining all three findings. The central inversion the evi-\n dence supports is: future structure determines representation, reversing the\n standard assumption that representation determines behavior. We formalize\n this as the Reachability Determines Representation principle, prove a formal\n equivalence relation over activation states, and derive from it a unified field\n hypothesis in which activation clusters, ICA directions, effective receptive\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Activation Manifolds as Admissibility Fields\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-12T03:21:49-03\nModDate:         2026-06-12T03:21:49-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           50\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       372322 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Activation Manifolds as Admissibility Fields\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260612032149-03'00'\nModDate:         D:20260612032149-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           50\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       372322 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

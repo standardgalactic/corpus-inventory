@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8d3797d551b3a51749156285fb6364fcdf4cc28d59e27201ee3b0030306b0585",
+  "size_bytes": 204218,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-10-25T11:18:06-03",
+  "modification_date": "2026-10-25T11:18:06-03",
+  "raw_creation_date": "D:20261025111806-03'00'",
+  "raw_modification_date": "D:20261025111806-03'00'",
+  "pages": "17",
+  "first_page_text": "                           The Conditions of Standing\n                  Generation, Inscription, Evaluation, Authorization,\n                      and Commitment as Distinct Transitions\n\n                                          Flyxion\n                                   Independent Researcher\n\n                                         October 2026\n\n\n                                            Abstract\n      Five operations are routinely run together in discussions of what a system may rely on:\n      generating a candidate, inscribing it in a shared record, evaluating it, authorizing its\n      use, and committing to it. This document treats them as distinct transitions between\n      system states and defines a relation of standing that says when a proposed transition\n      is entitled to count for a stated consequence, in a stated scope, on stated evidence,\n      under a stated evaluation procedure, given the commitments already in force at a\n      stated time. Five propositions are proved or exhibited by countermodel: occurrence,\n      licensing and warrant are independent; standing is not in general preserved under\n      higher consequence, wider scope or accumulating commitments; the use of a procedure\n      does not confer standing on it; reversibility is neither recoverability nor correctness;\n      and inscription counts underdetermine warranted content. Five cases from different\n      fields apply one analytical procedure, and four short programs make selected claims\n      independently checkable. The aim is consolidation of an existing body of work, not a\n      general theory, and the limits of the framework are stated in the final section.\n\n\nScope and Borrowing\nThe word standing is borrowed from law for its structure and for nothing else. In legal\npractice, standing is not a verdict on whether a party is right. It is a determination\nof whether a claim is entitled to be heard for a given purpose, by a given body, with\ngiven consequences, and the doctrine that governs it varies by jurisdiction and has been\ndescribed in terms of injury, causation and redressability in United States federal courts\n[1]. None of that doctrine is adopted here, and no position is taken on how any court\nought to decide any question. What is retained is the shape of the idea: entitlement to\ncount is always entitlement relative to a forum, a purpose and a consequence, and it is\ndistinct from both truth and procedural acceptance.\n    The same shape recurs where no court is involved. A conjecture produced by a model, a\ndocument filed in a registry, a result accepted by a proof checker, a drug approved for a use,\nand a release that other software depends on are all candidates that have been moved some\ndistance toward counting, and in each case it is possible to ask how far they have moved\nand who may answer for the distance. Epistemic, computational and institutional senses\nof standing are defined in parallel below, with separate worked cases, and an argument\nis permitted to pass from one sense to another only through an explicitly stated bridge.\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-10-25T11:18:06-03\nModDate:         2026-10-25T11:18:06-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       204218 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261025111806-03'00'\nModDate:         D:20261025111806-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       204218 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

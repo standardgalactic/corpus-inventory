@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d08ff2b72835c38dae9e9fca6477015079efd2d58c4423e06fada62fdeb97128",
+  "size_bytes": 312932,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-09T08:54:33-04",
+  "modification_date": "2026-11-09T08:54:33-04",
+  "raw_creation_date": "D:20261109085433-04'00'",
+  "raw_modification_date": "D:20261109085433-04'00'",
+  "pages": "13",
+  "first_page_text": "Closure Conditions on the Description of Bounded Systems\n         Markov Blankets in Graphical Models and Dynamical Systems\n\n                                        Flyxion\n                                 Independent Researcher\n\n                                      November 2026\n\n\n                                           Abstract\n The term Markov blanket is used in a statistical sense, and in dynamical and biological\n extensions of it. In the theory of graphical models it names a set of variables that screens\n one variable from all others under a fixed joint distribution. In the free energy literature it\n names a partition of the state space of a dynamical system into external, sensory, active,\n and internal states, whose defining requirement is the same conditional independence, ac-\n companied by restrictions on the flow, and it is read as the boundary of a self-organizing\n system. This essay separates the setting and the interpretation from the statistical condi-\n tion, states the additional conditions needed for synchronization, and shows that statistical\n screening is not guaranteed by sparse dynamical coupling alone. For a linear stationary\n diffusion the precision matrix of the stationary law and the drift matrix are related by\n B = (D + Q)\u03a0, where Q is an antisymmetric circulation operator, so that absence of di-\n rect coupling across a partition neither implies nor is implied by conditional independence\n across it unless Q is constrained. Conditional independence statements are invariant under\n blockwise bijections and not under mixing across blocks, which makes the blanket a prop-\n erty of a description together with a law, not of a system taken alone. Nested blankets,\n the delegation of viability from parts to wholes as one candidate criterion of individua-\n tion, and the temporal completion of boundary states at asynchronous interfaces are then\n treated as further conditions that screening does not supply. The thesis is that interpret-\n ing a statistical blanket as the boundary of an asynchronous, self-maintaining individual\n requires additional, separately assessable conditions concerning dynamical compatibility,\n completion, and individuation. The result is a reading of the blanket as a closure condi-\n tion: a statement that a chosen description is closed under the projection that discards the\n screened block given the blanket, whose physical and psychological interpretation depends\n on assumptions that the formalism does not itself deliver.\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-09T08:54:33-04\nModDate:         2026-11-09T08:54:33-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       312932 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261109085433-04'00'\nModDate:         D:20261109085433-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       312932 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

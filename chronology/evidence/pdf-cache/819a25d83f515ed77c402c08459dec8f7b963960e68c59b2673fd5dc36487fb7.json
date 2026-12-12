@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "819a25d83f515ed77c402c08459dec8f7b963960e68c59b2673fd5dc36487fb7",
+  "size_bytes": 150605,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-18T08:40:35-03",
+  "modification_date": "2026-09-18T08:40:35-03",
+  "raw_creation_date": "D:20260918084035-03'00'",
+  "raw_modification_date": "D:20260918084035-03'00'",
+  "pages": "9",
+  "first_page_text": "       Manufactured Necessity: A Counterfactual Formalism for\n          Structural Waste in Discretionary Infrastructure\n                                                 Flyxion\n\n                                       Independent Researcher\n\n                                            September 2026\n\n                                                 Abstract\n         Environmental assessment of large discretionary leisure infrastructure, cruise ships, destina-\n     tion resorts, and comparable installations, is almost always conducted at the level of operational\n     intensity: emissions per passenger-mile, wastewater per guest-night. This framing presupposes\n     the infrastructure and asks only how its burden should be allocated across users. A prior ques-\n     tion, whether the installed capital should exist at all, requires a different object: the burden\n     of the capital stock evaluated against a specified alternative world, not against inactivity. This\n     paper defines discretionary capital relationally, against a stated service and a stated substitute;\n     separates scalarizable burden from a residual vector of effects that resist a common unit; de-\n     fines structural burden as a difference between the asset\u2019s world and a named alternative world\n     rather than as the asset\u2019s gross life-cycle total; and replaces an ungrounded elasticity with a\n     bounded, empirically estimable fraction of avoided capacity. It applies the resulting apparatus\n     to two worked examples, ocean cruise ships and large-format destination theme-park resorts,\n     using published operational and legal data, and states plainly where the evidence supports only\n     a qualitative ordering (\u03c1(K, A) > 1) rather than a computed magnitude.\n\n\n1   Introduction\nMost environmental critique of large discretionary infrastructure accepts the infrastructure as given\nand asks how to run it more cleanly. Each such improvement, cleaner fuel, better waste handling,\nis real and is compatible with a much larger question going unexamined: whether the artifact\nneeded to be built. \u201dHow much does this ship pollute per passenger-day\u201d and \u201dshould this ship\nexist\u201d are answered by different quantities over different denominators, and conflating them lets an\noperational technology answer a question it was never built to answer.\nThis paper builds an accounting object for the second question: the burden of a capital stock\u2019s\nexistence, evaluated against a specified alternative rather than against a vaguely imagined absence.\nSection 2 defines discretion relationally. Section 3 gives the burden accounting, distinguishing a\nscalarizable component from an explicit residual. Section 4 defines the counterfactual as a difference\nbetween two named world-states and addresses its indeterminacy directly. Section 5 replaces an\nearlier elasticity device with a bounded, estimable capacity-response fraction. Section 6 treats\nopportunity cost. Sections 7 and 8 apply the apparatus to cruise ships and destination resorts.\nSection 9 states what the two cases support about a substitution comparison, and what they do\nnot. Section 10 discusses scope.\n\n\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-18T08:40:35-03\nModDate:         2026-09-18T08:40:35-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       150605 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260918084035-03'00'\nModDate:         D:20260918084035-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       150605 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

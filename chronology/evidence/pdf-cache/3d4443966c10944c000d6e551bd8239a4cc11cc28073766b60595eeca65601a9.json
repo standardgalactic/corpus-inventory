@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3d4443966c10944c000d6e551bd8239a4cc11cc28073766b60595eeca65601a9",
+  "size_bytes": 162576,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-03T18:07:53-04",
+  "modification_date": "2026-11-03T18:07:53-04",
+  "raw_creation_date": "D:20261103180753-04'00'",
+  "raw_modification_date": "D:20261103180753-04'00'",
+  "pages": "11",
+  "first_page_text": "      Percolation Screening on the Cross-Boundary Shadow Graph\n                                             Flyxion\n                                      Independent Researcher\n\n                                          November 2026\n\n\n1     Percolation Screening on the Cross-Boundary Shadow Graph\n1.1   Two Graphs With Different Jobs\nLet G = (V, E, r) denote the full graph whose vertices are symbols and whose directed edges carry\na relation label r(e) drawn from a finite set R (import, possible call, shared type, memory reference,\nauthorized write, and so on). Let Gshadow = (V, Eshadow ) be the subgraph retaining only the edges\n(u, v) with lut[u] 6= lut[v], that is, the edges that cross a package boundary. The shadow graph\nis used to measure the structure of boundary crossings. It is not used to search for propagation\npaths, because deleting within-package edges breaks the composition of the paths that matter: a\ndependency that calls a public function in one package, which calls an internal helper, which invokes\na sensitive operation in a third package, contains two crossing edges joined by an internal one, and in\nGshadow those two crossings no longer connect. The absence of a witness in Gshadow is therefore not\na sound negative test for the existence of a path in the software, although the crossing structure of\nGshadow remains informative about how much boundary-crossing exposure the system has. Witness\nsearches are performed in G, or in G augmented with explicitly justified within-package summary\nedges whose semantics and provenance are recorded.\n\n1.2   Thresholds and Their Limits\nThe Erd\u0151s\u2013R\u00e9nyi evolution of G(n, p) [8] supplies the vocabulary for the structural question. The\nexpected degree is (n \u2212 1)p, with c = np the usual asymptotic parameter, and for fixed c away from\n                                                                                                  \u221a\none the largest component has O(log n) vertices with high probability when c < 1 and \u03b2n + Op ( n)\nvertices when c > 1, where \u03b2 is the positive root of \u03b2 = 1 \u2212 e\u2212c\u03b2 . At c = 1 the largest component\nhas order n2/3 within the critical window. The undirected quantities below are computed on the\nundirected projection Hshadow = (V, Fshadow ), where Fshadow = {{u, v} : (u, v) \u2208 Eshadow or (v, u) \u2208\nEshadow }, so that opposite directed edges and multiple relations between the same pair of symbols\ncollapse into one undirected edge. Its mean degree is k\u0304 = 2|Fshadow |/|V |, which plays the role of c\nonly when the graph is modelled as G(n, p). The ratio K is likewise computed on Hshadow , while\nKdir is computed on the directed shadow graph. Mean degree is a poor summary when degrees are\nheterogeneous, and the Molloy\u2013Reed criterion replaces it by a ratio of degree moments,\n\n                                          hk 2 i        deg(v)2\n                                                   P\n                                    K=           = Pv\u2208V         .\n                                           hki       v\u2208V deg(v)\n\nFor an admissible sequence of prescribed-degree random graphs satisfying the regularity conditions\nof Molloy and Reed [3], a limiting ratio Kn \u2192 K\u221e > 2 places the ensemble in the supercritical\nregime, in which a giant component occupies a positive fraction of the vertices. A finite sequence\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-03T18:07:53-04\nModDate:         2026-11-03T18:07:53-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       162576 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261103180753-04'00'\nModDate:         D:20261103180753-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       162576 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f0da18218dc572a6c28a64aef9a7aece6255c129477dd98e4ef45547a20aadce",
+  "size_bytes": 372381,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-25T16:27:42-03",
+  "modification_date": "2026-09-25T16:27:42-03",
+  "raw_creation_date": "D:20260925162742-03'00'",
+  "raw_modification_date": "D:20260925162742-03'00'",
+  "pages": "22",
+  "first_page_text": "                                    The Portable Warrant\n                                       Evidence at the Boundary\n\n                                                  Flyxion\n                                          Independent Researcher\n\n                                             September 2026\n\n\n                                                  Abstract\n          Modern software transports conclusions more readily than the conditions that justify\n      them. A verifier returns success, an agent reports that a task is verified, or a theorem prover\n      establishes a property of a translated representation; downstream components often receive only\n      the conclusion. This paper develops Scope-Carrying Certificates (SCC) as an architecture for\n      preserving the scope of such warrants across computational boundaries. The central criterion\n      is property-relative: for a transformation T : D \u2192 Y to carry warrant for \u03a6 : D \u2192 {0, 1},\n      \u03a6 must be constant on the relevant fibers of T . We use this criterion to place temporal\n      history truncation, structural graph flattening, and neuro-formal translation under one account\n      of warrant non-preservation. An implementation discipline, the Anti-Assertion Mandate,\n      requires authorization to consume independently resolvable evidence objects rather than\n      epistemically meaningful Boolean claims. A cross-representation implementation experiment\n      then reconstructs the same kernel in typed Python, asynchronous orchestration, Unix-style byte\n      streams and stores, constrained BASIC profiles, and Forth stack machines. The experiment\n      does not establish universal correctness; it identifies a small interface that survives substantial\n      changes in representation. The resulting principle is simple: a warrant should not cross a\n      distinction-erasing transformation unless independently checkable evidence establishes that the\n      erased distinction is irrelevant to the property being warranted.\n\n\n1    Introduction\nModern software engineering moves conclusions with extraordinary speed while often leaving behind\nthe conditions that justified them. A verifier returns a green checkmark. An agent declares a task\n\u201cverified.\u201d A theorem prover discharges a proof over an abstract translation. A downstream system\nreceives a Boolean. The representation travels across computational boundaries; its epistemic\nboundary does not necessarily travel with it.\n    This asymmetry matters because verification is always verification of something, under some\nobservation model, within some domain, using some proof obligation and trusted machinery. Once\nthe conclusion is detached from those conditions, a locally justified statement can acquire an\nunjustified global reading. We call the operational pattern certainty laundering: the progressive\nmigration of a scoped conclusion beyond the evidence that warranted it.\n    The Scope-Carrying Certificate (SCC) project began as an attempt to make this boundary\nexplicit. It subsequently became an implementation experiment spanning a typed Python reference\nruntime, asynchronous multi-agent orchestration, Unix command-line filters and content-addressed\nstores, a deliberately fictional Research Unix/XENIX personality, constrained BASIC profiles,\nand Forth stack machines. These environments differ enough that conveniences available in one\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-25T16:27:42-03\nModDate:         2026-09-25T16:27:42-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       372381 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260925162742-03'00'\nModDate:         D:20260925162742-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       372381 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

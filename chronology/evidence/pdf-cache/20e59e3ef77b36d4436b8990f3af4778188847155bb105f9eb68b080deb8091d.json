@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "20e59e3ef77b36d4436b8990f3af4778188847155bb105f9eb68b080deb8091d",
+  "size_bytes": 53936,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-25T20:50:06-03",
+  "modification_date": "2026-08-25T20:50:06-03",
+  "raw_creation_date": "D:20260825205006-03'00'",
+  "raw_modification_date": "D:20260825205006-03'00'",
+  "pages": "5",
+  "first_page_text": "Interlude: Iteration Without\nMaterialization\n\n   Opening Question\n\n   Does a program need to construct a new collection before it can de-\n   scribe what should happen to every element of an existing one?\n\n\n\n1. Repetition over a collection\nBegin with the ordinary case.\nlet numbers = vec![1, 2, 3];\n\nfor number in &numbers {\n   println!(\"{number}\");\n}\n\n    Writing for number in &numbers borrows numbers for the duration of\nthe loop, produces one &i32 per element in turn, and leaves numbers itself\nfully intact and reachable afterward. Nothing here has been consumed or\ntransformed yet; the loop only observes.\n\n\n2. Three ways to enter iteration\nThat borrowing choice is one of three, and Rust names all three explicitly\nrather than leaving the choice implicit.\nfor n in numbers.iter() { /* &i32 \u2014 observe */ }\nfor n in numbers.iter_mut() { /* &mut i32 \u2014authorized to mutate */ }\nfor n in numbers.into_iter() { /* i32 \u2014consumed and transferred */ }\n\n\n                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-25T20:50:06-03\nModDate:         2026-08-25T20:50:06-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       53936 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260825205006-03'00'\nModDate:         D:20260825205006-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       53936 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

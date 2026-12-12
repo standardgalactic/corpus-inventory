@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "26329fce18d7e31bffebb5512022fb61840335cb9912d5d6a6d77bca574c9c9e",
+  "size_bytes": 81101,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-05T01:47:54Z",
+  "modification_date": "2025-12-05T01:47:54Z",
+  "raw_creation_date": "D:20251205014754Z",
+  "raw_modification_date": "D:20251205014754Z",
+  "pages": "4",
+  "first_page_text": "       Cortical Columns as Amplitwistor Cascades:\n    An Expanded Conceptual and Mathematical Preview\n                                            Flyxion\n                                     December 5, 2025\n\n\n                                           Abstract\n\n         This preview develops a compact yet detailed account of the Amplitwistor Cascade\n      framework, a mathematical model in which cortical columns act as localized nonlinear\n      operators embedded within a continuous dynamical medium. Each column applies an\n      amplistwistor \u2014a structured combination of amplification, twisting, and projection\u2014\n      and these local actions interact with global field geometry governed by the RSVP\n      semigroup. When discrete pop events and continuous field evolution are interleaved,\n      they generate cascades of spatiotemporal activity that mirror empirical signatures of\n      cortical waves, hierarchical temporal integration, and the modal organization of the\n      connectome. This document summarizes the conceptual principles, mathematical un-\n      derpinnings, and neuroscientific implications in a self-contained, intermediate-length\n      exposition.\n\n\n1    Introduction\nThe central thesis of the Amplitwistor Cascade framework is that cortical computation arises\nfrom the interaction of two structurally different dynamical mechanisms. At small scales,\ncortical columns perform highly localized nonlinear transformations of neural field variables.\nAt large scales, propagation across the cortical sheet is governed by spatial geometry, spectral\nconstraints, and diffusive\u2013oscillatory dynamics. The union of these components gives rise to\ncascades: sequences of discrete, compositional events whose effects are shaped and integrated\nby continuous semigroup evolution.\n    The result is a hybrid system that captures both the punctate, event-driven quality of\nneural processing and the smooth, wave-like structure observed in wide-ranging neuroimaging\nmodalities.\n\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-05T01:47:54Z\nModDate:         2025-12-05T01:47:54Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       81101 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251205014754Z\nModDate:         D:20251205014754Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       81101 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

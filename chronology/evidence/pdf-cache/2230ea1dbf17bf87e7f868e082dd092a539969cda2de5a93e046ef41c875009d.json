@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2230ea1dbf17bf87e7f868e082dd092a539969cda2de5a93e046ef41c875009d",
+  "size_bytes": 312994,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-31T21:30:20-03",
+  "modification_date": "2026-10-31T21:30:20-03",
+  "raw_creation_date": "D:20261031213020-03'00'",
+  "raw_modification_date": "D:20261031213020-03'00'",
+  "pages": "17",
+  "first_page_text": "                  Reasons Are Not Permissions:\n Admissibility, Statistical Authority, and the Agentic Execution\n                             Boundary\n                                           Flyxion\n                                    Independent Researcher\n\n                                          October 2026\n\n\n                                             Abstract\n     A system that proposes actions can be given excellent reasons for an action and still have\n     no permission to perform it. This essay argues that the two must be kept apart in the\n     design of language-model agents and in the reading of the evidence about them. A minimal\n     formal account separates a justification function, which scores how well a history supports\n     a proposed action, from an admissibility predicate, which depends only on the action, the\n     system state, and an independently governed authorization context. No justification score,\n     however high, determines admissibility, and mediating execution through the predicate\n     bounds the loss from any proposal distribution whatever, including one corrupted during\n     training. The account is then applied to several cases drawn from recent studies and from\n     ordinary practice. A pretraining backdoor that survives clean post-training is read as the\n     promotion of a learned association into a basis for action. The statistics used to report it\n     show a parallel promotion: Pass@k answers a question about reachability, and its inversion\n     under a homogeneous model is provably a lower bound on the mean single-attempt rate,\n     which in the reported data is 7.9 percent against an observed 50.9 percent. A sequential\n     hiring experiment in which every candidate succeeds with the same probability shows that\n     reward cannot select among policies, so the constraint that does must come from elsewhere,\n     and that an agent\u2019s own choices generate the evidence that appears to justify them. A\n     study of sponsored recommendations is used briefly to show the same gap in the relation\n     between operators and users. A fourth case, the placing of a name on a claim, shows that\n     attribution is an action whose admissibility depends on the named party\u2019s authorization\n     and not on how plausible the endorsement appears. The essay closes with an architecture\n     in which execution rights are determined outside the model\u2019s learned representations.\n\n\n1    Introduction\nThree activities are routinely run together in discussions of what language-model agents do. A\nmodel predicts that some command commonly follows some circumstance. A model recommends\nthe command because the prediction, together with a goal, makes it look useful. And a system\nexecutes the command, which changes the world. The first two are epistemic. They concern\nwhat is likely and what would be advisable. The third is an exercise of authority over resources\nthat belong to someone, and it is justified only if that someone, or an agent holding delegated\npower from them, has allowed it. Most of the security difficulties of agentic systems arise where\nthe first two are allowed to stand in for the third. The failure has a common form, which this\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-31T21:30:20-03\nModDate:         2026-10-31T21:30:20-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       312994 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261031213020-03'00'\nModDate:         D:20261031213020-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       312994 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7c463716000058e6092de458214ea5799eb2f36279e6377400526e83da70be4a",
+  "size_bytes": 483127,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-09T16:51:56-03",
+  "modification_date": "2026-10-09T16:51:56-03",
+  "raw_creation_date": "D:20261009165156-03'00'",
+  "raw_modification_date": "D:20261009165156-03'00'",
+  "pages": "53",
+  "first_page_text": "                          The Geometry of Scope\n         Context, Visibility, and Translation Across Formal Systems\n\n                                         Flyxion\n                                 Independent Researcher\n\n                                     October 2026\n\n\n                                        Abstract\nFormal languages, operating systems, computational environments, and interactive virtual\nworlds employ different mechanisms for organizing context, visibility, and permissible\noperations. Despite their differences, many admit representations in terms of nested or\noverlapping domains, locally available information, transition relations, and structure-\npreserving mappings. This essay develops a mathematical framework for comparing\nsuch systems without presupposing their equivalence. The primitive construction is a\ncontextual representation system, consisting of a small category of contexts, a set of\nunderlying states, a presheaf of context-indexed observations coherent with the restriction\narrows, an assignment of admissible actions, and a partial transition function. Knowledge,\npresentation, and authority are shown to be independent assignments, so that hierarchical\ncontainment alone forces no monotonicity of visibility or permission, and navigation\nbetween contexts is separated from disclosure within a context by an explicit commutation\ncriterion. Filesystems, shell environments, lexical scope, access control, and game worlds\nare treated as instances, and the orientation of information flow is identified as the\nstructural feature that distinguishes sections over regions from environments built by\naccumulation. For every system, a canonical presheaf of observational distinctions is\nconstructed and characterized by a universal property, the coarsest quotient of the state\nspace compatible with a chosen family of contexts is characterized in the same way, and\nthe terminal system observed through a fixed observation presheaf is identified with its\nglobal sections. Failures of local-to-global reconstruction are classified and exhibited by\nfinite examples. Translations between systems are then analyzed by what they preserve,\nreflect, collapse, or invent: observational distinctions are preserved by every translation\nand reflected exactly under an injectivity condition, authority is preserved only in a lax\ndirection that discards prohibitions, and surjectivity on states yields a common abstraction\nwithout yielding equivalence. A representation theorem for tree-shaped systems shows\nthat a filesystem and a lexical scope discipline arise from one decorated rooted tree\nby dual product constructions. The essay closes by separating a common abstraction\nfrom categorical equivalence, from translation of proof theories, and from computational\nuniversality, and argues that equivalence of heterogeneous formal systems is always\nequivalence relative to the structure that a chosen abstraction retains.\n\n\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-09T16:51:56-03\nModDate:         2026-10-09T16:51:56-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           53\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       483127 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261009165156-03'00'\nModDate:         D:20261009165156-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           53\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       483127 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

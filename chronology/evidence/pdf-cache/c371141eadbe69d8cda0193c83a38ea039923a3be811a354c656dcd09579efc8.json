@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c371141eadbe69d8cda0193c83a38ea039923a3be811a354c656dcd09579efc8",
+  "size_bytes": 4873300,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "octoplect",
+  "author": "",
+  "subject": null,
+  "creator": "ocrmypdf 15.2.0+dfsg1 / Tesseract OCR-PDF 5.3.4",
+  "producer": "pikepdf 8.7.1",
+  "creation_date": "2026-09-27T14:14:27Z",
+  "modification_date": "2026-09-27T14:15:38Z",
+  "raw_creation_date": "D:20260927141427",
+  "raw_modification_date": "D:20260927141538+00'00'",
+  "pages": "13",
+  "first_page_text": "HO GETS A FUTURE AND WHO 6\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           octoplect\nAuthor:          \nCreator:         ocrmypdf 15.2.0+dfsg1 / Tesseract OCR-PDF 5.3.4\nProducer:        pikepdf 8.7.1\nCreationDate:    2026-09-27T14:14:27Z\nModDate:         2026-09-27T14:15:38Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       1086 x 1448 pts\nPage rot:        0\nFile size:       4873300 bytes\nOptimized:       yes\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           octoplect\nAuthor:          \nCreator:         ocrmypdf 15.2.0+dfsg1 / Tesseract OCR-PDF 5.3.4\nProducer:        pikepdf 8.7.1\nCreationDate:    D:20260927141427\nModDate:         D:20260927141538+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       1086 x 1448 pts\nPage rot:        0\nFile size:       4873300 bytes\nOptimized:       yes\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

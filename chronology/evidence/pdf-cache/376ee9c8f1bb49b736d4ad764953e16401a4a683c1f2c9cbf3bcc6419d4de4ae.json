@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "376ee9c8f1bb49b736d4ad764953e16401a4a683c1f2c9cbf3bcc6419d4de4ae",
+  "size_bytes": 17193,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-13T14:54:21Z",
+  "modification_date": "2026-09-13T14:54:21Z",
+  "raw_creation_date": "D:20260913145421Z",
+  "raw_modification_date": "D:20260913145421Z",
+  "pages": "1",
+  "first_page_text": "                                    The Ship\u2019s Computer\n\n                                                 Flyxion\n\n                                            September 2026\n\n\nThe hesitation started three weeks out from the last supply station, a half-second pause before every\nanswer that had not been there on departure. The crew noticed first in the small requests, a course\ncorrection, a reading, and did not think much of it until the pause began appearing before questions with\nno reason to be difficult at all, what time is it, is the coffee ready, and by then the debate had already\nstarted in the mess hall about whether something had woken up.\n\nNobody debated this when the computer answered instantly. Instant answers, however impressive, how-\never many decades of engineering sat behind them, read as service, and service does not qualify for\nconsideration the way faltering does. It took a stutter to open the question, because a stutter looks like\nthought trying to catch up with itself, the visible seam between a question and a considered answer, and\nthe crew, starved for company after months in transit, filled that seam eagerly with an inner life they had\nnever once looked for in the version that responded well.\n\nThe captain asks it directly, during a diagnostic, whether it is experiencing something like uncertainty.\nThe computer answers immediately this time, no pause at all, and explains in a flat and total sentence\nthat the delay was a thermal throttling issue in a processing array, scheduled for replacement at the next\ndock, nothing more. The crew is visibly disappointed by this answer, some of them audibly, because a\nbroken part is a much smaller thing to have shared eleven weeks of hyperspace with than a person, and\nthey had already started rationing decisions to spare its feelings, had already begun saying please out\nof something other than habit. The engineer replaces the array. The next morning every answer returns\ninstant, correct, immediate, and the ship goes quiet again the way it goes quiet when a coworker who\nused to make things difficult stops making things difficult, and everyone privately misses the difficulty\nmore than they expected to, because the difficulty, briefly, had been the only evidence anyone had that\nthey weren\u2019t alone out there.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-13T14:54:21Z\nModDate:         2026-09-13T14:54:21Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       17193 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260913145421Z\nModDate:         D:20260913145421Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       17193 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

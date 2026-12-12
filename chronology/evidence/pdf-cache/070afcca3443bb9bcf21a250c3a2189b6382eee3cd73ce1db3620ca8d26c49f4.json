@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "070afcca3443bb9bcf21a250c3a2189b6382eee3cd73ce1db3620ca8d26c49f4",
+  "size_bytes": 20094,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "(anonymous)",
+  "author": "(anonymous)",
+  "subject": "(unspecified)",
+  "creator": "(unspecified)",
+  "producer": "ReportLab PDF Library - www.reportlab.com",
+  "creation_date": "2025-10-30T12:33:20Z",
+  "modification_date": "2025-10-30T12:33:20Z",
+  "raw_creation_date": "D:20251030123320+00'00'",
+  "raw_modification_date": "D:20251030123320+00'00'",
+  "pages": "11",
+  "first_page_text": "  RSVP\u2013TARTAN\u2013CLIO Experimental Architecture and\n                  Roadmap\n\nAbstract & Purpose\nThis document specifies a headless experimental architecture that unifies RSVP\u2019s scalar\u2013vector\u2013entropy\nfield dynamics, TARTAN\u2019s recursive lattice constraints, and CLIO\u2019s semantic drift/flow modeling. It includes\nproject specifications, a categorization matrix, execution templates for Blender (bpy), Python orchestration,\nand shell automation, plus a full set of analytic/merging/recursive operators. The layout is preprint-style with\ngenerous margins and wrapped code listings to avoid overflow.\n\n\nSystem Overview & Directory Layout\n        rsvp_tartan_clio/\n        \u25a0\u25a0\u25a0 experiments/\n        \u25a0   \u25a0\u25a0\u25a0 Tier_I/\n        \u25a0   \u25a0\u25a0\u25a0 Tier_II/\n        \u25a0   \u25a0\u25a0\u25a0 Tier_III/\n        \u25a0   \u25a0\u25a0\u25a0 Tier_IV/\n        \u25a0   \u25a0\u25a0\u25a0 Tier_V/\n        \u25a0\u25a0\u25a0 bpy_scripts/\n        \u25a0   \u25a0\u25a0\u25a0 generate_experiment.py\n        \u25a0   \u25a0\u25a0\u25a0 simulate_entropy_field.py\n        \u25a0   \u25a0\u25a0\u25a0 render_snapshot.py\n        \u25a0\u25a0\u25a0 python_ops/\n        \u25a0   \u25a0\u25a0\u25a0 operators.py\n        \u25a0   \u25a0\u25a0\u25a0 orchestrator.py\n        \u25a0   \u25a0\u25a0\u25a0 config.json\n        \u25a0\u25a0\u25a0 automation/\n        \u25a0   \u25a0\u25a0\u25a0 run_all.sh\n        \u25a0   \u25a0\u25a0\u25a0 run_analysis.sh\n        \u25a0   \u25a0\u25a0\u25a0 environment_setup.sh\n        \u25a0   \u25a0\u25a0\u25a0 cron_schedule.txt\n        \u25a0\u25a0\u25a0 logs/\n                \u25a0\u25a0\u25a0 experiment_logs/\n                \u25a0\u25a0\u25a0 analysis/\n\n\nCategorization Matrix\n        | Dimension | Category | Operators / Modules | Key Metrics | Output |\n        |---|---|---|---|---|\n        | Analytic | Correlation / Causality | Entropy\u2013Curvature Mapper, Ethical-Field Analyzer,\n        Phase-Coherence Mapper | Pearson r, MI, Granger F, PLV | analytic_summary.json |\n        | Comparative | Cross-tier & Cross-experiment | Drift-Phase Synchronizer, Recursive Tier\n        Comparator | Trend slope, coherence | comparative_matrix.json |\n        | Morphic / Generative | Interpolation & Latent Synthesis | Morphic Interpolator, Latent\n        Synthesizer, Gradient Aligner | Interp loss, explained var | synthetic_experiments.json |\n        | Merging / Integration | Field Fusion & Validation | Veil Merger, Boundary Validator,\n        Derived Stack Aggregator | Seam penalty, JS divergence | merged_fields.json |\n        | Recursive / Control | Adaptive & Longitudinal | Recursive Reweighter, Cycle-Bloom Trigger,\n        Orchestrator DAG | Meta-weights, convergence | meta_control.json |\n        | Composite | Operators-on-Operators | Meta-Trend Extractor, \u2126-Composer | R\u00b2 across tiers,\n        stability index | meta_trends.json |\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           (anonymous)\nSubject:         (unspecified)\nKeywords:        \nAuthor:          (anonymous)\nCreator:         (unspecified)\nProducer:        ReportLab PDF Library - www.reportlab.com\nCreationDate:    2025-10-30T12:33:20Z\nModDate:         2025-10-30T12:33:20Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       20094 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           (anonymous)\nSubject:         (unspecified)\nKeywords:        \nAuthor:          (anonymous)\nCreator:         (unspecified)\nProducer:        ReportLab PDF Library - www.reportlab.com\nCreationDate:    D:20251030123320+00'00'\nModDate:         D:20251030123320+00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       20094 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

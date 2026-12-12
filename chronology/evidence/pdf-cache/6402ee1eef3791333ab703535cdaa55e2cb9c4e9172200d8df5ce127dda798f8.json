@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6402ee1eef3791333ab703535cdaa55e2cb9c4e9172200d8df5ce127dda798f8",
+  "size_bytes": 253135,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-22T17:46:52-04",
+  "modification_date": "2026-11-22T17:46:52-04",
+  "raw_creation_date": "D:20261122174652-04'00'",
+  "raw_modification_date": "D:20261122174652-04'00'",
+  "pages": "20",
+  "first_page_text": "      Software Degradation and the Loss of Taste\n                                              Flyxion\n                                    Independent Researcher\n                                         November 2026\n\n\n\n\n                                            Abstract\n\n     This essay argues that the dominant course of generative AI over the last several years, in\n     which models are used to produce as much code, text, imagery, and interface as possible\n     at the lowest marginal cost, has been a wrong turn for software and for the culture\n     that surrounds it. The argument has two parts. The first concerns software. Code is a\n     liability that must be read, secured, and maintained, so a technology that makes code\n     nearly free to write while leaving it as costly as before to review and keep alive transfers\n     cost from the author to everyone downstream. Measurements of duplication, churn,\n     refactoring, error handling, delivery stability, and security, together with a controlled\n     trial in which experienced developers misjudged the effect of the tools on their own\n     speed, are consistent with this transfer, though each has limits that are stated. The\n     second part concerns taste, understood as the trained capacity to discriminate and to\n     refuse. Taste is formed and exercised by the friction of choosing, and a medium in\n     which the median output is supplied for free and shipped by default weakens both the\n     supply of taste and the demand for it, a weakening visible in the template-made event\n     poster, the illustrated mathematics group, and the uniform filter. The cost transfer is\n     formalized in a model of generation, verification, and admission, and taste is coupled\n     to the evaluative component of verification capacity, so that software degradation and\n     the loss of taste may be a single process seen from two sides. The essay considers the\n     strongest replies, namely that throughput has risen, that bad software and bad media\n     long predate the technology, that the models are improving, that production has been\n     democratized, and that the backlash against slop is itself often undiscriminating. It\n     concludes with an account of an alternative course in which models are used to reduce,\n     verify, and delete, and with the observations that would count against the thesis.\n\n\nKeywords: generative AI, software quality, technical debt, taste, AI slop, event posters,\nsoftware maintenance\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-22T17:46:52-04\nModDate:         2026-11-22T17:46:52-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       253135 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261122174652-04'00'\nModDate:         D:20261122174652-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       253135 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

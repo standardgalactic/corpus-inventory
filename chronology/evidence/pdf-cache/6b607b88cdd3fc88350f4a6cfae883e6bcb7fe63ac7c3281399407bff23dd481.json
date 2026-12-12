@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6b607b88cdd3fc88350f4a6cfae883e6bcb7fe63ac7c3281399407bff23dd481",
+  "size_bytes": 225400,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-27T17:55:32-03",
+  "modification_date": "2026-05-27T17:55:32-03",
+  "raw_creation_date": "D:20260527175532-03'00'",
+  "raw_modification_date": "D:20260527175532-03'00'",
+  "pages": "35",
+  "first_page_text": "Recursive Containment and Deferred\n             Closure\nA Scope Dynamics Framework for Symbolic Cognition\n\n\n                                   Flyxion\n                          Independent Researcher\n\n\n\n                                 May 27, 2026\n\n\n\n\n                                    Abstract\n\nSymbolic cognition is typically modeled as sequential token processing\nover static representational states. We argue that this picture is incomplete\nin a fundamental way. The primitive structure underlying arithmetic evalu-\nation, recursive computation, narrative comprehension, hypnotic induction,\nharmonic tension, and creative insight is not the token or the state, but the\nsemantic scope: a bounded, potentially unresolved region of meaning that\npersists until lawfully closed. We develop a formal framework, rooted in\nthe Spherepop calculus of nested containment, centered on a stack of open\nsemantic bubbles \u03a3t = [ B1 , . . . , Bn ], a load functional L(\u03a3), and a family of\ntransformation operators: open, pop, meld\u03c0 , reframec\u03c6 , and reframee\u03c6 . Each\noperator is defined with explicit admissibility conditions; inadmissibility is\nshown to correspond to recognizable cognitive and rhetorical pathologies.\nThe framework is stratified: a tree-structured containment relation suffices\nfor the core cases, while DAG containment is required for metaphor and\ncross-domain analogy. We advance an operator completeness conjecture as\nthe central structural claim, examine the sheaf-theoretic reading of multi-\nparent gluing, and close with the philosophical consequences for models of\nintelligence.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-27T17:55:32-03\nModDate:         2026-05-27T17:55:32-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           35\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       225400 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260527175532-03'00'\nModDate:         D:20260527175532-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           35\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       225400 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

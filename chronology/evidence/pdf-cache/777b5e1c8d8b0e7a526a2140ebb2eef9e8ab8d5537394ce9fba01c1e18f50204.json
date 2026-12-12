@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "777b5e1c8d8b0e7a526a2140ebb2eef9e8ab8d5537394ce9fba01c1e18f50204",
+  "size_bytes": 196452,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-10-04T18:47:28-03",
+  "modification_date": "2026-10-04T18:47:28-03",
+  "raw_creation_date": "D:20261004184728-03'00'",
+  "raw_modification_date": "D:20261004184728-03'00'",
+  "pages": "10",
+  "first_page_text": "               Increments Are Not Contributions:\nSequential Ablation, Interaction, and What a Table Can Establish\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                           October 2026\n\n\n                                              Abstract\n\n         A sequential ablation table adds components to a baseline one at a time and reports\n     the performance after each addition. The difference between consecutive rows is routinely\n     read as the intrinsic contribution of the component just added, and the largest difference is\n     read as identifying the key component. These readings conflate quantities that coincide\n     only when components do not interact. This essay separates four of them: the sequential\n     increment, the standalone gain, the leave-one-out loss, and the Shapley allocation averaged\n     over insertion orders. Two small examples show that all four can differ widely when every\n     reported measurement is exact. A multi-component robotics paper then serves as a measured\n     instance. Its progressive table is shown to be consistent with very different allocations, and\n     the unreported configurations that would be required are enumerated. Dependencies among\n     components can make some configurations undefined, in which case the reported chain may\n     already be exhaustive, but the increments remain conditional on prerequisites. Allocations\n     further depend on the baseline, on how the architecture is partitioned into components,\n     and on the performance metric, and the two metrics reported in the robotics paper already\n     imply different shares. A parallel case from evidence synthesis, in which a pooled estimate\n     is reported to hinge on whether a single trial is included, shows the same structure outside\n     machine learning. The essay closes with reporting practices that make component claims\n     warranted.\n\n\n\n1    Introduction\n\nAn ablation table is among the most common forms of evidence in empirical machine learning.\nA baseline is taken, components are added, performance is reported after each addition, and the\ntext states which component matters most. A typical sentence reads that the largest gain comes\nfrom the first module, which confirms that it addresses the main limitation of prior methods.\nEvery number in such a table can be accurate and the sentence can still be unsupported,\nbecause the table measures one thing and the sentence asserts another.\nWhat the table measures is the benefit of adding a component to a particular configuration,\nnamely the one that precedes it in the chosen order. What the sentence asserts is that the\ncomponent carries a benefit of its own, one that would be found whatever it was combined\nwith. The two coincide when the effect of a component does not depend on what else is present.\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-10-04T18:47:28-03\nModDate:         2026-10-04T18:47:28-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       196452 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261004184728-03'00'\nModDate:         D:20261004184728-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       196452 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

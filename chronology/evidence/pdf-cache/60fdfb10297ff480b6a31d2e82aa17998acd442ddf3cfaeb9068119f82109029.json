@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "60fdfb10297ff480b6a31d2e82aa17998acd442ddf3cfaeb9068119f82109029",
+  "size_bytes": 29033,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.07.04:0707",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-07-04T07:07:42Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250704070742-00'00'",
+  "raw_modification_date": null,
+  "pages": "5",
+  "first_page_text": "                   Flyxion Project Overview\n                            RSVP Theory and Applications\n\n                                        July 4, 2025\n\n\n\nResearch Portfolio Overview\nThis document presents a comprehensive overview of 24 research and creative initiatives under\nthe Flyxion portfolio, centered on the Relativistic Scalar Vector Plenum (RSVP) theory. RSVP\nreinterprets spacetime as a dynamic interplay of scalar, vector, and entropy \ufb01elds, challenging\nconventional metric-based models such as \u039bCDM cosmology.\nThe portfolio spans eight domains, encompassing theoretical physics, cosmology, cognitive\nscience, arti\ufb01cial intelligence, computational frameworks, architecture, ethics, and cultural ex-\npression. Each domain integrates RSVPs core principles with practical applications, experi-\nmental validations, and philosophical inquiries, fostering a holistic approach to understanding\ncomplex systems across scales.\nThe projects listed below are organized by domain, each with a clear title and detailed descrip-\ntion that situates the work within the RSVP framework. The descriptions emphasize theoretical\nunderpinnings, interdisciplinary connections, and potential impacts, aligning with academic\nstandards suitable for grant proposals, seminars, or preprints.\nThis portfolio re\ufb02ects a commitment to advancing knowledge through rigorous mathematical\nmodeling, innovative computational tools, and speculative yet grounded explorations of con-\nsciousness, cosmology, and societal systems.\n\nCore Field Theory and Simulation\n   1. RSVP Theory\n      The Relativistic Scalar Vector Plenum (RSVP) theory proposes a paradigm shift in cos-\n      mology and physics by replacing metric-based spacetime with a dynamic \ufb01eld system\n      comprising a scalar entropy potential \ufb01eld (\u03a6), a vector negentropic \ufb02ux \ufb01eld (\u2291),\u20d7 and\n      an entropy density \ufb01eld (S). The theory posits that cosmic evolution arises from entropic\n      smoothing, negentropic \ufb02ow, and vector torsion, driven by constraint relaxation rather\n      than metric expansion. Outputs include coupled \ufb01eld equations, lattice-based computa-\n      tional models, cosmological predictions for redshift and structure formation, and a meta-\n      physical reinterpretation of space, time, and information.\n\n\n   2. RSVP Simulator\n      The RSVP Simulator is a computational tool designed to model the dynamics of \u03a6, \u2291,      \u20d7\n      and S \ufb01elds across a 32\u00d732 grid or hierarchical tiled systems. It employs advection-\n      diffusion equations, torsion dynamics, and entropy coupling to visualize \ufb01eld interactions\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.07.04:0707\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-07-04T07:07:42Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       29033 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.07.04:0707\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250704070742-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       29033 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

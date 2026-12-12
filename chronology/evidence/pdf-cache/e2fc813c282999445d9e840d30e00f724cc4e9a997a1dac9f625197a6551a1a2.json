@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e2fc813c282999445d9e840d30e00f724cc4e9a997a1dac9f625197a6551a1a2",
+  "size_bytes": 108631,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-12T20:09:42-03",
+  "modification_date": "2026-09-12T20:09:42-03",
+  "raw_creation_date": "D:20260912200942-03'00'",
+  "raw_modification_date": "D:20260912200942-03'00'",
+  "pages": "8",
+  "first_page_text": "                       Dangerous-Sounding Speech:\n               Semantic Proximity and the Inversion of Safety\n                                                 Flyxion\n\n                                            September 2026\n\n\n                                                 Abstract\n         Automated and semi-automated content moderation systems routinely overweight a speech\n     act\u2019s lexical proximity to a dangerous subject relative to its actual causal role in that danger.\n     This produces a specific and recurring error: language that names harm explicitly in order to\n     prevent, document, or treat it is treated as more dangerous than language that accomplishes\n     harm through euphemism, implication, or coded reference. The paper states this as a formal\n     inequality between semantic proximity and signed causal contribution, distinguishes three layers\n     of language that moderation systems tend to overweight toward the most cheaply computable\n     (lexical content, speech act, operational role), and traces the same inversion across eleven do-\n     mains, anchoring the pattern in documented moderation incidents where available. It argues\n     further that the error is not ordinary classifier noise but an adversarial asymmetry: euphemistic\n     evasion advances a harmful actor\u2019s goal while degrading a protective speaker\u2019s, so the same\n     corrective pressure disables one party and assists the other, and that under repeated cycles of\n     enforcement and adaptation this asymmetry compounds, with harmful speech growing more\n     coded and protective speech growing less informative over time. It closes by arguing that the\n     resulting bias is directionally regressive in a definable sense: it rewards actors fluent in insti-\n     tutional euphemism and penalizes actors, often the most vulnerable ones, who can only speak\n     plainly.\n\n\n1   The Error Stated Formally\nA moderation system, whether a keyword filter, a trained classifier, or a human reviewer working\nunder time pressure and a policy checklist, must infer something it cannot fully observe (whether a\ngiven utterance advances or forecloses a harm) from something it can observe far more cheaply (the\nutterance\u2019s surface features, and at best some of its immediate context). Call the first observable\nquantity SemProx(x, H) \u2265 0, the semantic proximity of an utterance x to a harm category H.\nLet CausalContrib(x, H) \u2208 R denote the signed causal contribution of x to H: positive values\nindicate that x moves the world toward H occurring, negative values indicate that x moves the\nworld toward preventing, interrupting, or mitigating H, and magnitude indicates how much. The\nworking assumption that lets a system moderate at scale is\n                                                                              \u0001\n                             SemProx(x, H) \u2248 f CausalContrib(x, H)\n    for some monotone, sign-preserving f : roughly, \u201dsounds more dangerous\u201d is treated as a usable\nstand-in for \u201dis more dangerous.\u201d The central claim of this paper is that this assumption fails in a\ndirectionally biased way rather than a merely noisy one. In domain after domain there exist paired\nutterances x and y such that\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-12T20:09:42-03\nModDate:         2026-09-12T20:09:42-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       108631 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260912200942-03'00'\nModDate:         D:20260912200942-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       108631 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

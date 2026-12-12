@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "dafb483d1b6fce0eb89007cd4a496cf116b9114404a1149488db64f29b622fe3",
+  "size_bytes": 359581,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The Admissibility Principle",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-05-20T00:36:52Z",
+  "modification_date": "2026-05-20T00:36:52Z",
+  "raw_creation_date": "D:20260520003652Z",
+  "raw_modification_date": "D:20260520003652Z",
+  "pages": "71",
+  "first_page_text": "         The Admissibility Principle\n    Computation, Physics, and Analogy as One Operation\n\n\n\n\n                                   Flyxion\n                           Independent Researcher\n                                   May 2026\n\n\n                                   Abstract\n\nWe propose that a single abstract operation underlies \u03b2-reduction in the\n\u03bb-calculus, membrane collapse in the Spherepop computational geometry,\nanalogy-driven chunking in Hofstadter\u2019s theory of cognition, cellular differ-\nentiation as reconstructed through multimodal lineage tracing (Wang, He,\n& Hu 2026), entropy-constrained field relaxation in the Relativistic Scalar-\nVector Plenum (RSVP) framework, quantum interference-mediated dwell-time\nanomalies, phase-matched energy redistribution in ultrafast nonlinear optics,\nmaximum-dissipation selection in turbulent fluid dynamics, recursive epistemic\nadmissibility in strategic games, and temporal-domain feature extraction in\nthe Marine signal architecture. We call this operation admissibility-constrained\ncollapse: a bounded region accepts a compatible perturbation, internally reor-\nganizes its constraint structure, and collapses into a new admissible successor\nstate while preserving certain invariants. The paper formalizes a generalized\nreduction operator R of which each domain provides a specialization, and iden-\ntifies a family of local-compatibility reconciliation structures \u2014 exemplified by\nChurch\u2013Rosser confluence, sheaf gluing, and iterated admissibility elimination\n\u2014 that recur across domains as instances of a shared convergence grammar\nrather than a single proved universal theorem. Spherepop is situated as a\nproposed geometric operational semantics mediating between the symbolic\n(\u03bb-calculus), cognitive (Hofstadter), and thermodynamic (RSVP) levels, and its\ncurrent status as a research program awaiting axiomatization is acknowledged\nexplicitly. The biological case of cellular differentiation is identified as the\nstrongest empirical pillar: lineage reconstruction requires historical admissi-\nbility propagation as a computational necessity, not as a theoretical overlay.\nEpistemic status is stratified throughout into five explicit layers: established\npeer-reviewed results, engineering prototypes, formal abstraction, philosophical\nsynthesis, and open research program.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Admissibility Principle\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-05-20T00:36:52Z\nModDate:         2026-05-20T00:36:52Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           71\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       359581 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Admissibility Principle\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260520003652Z\nModDate:         D:20260520003652Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           71\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       359581 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

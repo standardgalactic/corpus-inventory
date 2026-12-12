@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "201bac8899d52cee682f5c209f7f0a61aa7f91edf665e8bfba6af7740eb5efd9",
+  "size_bytes": 116555,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-13T20:04:16-03",
+  "modification_date": "2026-06-13T20:04:16-03",
+  "raw_creation_date": "D:20260613200416-03'00'",
+  "raw_modification_date": "D:20260613200416-03'00'",
+  "pages": "17",
+  "first_page_text": "         The Eight-Letter Keyboard:\n      Motor Compression, Finger Identity,\n       and Hierarchical Symbolic Access\n                                  Flyxion\n\n                                June 2026\n\n\n                                  Abstract\n\nConventional keyboards allocate a dedicated physical location to each letter\nof the alphabet, a design that presupposes symbolic variety requires physical\nvariety. This paper argues that the presupposition is unnecessarily restrictive\nand proposes an alternative hypothesis: experienced typists rely less on\nthe absolute spatial position of individual keys than on higher-order motor\nstructures, particularly the identity of the finger recruited to produce each\ncharacter and the directional trajectory of its movement. The Eight-Letter\nKeyboard is proposed as an experimental interface that compresses the\nfull alphabetic inventory onto eight primary finger channels. Rather than\nassigning a dedicated physical key to every letter, the system reconstructs\nsymbols through combinations of finger identity and directional movement,\nreducing the alphabet from twenty-six independently remembered locations\nto a compact coordinate system of the form Symbol = Finger \u00d7 Direction.\n    The design draws on touch-typing practice, theories of embodied and\nenactive cognition, hierarchical command systems, and the information-\ntheoretic notion of generative compression. The central claim is that symbolic\ncomplexity may be recoverable from a small set of motor primitives, in the\nsame way that a limited genetic code generates biological diversity or a\ncompressed archive reconstructs a larger dataset. The paper develops\nthis claim theoretically, maps the full alphabetic assignment across finger\nchannels, and proposes an experimental protocol for testing whether finger\nidentity or absolute key position constitutes the primary memory trace in\nskilled typists.\n\n\n\n                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-13T20:04:16-03\nModDate:         2026-06-13T20:04:16-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       116555 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260613200416-03'00'\nModDate:         D:20260613200416-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       116555 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

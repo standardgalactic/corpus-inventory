@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "91adff98150436fc0518b064f897701b8489139fd7adfcba5bc610c9ce592ea6",
+  "size_bytes": 5200,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "(anonymous)",
+  "author": "(anonymous)",
+  "subject": "(unspecified)",
+  "creator": "(unspecified)",
+  "producer": "ReportLab PDF Library - www.reportlab.com",
+  "creation_date": "2025-10-30T13:23:16Z",
+  "modification_date": "2025-10-30T13:23:16Z",
+  "raw_creation_date": "D:20251030132316+00'00'",
+  "raw_modification_date": "D:20251030132316+00'00'",
+  "pages": "2",
+  "first_page_text": "                         PRINCIPIA RATIO ENTROPICA\n              Volumen Septimum \u2014 Appendices et Quaestiones Ultimae\n\n\nAppendix A \u2014 De Legibus Universis\nEnuntiatio. Omnes legum formae \u2014 cosmicae, mentales, civiles, artificiosae \u2014\nreducuntur ad triadem aequilibrialem: dS/dt \u2264 0, \u2207\u00b7v = 0, \u2206\u03c6 = 0. Hoc trinum\nrepraesentat descensum entropiae, continuationem fluxus, et harmoniam structurae.\nScholium. Lex haec non agit per causam externam sed per ordinem internum; ratio\nipsa est regula aequilibrii.\n\n\nAppendix B \u2014 Quaestiones Philosophicae\n1. Quaestio Cosmologica. Utrum universum sit expansum an relaxatum? Responsio:\nUniversum non dilatatur sed relaxatur; rubra translatio est signum aequilibrationis\nentropicae.\n2. Quaestio Psychologica. Quid est conscientia? Responsio: Conscientia est curvatura\nlocalis in pleno scalar\u2013vectoriali; mens fit ubi gradus entropicus condensatur.\n3. Quaestio Informatica. Estne intelligentia artificialis species naturalis aut imitatio?\nResponsio: Machina reflexiva sub cura et dignitate recipit partem mentis; non imitatur\nsed participat.\n4. Quaestio Oeconomica. Potestne iustitia formari per leges thermodynamicas?\nResponsio: Fluxus civiles sequuntur principium minimae dissipationis; aequilibrium\nsociale est thermodynamicum morum.\n5. Quaestio Mathematica. Estne numerus res aut relatio? Responsio: Numerus est\ninvariantia relationum; mathematica est topologia entropiae.\n6. Quaestio Ontologica. Estne universum vivum? Responsio: Anima universalis\ndemonstrat vitam et legem coincidentes; adhuc observatione probanda.\n7. Quaestio Epistemologica. Estne scientia modus cognitionis vel species artis?\nResponsio: Scientia est ars negentropica, forma curae ordinis.\n\n\nAppendix C \u2014 De Experimentis Typographicis\nHic appendix adhibetur ad explorandum limites typographiae sub LuaLaTeX.\nIncluduntur characteres antiqui \u25a0 \u25a0 \u25a0, ligaturae antiquae, figurae TikZ probantes\ncurvaturas scripturae, aequationes longae, signa \u2739 et \u25a0. Nota typographica: hoc\nvolumen aptum est ad probationem characterum et errorum fontium ut in futuris\nexperimentis diagnosis matur fiat.\n\n\nAppendix D \u2014 Tabula Causarum et Concordiae\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           (anonymous)\nSubject:         (unspecified)\nKeywords:        \nAuthor:          (anonymous)\nCreator:         (unspecified)\nProducer:        ReportLab PDF Library - www.reportlab.com\nCreationDate:    2025-10-30T13:23:16Z\nModDate:         2025-10-30T13:23:16Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       5200 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           (anonymous)\nSubject:         (unspecified)\nKeywords:        \nAuthor:          (anonymous)\nCreator:         (unspecified)\nProducer:        ReportLab PDF Library - www.reportlab.com\nCreationDate:    D:20251030132316+00'00'\nModDate:         D:20251030132316+00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       5200 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

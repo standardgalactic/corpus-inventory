@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8cd2bc941c2e0da12c8514fa2881fa052bb0a5533a5950b6d1fed6cd9cefdb23",
+  "size_bytes": 263728,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-12T23:20:30-03",
+  "modification_date": "2026-06-12T23:20:30-03",
+  "raw_creation_date": "D:20260612232030-03'00'",
+  "raw_modification_date": "D:20260612232030-03'00'",
+  "pages": "17",
+  "first_page_text": "Astrophysics After the Uniform Object\n  Stratification, Burst Cycles, Reservoirs, and Reachability\n            from Compact Stars to the Cosmic Web\n\n\n                                    Flyxion\n                            Independent Researcher\n\n\n                                  June 2026\n\n                                    Abstract\n\nAcross scales from nuclear-density matter to the cosmic web, observational\nastrophysics is converging on a structural shift: the uniform object \u2014 a neutron\nstar described by a single equation of state, a galaxy fixed in some spectral type,\nthe cosmic web summarised by a two-point correlation function \u2014 is giving\nway to layered, bursty, reservoir-constrained, and connectivity-structured\ndescriptions that cannot be reduced to a single global parameter. This essay\nexamines four concrete instances of that convergence, drawn from compact-star\nmodelling [1], high-redshift galaxy spectroscopy [2], molecular gas detection\nat cosmic dawn [3], and large-scale structure analysis [4], and proposes that\nthe RSVP, CLIO, Admissibility, and Frozen Processes frameworks [5] supply\na structural vocabulary for the principle they collectively demonstrate. The\ncentral claim, read schematically rather than algebraically, is:\n\n      structure = constraint + reservoir + transition + reachable future.\n\nMore precisely, the essay argues that physical objects are projections of the in-\ntersection of admissible pasts and admissible futures, not fundamental isolated\nentities. The essay ends with open questions rather than equivalences.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-12T23:20:30-03\nModDate:         2026-06-12T23:20:30-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       263728 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260612232030-03'00'\nModDate:         D:20260612232030-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       263728 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

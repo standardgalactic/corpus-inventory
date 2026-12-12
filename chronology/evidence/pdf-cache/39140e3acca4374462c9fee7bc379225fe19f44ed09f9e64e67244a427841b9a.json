@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "39140e3acca4374462c9fee7bc379225fe19f44ed09f9e64e67244a427841b9a",
+  "size_bytes": 62914,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2026.09.29:1730",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-09-29T17:30:53-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20260929173053-02'00'",
+  "raw_modification_date": null,
+  "pages": "8",
+  "first_page_text": "                                      Spelled by Ear\n           A Coined Name, Its Pronunciation, and Round-Trip Transcription\n\n\n                                          Flyxion\n                                   Independent Researcher\n\n                                        September 2026\n\n                                            Abstract\n\n         A coined name, formed by changing one letter of an existing word, was read aloud\n     by generated voices in audio overviews and then transcribed by a speech recognizer. A\n     correction script written to restore the name accumulated roughly two hundred variant\n     spellings. This essay treats that script\u2019s log as data. Across 72 unique transcripts the\n     variants are dominated by a single form, Fliction, at 64 percent of occurrences, with a\n     long tail whose members depend strongly on the individual transcript. English spelling-\n     to-sound regularities account for the dominant form: the name\u2019s spelling predicts the\n     reading FLICK-shun, and the great majority of variants encode that sound. One episode\n     shows variants arriving in bursts rather than independently. Hand labels on the ordinary\n     words affliction and infliction show that they are almost always the name, so the dominant\n     family is larger than list-based counts suggest, and a residual tail of new forms keeps\n     appearing after every correction. The evidence does not support an earlier hypothesis that\n     the recognizer repels the name. It supports a plainer account in which a many-to-one map\n     from sound to spelling meets a name whose spelling underdetermines its pronunciation.\n     The errors are joint products of the generator and the recognizer, and the archive cannot\n     apportion them, so the essay describes the pipeline\u2019s behavior and does not assign blame\n     to either stage.\n\n\n1 A name that needed correcting\nThe name Flyxion was coined by replacing the u in fluxion, Newton\u2019s term for a rate of change,\nwith a y. It appears across a large body of essays. Many of those essays have been turned into\naudio overviews, in which two synthetic voices discuss a text, and the resulting audio has been\ntranscribed with Whisper. The transcripts are then full of the name in the wrong spelling.\nCorrecting them required a normalization script. The script began as a handful of substitutions\nand grew, one noticed error at a time, into a pattern of roughly two hundred variants, along\nwith a detector that proposes new candidates and an interactive stage for words that are\nlegitimate English in some contexts. Each run also writes a log of the lines it changed, as they\nstood before the change.\nThat log is an accident of maintenance, but it is also a record of repeated encounters between\none unusual token and a pipeline of learned systems. This essay reads it as a record, with\nattention to what it can and cannot establish. An earlier version of the analysis proposed that\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2026.09.29:1730\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-09-29T17:30:53-02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       62914 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2026.09.29:1730\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20260929173053-02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       62914 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "64f1757b7396c513994eec7f8fa0640cef205e66c3adb9691cf0c44bc866e863",
+  "size_bytes": 145165,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-14T19:41:18-03",
+  "modification_date": "2026-06-14T19:41:18-03",
+  "raw_creation_date": "D:20260614194118-03'00'",
+  "raw_modification_date": "D:20260614194118-03'00'",
+  "pages": "38",
+  "first_page_text": "NINE PARSECS\n    A graphic novel in three volumes\n         Nine parsecs to Sector 7.\n Standard assignment. Routine discrepancy.\n\n\n\n\n     ATLAS          \u03d5 6\u2287\u223cA      REACH\n\n\n\n\n   \u201cOne map showed what usually happens.\n  The other showed what could still happen.\u201d\n\n\n\n            Written by Flyxion\n            Independent Author\n               June 14, 2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-14T19:41:18-03\nModDate:         2026-06-14T19:41:18-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       145165 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260614194118-03'00'\nModDate:         D:20260614194118-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       145165 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

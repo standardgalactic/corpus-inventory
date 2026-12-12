@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "379024c0c77d54e3745f0ca1ad32e2c06aa5743708ee033cc0a9c876377a18be",
+  "size_bytes": 361654,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-18T16:31:56-04",
+  "modification_date": "2026-11-18T16:31:56-04",
+  "raw_creation_date": "D:20261118163156-04'00'",
+  "raw_modification_date": "D:20261118163156-04'00'",
+  "pages": "33",
+  "first_page_text": "  Evidentiary Authority and the Acceleration of AI:\n Safety Claims, Attribution, and Revisable Judgment\n                                         Flyxion\n                               Independent Researcher\n\n                                    November 2026\n\n\n\n                                           Abstract\n         Two practices share a structure. Detectors of machine-generated content classify\n     an artifact by its apparent production mechanism and then treat that classification\n     as a verdict on authorship, originality, or truth. Commercial developers of advanced\n     AI systems describe themselves as responsible and then treat that description as\n     a verdict on the adequacy of their safeguards. In both cases a property of the\n     source is substituted for an assessment of the claim, its evidence, and the standing\n     of the party making it. This essay argues that the substitution is a recurring\n     failure of institutional judgment, with a consequence in the second case that the\n     first lacks: authority acquired through a safety reputation can be converted into\n     capital, and capital into faster capability development. The argument has four\n     parts. First, a non-identifiability result shows that artifact-only classification\n     cannot recover intellectual provenance when distinct production histories yield the\n     same artifact. Second, a claim graph with explicit evidence, warrants, objections,\n     and dependencies is proposed as a source-neutral alternative, with a soundness\n     condition for revision when premises are defeated. Third, a documented record of\n     one commercial case is assembled from public filings and reporting, separating what\n     it establishes from what it leaves open. Fourth, a comparative-statics model of\n     safety-branded competition identifies the conditions under which safety reputation\n     lowers or raises aggregate risk, and shows that even genuine safeguards carry an\n     induced acceleration term that must be weighed against their direct effect. It is\n     extended to a provider\u2019s position as repository of private intellectual work and\n     supplier to governments, distinguishing capacity to observe from its exercise. No\n     claim is made about the sincerity of any researcher or the value of safety work as\n     such. The contribution is a method for stating, testing, and revising such claims,\n     with a protocol by which it can fail.\n\nKeywords: provenance, defeasible reasoning, claim graphs, truth maintenance, AI-generated\ncontent detection, safety claims, institutional incentives, epistemic infrastructure\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-18T16:31:56-04\nModDate:         2026-11-18T16:31:56-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       361654 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261118163156-04'00'\nModDate:         D:20261118163156-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       361654 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

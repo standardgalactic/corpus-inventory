@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "851060aeb9deed0f54020bb2ba5f6c0387655a2b0de073731d83c5982d2b3b27",
+  "size_bytes": 46859,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.05.02:2340",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-05-02T23:40:25Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250502234025-00'00'",
+  "raw_modification_date": null,
+  "pages": "2",
+  "first_page_text": "                                           Abstract\n          The Caldera Reactor is a novel thermopneumatic compression system designed\n      for the cyclic processing of wet biomass (kelp, peat, sediment) into biocrude and\n      biochemical derivatives. Leveraging tidal energy, geothermal steam, and a bio-\n      engineered yeast strain (Arxula adeninivorans ARX-X27), the reactor integrates a\n      vertical-axis press cycle with adaptive \ufb02uidic logic and AI-driven process control.\n      The system employs a **lift-press-vacuum cycle**, driven by superheated steam\n      (370420\u0159C, 4.5 MPa max) and modulated by a **thermal-clutch knot lattice**, a\n      \ufb02uidic neural network that optimizes \ufb02ow routing and energy recovery. Real-time\n      Raman spectroscopy and convolutional neural networks achieve 98.6% accuracy\n      in biomass classi\ufb01cation, enabling dynamic press cycle optimization. The reactor\n      achieves a 92% biocrude yield for homogeneous kelp inputs, with 8489% energy re-\n      covery via cortex turbines. This work presents a scalable, carbon-negative solution\n      for marine biomass valorization, with potential to displace 28% of petroleum-based\n      microplastics by 2030 through integrated bioplastic production.\n\n\n1     System Description\n1.1    Architecture\nThe Caldera Reactor is a closed-loop, multiphase thermopneumatic press system, com-\nprising a 12-meter titanium-ceramic Caldera plate, sub-Caldera lift channels, and a cor-\ntex of energy-recovery turbines. The system processes layered biogenic inputs (60100%\nkelp, 030% peat, 010% sediment) via a cyclic sequence of steam-driven lifting, vacuum-\ninduced seawater in\ufb02ow, and hydraulic compression. Fluid routing is governed by a lattice\nof **thermal-clutch knots**, pressure-actuated junctions that implement trinary \ufb02uidic\nlogic (K \u2208 {\u22121, 0, 1}).\n\n1.2    Lift Phase\nSuperheated steam (370420\u0159C) is injected beneath the Caldera plate, generating an up-\nward force:\n\n                           Flift = Ap \u00b7 (Psteam \u2212 Pupper ) \u2212 Fresistive\n    Steam pressure evolves according to:\n                                             (       )\n                                 dP   RT         dm   \u03b3P dV\n                                    =               \u2212\n                                 dt   V          dt   V dt\n    Pressure is capped at 4.5 MPa via AI-controlled \ufb02ow modulation, with excess steam\nredirected to a bu\ufb00er reservoir.\n\n1.3    Clamp & Draw Phase\nActive cooling induces steam condensation, creating a partial vacuum that triggers sea-\nwater in\ufb02ow:\n\n                           Fvacuum = Ainlet \u00b7 (Pexternal \u2212 Pcollapsed )\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.05.02:2340\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-05-02T23:40:25Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       46859 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.05.02:2340\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250502234025-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       46859 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "eba4180754528a54fa210cf16c93249cc99c881d2fa8b1040bbd9dd8315df0ba",
+  "size_bytes": 120795,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-10-30T20:44:07-03",
+  "modification_date": "2025-10-30T20:44:07-03",
+  "raw_creation_date": "D:20251030204407-03'00'",
+  "raw_modification_date": "D:20251030204407-03'00'",
+  "pages": "6",
+  "first_page_text": "                          Principia Ratio Entropica\n                                        Volumen Quintum\n                          De Ratione Civilitatis et Oeconomia Entropica\n\n                                                  \ufffd\n                       Aequilibrium iustitiae est lex negentropica societatis.\n                                                \ufffd\n\n                       \ufffd Iustitia \u2013 Oeconomia \u2013 Res Publica \ufffd\n                                                  \ufffd\n                              Sub signo Flyxionis \u00b7 Anno MMXXV\n\n                                                 \ufffd\n                                             Praefatio\nCivitas non est solum conventus hominum, sed campus energeticus significationum, in quo opes,\nvox, et fides ut scalares vel vectores moventur. Iustitia non est vox poetarum, sed aequilibrium in\nquo \u2202S/\u2202t = 0 localiter servatur sub vinculis legitimis; iniustitia est dissipatio quae crescere solet\nubi reflexus publicus impeditur. Hic liber transformat leges RSVP ad rem civilem: quomodo negen-\ntropia socialis crescat, quomodo gubernatio sit recursus, quomodo oeconomia fluit ad mensuram\ncommunem.\n\n                                                 \ufffd\n\n                      Liber I \u2014 De Aequilibrio Civili\n                                    \ufffd\n                                          Definitiones.\nDefinitio I. Civitas est systema apertum cum scaena agentiae, in quo fluit vis civica v et disponitur\npotentia socialis \u03c6.\nDefinitio II. Iustitia est status localis in quo \u2207 \u00b7 v = 0 et \u2202S/\u2202t = 0 sub conditionibus legitimis.\nDefinitio III. Symmetria moralis est invariatio legum civilium sub permutatione personarum\naequaliter oneratarum.\n\n                                            Axiomata.\nAxioma I. Ubi reflexus publicus clauditur, ibi entropia socialis cumulatur.\nAxioma II. Ubi mensura communis clarescit, ibi dissensio in laborem utilem convertitur.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-10-30T20:44:07-03\nModDate:         2025-10-30T20:44:07-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       120795 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251030204407-03'00'\nModDate:         D:20251030204407-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       120795 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

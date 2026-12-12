@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "690ba17a9ec35abd4b3ffb83717fd5bb4c6b488fc2b2b72ea1e2130990a67e37",
+  "size_bytes": 276367,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-12T03:22:05-03",
+  "modification_date": "2026-06-12T03:22:05-03",
+  "raw_creation_date": "D:20260612032205-03'00'",
+  "raw_modification_date": "D:20260612032205-03'00'",
+  "pages": "18",
+  "first_page_text": "          Distinction Before Objects\n  Projection, Reachability, and the Hidden Geometry\n                      of Reality\n\n\n                                Flyxion\n                        Independent Researcher\n\n\n                               June 2026\n\n\n\nAbstract. Six research programmes developed over the past year\u2014\nrsvp field theory, clio compression geometry, the Admissibility frame-\nwork, Spherepop bubble calculus, the Repair architecture, and Distin-\nguishability Geometry\u2014appear at first to occupy different intellectual\nterritories: physics, cognitive science, computation, formal ontology,\nmemory theory, and information geometry respectively. This essay ar-\ngues that they are not six theories but six coordinate systems on a single\nunderlying object. That object is the distinction structure of a represen-\ntational situation: the organised capacity to tell things apart, compress\nthem, reach them, restore them, and express them. The convergence is\nnot accidental. Each programme was driven independently toward the\nsame inversion: from object-primary to distinction-primary ontology.\nWhat emerges is a unified geometry in which objects are not primitive\nbut derived\u2014residues left by the operation of distinction on raw possi-\nbility.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-12T03:22:05-03\nModDate:         2026-06-12T03:22:05-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       276367 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260612032205-03'00'\nModDate:         D:20260612032205-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       276367 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

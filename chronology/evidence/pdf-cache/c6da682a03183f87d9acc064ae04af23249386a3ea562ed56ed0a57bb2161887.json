@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c6da682a03183f87d9acc064ae04af23249386a3ea562ed56ed0a57bb2161887",
+  "size_bytes": 27213,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:37-03",
+  "modification_date": "2026-08-29T14:07:37-03",
+  "raw_creation_date": "D:20260829140737-03'00'",
+  "raw_modification_date": "D:20260829140737-03'00'",
+  "pages": "3",
+  "first_page_text": "      Symmetry Does Not Care Who Denies It: Stefan Marinov\u2019s\n                 Asymmetric Homopolar Claims\n                                                  Flyxion\n                                          Independent Researcher\n\n\n\n                                                  Abstract\n         Stefan Marinov, a Bulgarian physicist, promoted from the 1970s until his death in 1997 a\n     series of devices, most notably the \u201dSiberian Coliu\u201d and various asymmetric homopolar motor-\n     generator configurations, which he claimed demonstrated violations of both energy conservation\n     and the relativity of motion, framing these results as evidence against Einstein\u2019s special relativity\n     more broadly. This paper argues that Marinov\u2019s specific electromagnetic asymmetry claims\n     trace to well-documented and independently reproducible measurement artifacts in homopolar\n     device wiring and brush contact configurations, that his broader anti-relativity program has been\n     independently and specifically rebutted on its own theoretical terms by physicists who engaged\n     directly with his published derivations, and that Marinov\u2019s death, by suicide following years of\n     what he described as academic ostracism, does not itself constitute evidence for or against the\n     correctness of claims that were addressed and found wanting through ordinary technical review\n     well before his death.\n\n\n1   Introduction\nStefan Marinov held a physics doctorate and worked briefly in academic positions before being\ndismissed amid disputes over his increasingly unconventional physics claims, subsequently self-\npublishing extensively and building demonstration devices, most prominently variations on the\nhomopolar generator, a disc or asymmetric conductor rotating in a magnetic field, which he claimed\nshowed measurable asymmetries in induced current or output voltage depending on which reference\nframe or measurement configuration was used, asymmetries he interpreted as evidence against\nspecial relativity\u2019s postulate that physical laws take the same form in all inertial frames, and in a\nrelated but distinct claim, as evidence of net energy production from certain rotating configurations.\n\n\n2   The Measurement Artifact in Homopolar Asymmetry Claims\nHomopolar generators and motors have a long documented history of measurement subtleties re-\nlated to exactly where sliding brush contacts are placed relative to the rotating conductor and\nthe surrounding stationary frame, since the induced electromotive force in a homopolar device\ndepends on the specific circuit path completed by the external measurement leads in a way that\nis well understood within conventional electromagnetism but has repeatedly produced apparent\nparadoxes for experimenters who do not fully account for it, a category of well-known conceptual\nand measurement pitfall predating Marinov\u2019s work by decades and discussed extensively in the\nelectromagnetism pedagogical literature independent of any relativity-related claim. Independent\nphysicists who examined Marinov\u2019s specific device configurations, including detailed published cri-\ntiques in mainstream physics venues during his lifetime, identified specific brush placement and\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:37-03\nModDate:         2026-08-29T14:07:37-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27213 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140737-03'00'\nModDate:         D:20260829140737-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27213 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

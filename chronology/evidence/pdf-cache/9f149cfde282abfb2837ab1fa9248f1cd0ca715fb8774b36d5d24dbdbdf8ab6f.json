@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9f149cfde282abfb2837ab1fa9248f1cd0ca715fb8774b36d5d24dbdbdf8ab6f",
+  "size_bytes": 171354,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-09T00:27:54-03",
+  "modification_date": "2026-10-09T00:27:54-03",
+  "raw_creation_date": "D:20261009002754-03'00'",
+  "raw_modification_date": "D:20261009002754-03'00'",
+  "pages": "17",
+  "first_page_text": "                      Arrangements and Their Authors:\n             Responsibility for the Design of Institutions\n\n                                             Flyxion\n                                      Independent Researcher\n\n                                              October 2026\n\n\n                                                  Abstract\n      Institutions fail informationally in ways that no individual member\u2019s conduct explains.\n      A report is made and never read, a duty is assigned to no one, a check is rewarded by\n      nothing, and a harm that every layer could have registered is registered by none. This\n      paper asks who answers for such failures and on what basis an arrangement can be called\n      deficient. It treats an institution as a design, consisting of a routing structure that determines\n      which outcomes reach a decision, a designation of roles, and a system of incentives and\n      enforcement, chosen by those with authority over it. It proves that an organization can\n      fail to possess what its members possess, with a loss equal to the value of the unrouted\n      information and no deficient member; that under a design that designates no roles, an\n      inefficient equilibrium of mutual omission has no deficient member and the whole loss lies\n      at the level of the design; that the least subsidy that removes a complementarity trap, and\n      the least enforcement that closes the gap between private and social value of diligence, can\n      be computed and compared with the loss they would avoid, which makes their omission\n      by the governors a deficient omission of the same kind as an individual\u2019s; that in a chain\n      of constraints each of which was produced by the decision above it, the attribution of the\n      loss passes up the chain to the first agent whose own omission was not excused; that an\n      institution\u2019s own objective cannot register what it omits, so that the audit of an arrangement\n      must be indicated by a level whose objective covers the omitted harm, and an institution\n      without a covering level is unaccountable by construction; and that when an agent and a\n      governor are both deficient and either\u2019s act would have sufficed, the restricted attribution\n      divides the loss between them. A regional bridge-inspection regime illustrates the results\n      in five versions. The paper identifies what the mathematics settles and what a standard of\n      care must supply.\n\n\n\n1   Introduction\n\nThe parent essay in this series, The Domain and Its Establishment [1], argues that the informational\nboundary within which a decision is made is partly the product of prior decisions, and that it\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-09T00:27:54-03\nModDate:         2026-10-09T00:27:54-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       171354 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261009002754-03'00'\nModDate:         D:20261009002754-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       171354 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

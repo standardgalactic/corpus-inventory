@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1162bd0036f3c2f88980189d309665279cc197de5f82649b087f806193c05769",
+  "size_bytes": 788193,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Identity After Collapse",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-03-25T09:20:08-03",
+  "modification_date": "2026-03-25T09:20:08-03",
+  "raw_creation_date": "D:20260325092008-03'00'",
+  "raw_modification_date": "D:20260325092008-03'00'",
+  "pages": "95",
+  "first_page_text": "Monograph in Formal Computation and\n        Philosophy of Logic\n\n\n\n   Identity After Collapse\nSelf-Reference and Normal-Form Fixed Points\n  A Theory of Trace and Evaluation in Irreversible Systems\n\n\n\n\n                         Flyxion\n                  Independent Researcher\n\n\n\n\n                      March 25, 2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Identity After Collapse\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-03-25T09:20:08-03\nModDate:         2026-03-25T09:20:08-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           95\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       788193 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Identity After Collapse\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260325092008-03'00'\nModDate:         D:20260325092008-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           95\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       788193 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

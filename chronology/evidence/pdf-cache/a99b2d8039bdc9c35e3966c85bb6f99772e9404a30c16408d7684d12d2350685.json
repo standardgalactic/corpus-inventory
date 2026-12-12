@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a99b2d8039bdc9c35e3966c85bb6f99772e9404a30c16408d7684d12d2350685",
+  "size_bytes": 981036,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-10T18:31:43-03",
+  "modification_date": "2026-09-10T18:31:43-03",
+  "raw_creation_date": "D:20260910183143-03'00'",
+  "raw_modification_date": "D:20260910183143-03'00'",
+  "pages": "256",
+  "first_page_text": "                Spherepop\n      Histories, Continuations, and the Algebra\n\n              of Reachable Computation\n\n\n\n\nToward a Complete Theory: History-Primary Computation,\n\n Type Systems, Error Correction, and Garbage Collection\n\n\n\n                       Flyxion\n\n                 Independent Researcher\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-10T18:31:43-03\nModDate:         2026-09-10T18:31:43-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           256\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       981036 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260910183143-03'00'\nModDate:         D:20260910183143-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           256\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       981036 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

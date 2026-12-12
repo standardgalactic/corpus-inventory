@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2f2078ed29caa78b5aaeec12a8e148c6e9f09694fe70bab05426083a0daadaa3",
+  "size_bytes": 240380,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-10T04:34:49-04",
+  "modification_date": "2025-11-10T04:34:49-04",
+  "raw_creation_date": "D:20251110043449-04'00'",
+  "raw_modification_date": "D:20251110043449-04'00'",
+  "pages": "19",
+  "first_page_text": "1     Sparse Bayesian Policy Selection in the RSVP Framework: Lin-\n      earization, LASSO Thresholds, and a Numerical Demonstration\nThe abstract formulation that cognition corresponds to sparse Bayesian selection over latent policies\nbecomes mechanically meaningful when embedded inside a dynamical substrate. In the Relativistic\nScalar\u2013Vector Plenum (RSVP) formalism, \u201cthought\u201d is not abstract search but intervention on a\ncoupled field system whose state evolves according to entropy\u2013potential\u2013flow dynamics. To make\nthis correspondence explicit\u2014and falsifiable\u2014we construct a tractable control\u2013inference problem\ndirectly in the RSVP field equations, derive the sparse posterior over policy amplitudes, and demon-\nstrate the emergence of a sharp LASSO-style activation threshold governing which policy atoms\nsurvive selection.\n\n1.1   Selecting a Canonical RSVP PDE and Linearizing Around the Plenum\nA minimal but faithful RSVP system must express (i) the relaxation of scalar potential \u03a6 toward\na background density, (ii) vector flow v driven by potential gradients, and (iii) entropy production\ndynamically coupled to both. On a 1D spatial domain \u2126 = [0, L] with periodic boundaries, a\ncontrolled stochastic form that preserves these roles is:\n\n\n                        \u2202t \u03a6 = \u2212v \u00b7 \u2207\u03a6 + D\u03a6 \u22072 \u03a6 \u2212 \u03ba(\u03a6 \u2212 \u03a60 ) + B\u03a6 [u] + \u03be\u03a6 ,\n                        \u2202t v = \u2212(v \u00b7 \u2207)v + Dv \u22072 v \u2212 \u2207\u03a6 + Bv [u] + \u03bev ,\n                        \u2202t S = \u2207 \u00b7 (Sv) + DS \u22072 S + \u03c3(\u2207\u03a6)2 + BS [u] + \u03beS ,\n\n   where \u03be\u2022 are spatially correlated fluctuations. Negentropic control is injected only through \u03a6\nand S, enforcing an antagonistic relation between potential and entropy:\n\n                       B\u03a6 [u] = u(x, t),       Bv [u] = 0,       BS [u] = \u2212\u03b7u(x, t),\n    with \u03b7 > 0 ensuring that policy activation raises potential while locally suppressing entropy.\n    To expose the inferential geometry, we linearize about the spatially homogeneous plenum base-\nline (\u03a6\u0304, v\u0304, S\u0304) = (\u03a60 , 0, S0 ). Writing perturbations \u03b4\u03a6 = \u03a6 \u2212 \u03a60 and discarding second-order terms\ngives:\n\n                                           X\n            \u2202t \u03b4\u03a6 = D\u03a6 \u22072 \u03b4\u03a6 \u2212 \u03ba\u03b4\u03a6 +           ak \u03c8k (x) \u03b4(t \u2212 t0 ) + \u03be\u03a6 ,\n                                           k\n            \u2202t \u03b4v = Dv \u22072 \u03b4v \u2212 \u2207\u03b4\u03a6 + \u03bev ,\n                                                                    X\n            \u2202t \u03b4S = DS \u22072 \u03b4S + S0 \u2207 \u00b7 \u03b4v + 2\u03c3\u2207\u03a60 \u00b7 \u2207\u03b4\u03a6 \u2212 \u03b7                ak \u03c8k (x) \u03b4(t \u2212 t0 ) + \u03beS .\n                                                                      k\n\n    Policies are not arbitrary functions but expansions in a dictionary of normalized, spatially\nlocalized policy atoms \u03c8k (x), taken here to be Gaussians:\n\n                                             (x \u2212 \u00b5k )2\n                                         \u0012              \u0013\n                            \u03c8k (x) = exp \u2212                , k\u03c8k kL2 = 1.\n                                                2\u03c3k2\n     A policy is\n              Pthus a coefficient vector a = (a1 , . . . , aM ) applied impulsively at the present moment\nt0 : u(x, t) = k ak \u03c8k (x)\u03b4(t \u2212 t0 ).\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-10T04:34:49-04\nModDate:         2025-11-10T04:34:49-04\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       240380 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251110043449-04'00'\nModDate:         D:20251110043449-04'00'\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       240380 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

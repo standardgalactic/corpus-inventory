@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f3ff104389edaccc4a718aac1737fd58c7d287ead511f7f879d88c0da05a94bb",
+  "size_bytes": 317380,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-14T19:40:55-03",
+  "modification_date": "2026-06-14T19:40:55-03",
+  "raw_creation_date": "D:20260614194055-03'00'",
+  "raw_modification_date": "D:20260614194055-03'00'",
+  "pages": "36",
+  "first_page_text": "                Against Latent Fundamentalism\n            Admissibility Distortion and the Missing Criterion\n\n                  in Representation Learning for Planning\n\n                                       Flyxion\n                               Independent Researcher\n\n                                   June 14, 2026\n\n\n                                       Abstract\n\n\nRepresentation learning for planning is missing a fundamental criterion. Planning\nrequires distinguishing states that differ in which futures are accessible; this re-\nquirement induces the admissibility equivalence relation \u223cA as the coarsest relation\ncompatible with adequate planning, and correspondingly induces a canonical mea-\nsure of representational failure: the admissibility distortion DA (\u03d5), equal to zero if\nand only if the learned projection is admissibility-preserving. The paper\u2019s central\ntheorem\u2014the Observational\u2013Interventional Separation Theorem\u2014establishes that\nobservational equivalence does not imply interventional equivalence, \u223cO 6\u21d2\u223cI , and\nidentifies this as a category mismatch rather than an empirical contingency: obser-\nvation generates equivalence classes over distributions while intervention generates\nequivalence classes over reachability geometry. Three corollaries follow immediately:\npredictive projections satisfy DA (\u03d5P ) 6\u2261 0 in general; compressive projections satisfy\nDA (\u03d5C ) 6\u2261 0 in general; and any guardrail classifier operating on a projection with\nDA (\u03d5) > 0 is subject to irrecoverable failure on the collapsed distinctions. The last\nresult is derived from the data-processing inequality as a general bound, with the\nzero-information case yielding a complete impossibility theorem. Every existing\napproach to representation learning can be understood as proposing a candidate\nquotient space; the admissibility question asks how far that proposal departs from\nthe quotient planning requires. Recent work questioning whether world models\nconstitute understanding (Gupta and Pruthi, 2025) converges on a related diagnosis\nfrom a philosophical direction; the present paper proposes admissibility distortion as\na candidate formal quantity underlying the representational failures such analyses\nidentify. Recent advocacy for Joint Embedding Predictive Architectures motivates\nthe inquiry but does not determine its scope. The contribution is the identification\nof admissibility distortion as a quantity that representation learning currently lacks\nthe means to measure, bound, or regularise.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-14T19:40:55-03\nModDate:         2026-06-14T19:40:55-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           36\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       317380 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260614194055-03'00'\nModDate:         D:20260614194055-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           36\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       317380 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

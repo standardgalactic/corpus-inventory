@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1a7775151c53d5f4935a31452974b164ca675e255b0fc52537896a2fe1242c89",
+  "size_bytes": 25052,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-09T16:09:04-03",
+  "modification_date": "2026-08-09T16:09:04-03",
+  "raw_creation_date": "D:20260809160904-03'00'",
+  "raw_modification_date": "D:20260809160904-03'00'",
+  "pages": "2",
+  "first_page_text": "                    Interface Analysis: Stars! Planet Screen\n\n\n\n1    Introduction\nThis document analyzes a single Stars! interface screenshot showing the Humanoids faction in year\n2400, centered on planet Kulu. The goal is to describe how the screen supports turn-based strategic\ndecisions.\n\n\n2    Observed Screen Structure\n\n\n\n\n                      Image file not found at images/stars-ui-kulu.png.\n                       Add the provided screenshot to render this figure.\n\n\n\n\n           Figure 1: Stars! planet management view for Kulu (Humanoids, year 2400).\n\n    Figure 1 combines three key information areas:\n\n    \u2022 Economy panel: minerals, mines, factories, population, and resources.\n\n    \u2022 Operations panel: fleets in orbit, cargo transfer, and production queue.\n\n    \u2022 Local awareness panel: map, scanner range, and compact summary indicators.\n\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-09T16:09:04-03\nModDate:         2026-08-09T16:09:04-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       25052 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260809160904-03'00'\nModDate:         D:20260809160904-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       25052 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

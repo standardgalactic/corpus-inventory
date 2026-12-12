@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "023943e842692250eede2695dbc838ad4beb7995494ea0968c99b45c3fcdace1",
+  "size_bytes": 2618764,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The AI Con",
+  "author": "Emily M. Bender",
+  "subject": null,
+  "creator": "calibre 7.4.0",
+  "producer": "calibre 7.4.0",
+  "creation_date": "2025-05-16T21:27:06Z",
+  "modification_date": "2025-05-16T21:27:06Z",
+  "raw_creation_date": "D:20250516212706+00'00'",
+  "raw_modification_date": "D:20250516212706+00'00'",
+  "pages": "241",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The AI Con\nAuthor:          Emily M. Bender\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    2025-05-16T21:27:06Z\nModDate:         2025-05-16T21:27:06Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           241\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       2618764 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The AI Con\nAuthor:          Emily M. Bender\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    D:20250516212706+00'00'\nModDate:         D:20250516212706+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           241\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       2618764 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

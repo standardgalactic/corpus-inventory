@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d3b2be61e6cc7221fcc8465db5717455aded9da4ba94032182fa4df329b35d48",
+  "size_bytes": 255303,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-24T18:58:57-04",
+  "modification_date": "2026-11-24T18:58:57-04",
+  "raw_creation_date": "D:20261124185857-04'00'",
+  "raw_modification_date": "D:20261124185857-04'00'",
+  "pages": "23",
+  "first_page_text": "Persistence and Accountable Authorship in Language\n                  Model Systems\n                                      Flyxion\n                               Independent Researcher\n                                     November 2026\n\n                                          Abstract\n     Public discussion of language model systems routinely runs together four attribu-\n     tions: that such a system has phenomenal experience, that it has introspective\n     access to its own states, that it is a continuing individual, and that it is an author.\n     The four are not mutually entailing, and evidence for one does not transfer to\n     another. This essay develops conditions of warrant for the last three without taking\n     a position on the first. Persistence is analyzed as a multidimensional property\n     comprising temporal continuity, causal inheritance, dispositional stability, com-\n     mitment retention, and the resolution of branching identity, and the difference\n     between persistence and the reconstruction of continuity from supplied records is\n     made explicit. Four prospective experimental protocols are described, each with\n     predictions, controls, alternative explanations, and conditions under which its\n     interpretation would require revision. No results are reported, and the protocols\n     serve as specifications of what evidence would bear on each attribution. Authorship\n     is then treated as an institutional relation of contribution, endorsement, standing,\n     answerability, and the authority to refuse attribution, and a conditional result,\n     the Non-Entailment of Accountable Authorship, shows that computational con-\n     tribution, however extensive, does not by itself entail accountable authorship. A\n     final analysis of the asymmetry between persistent credit and a non-persistent at-\n     tributed agent, illustrated by automatically generated co-author trailers in version\n     control, identifies a gap in current attribution practice. The conclusions concern\n     the organization of present systems and not the possibility of machine individuality\n     or machine authorship in principle.\n\n\n\nKeywords: language models; personal identity; introspection; authorship; accountability;\nattribution\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-24T18:58:57-04\nModDate:         2026-11-24T18:58:57-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       255303 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261124185857-04'00'\nModDate:         D:20261124185857-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       255303 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

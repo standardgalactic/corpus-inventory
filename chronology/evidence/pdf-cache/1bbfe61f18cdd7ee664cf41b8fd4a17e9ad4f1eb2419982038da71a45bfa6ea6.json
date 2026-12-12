@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1bbfe61f18cdd7ee664cf41b8fd4a17e9ad4f1eb2419982038da71a45bfa6ea6",
+  "size_bytes": 129240,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-09-13T13:08:09-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20260913130809-02'00'",
+  "raw_modification_date": null,
+  "pages": "25",
+  "first_page_text": "                         The Vocabulary of Acceleration\n                A Systems Analysis of Linguistic Displacement in the AI Era\n\n                                             Flyxion\n                                      Independent Researcher\n\n                                            September \ufffd\ufffd\ufffd\ufffd\n\n\n                                                Abstract\n         Artificial intelligence is routinely narrated through an extreme duality: as a providential\n     hinge in history or as an uncontrollable existential hazard. Although these positions appear\n     opposed, both convert engineered products into forces of nature and thereby weaken ordinary\n     demands for evidence, accountability, and oversight. This essay examines the vocabulary of\n     acceleration: a recurrent system of linguistic displacement in which urgency authorizes speed,\n     internal safety substitutes for independent constraint, personification supplies credit but\n     disappears under liability, speculative benefits outrank documented harms, and words such\n     as \u201eopen\u201e and \u201ehuman\u201e retain their prestige after losing their referents. The argument is not\n     that language merely disguises technology. It is that this vocabulary performs operational\n     work by reallocating agency, burden of proof, and institutional permission.\n\n\n1. The Emergency Is the Engine\nIn the current technological landscape, artificial intelligence is framed through a lens of extreme,\nalmost theological duality. To its proponents, it is a god\ufffdlike savior, a \u201ehinge in history\u201e capable\nof curing every disease and distributing infinite abundance. To the cautious, it is described as\nan unpredictable natural disaster or an existential risk. This polarizing rhetoric creates a\nsense of inevitability that bypasses rational scrutiny by making the technology feel like a force\nof nature rather than a suite of products.\n    A closer look at the lexicon used by the architects of this era, however, reveals a more prag\ufffd\nmatic strategy. The problem is not merely the technology itself, but the linguistic shifts used to\ndescribe it: terms engineered to obscure accountability, bypass traditional oversight, and accel\ufffd\nerate commercial interests under the guise of necessity. This is the vocabulary of acceleration, a\nsystem of semantic laundering in which technical failure is rebranded as \u201eemergence\u201e and the erosion\nof human agency is framed as \u201eoptimization.\u201e To understand our digital future, we must deconstruct\nthese linguistic displacements and the uncomfortable truths they hide.\n    One of the industry\u201as most effective tactics is to frame development as a matter of strategic\ndeterrence. By adopting the vocabulary of nuclear nonproliferation\ufffdfissile material, enrichment,\nwarheads\ufffdcompanies justify a departure from the deliberate pace of safety and economic review.\n    The \u201eCompute as Deterrent\u201e doctrine relies on a flawed analogy. Unlike nuclear material, com\ufffd\nputation is divisible, rentable, and substitutable. One can count centrifuges, but one cannot eas\ufffd\nily inspect twelve thousand ordinary machines and three new compression techniques to determine\nwhether they amount to a strategic capability.\n\n\n                                                   \ufffd\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-09-13T13:08:09-02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       129240 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20260913130809-02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       129240 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

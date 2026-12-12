@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4f164900ac4b36034aae6a4c28ca517b532d90be9594681d086f8ad1a64976f3",
+  "size_bytes": 225681,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-01T18:17:12-04",
+  "modification_date": "2026-11-01T18:17:12-04",
+  "raw_creation_date": "D:20261101181712-04'00'",
+  "raw_modification_date": "D:20261101181712-04'00'",
+  "pages": "11",
+  "first_page_text": "What Memory Cannot Supply: Budgeted Repair and Convention\n              Inheritance in Small Systems\n                                            Flyxion\n                                     Independent Researcher\n\n                                          November 2026\n\n\n                                              Abstract\n     A set of small experiments in plain Python examines how bounded search retention, bounded\n     lexicon size and bounded output affect two kinds of self-correcting systems. In the first,\n     a beam-search repairer restores damaged arithmetic expressions, dependency graphs and\n     boolean circuits. In the second, populations of weighted-lexicon agents settle on shared\n     names through a repair game and must carry those names across population turnover.\n     The repair experiments show that, in the conditions tested, search retention matters when\n     damage is large relative to the beam and that enlarging the beam beyond a modest size buys\n     search effort but not further correctness. In the circuit domain, finding a repair that passes\n     the visible tests is a different outcome from recovering the full behaviour, and the tested\n     increases in beam size did not reliably close the gap. The convention experiments yield a\n     correction to their own first result. A design in which each inheritance rule shapes its own\n     donor population shows a large advantage for inheriting a donor\u2019s strongest lexicon entries.\n     A matched-state design, which applies every rule to identical donors, shows that most of that\n     advantage came from the rules\u2019 cumulative effects on the donor population, that how widely\n     a rule spreads meanings across newcomers matters as much as how agreeable its items are,\n     and that recent corrections deliver fewer distinct meanings and more conflicting associations\n     than the alternatives. What survives is a modest advantage of strong entries over random\n     sampling when ties are broken randomly, and a clear disadvantage for corrections at larger\n     budgets. Search capacity, observational discrimination and the selection of transmitted\n     content behave as distinct factors in these systems, and the explanations offered for each\n     remain hypotheses where stated.\n\n\n1    Introduction\nSystems that repair themselves are usually described by what they can do with unlimited\nresources, and the interesting questions often appear only when a resource is fixed. A repairer\nthat may hold every candidate it has ever generated is a different object from one that must\ndecide at each step what to keep. A community that may consult an unbounded record of its\npast exchanges is a different object from one whose members carry a few dozen entries each.\nThe experiments reported here treat the constraint as part of the design. Each retains only a\nbounded set of search candidates or lexicon entries, each caps what a single run may write to\ndisk, and each is small enough that the whole project, including every result discussed below,\nfits in a few tens of kilobytes and runs in seconds without a model download or a GPU.\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-01T18:17:12-04\nModDate:         2026-11-01T18:17:12-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       225681 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261101181712-04'00'\nModDate:         D:20261101181712-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       225681 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

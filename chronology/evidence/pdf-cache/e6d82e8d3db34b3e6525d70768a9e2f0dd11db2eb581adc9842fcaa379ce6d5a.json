@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e6d82e8d3db34b3e6525d70768a9e2f0dd11db2eb581adc9842fcaa379ce6d5a",
+  "size_bytes": 4373073,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": null,
+  "producer": "iTextSharp 5.2.1 (c) 1T3XT BVBA",
+  "creation_date": "2013-05-12T01:59:18+02",
+  "modification_date": "2013-05-17T21:58:06+02",
+  "raw_creation_date": "D:20130512015918+02'00'",
+  "raw_modification_date": "D:20130517215806+02'00'",
+  "pages": "591",
+  "first_page_text": "Introduction to Statistical Relational Learning\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Producer:        iTextSharp 5.2.1 (c) 1T3XT BVBA\nCreationDate:    2013-05-12T01:59:18+02\nModDate:         2013-05-17T21:58:06+02\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           591\nEncrypted:       no\nPage size:       576 x 720 pts\nPage rot:        0\nFile size:       4373073 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Producer:        iTextSharp 5.2.1 (c) 1T3XT BVBA\nCreationDate:    D:20130512015918+02'00'\nModDate:         D:20130517215806+02'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           591\nEncrypted:       no\nPage size:       576 x 720 pts\nPage rot:        0\nFile size:       4373073 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

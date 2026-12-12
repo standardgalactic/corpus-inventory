@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1ab751162922406797b3fd1bb00f5af9749d57365447f94fdb560ca2c45126af",
+  "size_bytes": 267786,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-23T18:41:58-03",
+  "modification_date": "2026-04-23T18:41:58-03",
+  "raw_creation_date": "D:20260423184158-03'00'",
+  "raw_modification_date": "D:20260423184158-03'00'",
+  "pages": "11",
+  "first_page_text": "Constraint Regimes and the Structure of Surviving\n                    Objects\n  On the Invariance of Selection Pressure Across Censorship, Feed\n                Dynamics, and Cognitive Strategy\n\n                                      Flyxion\n\n\n                                      Abstract\n\n        Three phenomena that appear historically and culturally unrelatedthe for-\n    mal properties of Soviet-era science fiction, the structural dynamics of feed-\n    optimized media platforms, and the cognitive trajectory of agents who volun-\n    tarily adopt high-discipline intellectual regimesare shown to be instances of a\n    single underlying mechanism. In each case, a selection environment imposes\n    a fragment-level survivability condition, and the global form of what survives\n    is determined by that condition rather than by the intentions of the agents\n    involved. We formalize this through the coupled variables of binding force\n    \u03c6(c)the degree to which a piece of content retains semantic identity under\n    arbitrary decompositionand recomposability \u03c1(c)the degree to which its affec-\n    tive or functional charge survives context-switching. Systems that select for\n    high \u03c1 converge to structurally shallow, fragment-safe outputs. Systems that\n    select for high \u03c6 converge to internally coherent but low-circulation objects.\n    Neither outcome depends on stated intent. The invariant is the constraint\n    structure. As a corollary, voluntary adoption of a high-binding regime func-\n    tions as an exit from recomposability-dominated selection environments, and\n    the colloquial description of this strategy as \u201cgalaxy brain\u201d discipline masks\n    a formal structural shift. We conclude that the full version of this claim\n    cannot itself propagate without transformation, which is not a paradox but\n    a fixed point of the framework.\n\n\n\nContents\n1 Introduction: Three Phenomena, One Mechanism                                        3\n\n2 The Core Variables                                                                  4\n\n3 Selection Regimes and Closure Regimes                                               4\n\n\n\n\n                                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-23T18:41:58-03\nModDate:         2026-04-23T18:41:58-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       267786 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260423184158-03'00'\nModDate:         D:20260423184158-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       267786 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,34 @@
+{
+  "version": "undated-remote-git-evidence-v1",
+  "counts": {
+    "ok": 69,
+    "artifacts_examined": 69,
+    "artifacts_recovered": 69
+  },
+  "repositories_examined": 22,
+  "repositories": [
+    "TARTAN",
+    "arabic-flashcards",
+    "blastoids",
+    "cakewalk",
+    "caldera-reactor",
+    "clio-machine",
+    "ecological-models",
+    "eutropia",
+    "gamma-waves",
+    "human",
+    "mind-uploading",
+    "pastebin",
+    "quantum-soup",
+    "standardgalactic.github.io",
+    "syllabus",
+    "topological_diversity",
+    "typing-tutor",
+    "userland",
+    "userspace",
+    "video-player",
+    "workspace",
+    "yarncrawler"
+  ],
+  "output_sha256": "70a5fa16f1db746396bb071d5cd13183c10869d1694bbea9bc698b8741d3b509"
+}

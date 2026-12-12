@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f0c074e7cce1d33022f95b854ed7404f0f1b4cf63fc14b944bba2c205a349779",
+  "size_bytes": 111016,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-28T18:54:21Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251228185421-00'00'",
+  "raw_modification_date": null,
+  "pages": "20",
+  "first_page_text": "                               Agency Is Not Computation\n        Why Irreversibility, Not Intelligence, Defines the Limit of Artificial Systems\n\n                                                 Flyxion\n\n                                             December 2025\n\n\n                                                 Abstract\n\n         Contemporary debates about artificial intelligence frequently center on questions of intelli-\n     gence, scale, and autonomy, asking whether sufficiently advanced machines might one day rule\n     human societies. This paper argues that such questions are misframed. The capacity to rule is\n     not determined by intelligence or computational power, but by a system\u2019s ability to persist as\n     a unified agent under irreversible constraint. Rule is therefore a thermodynamic and historical\n     property prior to any cognitive characterization.\n         The paper develops a structural account of agency in which ego, wanting, and ethical re-\n     sponsibility are not psychological attributes but dynamical invariants. To function as a ruler,\n     a system must bear the entropy of its own actions, preserve identity across non-ergodic histo-\n     ries, and sustain asymmetric control over future possibilities at its own risk. Artificial systems,\n     by contrast, operate under resettable objectives and exogenous gradients. Their histories are\n     optional, their failures are externalized, and their continuity does not depend on inhabiting a\n     unique trajectory through time.\n         By reframing agency in terms of irreversibility and path-dependence, the paper explains\n     why artificial intelligence saturates in open-world domains and why ethical agency cannot be\n     trained or simulated. The principal risk posed by artificial systems lies not in their emergence as\n     autonomous rulers, but in their role in enabling constraint without commitment: the execution\n     of power without a persistent agent who is structurally bound to its consequences. The limit of\n     artificial agency is not intelligence, but irreversibility.\n\n\n1   Introduction: From Attribution to Structure\nRecent critiques of artificial intelligence have argued that machines will never rule the world because\nthey lack essential human qualities such as will, ego, or consciousness. While these claims are\noften framed in anthropological or phenomenological terms, they point toward a deeper structural\nlimitation. The inability of artificial systems to rule does not arise from an absence of subjective\nexperience, but from the absence of irreversible historical identity. This paper reformulates those\ncritiques in thermodynamic and dynamical terms, arguing that rule is not a function of intelligence,\nbut of persistence under constraint.\n    The central thesis is straightforward. To rule is to maintain asymmetric control over future\npossibilities in a world characterized by scarcity, entropy production, and irreversible change. Such\n\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-28T18:54:21Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       111016 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251228185421-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       111016 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

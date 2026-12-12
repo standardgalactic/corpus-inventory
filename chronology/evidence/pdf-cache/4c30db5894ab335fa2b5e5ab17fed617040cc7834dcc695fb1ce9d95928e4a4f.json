@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4c30db5894ab335fa2b5e5ab17fed617040cc7834dcc695fb1ce9d95928e4a4f",
+  "size_bytes": 224087,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Scalar Extraction in Platform Capitalism",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-11T06:19:25-04",
+  "modification_date": "2025-11-11T06:19:25-04",
+  "raw_creation_date": "D:20251111061925-04'00'",
+  "raw_modification_date": "D:20251111061925-04'00'",
+  "pages": "14",
+  "first_page_text": "   Scalar Extraction in Platform Capitalism:\n        A Field-Theoretic, Economic, and Algorithmic Theory of\n      Extractive Social Networks and Their Non-Extractive Redesign\n\n                                               Flyxion\n                                     Independent Researcher\n                                        X: @galactromeda\n\n                                        November 11, 2025\n\n\n                                               Abstract\n         Contemporary social platforms instantiate a dynamical system that concentrates visibility\n     potential \u03a6, suppresses agency vectors v, and amplifies informational entropy S. We formalize\n     this extraction as a field theory in which \u2207\u03a6 \u00b7 v < 0 and \u2207S \u00b7 v > 0, forcing visibility to\n     oppose agency and disorder to grow with effort. We derive necessary and sufficient conditions\n     for extraction, introduce Lyapunov stability guarantees for non-extractive regimes, treat\n     visibility markets as monopsonistic auctions over attention labor, and provide adversarial\n     thresholds for Sybil, entropy, and collusion attacks. We propose an enforceable constitutional\n     architecture for non-extractive networks using scalar caps, cooperative credit decay, entropy\n     damping, and reservoir-based visibility recirculation. The result is a falsifiable, measurable,\n     and implementable theory of sociotechnical extraction and its reversal.\n\nKeywords: attention economics, entropy regulation, network field theory, auction markets,\ndigital governance, extractive platforms, cooperative ranking.\n\n\nContents\n\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Scalar Extraction in Platform Capitalism\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-11T06:19:25-04\nModDate:         2025-11-11T06:19:25-04\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       224087 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Scalar Extraction in Platform Capitalism\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251111061925-04'00'\nModDate:         D:20251111061925-04'00'\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       224087 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7274fdb605590b120e97dac090524df68ce031e60680cbce7c0c43065f3c7ae5",
+  "size_bytes": 101118,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-11-22T07:06:11Z",
+  "modification_date": "2025-11-22T07:06:11Z",
+  "raw_creation_date": "D:20251122070611Z",
+  "raw_modification_date": "D:20251122070611Z",
+  "pages": "8",
+  "first_page_text": "Verification and Proof Manual for the\n     RSVP\u2013Polyxan Architecture\n                                                Flyxion\n\n                                                 2025\n\n\n                                               Abstract\n\n        This manual provides a formal verification framework for the RSVP\u2013Polyxan unified archi-\n    tecture. We express RSVP fields, Polyxan hyperstructures, semantic embeddings, and galaxy-\n    rendering logic using typed operational semantics, denotational models, and categorical in-\n    variants. Each major subsystem is stated axiomatically and accompanied by Coq/Lean-style\n    definitions. We prove consistency of the RSVP action, well-typedness of the Polycompiler end-\n    ofunctor, safety of projections and resets, and stability results for gradient flows. This manual\n    is intended as the foundation for machine-verifiable proofs.\n\n\n\nContents\n\n1 Foundational Axioms                                                                                     1\n\n\n2 Type System                                                                                             2\n\n  2.1   Types . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     2\n\n  2.2   RSVP Type Signatures        . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   2\n\n  2.3   Polycompiler Type . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       2\n\n\n3 Operational Semantics                                                                                   2\n\n  3.1   State Definition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    2\n\n  3.2   Transition Rules . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      3\n\n        3.2.1   Content Update . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        3\n\n        3.2.2   RSVP Step . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       3\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-11-22T07:06:11Z\nModDate:         2025-11-22T07:06:11Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       101118 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251122070611Z\nModDate:         D:20251122070611Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       101118 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

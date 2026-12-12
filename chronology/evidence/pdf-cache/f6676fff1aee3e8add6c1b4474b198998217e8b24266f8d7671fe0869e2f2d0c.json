@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f6676fff1aee3e8add6c1b4474b198998217e8b24266f8d7671fe0869e2f2d0c",
+  "size_bytes": 625438,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-18T08:53:41-04",
+  "modification_date": "2026-11-18T08:53:41-04",
+  "raw_creation_date": "D:20261118085341-04'00'",
+  "raw_modification_date": "D:20261118085341-04'00'",
+  "pages": "69",
+  "first_page_text": "     Synchronization and Resource Viability in Stuart\u2013Landau\n                       Oscillator Networks:\n                  Certified Expenditure Bounds and Validated Enclosures\n\n                                             Flyxion\n                                      Independent Researcher\n\n                                           November 2026\n\n\n                                                Abstract\n     A network of coupled oscillators may converge to synchrony while the reservoir that powers it\n     approaches exhaustion, and a network that is energetically viable may remain incoherent. This\n     monograph treats coordination, energetic feasibility and the preservation of future admissible\n     operation as three distinct mathematical predicates, and develops a sequence of certificates\n     that connect them for Stuart\u2013Landau networks with an explicit resource state. Starting\n     from a phase-network model with nonnegative storage, bounded supply and state-dependent\n     consumption, the text establishes positivity under inward-pointing boundary conditions,\n     invariant operating rectangles, a conditional contraction estimate, and counterexamples\n     showing that synchronization neither implies viability nor is implied by it. Expenditure is\n     then derived from an explicit actuator law rather than imposed, and two plausible conventions\n     are shown to give opposite conclusions about the cost of faster coordination. For the\n     full complex-amplitude network, cubic monotonicity yields transverse disagreement bounds\n     and a hierarchy of cumulative-expenditure certificates: global, decay-sensitive, modewise,\n     edge-dissipative, and direct spectral. Persistent frequency heterogeneity is handled through\n     forced-disagreement envelopes, graph-resolved forcing metrics, an exact signed-work identity,\n     and prospective checkpoint-restarted enclosures. A tunable Young allocation is derived and\n     optimized, and the resulting certificates are calibrated against integrated trajectories. For the\n     two-oscillator real reduction, joint dissipation and Riccati comparison give uniform-in-time\n     expenditure bounds. Fixed uncertain parameters are treated by set-membership recursions,\n     Taylor sensitivity enclosures and continuous-cell exclusion, including a reported negative\n     result. Finally, validated propagation by Picard tubes, outward dyadic rounding, affine\n     generators and moving frames is compared systematically, with attention to cases in which a\n     narrower state enclosure does not yield a tighter bound on accumulated expenditure. Every\n     result is stated with its assumptions, the arithmetic under which it holds, and the claims it\n     does not make. The expenditure laws are constitutive models and not calibrated physiology.\n\n\nKeywords: Stuart\u2013Landau oscillators; synchronization; viability theory; actuation expendi-\nture; Laplacian spectral bounds; edge dissipation; validated numerics; Picard enclosures; affine\ngenerators.\n\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-18T08:53:41-04\nModDate:         2026-11-18T08:53:41-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           69\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       625438 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261118085341-04'00'\nModDate:         D:20261118085341-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           69\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       625438 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

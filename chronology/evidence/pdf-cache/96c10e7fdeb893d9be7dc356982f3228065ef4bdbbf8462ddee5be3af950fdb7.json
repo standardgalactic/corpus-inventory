@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "96c10e7fdeb893d9be7dc356982f3228065ef4bdbbf8462ddee5be3af950fdb7",
+  "size_bytes": 118153,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-18T08:40:44-03",
+  "modification_date": "2026-09-18T08:40:44-03",
+  "raw_creation_date": "D:20260918084044-03'00'",
+  "raw_modification_date": "D:20260918084044-03'00'",
+  "pages": "6",
+  "first_page_text": " Revenue from Weakness: Corrective Taxation and the Problem of\n                     Fiscal Dependence\n                                                  Flyxion\n\n                                        Independent Researcher\n\n                                             September 2026\n\n                                                 Abstract\n         A government can have a legitimate reason to tax conduct that imposes costs on the person\n     engaging in it or on third parties, and a substantial evidence base supports corrective taxation\u2019s\n     effect on consumption of tobacco in particular. The problem this paper examines begins after-\n     ward: when the resulting receipts are absorbed into ordinary revenue, or bound into recurring\n     commitments, such that the state acquires a budgetary interest in the continuation of conduct it\n     is simultaneously authorized to discourage. This paper states that conflict formally, as a prop-\n     erty of fiscal architecture rather than of any official\u2019s intent, and proposes a non-exploitation\n     principle narrow enough to avoid the charge that it lets the state adjudicate morality: it acts only\n     on a harm classification the legislature has already enacted, and takes no position on whether\n     that classification is itself correct. This paper stands adjacent to a nine-part series on manu-\n     factured throughput but outside its numbered architecture, since its subject is an institution\u2019s\n     incentive rather than an object\u2019s existence, use, or destruction. Three cases are examined: state\n     lottery earmarks, tobacco settlement securitization, and the still-developing dependence risk in\n     state sports-betting revenue.\n\n\n1   Introduction\nA state that taxes cigarettes to discourage smoking and a state that funds part of its education\nbudget from lottery ticket sales are, in one sense, doing the same thing: pricing or monetizing a\nconduct it has some interest in shaping. The two cases diverge in what happens to the money\nafterward. A corrective tax whose proceeds are returned, spent on the harm\u2019s own remediation, or\nallowed to shrink as the harm shrinks, raises no structural conflict. A revenue stream that ordinary\nprograms come to depend on does, because the institution charged with discouraging the conduct\nnow has a second, competing reason to prefer that the conduct persist.\nThis paper states that conflict as a property of fiscal design, not of anyone\u2019s motives, and proposes\na principle narrow enough to survive an objection worth taking seriously: that a rule about which\nconduct the state may profit from is itself a disguised claim about which conduct is wrong. Section\n2 states what this paper borrows from, and departs from, the nine-part series on manufactured\nthroughput it stands beside. Section 3 defines the taxable base and the revenue function precisely\nenough to show that a rising tax rate is compatible with both falling consumption and rising\nrevenue, which is where the real conflict, and not merely the presence of a tax, begins. Section 4\ngives two dependence ratios. Section 5 states the fiscal-nondependence rule. Section 6 confronts the\ncontested normative fork directly, before anything downstream depends on an answer to it. Sections\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-18T08:40:44-03\nModDate:         2026-09-18T08:40:44-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       118153 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260918084044-03'00'\nModDate:         D:20260918084044-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       118153 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

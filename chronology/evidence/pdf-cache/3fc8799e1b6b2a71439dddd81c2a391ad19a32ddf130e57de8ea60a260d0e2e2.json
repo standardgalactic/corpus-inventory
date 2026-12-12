@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3fc8799e1b6b2a71439dddd81c2a391ad19a32ddf130e57de8ea60a260d0e2e2",
+  "size_bytes": 156415,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20250410)",
+  "creation_date": "2025-09-29T19:49:37-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20250929194937-03'00'",
+  "raw_modification_date": null,
+  "pages": "19",
+  "first_page_text": "              The Moon Should Not Be a Computer\n                                          Flyxion\n                                        2025-09-29\n\n\n                                          Abstract\n         This paper reframes artificial intelligence (AI) as a thermodynamic and seman-\n     tic infrastructure, challenging incomplete energy accounting that labels AI as waste-\n     ful. We critique speculative proposals to transform the Moon into a computational\n     hub, advocating instead for xylomorphic computation\u2014infrastructures that autore-\n     gressively generate their own substrates from computational residues, analogous to\n     collectively autocatalytic sets (CAS). Using fibered symmetric monoidal categories,\n     Relativistic Scalar Vector Plenum (RSVP) field theory, and the Cognitive Loop via\n     In-Situ Optimization (CLIO) module, we formalize AI\u2019s integration with ecological\n     systems. Lifecycle assessments (LCAs) highlight the di\ufb00iculty of quantifying savings\n     due to rebound effects, where time saved fuels resource-intensive activities. Xylo-\n     morphic systems recuperate costs, delivering exponential net value. Policy mandates\n     for Proof-of-Useful-Work-and-Heat (PoUWH) and Public Research Objects (PROs)\n     ensure implementation. Case studies contrast practical terrestrial and space applica-\n     tions with extravagant lunar proposals, positioning AI as a thermodynamic symbiont\n     for ecological co-flourishing.\n\n\n1    Introduction: Thermodynamic Literacy\nPublic discourse often mischaracterizes AI\u2019s energy consumption, ignoring its reductions\nin human labor, commuting, and infrastructure loads [28, 15]. Thermodynamic literacy\u2014\nsystemic evaluation of energy, work, and information\u2014reveals these missed opportunities.\nWe define xylomorphic computation (from Greek xylo-, wood, and morphic, form) as com-\nputational infrastructures that recursively generate their substrates from residues, akin to\ncollectively autocatalytic sets (CAS) [14]. Unlike speculative proposals to tile the Moon\nwith GPUs [23], xylomorphic systems leverage local resources, delivering exponential value\nthrough recursive substrate renewal.\n    This paper advances two theses: (1) AI\u2019s energy impact is challenging to quantify due\nto rebound effects redirecting saved time to resource-heavy activities, and (2) xylomorphic\ncomputation integrates AI into ecological systems via edge networks and heat recovery,\nrecuperating costs exponentially. We advocate bioeconomic thermoregulation [29, 6] over\nlunar extravagance. The framework leverages categorical semantics, RSVP field theory, and\nCLIO [5, 25, 1].\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    2025-09-29T19:49:37-03\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       156415 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    D:20250929194937-03'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       156415 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

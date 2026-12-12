@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ece6ff8c1b871c151b2a555e079ff5f6fca10b34933b7d00a6dd5ef3c733a478",
+  "size_bytes": 118956,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-22T18:59:19-03",
+  "modification_date": "2026-08-22T18:59:19-03",
+  "raw_creation_date": "D:20260822185919-03'00'",
+  "raw_modification_date": "D:20260822185919-03'00'",
+  "pages": "11",
+  "first_page_text": "                                 The Glass Meridian\n                       A Symbolic Reading of Methodological Crisis\n\n                                               Flyxion\n                                       Independent Researcher\n\n                                            August 2026\n\n\n                                               Abstract\n      This essay offers a close reading of an anonymous lyric text, \u201cThe Glass Meridian,\u201d through\n      the apparatus of Lacanian psychoanalysis, understood here as a formal semiotics of the\n      barred subject and its relation to an always-deferred object. The reading is conducted\n      with full seriousness, treating the poem\u2019s invented vocabulary as a Symbolic surface whose\n      signifieds are structurally withheld rather than merely obscure. A second apparatus, de-\n      veloped independently in the author\u2019s work on admissibility and distinction holonomy,\n      is then introduced and shown to produce an isomorphic reading of the same text by an\n      entirely different route. The convergence is not presented as confirmation of either frame-\n      work. It is presented as a demonstration of a more general problem, in a lineage running\n      from Borges\u2019 reading of John Wilkins\u2019 universal taxonomy to the present reproducibility\n      crisis: that an isolated, internally rigorous private system, a paracosm, cannot generate\n      warrant no matter how elaborate it becomes, because warrant belongs to collective, ad-\n      versarial, revisable machinery rather than to internal coherence, and the reproducibility\n      crisis in the empirical sciences is one instance of this pattern rather than a simple short-\n      fall of rigor. A controlled demonstration using a separate invented-language generator\n      extends the argument beyond the poem, and the essay concludes by naming, rather than\n      concealing, the same problem in its own procedure.\n\n\n1   Introduction\n\nThe reproducibility crisis is typically narrated as a failure of practice against a stable standard:\npreregistration was not followed, sample sizes were inadequate, incentives rewarded novelty\nover replication. This narration presupposes that the standard itself, the vocabulary of sig-\nnificance, effect size, and confirmation, is transparent, and that the crisis is a gap between\ntransparent standard and opaque practice. The present essay takes the opposite starting hy-\npothesis. It treats the vocabulary of methodological rigor as itself a Symbolic system with the\nstructure of any other: a set of signifiers that circulate, quilt provisionally around a point de\ncapiton, and produce the sensation of a fully specified object without ever delivering one. To\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-22T18:59:19-03\nModDate:         2026-08-22T18:59:19-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       118956 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260822185919-03'00'\nModDate:         D:20260822185919-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       118956 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b352d4bed13a8d7b48bd5a7442f9644c46a9851b7a962924df01daf5685131f0",
+  "size_bytes": 53742,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-11-02T14:35:45-04",
+  "modification_date": "2026-11-02T14:35:45-04",
+  "raw_creation_date": "D:20261102143545-04'00'",
+  "raw_modification_date": "D:20261102143545-04'00'",
+  "pages": "4",
+  "first_page_text": "Rollers Without Rails: The Searl Effect Generator and the Standard\n                  of Evidence It Has Never Met\n                                                    Flyxion\n                                             Independent Researcher\n\n\n                                                    Abstract\n          The Searl Effect Generator, a proposed arrangement of magnetized rollers orbiting a magnetized\n      central ring, has been claimed since the 1940s by its inventor John Searl to generate electrical power,\n      self-levitate, and reduce the weight of nearby objects through magnetic field interactions unrecognized\n      by conventional physics. This paper reviews the device\u2019s public evidentiary record, notes the near-\n      total absence of any independent, controlled demonstration despite eight decades of claims, and argues\n      that the proposed mechanism, insofar as it can be reconstructed from the available descriptions, does\n      not identify any interaction capable of coupling to gravitation on any account of the field, entropic\n      or otherwise. The paper gives particular attention to the one report from a recognized institution, the\n      Moscow experiments of Roschin and Godin, because that report is the strongest evidence offered for\n      the claim and the most instructive about what a decisive test would require. It does not claim to have\n      repeated those measurements.\n\n\n1    Introduction\nJohn Searl described, from the 1940s onward, a device consisting of a fixed, magnetized central ring sur-\nrounded by several magnetized rollers free to orbit around it, claiming that once set in motion the rollers\nwould accelerate without further input, generate substantial electrical current through induction, and eventu-\nally cause the entire assembly to lift off the ground, with witnesses reportedly also reporting weight reduction\nin nearby unconnected objects. No working version of the device has ever been demonstrated under inde-\npendently controlled and verified conditions, despite decades of claims that a functioning prototype exists\nor has previously existed and been lost, damaged, or confiscated.\n\n\n2    The Evidentiary Pattern\nA recurring feature of the Searl Effect Generator\u2019s history is the specific and repeated absence of the device\nat the moment independent verification becomes available: working units are reported to have existed in\nthe past, to have been destroyed by unspecified failures, seized by unspecified authorities, or otherwise\nrendered unavailable precisely when a controlled demonstration would settle the question. This pattern, an\nextraordinary device that is always historical or imminent rather than present and testable, is common across\nfringe propulsion claims and functions, whether by design or by the accumulation of genuinely unfortunate\ncircumstance, to place the device permanently outside the reach of the kind of scrutiny that could confirm\nor disconfirm it.\n    The consequence for the literature is that most of what exists is reconstruction. Amateur and institutional\ngroups have tried to infer the geometry, magnetization pattern and materials of the original from interviews\nand drawings, and the results depend on the reconstructor\u2019s choices. A reconstruction that works would\nshow that the reconstructor\u2019s device works. It would not show that Searl\u2019s did.\n\n                                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-11-02T14:35:45-04\nModDate:         2026-11-02T14:35:45-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       53742 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261102143545-04'00'\nModDate:         D:20261102143545-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       53742 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

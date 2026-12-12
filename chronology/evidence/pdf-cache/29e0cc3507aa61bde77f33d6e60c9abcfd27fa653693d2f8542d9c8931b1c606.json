@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "29e0cc3507aa61bde77f33d6e60c9abcfd27fa653693d2f8542d9c8931b1c606",
+  "size_bytes": 209301,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-12T19:37:14-04",
+  "modification_date": "2026-11-12T19:37:14-04",
+  "raw_creation_date": "D:20261112193714-04'00'",
+  "raw_modification_date": "D:20261112193714-04'00'",
+  "pages": "16",
+  "first_page_text": "   Institutional Incentives and the Recurrence of Harm\n                                       Flyxion\n                                Independent Researcher\n\n                                     November 2026\n\n\n                                          Abstract\n\nWhen the same harmful conduct recurs after the people responsible have been removed,\nsanctioned, or replaced, an explanation that stops at those people is incomplete. This\nessay develops that observation into a working method, the replacement test, which asks\nwhat would still reward the conduct if its present agents were exchanged for others. The\nargument is prompted by a public social media post that attributes scapegoating, factional\nconflict, and the failure of remedies to a single adaptive process operating across minds,\nlanguage, and institutions. The post is read here as a hypothesis about feedback among\nclassification, group identity, and institutional reward, and its stronger claim, that the same\nprocess explains both the harm and every attempt to correct it, is examined for what it\nwould predict. Drawing on work in institutional economics, organizational sociology, the\nstudy of accidents, and the sociology of deviance, the essay argues that rules, rewards, and\ndistributions of authority can reproduce similar conduct across changes in personnel. The\nstronger claim that a corrective institution acquires a stake in the problem\u2019s continuation\nrequires separate evidence that the response\u2019s own rules alter its choices in ways that help\nsustain the harm. It then specifies the observations that would distinguish a correction\nthat interrupts such a loop from one that merely relocates blame, applies the test to a\nsingle documented case that illustrates recurrence under persistent conditions without\nestablishing recurrence sustained by the correction, and states the limits of the replacement\ntest itself. Engineered analogues from recent work on artificial agents are used, with stated\nreservations, to decompose the architecture of recurrence into compilation of conduct, loss of\nprovenance, admission without falsification, and erosion of access to alternatives. Individual\nresponsibility and structural explanation are treated as answers to different questions that\nmust both be asked.\n\n\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-12T19:37:14-04\nModDate:         2026-11-12T19:37:14-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       209301 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261112193714-04'00'\nModDate:         D:20261112193714-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       209301 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

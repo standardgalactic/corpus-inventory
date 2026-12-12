@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "87ac4223579cbef9026fd0c9e750bb735ce90f5e65d59b13db2a4c259bb88491",
+  "size_bytes": 142146,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-10T16:00:26-03",
+  "modification_date": "2026-10-10T16:00:26-03",
+  "raw_creation_date": "D:20261010160026-03'00'",
+  "raw_modification_date": "D:20261010160026-03'00'",
+  "pages": "8",
+  "first_page_text": "                               The Cost of Being Legible\n                                             Flyxion\n                                      Independent Researcher\n\n                                             October 2026\n\n\n                                                Abstract\n          Making a system measurable is often said to distort it, and often said to be harmless, and\n      both claims are sometimes true. This essay separates three channels through which legibility\n      can alter outcomes and states, for each, the exact conditions under which it costs nothing\n      and a bound on what it costs otherwise. In the selection channel, a measurer who chooses\n      among options by a proxy errs by at most twice the largest discrepancy between proxy and\n      target on the set considered, and this holds even when the measured agents cannot respond;\n      the bound is tight, and selection from every menu is free of loss exactly when the proxy\n      strictly respects the order of the target. In the incentive channel, measurement leaves the\n      feasible set unchanged but alters the choice made within it, and the loss is bounded by\n      twice the incentive weight times the discrepancy. In the feasibility channel, measurement\n      alters which actions are available at all, and the loss can be bounded only under a Lipschitz\n      condition and a covering condition. Combining the channels gives a decomposition of the\n      cost, and a necessary and sufficient condition for legibility to be costless at every incentive\n      weight: the measured set must contain a target optimum, and every maximizer of the proxy\n      within it must be a target optimum. The condition concerns agreement at the top of the\n      ranking and does not require the proxy to be accurate elsewhere. A multitask illustration\n      gives the regret as a function of the incentive weight. The cost of legibility is then compared\n      with the cost of illegibility, since the alternative to a measure is not no decision but a\n      decision made on other grounds.\n\n\n1    Introduction\nA long tradition holds that measurement corrupts what it measures. Goodhart\u2019s remark about\nmonetary indicators, Campbell\u2019s law about social indicators, Strathern\u2019s formulation that a\nmeasure ceases to be a good measure once it becomes a target, and Kerr\u2019s observation that\norganizations reward one behaviour while hoping for another, are four versions of a single\nsuspicion, which is that the act of making a system legible to an observer changes the system\n(Goodhart 1975; Campbell 1979; Kerr 1975; Strathern 1997). Scott\u2019s account of how states\nrender societies legible to administration extends the suspicion from indicators to institutions,\nwith the claim that simplifications adopted for the sake of seeing also alter what is there to be\nseen (Scott 1998). Against this stands the plain observation that many measurements do not\ndistort anything. A thermometer in a large bath does not alter the temperature of the bath, a\npassive log of events does not alter the events, and a random audit that cannot be anticipated\nneed not alter the conduct it samples.\n    The thesis of this essay is that both observations are correct and that the interest lies in the\nconditions that separate them. It is easy to assert that measurement is harmful and equally easy\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-10T16:00:26-03\nModDate:         2026-10-10T16:00:26-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       142146 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261010160026-03'00'\nModDate:         D:20261010160026-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       142146 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

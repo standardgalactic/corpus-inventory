@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ec4ca35b1ce7ae2782eb8a2991d422bdb84bf0bd3ef2f66b45c2f12388a1a62c",
+  "size_bytes": 120304,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-04-19T18:55:19Z",
+  "modification_date": "2026-04-19T18:55:19Z",
+  "raw_creation_date": "D:20260419185519Z",
+  "raw_modification_date": "D:20260419185519Z",
+  "pages": "12",
+  "first_page_text": "      From Field Dynamics to Extractive Systems:\n    A Unified Account of Coarse-Graining, Cognition,\n                and Economic Structure\n\n                                        Flyxion\n                                 Independent Researcher\n\n\n                                    April 19, 2026\n\n                                        Abstract\n\n    This essay presents a unified interpretation of physical, cognitive, and economic sys-\ntems through the lens of coarse-graining over an underlying scalar\u2013vector\u2013entropy field\ndynamics. Building on the Relativistic Scalar Vector Plenum (RSVP) framework and\nits TARTAN coarse-graining methodology, it is argued that probabilistic behavior, cog-\nnition, and platform economics are all manifestations of the same structural process:\nthe projection of high-dimensional deterministic trajectories into constrained, observable\nforms. The key claim is not identity but shared invariant structure \u2014 these domains are\ngoverned by the same class of projection constraints and attractor dynamics, connected\nby structure-preserving functors rather than collapsed into a single ontological category.\nExtractive digital systems are then interpreted as pathological configurations of this pro-\njection, in which interface entropy at the interaction layer becomes a direct source of\nrevenue. The analysis identifies three load-bearing structural claims: the selection of\nunistochastic rather than merely bistochastic transition matrices, the sheaf-like character\nof the coarse-graining projection, and the trajectory-level embedding of economic agents.\nSeveral problems are named explicitly as open.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-04-19T18:55:19Z\nModDate:         2026-04-19T18:55:19Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       120304 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260419185519Z\nModDate:         D:20260419185519Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       120304 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

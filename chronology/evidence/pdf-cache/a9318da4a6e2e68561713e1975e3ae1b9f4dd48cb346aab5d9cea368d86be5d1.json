@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a9318da4a6e2e68561713e1975e3ae1b9f4dd48cb346aab5d9cea368d86be5d1",
+  "size_bytes": 115654,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.2",
+  "creation_date": "2026-10-25T02:15:07-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261025021507-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "Andean composite                                                                                  drier \u2191\n\n\n                         \u221212\n \u03b4 18O (\u2030, VPDB)\n\n\n\n                         \u221214\n\n\n                         \u221216\n\n\n                         \u221218\n                                    TI                  TII                 TIII         TIV          TV\n\n\n                           3\n (standardized, dry +)\n regional SASM index\n\n\n\n\n                           2\n\n                           1\n\n                           0\n\n                          \u22121\n\n                          \u22122\n\n                          \u22123\n\n                                p < 0.05, r > 0\n                          1.0\n rolling correlation r\n  with Asian record\n\n\n\n\n                          0.5\n\n\n                          0.0\n\n\n                         \u22120.5\n\n\n                         \u22121.0\n                                0         50      100         150   200      250   300    350   400        450\n                                                                     age (ka BP)\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    2026-10-25T02:15:07-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       460.8 x 446.4 pts\nPage rot:        0\nFile size:       115654 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    D:20261025021507-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       460.8 x 446.4 pts\nPage rot:        0\nFile size:       115654 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

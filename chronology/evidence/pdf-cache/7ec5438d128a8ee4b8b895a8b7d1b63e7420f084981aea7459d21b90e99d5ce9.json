@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7ec5438d128a8ee4b8b895a8b7d1b63e7420f084981aea7459d21b90e99d5ce9",
+  "size_bytes": 27637,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:58-03",
+  "modification_date": "2026-08-29T14:07:58-03",
+  "raw_creation_date": "D:20260829140758-03'00'",
+  "raw_modification_date": "D:20260829140758-03'00'",
+  "pages": "3",
+  "first_page_text": "    Pointing Pipes at Clouds That Were Already Moving: Wilhelm\n                         Reich\u2019s Cloudbuster\n                                                 Flyxion\n                                         Independent Researcher\n\n\n\n                                                 Abstract\n         Wilhelm Reich, extending the orgone energy theory addressed elsewhere in this series, con-\n     structed from 1952 a device called the cloudbuster, an arrangement of hollow metal pipes aimed\n     at the sky and grounded in a body of water, which he claimed could draw orgone energy\n     from the atmosphere to disperse clouds, induce rainfall, and in later, more elaborate claims,\n     counter hostile orgone energy Reich associated with drought and with what he termed \u201ddeadly\n     orgone radiation.\u201d This paper argues that cloud formations and precipitation are governed by\n     well understood, highly variable atmospheric physics that produces frequent, unassisted, and\n     unpredictable-in-detail changes on exactly the timescales, minutes to hours, over which cloud-\n     buster demonstrations were typically conducted and assessed, that no controlled, blinded trial\n     comparing cloudbuster operation against matched control periods without operation has demon-\n     strated an effect on precipitation or cloud cover exceeding this natural baseline variability, and\n     that Reich\u2019s own documented operating and assessment procedures, involving subjective, non-\n     blinded evaluation of weather changes following device operation, are specifically vulnerable\n     to the same after-the-fact pattern-matching that has affected rainmaking claims across a wide\n     range of unrelated cultural and technological rainmaking traditions throughout history.\n\n\n1   Introduction\nWilhelm Reich constructed the cloudbuster beginning in 1952, an apparatus of long, hollow metal\npipes mounted on a rotatable frame and connected by cables to a grounding point in a well, lake,\nor other body of water, which he operated by pointing the pipes at specific sections of sky, claiming\nthe device drew orgone energy, the universal biological energy central to his broader theoretical\nframework addressed elsewhere in this series, from clouds or the atmosphere generally, dispersing\nexisting cloud cover or, when operated differently, promoting cloud formation and rainfall, a claim\nReich extended over subsequent years to broader assertions about combating regional drought and,\nin his most expansive later claims, addressing what he termed hostile \u201ddeadly orgone radiation\u201d\naffecting weather patterns and human health together.\n\n\n2   Why Short-Timescale Weather Assessment Is Especially Vulnerable to\n    Confirmation\nAtmospheric conditions, cloud cover, and precipitation are governed by a highly dynamic and, at\nthe timescale of hours, often visually dramatic natural variability driven by conventional meteoro-\nlogical processes, air mass movement, temperature and humidity gradients, and local convection,\nmeaning that clouds routinely form, dissipate, and shift in coverage over exactly the operating\ntimescales, typically ranging from under an hour to a few hours, that cloudbuster demonstrations\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:58-03\nModDate:         2026-08-29T14:07:58-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27637 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140758-03'00'\nModDate:         D:20260829140758-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27637 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,66 @@
+{
+  "artifact_records": 3220,
+  "restored_titles": 4,
+  "unresolved_titles": 0,
+  "corrections": [
+    {
+      "artifact_id": "tex:f8d1933316b68ea27088048e5e609cf946604f72ca956fa900b691805dbefc4d",
+      "previous_title": ": A Canonicalization Utility for Spherepop OS",
+      "restored_title": "spmerge: A Canonicalization Utility for Spherepop OS",
+      "evidence": [
+        {
+          "title": "spmerge: A Canonicalization Utility for Spherepop OS",
+          "pdf_sha256": "96bd017f5c6d21934f3298d9074fb73edb6e532e339272c708239144bf577e49"
+        }
+      ],
+      "basis": "unambiguous_pdf_title_suffix_match",
+      "review_status": "provisional"
+    },
+    {
+      "artifact_id": "tex:eb92b4445c9cbea00cb0be963e3b960e1a4ac197becde04941cd5430d4369d29",
+      "previous_title": ": Physical Applications: Cosmology and Gravity Emergent Spacetime, Entropic Gravity, and Observational Predictions",
+      "restored_title": "Relativistic Scalar–Vector Plenum: Physical Applications: Cosmology and Gravity Emergent Spacetime, Entropic Gravity, and Observational Predictions",
+      "evidence": [
+        {
+          "title": "Relativistic Scalar–Vector Plenum: Physical Applications: Cosmology and Gravity Emergent Spacetime, Entropic Gravity, and Observational Predictions",
+          "pdf_sha256": "222335965c3bf24d369142c9b1dc9832101e9fa5bc50a6acc45355441a2b9a57"
+        }
+      ],
+      "basis": "unambiguous_pdf_title_suffix_match",
+      "review_status": "provisional"
+    },
+    {
+      "artifact_id": "tex:1d8363db9956cfce7597ad61c58b48fbffbe8854c6d9b7e08ca886437419eb02",
+      "previous_title": ": Extensions, Interpretations, and New Directions",
+      "restored_title": "Relativistic Scalar–Vector Plenum: Extensions, Interpretations, and New Directions",
+      "evidence": [
+        {
+          "title": "Relativistic Scalar–Vector Plenum: Extensions, Interpretations, and New Directions",
+          "pdf_sha256": "11dfececa0616f5c9ec96c67e305ca24d21c5a1163d20a852b428d5ac0d5d83e"
+        }
+      ],
+      "basis": "unambiguous_pdf_title_suffix_match",
+      "review_status": "provisional"
+    },
+    {
+      "artifact_id": "tex:8534b37be39bcc4a9e5b202984f09c6e821b9f96c251883c60633298c9641398",
+      "previous_title": ": Mathematical Foundations of Lamphrodynamic Field Theory",
+      "restored_title": "Relativistic Scalar–Vector Plenum: Mathematical Foundations of Lamphrodynamic Field Theory",
+      "evidence": [
+        {
+          "title": "Relativistic Scalar–Vector Plenum: Mathematical Foundations of Lamphrodynamic Field Theory",
+          "pdf_sha256": "6441b6b3e2a3fcf5f0325d6a9477c40375b5d145b046a399a1dd4495ce990de6"
+        },
+        {
+          "title": "Relativistic Scalar–Vector Plenum: Mathematical Foundations of Lamphrodynamic Field Theory",
+          "pdf_sha256": "776babec9de26325043dfcd02e0c4c3792a87960b50b21af38abf417718b0ef9"
+        }
+      ],
+      "basis": "unambiguous_pdf_title_suffix_match",
+      "review_status": "provisional"
+    }
+  ],
+  "unresolved": [],
+  "input_sha256": "c30492794247adcd84ee899aaec3f950cdce8b35ae7fca52eb255926b566bb9b",
+  "output_sha256": "c59ebb23b2a04e89c46b9a7e9598f4199df9dd3a406e777438a9378e3cc28d4f"
+}

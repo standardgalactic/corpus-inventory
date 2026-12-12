@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "942da99cd4ad8dd435137e5265b9d3a1f0a2605e8abca30da05eee04a45afa11",
+  "size_bytes": 28460,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:06:50-03",
+  "modification_date": "2026-08-29T14:06:50-03",
+  "raw_creation_date": "D:20260829140650-03'00'",
+  "raw_modification_date": "D:20260829140650-03'00'",
+  "pages": "3",
+  "first_page_text": "    A Gauge Freedom Is Not a Hidden Weapon: Thomas Bearden\u2019s\n                     Scalar Electromagnetics\n                                                 Flyxion\n                                         Independent Researcher\n\n\n\n                                                 Abstract\n         Thomas Bearden has since the 1980s promoted a framework he calls scalar electromagnetics,\n     proposing that a component of the electromagnetic potential ordinarily treated as a mathemat-\n     ical gauge freedom without independent physical effect can in fact be manipulated to produce\n     free energy extraction, remote energy transmission, and directed-energy \u201dscalar weapons,\u201d which\n     Bearden has further claimed were secretly developed and deployed by the Soviet Union and, in\n     some of his writing, connected to specific unexplained disasters and health events. This paper\n     argues that gauge freedom in electromagnetism is not an unexplored or overlooked region of\n     the theory but one of its most thoroughly examined structural features, with the physical elec-\n     tromagnetic fields, not the potentials themselves, established as the gauge-invariant quantities\n     responsible for all observable electromagnetic effects, a result confirmed to extraordinary preci-\n     sion across the entire discipline, that Bearden\u2019s specific technical claims have been directly and\n     repeatedly rebutted by physicists engaging his published equations on their own mathematical\n     terms, and that no independently verified scalar weapon detonation, energy transmission event,\n     or free energy device consistent with Bearden\u2019s framework has ever been documented outside\n     his own extensive but self-published and self-referential body of writing.\n\n\n1    Introduction\nThomas Bearden, a retired U.S. Army officer with an engineering background, has published ex-\ntensively since the 1980s on what he terms scalar electromagnetics, a framework proposing that\nthe electromagnetic four-potential, a mathematical construct from which the physically measur-\nable electric and magnetic fields are derived, possesses an independently manipulable component,\nsometimes described in terms of interfering or \u201dphase conjugate\u201d scalar potentials, capable of trans-\nmitting energy and information without the accompanying physical field ordinarily associated with\nelectromagnetic radiation, a claim Bearden has extended into proposals for free energy extrac-\ntion devices, long-range wireless power transmission, and directed-energy weapons he terms scalar\nweapons, which he has further claimed were developed by the Soviet Union and used to cause spe-\ncific historical events including, in various of his writings, particular earthquakes, weather events,\nand the 1986 Chernobyl disaster.\n\n\n2    Why Gauge Freedom Is a Well Understood Structural Feature, Not an\n     Overlooked Loophole\nIn classical electromagnetism, the electric and magnetic fields can be derived from a scalar and\nvector potential, but the potentials themselves are not uniquely determined by the fields, a mathe-\nmatical property called gauge freedom, meaning different choices of potential, related by a specific\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:06:50-03\nModDate:         2026-08-29T14:06:50-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28460 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140650-03'00'\nModDate:         D:20260829140650-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28460 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

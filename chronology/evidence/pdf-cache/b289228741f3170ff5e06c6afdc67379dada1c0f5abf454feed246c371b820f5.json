@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b289228741f3170ff5e06c6afdc67379dada1c0f5abf454feed246c371b820f5",
+  "size_bytes": 37116,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-10T19:56:34-04",
+  "modification_date": "2025-11-10T19:56:34-04",
+  "raw_creation_date": "D:20251110195634-04'00'",
+  "raw_modification_date": "D:20251110195634-04'00'",
+  "pages": "2",
+  "first_page_text": "Sufficient Conditions for Anti-Admissibility via Composed Ritual\n   and Cryptographic Resistances in Spherepop Pop Regimes\n                                         Flyxion1 and Grok2\n                                    1\n                                        Independent Researcher\n                                                2\n                                                  xAI\n\n                                         November 10, 2025\n\n\n                                              Abstract\n          In the Spherepop calculus, anti-admissible spheres resist integration into the Techno-\n      logical Society\u2019s pop closure by rendering merge operations undefined or cost-prohibitive.\n      This paper establishes sufficient conditions for anti-admissibility when ritual (temporal-\n      embodied) and cryptographic (computational-hardness) resistances are composed. We model\n      pop attempts as probabilistic processes over a regime defined by adjacency, cost functions,\n      and optimization parameters. Under superadditive interaction, we prove that spheres achiev-\n      ing minimal thresholds in ritual duration and cryptographic entropy ensure pop failure\n      probability approaching 1, even against adversarial initiators with bounded resources. Im-\n      plications for constructing durable non-flattening domains are discussed.\n\n\n1    The Technological Society as a Pop-Optimizing Regime: El-\n     lul\u2019s Structural Thesis\nJacques Ellul\u2019s The Technological Society (1964) presents Technique not as a collection of ma-\nchines or policies, but as a total ordering operator over the entirety of social space. This operator\nenforces a preference relation defined by the maximization of efficiency, equivalently the mini-\nmization of friction, ambiguity, irreproducibility, and unstandardized context. Technique is not\nselected by deliberate human choice; rather, it selects organizational schemas by out-competing\nalternatives across all articulable domains.\n    Ellul identifies five structural properties that render Technique a universal attractor:\n\n    1. Autonomy: Technique evolves according to its internal logic, independent of human\n       intention.\n\n    2. Unity: Discrete techniques interlock into a single, interoperable system.\n\n    3. Universality: Technique extends to every domain susceptible to measurement, rational-\n       ization, or optimization.\n\n    4. Automatic selection: The most efficient technique eliminates competitors through in-\n       herent competitive advantage.\n\n    5. Irreversibility: Inefficiencies, once displaced, cannot be reintroduced without systemic\n       collapse.\n\n   These properties prefigure the Spherepop calculus: a regime that systematically rewards\nmerge operations reducing boundary entropy while penalizing unmergeable internal structures.\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-10T19:56:34-04\nModDate:         2025-11-10T19:56:34-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       37116 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251110195634-04'00'\nModDate:         D:20251110195634-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       37116 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

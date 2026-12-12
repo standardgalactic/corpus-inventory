@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "cfcd1c76d54ecc6e36804cbfcd81993c6b8c43dcf00134ba162f2104750cb9d2",
+  "size_bytes": 81263,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.09.12:1302",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-09-12T13:02:53Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250912130253-00'00'",
+  "raw_modification_date": null,
+  "pages": "9",
+  "first_page_text": "  Memory as Generative Influence: A Non-Markovian\n          Odyssey Through Cognition, Cosmology, and\n                                        Spectroscopy\n                                                Flyxion\n\n                                          September 2025\n\n\n                                                Abstract\n\n         This monograph proposes memory as a generative process of influence, where past states\n      shape future configurations through non-Markovian, autoregressive dynamics. Integrating\n      cognitive science (??), cosmology (?), and spectroscopy (?), we unify these domains under a\n      framework where relevance fields, entropic damping, and thermodynamic equilibria govern\n      emergent phenomena. Drawing on Relevance Activation Theory (RAT), Rapid Serial Visual\n      Presentation (RSVP) cosmology, and Payne-Gaposchkin\u2019s thermodynamic spectroscopy, we re-\n      frame cognition as cue-driven navigation, galaxies as entropy-quenched systems, and spec-\n      tra as relevance activations. Contributions include an entropic damping model for little red\n      dots (LRDs), discriminative predictions against \u039bCDM (?), and applications to cognitive pathol-\n      ogy and enhancement. Predictions span halo-spin decoupling, filament entropy alignment,\n      spectral-entropy correlations, and cognitive influence metrics, testable via JWST (?) and neu-\n      roimaging.\n\n\n\n1 Introduction: Memory as a Universal Quest\n\n                                                                \u201cMemory is not a record, but a river,\n                                                                flowing through the mind, the cosmos,\n                                                                and the stars.\u201d\n\n                                                                                                 \u2014Flyxion\n\n\n\n\n1.1   Background\nMemory is the thread that weaves together human experience, cosmic evolution, and physi-\ncal systems. In cognitive science, it has been modeled as a storage system, with discrete com-\npartments for sensory input, short-term memory (STM), and long-term memory (LTM), as in\nAtkinson-Shiffrin\u2019s modal model (?). This archival metaphor finds echoes in cosmology, where\ninitial density perturbations \u201cencode\u201d galaxy formation (??). In spectroscopy, Cecilia Payne-\nGaposchkin showed that spectral lines reflect thermodynamic histories, not static compositions\n(?). These fields grapple with a shared tension: reconciling discrete events\u2014episodes, halos, or\nlines\u2014with continuous processes like attention, entropy flows, and ionization equilibria. Rele-\nvance Activation Theory (RAT) offers a cognitive lens, viewing memory as navigation through\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.09.12:1302\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-09-12T13:02:53Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       81263 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.09.12:1302\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250912130253-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       81263 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

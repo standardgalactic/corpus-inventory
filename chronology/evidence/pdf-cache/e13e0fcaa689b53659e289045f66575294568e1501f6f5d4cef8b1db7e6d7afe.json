@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e13e0fcaa689b53659e289045f66575294568e1501f6f5d4cef8b1db7e6d7afe",
+  "size_bytes": 161173,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "From Wave Dynamics to Continuation Dynamics",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-13T20:03:11-03",
+  "modification_date": "2026-07-13T20:03:11-03",
+  "raw_creation_date": "D:20260713200311-03'00'",
+  "raw_modification_date": "D:20260713200311-03'00'",
+  "pages": "21",
+  "first_page_text": " From Wave Dynamics to Continuation Dynamics:\nWhy Neural Oscillations May Be Realizations Rather\n               Than Explanations\n\n                                         Flyxion\n                                  Independent Researcher\n\n                                          July 2026\n\n\n                                            Abstract\n\n Miller, Brincat, and Roy\u2019s Analog Cognition and Consciousness argues that oscillatory brain\n waves are not merely correlated with flexible cognitive control but are computationally nec-\n essary for it, since synaptic and spiking mechanisms alone are too slow and too demanding\n to explain mixed selectivity and context-dependent routing. This essay shows that the ne-\n cessity claim does not hold: recurrent architectures with no wave-based mechanism already\n reproduce the phenomena used to motivate it. That result does not settle the question in\n favor of any alternative; it reopens it. The essay then argues, without overreaching, that\n an existing body of manifold theory already explains a substantial class of neural stability\n phenomena on its own terms, before identifying a narrower class \u2013 representational drift\n with preserved behavior \u2013 that existing accounts only partially explain, by conflating two\n distinct properties: what can be decoded from a neural population state, and what remains\n reachable from it. A minimal formal object, the admissible continuation set \u0393C (x), is intro-\n duced to state this distinction as a falsifiable empirical claim rather than a terminological\n one, and a discriminating experiment is specified that could resolve it in either direction.\n The essay\u2019s conclusion is deliberately layered rather than adversarial: manifold structure\n constrains the repertoire of available dynamics, admissible continuation structure charac-\n terizes which futures within that repertoire remain reachable, and oscillatory processes\n may participate in selecting among those futures without thereby defining the space of\n what is reachable. Two mathematical appendices situate the proposal relative to viability\n theory and demonstrate, via a minimal worked example, that decodability-preservation and\n reachability-preservation are not logically equivalent claims. The essay\u2019s central contribu-\n tion is accordingly not the formalism itself but the identification of reachability preservation\n as a distinct, previously untested hypothesis about what is conserved when neural behavior\n survives representational change.\n\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           From Wave Dynamics to Continuation Dynamics\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-13T20:03:11-03\nModDate:         2026-07-13T20:03:11-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       161173 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           From Wave Dynamics to Continuation Dynamics\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260713200311-03'00'\nModDate:         D:20260713200311-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       161173 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

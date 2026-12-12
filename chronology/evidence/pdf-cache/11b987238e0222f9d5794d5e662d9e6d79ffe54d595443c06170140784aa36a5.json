@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "11b987238e0222f9d5794d5e662d9e6d79ffe54d595443c06170140784aa36a5",
+  "size_bytes": 376885,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Semantic Distinction",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-30T22:56:53-03",
+  "modification_date": "2026-09-30T22:56:53-03",
+  "raw_creation_date": "D:20260930225653-03'00'",
+  "raw_modification_date": "D:20260930225653-03'00'",
+  "pages": "26",
+  "first_page_text": "                                      Semantic Distinction\n                Behavioral Consequences and Contextual Neural Differentiation\n\n                                                   Flyxion\n\n                                              September 2026\n\n\n                                                   Abstract\n          Franch and colleagues report a positive correspondence between hippocampal population-\n      response distances and contextual language-model embedding distances that changes sign within\n      a restricted range of closely related embeddings. This geometrical observation does not establish\n      an adaptive contrastive mechanism, and neural\u2013model alignment does not establish algorithmic\n      identity. This commentary advances a narrower hypothesis: independently normed, probe-\n      relative consequences of substituting situated interpretations predict neural differentiation beyond\n      embedding, linguistic, and fitted-mapping baselines. A controlled experiment would measure\n      substitution consequences in a separate behavioral sample before neural analysis, then test their\n      association with population distances and held-out discrimination. The proposal distinguishes\n      representational geometry from recoverable information and task consequence, specifying which\n      observations would support contextual differentiation while leaving its biological mechanism\n      open.\n\nTheoretical commentary. No new experimental data or fitted analyses are reported.\n\n\n1    The problem of preserving relations\nUnderstanding an expression requires recognizing what it shares with other expressions while\nretaining what makes its present occurrence different. A representation that supports only similarity\nrisks conflating distinctions; a representation that isolates every occurrence loses the regularities\nthrough which comprehension becomes possible. Semantic organization consequently involves a\ntension between generalization and discrimination. This tension becomes especially visible when\nrelated expressions occupy nearby positions in an embedding space, yet their substitution changes\nthe interpretation of a sentence. A category can remain stable while the relation asserted within\nit changes. The difference between an object being available and being unavailable, for example,\nis small in the vocabulary required to describe it and substantial in the continuation that the\ndescription permits.\n    The hippocampal recordings reported by Franch et al. (2026) provide an empirical occasion for\nexamining this problem. Their study concerns neural responses during narrative listening, and its\nprincipal contribution is evidence about population representation rather than a complete theory of\nmeaning. The present paper develops an interpretation of that evidence: semantic geometry may\npreserve relations through an interaction between contextual integration and selective differentiation.\nThis interpretation is a theoretical extension, not a claim that the experiment directly measured the\npractical consequences of semantic distinctions.\n    The explanatory object is contextual discriminability within population representations. Rela-\ntional memory supplies background motivation for how occurrences might be bound to discourse, but\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Semantic Distinction\nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-30T22:56:53-03\nModDate:         2026-09-30T22:56:53-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       376885 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Semantic Distinction\nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260930225653-03'00'\nModDate:         D:20260930225653-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       376885 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

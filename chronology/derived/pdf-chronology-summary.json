@@ -1,0 +1,14 @@
+{
+  "version": "pdf-chronology-v1",
+  "pdf_artifacts": 1588,
+  "admitted_source_records": 1632,
+  "dated_pdf_artifacts": 1585,
+  "undated_pdf_artifacts": 3,
+  "source_availability": {
+    "source_not_located": 119,
+    "previous_source_candidate": 1350,
+    "supplementary_source_candidate": 119
+  },
+  "source_candidate_coverage": 0.9250629722921915,
+  "catalogue_sha256": "dbf1319791f2c7958891397451e3ae1d260f6104612fbac5f371f93de9480d1a"
+}

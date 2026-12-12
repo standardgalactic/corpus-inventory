@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "df76280eaaa55167024b40ce141878bedf24518b9220e68c9e07aefdf34565d5",
+  "size_bytes": 35093,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.2",
+  "creation_date": "2026-10-25T02:02:03-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261025020203-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "                         (a) unforced, h = 0                                                (b) forced, \u03bc = 1\n                                                                                      1.5\n                                               two stable states\n                   1.0\n                                                                                      1.0\n                   0.5\nequilibrium C *\n\n\n\n\n                                                                   equilibrium C *\n                         one stable                                                   0.5\n                         state                 unstable\n                   0.0                                                                0.0\n\n                                                                                     \u22120.5\n                  \u22120.5\n                                                                                     \u22121.0                                      2\u03bc 3/2\n                                                                                                                       |h| =\n                  \u22121.0                                                                                                         3\u221a 3\u03b2\n                                                                                     \u22121.5\n                     \u22121.0      \u22120.5      0.0     0.5        1.0                               \u22120.5         0.0          0.5\n                               control parameter \u03bc(B)                                                 perturbation h\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    2026-10-25T02:02:03-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       460.8 x 208.8 pts\nPage rot:        0\nFile size:       35093 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    D:20261025020203-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       460.8 x 208.8 pts\nPage rot:        0\nFile size:       35093 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "dcdbea94325d853731691286df55fe27afc689c1f152200067565c70fb369c0d",
+  "size_bytes": 28950,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:59-03",
+  "modification_date": "2026-08-29T14:07:59-03",
+  "raw_creation_date": "D:20260829140759-03'00'",
+  "raw_modification_date": "D:20260829140759-03'00'",
+  "pages": "3",
+  "first_page_text": "      A Box of Wool and Metal Is Not a Laboratory Instrument:\n               Wilhelm Reich\u2019s Orgone Accumulator\n                                                 Flyxion\n                                         Independent Researcher\n\n\n\n                                                 Abstract\n         Wilhelm Reich, a psychoanalyst who broke with mainstream Freudian theory, proposed from\n     the 1930s onward the existence of a universal biological and cosmic energy he called orgone,\n     claimed to be measurable, concentrable in specially constructed alternating layers of organic\n     and metallic material, and therapeutically beneficial when a subject sat inside a box built to ac-\n     cumulate it. This paper argues that no independent physical measurement has confirmed orgone\n     as a distinct energy form separate from ordinary, already understood phenomena, including a\n     slight, well-characterized temperature differential inside layered enclosures attributable to con-\n     ventional thermal insulation effects, that a 1954 United States Food and Drug Administration\n     injunction and subsequent criminal contempt proceeding specifically addressed the therapeutic\n     claims on evidentiary grounds and resulted in a federal court ordering accumulators destroyed,\n     and that the orgone concept\u2019s persistence owes more to its entanglement with Reich\u2019s broader,\n     separately influential psychoanalytic ideas about bodily tension and repression than to any\n     surviving physical evidence for the energy itself.\n\n\n1   Introduction\nWilhelm Reich proposed that a fundamental biological energy, orgone, pervaded the atmosphere\nand living organisms, was involved in sexual and emotional health, and could be concentrated using\nan accumulator device consisting of alternating layers of organic material, such as wood or wool,\nand metal, such as sheet iron, inside a chamber a person could sit within to absorb the concentrated\nenergy for claimed therapeutic benefit, including treatment of cancer and other serious illnesses,\nclaims that drew the attention of the United States Food and Drug Administration, which obtained\na 1954 injunction against interstate shipment of accumulators and associated literature after Reich\nfailed to appear to contest the claims in court, followed by a criminal contempt conviction in 1956\nafter continued shipment in violation of the injunction, and the destruction of accumulators and\nReich\u2019s publications under court order, with Reich himself dying in federal prison in 1957.\n\n\n2   What the Accumulator Actually Does, Physically\nIndependent measurements of orgone accumulators, including some conducted by physicists sympa-\nthetic to giving Reich\u2019s claims a fair hearing, have found a small, measurable temperature difference\nbetween the inside of a properly constructed accumulator and ambient surroundings, typically a\nfraction of a degree to a few degrees depending on conditions, a finding Reich and supporters cited\nas confirmation of energy concentration. This temperature differential is fully accounted for by\nthe accumulator\u2019s alternating organic-metal layered construction functioning as a modest thermal\n\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:59-03\nModDate:         2026-08-29T14:07:59-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28950 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140759-03'00'\nModDate:         D:20260829140759-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28950 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

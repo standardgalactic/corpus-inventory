@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "89d5f36a3ac1385648f30d8d3d358d08303368b885c4cf96aa66be7027128fbf",
+  "size_bytes": 347658,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-22T16:51:46-03",
+  "modification_date": "2026-09-22T16:51:46-03",
+  "raw_creation_date": "D:20260922165146-03'00'",
+  "raw_modification_date": "D:20260922165146-03'00'",
+  "pages": "20",
+  "first_page_text": "                           The Allocation of Uncertainty\n                Continuation, Control, and Evidence in the Politics of Loss\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                          September 2026\n\n\n                                              Abstract\n         Any claim that a loss was necessary is a counterfactual claim: it asserts that no fea-\n     sible alternative would have prevented it. Such claims are made constantly, and they are\n     rarely settled by argument alone. Whether they hold depends on who can observe the loss,\n     who specifies the alternatives against which it is judged, who can audit the account, and\n     whose interpretation is accepted. This essay treats those capacities as a distribution. It\n     distinguishes three capacities that any politics of loss allocates: continuation capacity, the\n     ability to keep reachable futures as common conditions degrade; control capacity, the ability\n     to shape the rules that govern those conditions; and epistemic capacity, the ability to estab-\n     lish why a given loss occurred. The three are analytically separable but causally coupled.\n     When they align across a population, selected loss becomes easier to stabilize as necessary\n     loss. Epistemic capacity is treated as a vector with ordered components, and the essay ar-\n     gues that the most consequential of them is specification: power over the categories that\n     determine what evidence must exist at all. A relation of interested epistemic dependence is\n     defined, and shown in one case to run upward through the nominal hierarchy of regulation,\n     from community to regulator to regulated party. Three case studies test four mechanisms:\n     classification-conditioned disclosure and counter-observation at xAI\u2019s turbine sites in Mem-\n     phis and Southaven, counter-measurement in Flint, and counter-specification in pandemic\n     triage protocols. The essay\u2019s conclusion is that the allocation of uncertainty is part of the\n     allocation of loss.\n\n\n1    There Was No Alternative\nThe sentence \u201cthere was no alternative\u201d appears wherever losses are distributed: in budget\nhearings, triage protocols, permit decisions, restructuring plans, and emergency declarations. It\nis usually spoken as a report about the world. It is in fact a claim about a space of possibilities.\nTo say that a loss was necessary is to say that no feasible alternative allocation of the available\nresources would have preserved what was lost. Writing F(B) for the allocations feasible under\na genuine constraint B, and A for the allocation actually chosen, the claim is\n                                @ A0 \u2208 F (B) : \u0393excl (A0 ) ( \u0393excl (A),\nwhere \u0393excl (A) is the set of continuations excluded under A. That is a strong statement over an\nentire feasible space. A companion essay, The Value of Floods, stated the principle in a single\nline: necessity is a counterfactual claim. It then divided any lost region of continuation into\nthree parts,\n                                       \u0393lost = \u0393F t \u0393S t \u0393U ,\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-22T16:51:46-03\nModDate:         2026-09-22T16:51:46-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       347658 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260922165146-03'00'\nModDate:         D:20260922165146-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       347658 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

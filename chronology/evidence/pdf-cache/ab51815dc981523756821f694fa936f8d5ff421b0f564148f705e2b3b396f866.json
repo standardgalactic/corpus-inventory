@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ab51815dc981523756821f694fa936f8d5ff421b0f564148f705e2b3b396f866",
+  "size_bytes": 388629,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-31T15:20:58-03",
+  "modification_date": "2026-10-31T15:20:58-03",
+  "raw_creation_date": "D:20261031152058-03'00'",
+  "raw_modification_date": "D:20261031152058-03'00'",
+  "pages": "16",
+  "first_page_text": "                      The Perpetual Renovation Theorem\n        Urban Saturation, Gratuitous Replacement, and the Acoustic Commons\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                           October 2026\n\n\n                                              Abstract\n     A minor genre of informal video commentary has grown up around life in very large and\n     very dense cities, and one of its recurring complaints is the near-continuous percussive\n     noise of demolition work, attributed by speakers to renovation in which intact floor tile\n     is broken out with electric breakers and replaced with new tile. This paper constructs\n     a family of stylized stochastic and game-theoretic models in which such a condition can\n     arise, and proves seven results about them. A decoupling theorem shows that when the\n     decision to replace a building component depends on private ledger variables and not on its\n     physical condition, the replaced stock is a representative sample of the whole stock, so that\n     adequate components are destroyed at exactly the rate at which they exist (the Functional\n     Adequacy Paradox). An exact silence law shows that the probability that a resident hears\n     no renovation decays geometrically in the number of audible units even when each unit\u2019s\n     own duty cycle is small, and that statutory quiet hours become the only quiet that survives\n     at scale (the Acoustic Commons Theorem). A mean-free-path law gives the average acoustic\n     intensity supplied by a Poisson field of active sources, with the many setting the mean and\n     the nearest setting the fluctuation (the Renovation Olbers Theorem). A collapse result\n     shows that marginal-harm pricing of noise tends to zero as the audience saturates. Finally, a\n     symmetric renovation game exhibits a regime in which measured output rises while welfare\n     falls below zero (the Perpetual Reconstruction Equilibrium). Two further results are drawn\n     from the literary Shangri-La, where the audible set is empty: a bounded-harm result showing\n     that the resident of a sufficiently large city rationally declines the silent valley (Conway\u2019s\n     Dilemma), and a fixed-point result showing that advertising a silent place lowers its silence\n     monotonically (the Shangri-La Paradox). Every theorem is conditional on its hypotheses,\n     and the hypotheses are stated. None of these results supports or proves the motivating\n     hypothesis that any particular share of real renovation is unnecessary, that any particular\n     city exhibits the equilibrium described, or that the complaint genre is representative of\n     anything. The paper does not support its own hypothesis, and repeats this in each section.\n\n\n1    Introduction\nA minor genre of informal video commentary has accumulated around the experience of living\nin very large and very dense cities. Among its recurring complaints, in recordings made by\nresidents and visitors in Tokyo and in several Chinese metropolitan regions, is the persistence\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-31T15:20:58-03\nModDate:         2026-10-31T15:20:58-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       388629 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261031152058-03'00'\nModDate:         D:20261031152058-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       388629 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

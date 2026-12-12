@@ -1,0 +1,12 @@
+{
+  "inventory_version": "local-pdf-inventory-v1",
+  "input_paths": 2913,
+  "verified_paths": 2913,
+  "distinct_pdfs": 2313,
+  "redundant_paths": 600,
+  "errors": 0,
+  "observed_bytes": 6179851599,
+  "distinct_bytes": 5393289499,
+  "redundant_bytes": 786562100,
+  "elapsed_seconds": 36.34
+}

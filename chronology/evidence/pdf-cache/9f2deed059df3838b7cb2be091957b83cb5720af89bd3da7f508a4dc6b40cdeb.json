@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9f2deed059df3838b7cb2be091957b83cb5720af89bd3da7f508a4dc6b40cdeb",
+  "size_bytes": 7454332,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Linear Algebra And Optimization with Applications to Machine Learning Volume I: Linear Algebra for Computer Vision, Robotics, and Machine Learning (822 Pages)",
+  "author": "Jean Gallier & Jocelyn Quaintance",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.20",
+  "creation_date": "2019-12-02T16:31:53+08",
+  "modification_date": "2020-01-29T10:24:25+05:30",
+  "raw_creation_date": "D:20191202163153+08'00'",
+  "raw_modification_date": "D:20200129102425+05'30'",
+  "pages": "823",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Linear Algebra And Optimization with Applications to Machine Learning Volume I: Linear Algebra for Computer Vision, Robotics, and Machine Learning (822 Pages)\nSubject:         \nKeywords:        \nAuthor:          Jean Gallier & Jocelyn Quaintance\nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.20\nCreationDate:    2019-12-02T16:31:53+08\nModDate:         2020-01-29T10:24:25+05:30\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            AcroForm\nJavaScript:      no\nPages:           823\nEncrypted:       no\nPage size:       410.802 x 619.92 pts\nPage rot:        0\nFile size:       7454332 bytes\nOptimized:       yes\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Linear Algebra And Optimization with Applications to Machine Learning Volume I: Linear Algebra for Computer Vision, Robotics, and Machine Learning (822 Pages)\nSubject:         \nKeywords:        \nAuthor:          Jean Gallier & Jocelyn Quaintance\nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.20\nCreationDate:    D:20191202163153+08'00'\nModDate:         D:20200129102425+05'30'\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            AcroForm\nJavaScript:      no\nPages:           823\nEncrypted:       no\nPage size:       410.802 x 619.92 pts\nPage rot:        0\nFile size:       7454332 bytes\nOptimized:       yes\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

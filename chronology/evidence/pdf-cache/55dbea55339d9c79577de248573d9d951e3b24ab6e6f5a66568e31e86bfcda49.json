@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "55dbea55339d9c79577de248573d9d951e3b24ab6e6f5a66568e31e86bfcda49",
+  "size_bytes": 121410,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-03T13:28:02-04",
+  "modification_date": "2025-12-03T13:28:02-04",
+  "raw_creation_date": "D:20251203132802-04'00'",
+  "raw_modification_date": "D:20251203132802-04'00'",
+  "pages": "68",
+  "first_page_text": "VISIONS OF A SPIRIT SEER\n\n\n      A Screenplay\n\n\n            by\n\n      Nate Guimond\n\n\n\n\n           Draft\n      December 3, 2025\n\n\n             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-03T13:28:02-04\nModDate:         2025-12-03T13:28:02-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           68\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       121410 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251203132802-04'00'\nModDate:         D:20251203132802-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           68\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       121410 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

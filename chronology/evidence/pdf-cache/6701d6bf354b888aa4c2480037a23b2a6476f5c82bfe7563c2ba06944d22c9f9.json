@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6701d6bf354b888aa4c2480037a23b2a6476f5c82bfe7563c2ba06944d22c9f9",
+  "size_bytes": 554913,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Kernel Embeddings and the Separation of Measure Phenomenon: A Monograph",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-10T18:17:27-03",
+  "modification_date": "2026-06-10T18:17:27-03",
+  "raw_creation_date": "D:20260610181727-03'00'",
+  "raw_modification_date": "D:20260610181727-03'00'",
+  "pages": "56",
+  "first_page_text": "Kernel Embeddings and the\n  Separation of Measure\n       Phenomenon\n\n                         Flyxion\n                         June 2026\n\n\n\n\n Based on Santoro, Waghmare & Panaretos, PNAS 123(23), 2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Kernel Embeddings and the Separation of Measure Phenomenon: A Monograph\nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-10T18:17:27-03\nModDate:         2026-06-10T18:17:27-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           56\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       554913 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Kernel Embeddings and the Separation of Measure Phenomenon: A Monograph\nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260610181727-03'00'\nModDate:         D:20260610181727-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           56\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       554913 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

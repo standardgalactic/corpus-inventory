@@ -1,0 +1,24 @@
+{
+  "inventory_version": "manuscript-provenance-v2",
+  "source_inventory": "/home/bonobo/corpus-engine/experiments/representational-sufficiency/inventory-v4/documents.jsonl",
+  "authority_registry": "/home/bonobo/corpus-inventory/chronology/artifacts/authorial-document-registry.jsonl",
+  "authority_registry_sha256": "da152fb0fad00bd6485ed7016c98cedff9164ea0f551dfb0e5d00b7b74af828b",
+  "admitted_population": 1508,
+  "source_inventory_sha256": "62c7afcbf833cf25a2ff2a61533761c57278ae70d247371f1deb51450123ac62",
+  "counts": {
+    "authorial_documents": 1508,
+    "documents_with_verified_source": 1508,
+    "documents_with_adjacent_pdf": 503,
+    "different_source_versions": 17
+  },
+  "date_expression_types": {
+    "suppressed": 211,
+    "explicit_calendar": 832,
+    "dynamic": 375,
+    "missing": 54,
+    "unresolved_macro": 21,
+    "unparsed_expression": 15
+  },
+  "distinct_verified_source_hashes": 1506,
+  "distinct_candidate_pdf_paths": 532
+}

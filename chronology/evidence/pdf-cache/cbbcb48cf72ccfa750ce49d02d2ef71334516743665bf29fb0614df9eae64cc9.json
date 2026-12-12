@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "cbbcb48cf72ccfa750ce49d02d2ef71334516743665bf29fb0614df9eae64cc9",
+  "size_bytes": 59604,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-07-12T00:26:06Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250712002606-00'00'",
+  "raw_modification_date": null,
+  "pages": "9",
+  "first_page_text": "Encoding Shadows, Retrieving Structure: A Synthesis\n of the ADAPTER Model and the RSVP Framework\n\n                                            Flyxion\n\n\n                                            Abstract\n\n         This paper proposes a theoretical synthesis between the ADAPTER (Analogical\n      Depth and Patterned Transfer Encoding Retrieval) model of analogical retrieval and\n      the Relativistic Scalar Vector Plenum (RSVP) framework, a geometric \ufb01eld theory\n      of cognition that models consciousness as evolving scalar, vector, and entropy \ufb01elds.\n      By treating analogical retrieval as a thermodynamic and topological process medi-\n      ated by relational encoding, we argue that RSVP provides a dynamic substrate for\n      ADAPTER\u2019s conceptual insights. This integration o\ufb00ers novel computational per-\n      spectives on category formation, structured memory access, emotional dynamics,\n      and educational transfer, while resolving tensions between surface and structural\n      similarity in analogical cognition.\n\n\n\n1    Introduction: Beyond the Surface Bias\nThe ADAPTER model (Analogical Depth and Patterned Transfer Encoding Retrieval) [1]\nre\ufb01nes the debate around analogical retrieval by emphasizing that retrieval cues depend\nnot merely on surface resemblance but on the depth of encoding, shaped by prior relational\ncategories. This view breaks from models in which memory retrieval is shallow and\nlargely reactive, instead highlighting how conceptual structure actively guides encoding\nand recall.\n\nThe RSVP theory o\ufb00ers a complementary perspective: cognition is represented not sym-\nbolically but geometrically, with scalar \ufb01elds (\u03a6), vector \ufb02ows (v), and entropy gradients\n(S) forming a continuous substrate for memory, perception, and reasoning. Within this\ndynamic \ufb01eld landscape, analogical retrieval corresponds to topological resonance be-\ntween prior and current \ufb01eld con\ufb01gurations.\n\nTogether, these models propose that memory retrieval, analogical reasoning, and emo-\ntional dynamics are not passive searches through discrete representations but active align-\nments of structured, contextually prepared domains.\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-07-12T00:26:06Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       59604 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250712002606-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       59604 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

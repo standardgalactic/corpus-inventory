@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6321652c1c6b758f92214bc88f09218fb2f429110119c6123325e3c0e9fd306a",
+  "size_bytes": 280015,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-13T12:20:22Z",
+  "modification_date": "2025-12-13T12:20:22Z",
+  "raw_creation_date": "D:20251213122022Z",
+  "raw_modification_date": "D:20251213122022Z",
+  "pages": "22",
+  "first_page_text": "                          From Sets to Parts:\n           Operational Mereology via Event\u2013Sourced Semantics\n                                                 Flyxion\n\n                                          December 13, 2025\n\n\n                                                Abstract\n          Set theory has long served as the default foundational language of mathematics and compu-\n      tation, encoding structure through element\u2013membership relations. This essay argues that the\n      Spherepop calculus and kernel provide a viable alternative foundation based on mereology: a\n      theory of part\u2013whole relations grounded in operational, replayable semantics. By replacing ex-\n      tensional membership with event\u2013induced composition, Spherepop eliminates several pathologies\n      of set theory while retaining expressive power sufficient for computation, logic, and structure.\n\n\n1    The Foundational Role of Sets\nSet theory traditionally supplies:\n\n    \u2022 a notion of collection (via membership),\n\n    \u2022 identity (via extensionality),\n\n    \u2022 structure (via subsets and relations),\n\n    \u2022 and abstraction (via comprehension).\n\n    However, these roles are not neutral. Membership is static, global, and atemporal; exten-\nsional equality identifies objects by total content rather than by construction or history. For both\ncomputation and ontology, this introduces difficulties: paradoxes of unrestricted comprehension,\nnon-constructive existence, and a mismatch between formal identity and operational behavior.\n    In practice, modern computing systems rarely manipulate sets in this sense. They manipulate\nstates, records, logs, and relations, all of which are temporal and operational.\n\n\n2    Mereology as an Alternative\nMereology replaces membership (\u2208) with a primitive part\u2013of relation (\u2264). Instead of asking whether\nx is an element of S, we ask whether x is a part of y.\n    Classical mereology has long been proposed as an alternative foundation, but it often remains\nabstract and axiomatic, lacking a concrete operational realization. Spherepop supplies exactly this\nmissing component.\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-13T12:20:22Z\nModDate:         2025-12-13T12:20:22Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       280015 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251213122022Z\nModDate:         D:20251213122022Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       280015 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

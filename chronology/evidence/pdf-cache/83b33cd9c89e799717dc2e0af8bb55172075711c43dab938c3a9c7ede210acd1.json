@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "83b33cd9c89e799717dc2e0af8bb55172075711c43dab938c3a9c7ede210acd1",
+  "size_bytes": 84068,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Human in the Loop",
+  "author": null,
+  "subject": "Deferred automation via Byobu, Vim, and AutoHotkey",
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-03-02T14:38:19Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260302143819-00'00'",
+  "raw_modification_date": null,
+  "pages": "14",
+  "first_page_text": "                               Human in the Loop\n\n                                            Flyxion\n\n                                        March 2, 2026\n\n\n                                            Abstract\n\n    This essay argues for a disciplined, staged approach to automation in which the human\nremains a first-class component of the runtime rather than a temporary supervisor to be elim-\ninated. The central claim is that many failures of contemporary automation stem from prema-\nture compilation: systems collapse modeling, judgment, and execution into opaque pipelines\nbefore the underlying task has stabilized into an invariant form. Against this tendency, the\nessay develops a concrete practice based on three tools arranged as an architectural stack: Au-\ntoHotkey for deterministic trigger-based expansion at the operating-system layer, Byobu for\npersistent multiplexed process space, and Vim for modal structural transformation of text and\ncommands. In this stack, the computer performs substitution and repetition without claim-\ning semantic understanding, while the human remains the parser and interpreter who decides\nwhen a pattern has become monotonous enough to be lifted into scripts and batch processes.\nThe resulting workflow can be read as an extension of functional programming\u2019s separation be-\ntween expression and evaluation, now applied to everyday command work: one models first,\ndefers irreversible output, and automates only after boredom certifies invariance. The essay con-\ncludes that the refusal to outsource agency to agent pipelines is not anti-technical sentiment but\nan epistemic advantage, preserving interpretability and control precisely because the machine\nis never asked to represent the user\u2019s intent.\n\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Human in the Loop\nSubject:         Deferred automation via Byobu, Vim, and AutoHotkey\nKeywords:        human-in-the-loop, deferred automation, AutoHotkey, Byobu, Vim, functional programming\nCreator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-03-02T14:38:19Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       84068 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Human in the Loop\nSubject:         Deferred automation via Byobu, Vim, and AutoHotkey\nKeywords:        human-in-the-loop, deferred automation, AutoHotkey, Byobu, Vim, functional programming\nCreator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260302143819-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       84068 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

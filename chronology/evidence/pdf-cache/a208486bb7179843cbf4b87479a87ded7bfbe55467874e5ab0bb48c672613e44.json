@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a208486bb7179843cbf4b87479a87ded7bfbe55467874e5ab0bb48c672613e44",
+  "size_bytes": 483501,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-11-02T13:40:06Z",
+  "modification_date": "2025-11-02T13:40:06Z",
+  "raw_creation_date": "D:20251102134006Z",
+  "raw_modification_date": "D:20251102134006Z",
+  "pages": "51",
+  "first_page_text": "   A Typology of Theoretical Failure: How\n   Mathematical Formalism Decouples from\n             Physical Meaning\n\n\n\n\nAbstract\n\nThis essay develops a diagnostic framework for evaluating theoretical rigor across physics,\ncognitive science, and artificial intelligence. By comparing three case studies\u2014CIITR\n(Comprehension as Thermodynamic Persistence), Nikolaou et al.\u2019s injectivity theorem\nfor language models, and the Relativistic Scalar\u2013Vector Plenum (RSVP) framework\u2014it\nconstructs a typology of theoretical failure, identifying eight recurrent breakdowns through\nwhich mathematics detaches from physical meaning. These range from dimensional\nincoherence and definitional circularity to mapping ambiguity and the elegance fallacy.\nUsing the geometry of semantic manifolds, the essay recasts \u201cunderstanding\u201d as the\nmaintenance of non-singular, energy-coupled mappings between conceptual spaces. Rigor\nbecomes an energetic property: the ability to sustain phase-coherent correspondence\nbetween formalism and reality with finite work. The resulting diagnostic matrix translates\nepistemic virtues\u2014operational definition, mathematical consistency, empirical accessibility,\nand cross-domain mapping\u2014into measurable constraints on theoretical practice. Where\ninformation flow remains injective, empirically coupled, and energetically efficient, meaning\nendures; where it breaks, theory dissolves into rhetoric.\n\n\n\n0. Mathematical Preliminaries: The Geometry and\nThermodynamics of Meaning\n\nThe following mathematical preliminaries formalize the geometric and thermodynamic\nquantities that appear throughout this paper. They introduce the minimal structure\nrequired to treat \u201cmeaning\u201d as a measurable coupling between theory and reality, linking\ninformation geometry (Jaynes, 1957) and the thermodynamics of computation (Landauer,\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-11-02T13:40:06Z\nModDate:         2025-11-02T13:40:06Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           51\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       483501 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251102134006Z\nModDate:         D:20251102134006Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           51\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       483501 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

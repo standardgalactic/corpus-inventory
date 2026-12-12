@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f8595ad1b23310089ecde1b054093d7b5b831f4b958b4ae6d793d1097a3cad11",
+  "size_bytes": 83830,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-24T22:20:09-03",
+  "modification_date": "2026-09-24T22:20:09-03",
+  "raw_creation_date": "D:20260924222009-03'00'",
+  "raw_modification_date": "D:20260924222009-03'00'",
+  "pages": "6",
+  "first_page_text": "                            Replottable, Not Rerunnable\n                       What a Figure Repository Lets a Reader Check\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                          September 2026\n\n\n                                               Abstract\n         The spintronic Ising machine paper in Nature Electronics is accompanied by a public\n     repository containing source data and plotting notebooks for three of its figures. The machine\n     code and fabrication process are not included, and code and problem instances are available\n     only on request. Such a release is usually described as supporting figure regeneration and\n     nothing more. This essay distinguishes four capacities a release can support: replotting a\n     figure from deposited records, verifying a claim about those records against an independent\n     criterion, rerunning the experiment that produced them, and rebuilding a comparison across\n     systems. The first three form a chain; the fourth is a separate axis. The repository was meant\n     to support the first. Because its notebooks define the problem instances, the Hamiltonians,\n     and the metrics, it also supports the second, and exercising it produces three findings. The\n     dashed lines labelled \u201cGround state\u201d in Figs. 4d and 5d are computed as the minimum energy\n     along each plotted trajectory. For the routing instance defined in the notebook, the tree\n     shown as optimal has length 36, while exhaustive enumeration finds a valid tree of length 32\n     that scores lower under the notebook\u2019s own Hamiltonian. And the optimality gap in Fig. 5f\n     is measured against the best of 100 trials at each iteration count, a reference that makes it\n     a measure of dispersion rather than of distance from the optimum. None of these checks\n     requires the chip. They are possible only because something was released, and they cannot\n     be resolved without what was not.\n\n\n1   What Was Released\nThe paper\u2019s data availability statement points to a GitHub repository for source data, with other\ndata available on reasonable request, and its code availability statement makes the computer\ncode and problem instances available from the corresponding author on reasonable request [1].\nThe repository contains three Jupyter notebooks, one each for Figs. 2, 4, and 5; a data directory\nwith the arrays those notebooks read; the rendered figure panels as SVG files; and an MIT license.\nIts README states that it \u201ccontains source data and plotting scripts used to generate figures,\u201d\nand that \u201cdevice fabrication process and Ising machine codes are not included\u201d [2].\n    The data are specific. For Fig. 2, there are switching probabilities against magnetic field\nand pulse width, and resistance traces over consecutive pulses. For Fig. 4, there is the spin\nconfiguration of the routing instance at each of 1,000 annealing iterations, and a spreadsheet\nof outcome frequencies across penalty settings and iteration counts. For Fig. 5, there are the\ncoupling matrix J and fields h of a 40-segment layer-assignment instance, two spin trajectories of\n1,000 iterations each, the segment geometry, and final-energy arrays for problems of 20 to 100\nsegments.\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-24T22:20:09-03\nModDate:         2026-09-24T22:20:09-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       83830 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260924222009-03'00'\nModDate:         D:20260924222009-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       83830 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

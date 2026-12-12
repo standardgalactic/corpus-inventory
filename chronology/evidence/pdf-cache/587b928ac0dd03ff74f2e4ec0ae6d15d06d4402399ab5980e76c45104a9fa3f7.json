@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "587b928ac0dd03ff74f2e4ec0ae6d15d06d4402399ab5980e76c45104a9fa3f7",
+  "size_bytes": 353509,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-11-27T11:04:18Z",
+  "modification_date": "2025-11-27T11:04:18Z",
+  "raw_creation_date": "D:20251127110418Z",
+  "raw_modification_date": "D:20251127110418Z",
+  "pages": "164",
+  "first_page_text": "The RSVP Spectral\u2013Lamphrodynamic\n       Meditation System\n        Theory, Practice, and Operator Phenomenology\n\n\n\n\n                     Flyxion Research Program\n                         2025\u20132026 Edition\n\n\n\n\n    This book unifies the Relativistic Scalar\u2013Vector Plenum (RSVP),\nlamphrodynamic entropy flow, operator-based consciousness, and spectral\n         universality into a complete contemplative discipline.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-11-27T11:04:18Z\nModDate:         2025-11-27T11:04:18Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           164\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       353509 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251127110418Z\nModDate:         D:20251127110418Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           164\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       353509 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

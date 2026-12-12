@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2f80fd5fa0dd36190ed55082df3cc89d0f1be10a3de4de5413835a613e801e65",
+  "size_bytes": 81498,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-09-10T06:11:43Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250910061143-00'00'",
+  "raw_modification_date": null,
+  "pages": "7",
+  "first_page_text": "    Mind at Work: Detecting Agency through Assembly and Action\n                                                     Flyxion\n                                             September 10, 2025\n\n\n                                                     Abstract\n          This monograph presents an extended framework for detecting mind-like agency by integrating the\n      Effective Assembly Index for Mind Recognition (EAIMR) with the praxicon concept from cognitive\n      science. EAIMR quantifies the improbability of a system\u2019s structure arising from unguided processes,\n      adjusted for e\ufb00iciency and amplified by coherence, while the praxicon provides a structured repository\n      of action representations bridging perceptual, semantic, and motor domains. By combining these, we\n      propose a robust method to identify agentic intelligence in neural systems, collective organisms, ecosys-\n      tems, and artificial intelligence, avoiding anthropocentric biases. The framework is formalized using\n      information theory, graph theory, category theory, and sheaf theory, with applications in neuroscience,\n      AI alignment, ecological cognition, and cross-cultural studies. We contrast this approach with compet-\n      ing theories, provide detailed case studies, and discuss ethical implications for recognizing non-human\n      minds. This extended version includes prerequisite explanations for foundational concepts and advanced\n      interpretations using category and sheaf theory.\n\n\n1     Introduction\nThe detection of agency and mind-like processes in complex systems represents a fundamental inquiry span-\nning cognitive science, philosophy of mind, artificial intelligence, and ecology. Agency, in this context, refers\nto the capacity of a system to pursue goals through coordinated actions that deviate from equilibrium states\npredicted by unguided physical laws. The Effective Assembly Index for Mind Recognition (EAIMR) serves\nas a quantitative tool to measure the improbability of such coordinated structures, while the praxicon offers\na cognitive architecture for representing actions in a manner that bridges embodied and symbolic domains.\nThis monograph integrates these elements to form a unified framework capable of identifying agency across\ndiverse substrates, from biological neural networks to collective ecological systems and artificial agents.\n    To appreciate this integration, it is essential to understand prerequisite concepts. Information theory, pi-\noneered by Claude Shannon, quantifies uncertainty and structure in systems through measures like entropy,\nwhich represents the average information content or disorder in a probability distribution [?]. Complexity\nmeasures, such as Kolmogorov complexity, define the shortest program capable of generating a given struc-\nture, providing a basis for assessing improbability [?]. Assembly theory extends these ideas to biological\nand technological contexts by counting the minimal steps required to construct complex objects from simple\nbuilding blocks [?]. The praxicon, rooted in neuropsychology, models how the brain stores and retrieves\naction knowledge, distinguishing between perceptual recognition and motor execution [?]. By weaving these\nthreads together, our framework addresses the challenge of detecting agency without relying on anthropocen-\ntric markers like language or self-report.\n\n\n2     Historical and Conceptual Foundations\n2.1    Prerequisites: Complexity and Information in Natural Systems\nBefore delving into assembly theory, consider the foundational role of complexity in distinguishing living\nand agentic systems from inert matter. Murray Gell-Mann\u2019s work on effective complexity highlights how\nsystems exhibit regularities that are neither too random nor too ordered, a balance often indicative of\nadaptive processes [?]. Robert Hazen\u2019s research on mineral evolution and biocomplexity introduces functional\n\n\n                                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-09-10T06:11:43Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       81498 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250910061143-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       81498 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

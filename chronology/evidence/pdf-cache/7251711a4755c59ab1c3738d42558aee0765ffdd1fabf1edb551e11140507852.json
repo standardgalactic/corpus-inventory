@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7251711a4755c59ab1c3738d42558aee0765ffdd1fabf1edb551e11140507852",
+  "size_bytes": 20629762,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Practical MLOps",
+  "author": "Noah Gift & Alfredo Deza",
+  "subject": null,
+  "creator": "calibre 7.4.0",
+  "producer": "calibre 7.4.0",
+  "creation_date": "2024-10-20T16:32:47Z",
+  "modification_date": "2024-10-20T16:32:47Z",
+  "raw_creation_date": "D:20241020163247+00'00'",
+  "raw_modification_date": "D:20241020163247+00'00'",
+  "pages": "634",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Practical MLOps\nAuthor:          Noah Gift & Alfredo Deza\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    2024-10-20T16:32:47Z\nModDate:         2024-10-20T16:32:47Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           634\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       20629762 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Practical MLOps\nAuthor:          Noah Gift & Alfredo Deza\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    D:20241020163247+00'00'\nModDate:         D:20241020163247+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           634\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       20629762 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

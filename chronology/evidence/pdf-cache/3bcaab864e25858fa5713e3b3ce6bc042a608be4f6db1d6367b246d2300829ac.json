@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3bcaab864e25858fa5713e3b3ce6bc042a608be4f6db1d6367b246d2300829ac",
+  "size_bytes": 35154,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.05.07:1331",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-05-07T13:31:30Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250507133130-00'00'",
+  "raw_modification_date": null,
+  "pages": "2",
+  "first_page_text": "    Toward Societal Mesh Organs: A Framework for\n    Civilizational Memory Infrastructure (2025\u20132035)\n\n\n\n1     Abstract\n\nBy 2035, emerging constraints on biospheric stability, sociopolitical foresight, and AI\nautonomy will necessitate the development of planetary-scale inferential organs. We\ncall these Societal Mesh Organs (SMOs)\u2014cyber-physical infrastructures that integrate\nhigh-resolution sensing, counterfactual simulation, ethical modulation, and recursive\nplanetary inference.\n\n\n2     Definitional Core\nTerm                         Definition\nSMO                          A distributed, multi-modal inference system embedded in civil infrastructure\nPEC                          Planetary Effective Context: aggregate contextual load across agents, modalities, time, and recursion\nHepastitium                  Bio-chemical reasoning mesh network acting as a real-time planetary liver\nChrono-Diffusive Inference   Simulation technique blending neural ODEs with moral priors to evaluate future plausibility\n\n\n\n3     Systems Architecture\n\n3.1    Structural Layers\n\nLayer                    Component Example                                Role\nSenso-Material           Hepastitium, X-Ray Drone Grids                   Real-time environmental sampling\nCognitive Fabric         Photonic Sparse Transformers                     Fast counterfactual modeling and routing\nEthical Overlay          Counterfactual Moral Manifolds                   Filter/sanitize inferences by aligned ethics\nSimulation Kernel        Chrono-Diffusive Engine                          Multi-century behavioral foresight\nAnchoring Mesh           Reality-Tether Adversarial Anchors               Prevent drift, hallucination, or coercion\n\n\n4     Implementation Phases\n\n Year    Milestone                                                 Capability Unlocked\n 2025    Federated multi-modal sensor fusion                       Cross-city event detection (e.g., urban stress)\n 2027    Hybrid photonic-rhizomatic processors                     Fast graph-reasoning at meso-urban scale\n 2030    Ethical ODE field solvers                                 Counterfactual testing of urban policies\n 2032    PEC simulation layer (1023 tokens/day)                    Multi-century societal planning engine\n 2035    Global SMO consensus organ                                Planetary-scale decision conditioning\n\n\n\n\n                                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.05.07:1331\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-05-07T13:31:30Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       35154 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.05.07:1331\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250507133130-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       35154 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

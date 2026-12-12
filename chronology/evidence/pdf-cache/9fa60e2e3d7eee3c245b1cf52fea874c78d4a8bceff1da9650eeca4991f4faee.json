@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9fa60e2e3d7eee3c245b1cf52fea874c78d4a8bceff1da9650eeca4991f4faee",
+  "size_bytes": 68004,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-12-11T14:01:07-04",
+  "modification_date": null,
+  "raw_creation_date": "D:20261211140107-04'00'",
+  "raw_modification_date": null,
+  "pages": "11",
+  "first_page_text": "                   A Catalogue of Purple People Eaters\n                                              Flyxion\n\n                                   Independent Researcher\n\n                                         December 2026\n\n                                             Abstract\n    A purple people eater, in the technical sense \ufb01xed by the capstone of an earlier series on\nstructural waste, is an activity that scores higher on an operative throughput instrument than a\nfeasible alternative, carries materially greater burden on a declared basis, and supplies little or no\ncapability that the alternative could not. The classi\ufb01cation is easily abused, since extravagance,\nscale, and apparent frivolity are each compatible with a genuine capability purchase. The\ncatalogue assembles 60 candidate activities in alphabetical order, and for each names the feasible\nalternative, the instrument that rewards the activity, and the circumstance in which the entry\nlapses because one of the four admission gates fails. No entry establishes the classi\ufb01cation for a\nparticular case; each \ufb01xes the form of the speci\ufb01cation a case must meet and the place at which\nit most often fails.\nKeywords: throughput accounting, su\ufb03ciency, burden, feasible alternative, capability, account-\ning selection\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-12-11T14:01:07-04\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       68004 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20261211140107-04'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       68004 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

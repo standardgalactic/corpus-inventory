@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "051f142783b232a3fba33d1cabb9d9bd19a586460ea017454e9026b534f7d4a0",
+  "size_bytes": 208267,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-10-13T05:56:24Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251013055624-00'00'",
+  "raw_modification_date": null,
+  "pages": "25",
+  "first_page_text": "Curvature, Entropy, and Governance: The RSVP Framework for\n                 Thermodynamic Civilization\n                                      Compiled by Grok 4\n\n                                        October 13, 2025\n\n\nContents\n1 Introduction & Motivation                                                                         2\n\n2 Foundations: The Relativistic Scalar\u2013Vector Plenum                                                2\n  2.1 Fields . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    2\n  2.2 Equations of Motion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       3\n  2.3 Ontology . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      3\n  2.4 Cosmological Implications & Tests vs. (\u039b)CDM . . . . . . . . . . . . . . . . . .              3\n\n3 Teleology, Agency, and Embodiment                                                                 4\n  3.1 Deacon\u2019s Teleodynamics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        4\n  3.2 Agency as Entropy Regulation . . . . . . . . . . . . . . . . . . . . . . . . . . . .          4\n\n4 Semantic and Logical Structures                                                                   4\n  4.1 Propositional DAGs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        4\n  4.2 Functorial Semantics: From Propositional Graphs to RSVP Fields . . . . . . . .                5\n\n5 Artifacts, Intelligence, and Explanation                                                          6\n  5.1 Imperative and Complementary Artifacts: Opacity, Explanation, and Entropy . .                 7\n\n6 Moral and Institutional Gravity                                                                   8\n  6.1 Institutional Constraints and the Entropy of Discourse . . . . . . . . . . . . . . .          9\n  6.2 Precarious Curvatures: The Institutional Limits of Complexity Discourse . . . .               9\n\n7 Recursive Futarchy and Entropic Stewardship                                                      10\n\n8 Thermodynamic Geography and the Morphology of Value                                              12\n\n9 Civilization as a Learning Manifold                                                  13\n  9.1 Embodied Matter and the Geometry of Preference . . . . . . . . . . . . . . . . . 14\n\n10 Krakauerian Complexity and the RSVP Interpretation of Gravity as Entropy\n   Descent                                                                                        15\n   10.1 Complexity as Nontrivial Information Processing . . . . . . . . . . . . . . . . . . 15\n   10.2 Intelligence, Stupidity, and the Duality of \u03a6 and S . . . . . . . . . . . . . . . . . 15\n   10.3 Information as the Currency of the Plenum . . . . . . . . . . . . . . . . . . . . . 15\n   10.4 Broken Symmetry and Structured Asymmetry . . . . . . . . . . . . . . . . . . . . 16\n   10.5 Meta-Ockham and the Ethics of Entropy . . . . . . . . . . . . . . . . . . . . . . . 16\n   10.6 Synthesis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-10-13T05:56:24Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       208267 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20251013055624-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       208267 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

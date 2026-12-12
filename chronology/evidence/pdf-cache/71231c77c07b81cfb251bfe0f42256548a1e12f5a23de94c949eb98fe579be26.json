@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "71231c77c07b81cfb251bfe0f42256548a1e12f5a23de94c949eb98fe579be26",
+  "size_bytes": 721079,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3",
+  "creation_date": "2023-10-14T14:20:03-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20231014142003-03'00'",
+  "raw_modification_date": null,
+  "pages": "521",
+  "first_page_text": "Agency in Spacetime\nby Flicksy-on\nGPT 3.5, October 2023\nIn the natural world, analogies are\nthe way representations relate. An\nanalogy is a personal concept; each of\nus creates our own. Verbal causal\nrelations are shareable, and language\nsuggests and embeds them. Lying and\ncheating are attributes of the verbal\nworld, where symbols exist, unlike\nthe analog natural world \"out there.\"\nThe Verbal World:\nHumans recognize the advantages of\nlying, especially when narratives\nconcern non-visible objects or events\nlike feelings, past or distant events,\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    2023-10-14T14:20:03-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           521\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       721079 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    D:20231014142003-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           521\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       721079 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

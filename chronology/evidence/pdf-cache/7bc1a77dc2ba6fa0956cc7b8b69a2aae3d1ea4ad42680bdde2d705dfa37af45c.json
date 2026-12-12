@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7bc1a77dc2ba6fa0956cc7b8b69a2aae3d1ea4ad42680bdde2d705dfa37af45c",
+  "size_bytes": 2654841,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "heatmap1.eps",
+  "author": "Imogen Noad",
+  "subject": "gnuplot plot",
+  "creator": "gnuplot 4.2 patchlevel 6",
+  "producer": "GPL Ghostscript 9.52",
+  "creation_date": "Fri Jul 11 09:24:18 2014",
+  "modification_date": "2021-02-24T12:53:42Z",
+  "raw_creation_date": "Fri Jul 11 09:24:18 2014",
+  "raw_modification_date": "D:20210224125342Z00'00'",
+  "pages": "168",
+  "first_page_text": " A First Course in\n  Computational\n   Mathematics\n(MATLAB edition)\n      Richard Porter\n\n\n\n\n           2016\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           heatmap1.eps\nSubject:         gnuplot plot\nAuthor:          Imogen Noad\nCreator:         gnuplot 4.2 patchlevel 6 \nProducer:        GPL Ghostscript 9.52\nCreationDate:    Fri Jul 11 09:24:18 2014\nModDate:         2021-02-24T12:53:42Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           168\nEncrypted:       no\nPage size:       595 x 842 pts (A4)\nPage rot:        0\nFile size:       2654841 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           heatmap1.eps\nSubject:         gnuplot plot\nAuthor:          Imogen Noad\nCreator:         gnuplot 4.2 patchlevel 6 \nProducer:        GPL Ghostscript 9.52\nCreationDate:    Fri Jul 11 09:24:18 2014\nModDate:         D:20210224125342Z00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           168\nEncrypted:       no\nPage size:       595 x 842 pts (A4)\nPage rot:        0\nFile size:       2654841 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

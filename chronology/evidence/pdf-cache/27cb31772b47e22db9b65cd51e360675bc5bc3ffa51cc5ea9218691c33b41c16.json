@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "27cb31772b47e22db9b65cd51e360675bc5bc3ffa51cc5ea9218691c33b41c16",
+  "size_bytes": 296332,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-30T09:50:43-03",
+  "modification_date": "2026-10-30T09:50:43-03",
+  "raw_creation_date": "D:20261030095043-03'00'",
+  "raw_modification_date": "D:20261030095043-03'00'",
+  "pages": "13",
+  "first_page_text": "                                     Sufficient Projections\n                                               Flyxion\n                                        Independent Researcher\n\n                                            October 30, 2026\n\n\n                                                  Abstract\n          A system that compresses, summarizes, or reformulates a record is usually judged by\n      how well the reduced representation serves the questions asked of it at the time of reduc-\n      tion. This essay treats a different requirement: that the reduced representation remain\n      adequate for judgments that have not yet been specified, namely those generated when the\n      governing policy is later revised. I define sufficiency of a projection relative to a class of\n      admissible revisions, show that it is characterized exactly by a verdict-equivalence relation\n      on histories, and derive three consequences: the minimal cost of sufficiency is the number\n      of verdict classes the revision class induces, a test collection certifies sufficiency for the class\n      it was drawn from exactly when it induces the same verdict-equivalence relation, so that\n      the operative condition is the relation and not the size of the collection, and the failure\n      modes of retention, formalization, and execution are logically independent. Four recent\n      results, on semantic alignment of formal statements, thread-structured agent memory, lay-\n      ered misalignment monitoring, and agent-written infrastructure, are read as instances of\n      this structure. A new policy can be admitted to the family a sufficient projection supports\n      exactly when the projection\u2019s kernel lies within the policy\u2019s kernel.\n\n\n1    The Problem\nEvery system that acts on a record faces a choice about what to keep. The full record is\nexpensive to store, expensive to search, and often too large to place in front of whatever\nprocess must decide something at the present moment. A summary is cheap. The ordinary\nstandard for a summary is local: it is good if the decisions made from it agree with the decisions\nthat would have been made from the full record, for the questions that were in view when the\nsummary was constructed. This standard is entirely reasonable and entirely insufficient for any\nsystem whose governing rules can change, because a rule that did not exist when the summary\nwas made may depend on a distinction the summary discarded.\n     The difficulty is not that summaries lose information. That is what summaries are for. The\ndifficulty is that what is lost is selected by the policy in force at the time of loss. The loss\nis therefore invisible to any evaluation conducted under that same policy. A reduction that\npasses all present checks has been tuned to those checks. When a revision arrives requiring\nsomething that was peripheral under the old policy, the reduced representation may be unable\nto supply it, and the system cannot discover this by inspecting the representation, since what\nis absent leaves no trace to inspect.\n     This essay isolates that situation and states it precisely. The aim is structural. I do not\npropose a memory architecture, a monitoring scheme, or a verification tool. I define when a\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-30T09:50:43-03\nModDate:         2026-10-30T09:50:43-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       296332 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261030095043-03'00'\nModDate:         D:20261030095043-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       296332 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

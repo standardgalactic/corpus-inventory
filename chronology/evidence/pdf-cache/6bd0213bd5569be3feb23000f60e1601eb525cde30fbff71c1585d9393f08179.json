@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6bd0213bd5569be3feb23000f60e1601eb525cde30fbff71c1585d9393f08179",
+  "size_bytes": 67662,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-30T19:57:35-03",
+  "modification_date": "2026-08-30T19:57:35-03",
+  "raw_creation_date": "D:20260830195735-03'00'",
+  "raw_modification_date": "D:20260830195735-03'00'",
+  "pages": "6",
+  "first_page_text": "     Rendering as Admissibility Check: Headless Blender as a\n            Diagnostic Instrument Across the Corpus\n\n                                                    Flyxion\n                                             Independent Researcher\n\n                                                    August 2026\n\n                                                       Abstract\n          Headless Blender is ordinarily treated as an illustration tool: a way to make an already-understood\n      idea legible to a reader. Across the Centerfuge cutaway, the sixteen-scene repository experiment suite,\n      and the eight-facility Industrial Ecologies package, it has instead been used as a diagnostic instrument, one\n      whose failures are as informative as its successes. A script that raises ModuleNotFoundError, targets\n      a retired enum, or occludes its own label is not merely broken; it is reporting that a claimed geometric\n      or causal structure was never actually built. This essay surveys the three suites, extracts the common\n      infrastructure (a shared harness, deterministic seeding, JSON sidecars, exit-code discipline) that makes\n      this diagnostic use possible, and proposes a roadmap for each cluster together with a unifying \u201drender\n      ledger\u201d that would connect scenes to the source computations and repositories they claim to depict.\n\n\n1 Rendering as a Claim, Not a Picture\nA render is usually read as decoration: a picture attached after the fact to a result that already stands on its\nown. The debugging history behind the Centerfuge cutaway, the material-sorting vortex, the hyperbolation\ncognet, and the house-scale distribution network suggests a different reading. Each script made an implicit\nclaim about spatial structure explicit, and each failure exposed that the claim had not actually been satisfied.\nThe first failures were environmental rather than conceptual: a missing common module on the Python path,\na Blender 4.0 installation being handed an enum name (BLENDER_EEVEE_NEXT) that only exists in 4.2, a ma-\nterial property (surface_render_method) that likewise postdates the installed version. These are unglam-\norous failures, but they are still informative in the same sense that a compile error is informative: they say\nthat the artifact as written cannot yet be evaluated, prior to any question of whether it is correct.\nThe second class of failures was more interesting, because the scripts ran to completion and still misrep-\nresented the structure they were supposed to depict. A label was cropped by an overly tight camera. A\ncorrected label, moved to fix the cropping, was placed behind an opaque block and rendered invisible rather\nthan merely small. Most tellingly, the dark \u201daperture\u201d in the cutaway render, which was supposed to expose\nthe internal rotors of a material-sorting mechanism, turned out to be an opaque cube parked in front of the\nmachine. Nothing was cut away; the machine was simply hidden behind a black rectangle that happened to\nlook, at low resolution, like a cross-section. Blender did not object to this, because nothing in the scene graph\nasserted that the shape needed to be a genuine Boolean cutaway. The rendering pipeline had no admissibility\ncheck for the claim \u201dthis is a cutaway\u201d beyond \u201dthis pixel is dark here.\u201d Only visual inspection against the\nstated intent (see the rotors) caught the gap.\nThis is the pattern the rest of the essay takes as its organizing idea. A render is a claim about a structure:\n\n\n                                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-30T19:57:35-03\nModDate:         2026-08-30T19:57:35-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       67662 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260830195735-03'00'\nModDate:         D:20260830195735-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       67662 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

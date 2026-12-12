@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8d404bc2292d1168b4781232aefb509b5c841da77844a92d794b96ff781ab921",
+  "size_bytes": 194697,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-10-04T18:47:36-03",
+  "modification_date": "2026-10-04T18:47:36-03",
+  "raw_creation_date": "D:20261004184736-03'00'",
+  "raw_modification_date": "D:20261004184736-03'00'",
+  "pages": "7",
+  "first_page_text": "                         Where Covariance Comes From\n     Log-Scale Slopes, Raw-Scale Slopes, and the Attribution of Correlation to the\n                                    Asymptomatic\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                            October 2026\n\n\n                                               Abstract\n     A recent analysis of symptom counts in a large adolescent cohort fits broken-stick regressions\n     with a logarithmic link, finds that the rate-ratio slope relating one psychopathology dimension\n     to another is several times larger at low symptom counts than at high counts, and concludes\n     that covariation among dimensions is driven by the absence of symptoms and not by\n     comorbidity. This essay examines what that pattern can and cannot establish. If the\n     conditional mean of one count is linear in another on the raw scale, which is what a single\n     shared continuous liability implies under standard count models, the log-scale slope declines\n     with the predictor by construction, and a log-link broken-stick model will report a large\n     pre-change slope and a small post-change slope with no special role for the asymptomatic.\n     The same pattern also arises from a model in which an asymptomatic subgroup is the\n     only source of association. The two models are separated by the raw-scale shape of the\n     conditional mean, and the analysis reports a raw-scale check, in which the two slopes were\n     almost identical, that points toward the first. The conclusion that covariance is mostly\n     contributed by asymptomatic cases is further a statement about the decomposition of\n     a covariance, which the analysis does not compute. For a linear conditional mean the\n     decomposition is exact: a region contributes in proportion to its share of the predictor\u2019s\n     variance. In a simulation with a single shared liability, the 79% of cases below the change\n     point contribute 28% of the covariance. The statistical points are general and the empirical\n     questions they raise are specific and answerable with the cohort data.\n\n\n1    The inference\nThe analysis in question (Watts et al., 2026) applies Bayesian change-point regressions with a\nlogarithmic link, and negative binomial errors, to symptom-count scores from four waves of a\ncohort of 11,868 youths. For externalizing regressed on internalizing at the first wave, the change\npoint lies at an internalizing count of 4.85, the slope before it is B1 = 0.28 (a 32% increase in\nthe expected externalizing count per symptom) and the slope after it is B2 = 0.07 (7%). The\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-10-04T18:47:36-03\nModDate:         2026-10-04T18:47:36-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       194697 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261004184736-03'00'\nModDate:         D:20261004184736-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       194697 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

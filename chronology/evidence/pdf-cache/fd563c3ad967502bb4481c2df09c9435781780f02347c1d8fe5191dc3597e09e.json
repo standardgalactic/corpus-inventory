@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fd563c3ad967502bb4481c2df09c9435781780f02347c1d8fe5191dc3597e09e",
+  "size_bytes": 232967,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-02T23:58:30-03",
+  "modification_date": "2026-06-02T23:58:30-03",
+  "raw_creation_date": "D:20260602235830-03'00'",
+  "raw_modification_date": "D:20260602235830-03'00'",
+  "pages": "24",
+  "first_page_text": "Magnetic Fluidic Computing                                                                Flyxion\n\n\n\n\n                     Magnetic Fluidic Computing\n          Circulation, Admissibility, and the Architecture of Trajectory\n                                           Flyxion\n                                   Independent Researcher\n                                           June 2026\n\n                                           Abstract\n     This essay develops the philosophical and mathematical consequences of Magneto-\n     Absorptive Modular Computing (MAMC), a speculative hardware architecture\n     in which compute units circulate through a thermodynamic system under mag-\n     netic control rather than occupying fixed positions on a static substrate. The ar-\n     gument proceeds on two levels simultaneously. At the engineering level, MAMC\n     is characterised as a closed circulation loop\u2014Dock, Compute, Heat, Eject, Cool,\n     Return\u2014whose dynamics are governed by thermal thresholds, magnetic routing\n     fields, and absorption-cycle refrigeration. At the philosophical level, MAMC is\n     argued to instantiate a transition from an architecture of storage to an architecture\n     of trajectory: the primary computational entity is not a processor occupying a lo-\n     cation but a path through a constrained admissibility space. This transition has\n     consequences that extend well beyond cooling engineering. Memory is reconceived\n     as recurrence of trajectory rather than persistence of state. Entropy is reconceived as\n     accessibility\u2014the cardinality of admissible future paths available to a pod\u2014rather\n     than as heat to be expelled. Hardware identity is reconceived as the persistence of a\n     circulation pattern rather than the continuity of physical components. Agency is\n     reconceived as the emergent product of coordinated constraint navigation rather\n     than the expression of a global model. Each of these reconceptions is formalised\n     within the RSVP (Relativistic Scalar-Vector Plenum) framework, connecting MAMC\n     to the author\u2019s prior work on hidden curvature, constraint fields, chain-of-memory,\n     and simulated agency. Several formal results are derived, including the Accessibility\n     Restoration Theorem, a derivation of memory from circulation topology, a curvature\n     measure on accessibility space, and a Hamiltonian formulation of pod dynamics\n     under the CLIO constraint field. The essay argues that MAMC, taken seriously as\n     a philosophical object rather than merely an engineering curiosity, suggests that\n     computation, memory, identity, and agency are all special cases of recurrent admis-\n     sibility structure\u2014a claim that places the architecture within the broader program\n     of constraint-first ontology.\n\n\nKeywords: magnetic fluidic computing, MAMC, RSVP, admissibility, trajectory, circu-\nlation, entropy, CLIO, constraint field, chain of memory, simulated agency, hidden\ncurvature, process ontology.\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-02T23:58:30-03\nModDate:         2026-06-02T23:58:30-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       232967 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260602235830-03'00'\nModDate:         D:20260602235830-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       232967 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

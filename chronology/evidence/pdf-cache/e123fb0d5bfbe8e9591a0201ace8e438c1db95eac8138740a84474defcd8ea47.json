@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e123fb0d5bfbe8e9591a0201ace8e438c1db95eac8138740a84474defcd8ea47",
+  "size_bytes": 125135,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-03-05T14:32:25Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260305143225-00'00'",
+  "raw_modification_date": null,
+  "pages": "24",
+  "first_page_text": "Evolutionary Development in the Relativistic Scalar\n                 Vector Plenum:\n  An Entropic Field Theory of Complex Systems\n                                          Flyxion\n\n                                      March 5, 2026\n\n\n                                           Abstract\n\n    This essay develops a unified interpretation of evolutionary developmental dynamics\n within the framework of the Relativistic Scalar Vector Plenum (RSVP). The discussion begins\n with the evolutionary developmental theory of complex systems articulated by John Smart\n and places it within a thermodynamic and dynamical systems perspective. In Smart\u2019s account,\n complex systems are governed simultaneously by exploratory evolutionary processes and by\n developmental constraints that drive convergence toward stable configurations. This duality\n between variation and constraint appears across many scales of natural organization, from\n protein folding and biological development to technological evolution and the emergence of\n global information networks.\n    The RSVP framework provides a field-theoretic language capable of expressing these pro-\n cesses mathematically. In RSVP the universe is described as a continuous plenum charac-\n terized by interacting scalar, vector, and entropy fields. The scalar field represents struc-\n tural density or potential organization, the vector field represents directional flows through\n the plenum, and the entropy field captures dispersion and informational structure. Pertur-\n bations in these coupled fields generate exploratory dynamics that continually expand the\n configuration space of the system, while constraint-driven relaxation processes guide the\n system toward stable attractor structures. Within this interpretation, evolutionary processes\n correspond to entropic exploration of the configuration manifold, whereas developmental\n processes correspond to lamphrodyne relaxation toward coherent field configurations.\n    By translating evolutionary developmental theory into the language of scalar vector en-\n tropy dynamics, it becomes possible to interpret biological, technological, and cognitive evo-\n lution as manifestations of the same underlying physical processes. Autopoietic structures ap-\n pear as persistent vortices of energy and information flow within the plenum, while hormetic\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-03-05T14:32:25Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       125135 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260305143225-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       125135 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

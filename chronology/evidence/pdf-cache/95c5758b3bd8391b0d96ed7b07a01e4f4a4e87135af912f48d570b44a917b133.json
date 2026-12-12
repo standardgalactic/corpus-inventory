@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "95c5758b3bd8391b0d96ed7b07a01e4f4a4e87135af912f48d570b44a917b133",
+  "size_bytes": 248487,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-12T20:09:47-03",
+  "modification_date": "2026-09-12T20:09:47-03",
+  "raw_creation_date": "D:20260912200947-03'00'",
+  "raw_modification_date": "D:20260912200947-03'00'",
+  "pages": "17",
+  "first_page_text": " Degeneracy Before Collapse: A Falsifiable Horizonless\n        Alternative to Black Hole Formation\n                                              Flyxion\n                                       Independent Researcher\n\n                                            September 2026\n\n\n                                                Abstract\n          The Degenerate Torus Remnant (DTR) hypothesis proposes that sufficiently angular-momentum-\n      rich degenerate matter, collapsing under its own gravity, can settle into a horizonless, ultracom-\n      pact, rotating equilibrium rather than continuing on to form an event horizon. The object\u2019s\n      material boundary sits a small proper distance outside where a Kerr horizon of the same mass\n      and spin would otherwise form, and its high compactness is supported primarily by pressure\n      anisotropy of the kind already known (Bowers\u2013Liang 1974) to let self-gravitating matter exceed\n      the isotropic Buchdahl bound without violating the null energy condition. This essay states the\n      relevant singularity theorem precisely, derives its underlying focusing result from the Raychaud-\n      huri equation, gives the metric and stress-energy content of the DTR as an explicit, checkable\n      specification rather than an unsolved ansatz, identifies dynamical stability \u2013 not just static exis-\n      tence \u2013 as the central open problem the hypothesis must answer, derives the gravitational-wave\n      echo delay and transfer function this object would produce, states a bounded, population-level\n      falsification criterion built on the existing exotic-compact-object echo research program, and\n      gives the Hawking evaporation timescale in full, correcting a common order-of-magnitude con-\n      fusion between the end of star formation and the far longer timescale on which compact remnants\n      actually return their mass-energy to the universe.\n\n\nContents\n1 Introduction                                                                                               2\n\n2 The Standard Collapse Sequence                                                                             3\n  2.1 Degeneracy pressure and its known limits . . . . . . . . . . . . . . . . . . . . . . . .               3\n  2.2 Compactness and the Buchdahl bound . . . . . . . . . . . . . . . . . . . . . . . . . .                 3\n\n3 The Singularity Theorem and Two Distinct Escape Routes                                                     4\n\n4 The Degenerate Torus Remnant (DTR)                                                                         5\n  4.1 Definition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         5\n  4.2 What is, and is not, exotic here . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           5\n  4.3 Open technical program . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .             5\n\n5 Terminal Evaporation                                                                                       6\n\n6 An Admissibility Reading                                                                                   7\n\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-12T20:09:47-03\nModDate:         2026-09-12T20:09:47-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       248487 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260912200947-03'00'\nModDate:         D:20260912200947-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       248487 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

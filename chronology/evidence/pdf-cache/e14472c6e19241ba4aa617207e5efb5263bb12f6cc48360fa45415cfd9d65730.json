@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e14472c6e19241ba4aa617207e5efb5263bb12f6cc48360fa45415cfd9d65730",
+  "size_bytes": 428817,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-12-07T18:32:47-04",
+  "modification_date": null,
+  "raw_creation_date": "D:20261207183247-04'00'",
+  "raw_modification_date": null,
+  "pages": "114",
+  "first_page_text": "       Language Model Construction in SpherePOP\n                  Computation, Learning, and Checked Execution\n\n                                         Flyxion\n                                  Independent Researcher\n                                      December 2026\n\n\n\n\n                                         Abstract\n\n     This textbook develops a trainable language model using SpherePOP, an\n     event-history calculus built on four primitives (Pop, Refuse, Bind, Collapse),\n     as the language in which the model\u2019s computation is constructed, and PyTorch\n     as the engine for tensor arithmetic and differentiation. An application profile\n     layers a dataflow verifier on a kernel that follows the normative specification:\n     a program declares operations and the inadmissibilities that constrain them,\n     the kernel accepts its construction as an append-only history, the verifier\n     confirms that the history binds each operand as declared, and an executor\n     takes operands and refusals from the recorded events. The text proceeds\n     from the kernel and a scalar differentiation engine through a first next-token\n     model and a causal transformer with rotary positions to the inference-memory\n     problem: key-value caching as an observation conditioned on parameter\n     versions, multi-query, grouped-query, and latent attention, and decoupled\n     rotary keys. Later parts treat mixture-of-experts routing with selection-bias\n     balancing, multi-token prediction, and distillation. Every construct is labelled\n     as established, as an application profile, or as proposed. The findings are\n     modest. The baseline transformer, including multi-query and grouped-query\n     forms, agrees with a direct implementation and with an independent module,\n     tampered histories are rejected, and measured cache sizes match closed-form\n     predictions. On a synthetic corpus of exactly known entropy, multi-query\n     and grouped-query attention show no detectable difference from multi-head\n     attention across five seeds, and latent attention is slightly worse. Latent atten-\n     tion, expert routing, and multi-token prediction are direct modules outside\n     the program-level check.\n\n\n\nKeywords: SpherePOP, language models, transformers, automatic differentiation, key-\nvalue caching, latent attention, mixture of experts, replayable execution.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-12-07T18:32:47-04\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           114\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       428817 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20261207183247-04'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           114\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       428817 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

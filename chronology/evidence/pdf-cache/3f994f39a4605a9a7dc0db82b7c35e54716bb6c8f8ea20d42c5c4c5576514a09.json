@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3f994f39a4605a9a7dc0db82b7c35e54716bb6c8f8ea20d42c5c4c5576514a09",
+  "size_bytes": 205691,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-03T13:40:20Z",
+  "modification_date": "2025-12-03T13:40:20Z",
+  "raw_creation_date": "D:20251203134020Z",
+  "raw_modification_date": "D:20251203134020Z",
+  "pages": "6",
+  "first_page_text": "    Visions and Boundaries: Swedenborg, Kant, and the\n                  Modern Crisis of Mind\n                                           Flyxion\n\n                                    December 3, 2025\n\n                                           Abstract\n         This extended essay explores the historical interplay between the visionary world\n     of Emanuel Swedenborg (1688\u20131772) and the critical philosophy of Immanuel Kant\n     (1724\u20131804), examining how their confrontation shaped modern theories of mind, per-\n     ception, and the limits of reason. Swedenborg\u2019s transition from Enlightenment scientist\n     to mystic seer produced a theology of correspondences, apocalyptic revelations, and\n     a detailed phenomenology of visions. Kant\u2019s response\u2014first fascinated, then recoiling\n     through the ironic Dreams of a Spirit-Seer\u2014served as a catalyst for the epistemological\n     boundaries later formalized in the Critique of Pure Reason. The essay connects these\n     eighteenth-century debates to modern research on aphantasia, hyperphantasia, halluci-\n     nations in large language models, and the global metacrisis of sense-making. The result\n     is a unified historical and conceptual analysis of how the tension between unbounded\n     imagination and disciplined reason continues to shape cognitive, philosophical, and\n     technological landscapes today.\n\n\n\n1    Swedenborg: The Scientist Who Became a Seer\nEmanuel Swedenborg\u2019s life divides sharply into two phases: the empirical investigator and\nthe visionary prophet. During his early decades, Swedenborg pursued work recognizable\nas modern scientific research. He studied under Christopher Polhem, Sweden\u2019s leading en-\ngineer, and contributed to designs for canals, mining pumps, and mechanical innovations.\nHis scientific publications included treatises on metallurgy, mineralogy, cosmology, and the\ncirculation of blood.\n    In these early works, Swedenborg sought what he called \u201cthe harmonies of the universe\u201d\u2014\na structural order underlying the diversity of natural phenomena. His anatomical specula-\ntions attempted to locate the \u201cseat of the soul\u201d in the pineal gland and cortical fibers,\nanticipating certain themes in later neuroscience.\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-03T13:40:20Z\nModDate:         2025-12-03T13:40:20Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       205691 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251203134020Z\nModDate:         D:20251203134020Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       205691 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

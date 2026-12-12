@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "87e90f45f13e01620c3be6d5c29b12caab278d8f0674a9c5ad74ab411cf73b88",
+  "size_bytes": 219908,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-10-04T18:47:35-03",
+  "modification_date": "2026-10-04T18:47:35-03",
+  "raw_creation_date": "D:20261004184735-03'00'",
+  "raw_modification_date": "D:20261004184735-03'00'",
+  "pages": "7",
+  "first_page_text": "                                    Privileged Teachers\n          What an Oracle Label Teaches a Selector Under Partial Observation\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                           October 2026\n\n\n                                              Abstract\n      Training a decision module against an oracle that sees the true scene is a standard way\n      to obtain labels when the deployed agent sees only a partial observation. The labels are\n      correct for the oracle. They are not, in general, the labels that identify the best decision\n      for an agent that cannot see what the oracle sees. This essay states the gap precisely. A\n      classifier trained on oracle labels with cross-entropy learns the probability that an option\n      is the oracle\u2019s choice, which ranks options differently from their expected value whenever\n      payoffs are unequal. A regression head trained on the oracle\u2019s best-in-group outcome learns\n      the expected maximum of a group, which exceeds the expected value of the item that will\n      actually be executed by an amount that grows with the within-group spread and the group\n      size and shrinks with the resolution of the within-group chooser. Both effects are computed\n      in closed form for a Gaussian model and illustrated by simulation. A recent active-mapping\n      system that trains its mode selector on ground-truth coverage gains is used as the worked\n      example, because its appendix specifies the targets exactly. The conclusions concern what\n      the targets estimate, not whether the system performs well, which its benchmarks address\n      separately.\n\n\n1    A teacher that sees more than the student\nA standard device for training a policy from partial observations is to build a teacher that sees\nmore: the true map, the true terrain, the true state. The teacher\u2019s actions are then used as\nlabels or targets for a student that receives only what a deployed agent would receive. The\ndevice has produced strong systems, including legged locomotion trained against a teacher with\nprivileged terrain information (Lee et al., 2020), and it has a well-studied failure: the student\ncan be unable to reproduce the teacher because the teacher\u2019s choice depends on information\nthe student lacks, a situation called the imitation gap (Weihs et al., 2021; Warrington et al.,\n2021). Interactive imitation methods that query the expert on states the student visits address\na related mismatch between the data distribution and the deployment distribution (Ross et al.,\n2011).\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-10-04T18:47:35-03\nModDate:         2026-10-04T18:47:35-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       219908 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261004184735-03'00'\nModDate:         D:20261004184735-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       219908 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

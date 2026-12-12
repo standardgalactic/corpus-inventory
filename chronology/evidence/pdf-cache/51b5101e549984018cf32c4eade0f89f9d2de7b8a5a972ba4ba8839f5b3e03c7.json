@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "51b5101e549984018cf32c4eade0f89f9d2de7b8a5a972ba4ba8839f5b3e03c7",
+  "size_bytes": 254428,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-30T16:59:06-03",
+  "modification_date": "2026-09-30T16:59:06-03",
+  "raw_creation_date": "D:20260930165906-03'00'",
+  "raw_modification_date": "D:20260930165906-03'00'",
+  "pages": "8",
+  "first_page_text": "            A Categorical Reading of Scope and Warrant\n                                             Flyxion\n                                     Independent Researcher\n\n                                      30 September 2026\n\n                                            Abstract\n\n     Extension note. This note is an extension of the monograph Adversaria: A Speci\u001c-\n     cation for a Public Claim Graph, not part of it. It gives a dictionary from notions of\n     Chapters 4, 6, 8 and 10 to categorical ones. The region algebra is a poset and, with\n     \u001cnite unions as covers, a site. For a \u001cxed kernel, claims form a presheaf of sets whose\n     restriction maps are the restrictions of Chapter 4; it is separated and not a sheaf. Truth\n     in one model is a subobject of the terminal presheaf, and the additivity theorem of\n     Chapter 4 of the monograph is exactly its sheaf condition. Restrict, Pool and Lift\n     are read as structure maps. The signed gluing criterion is a vanishing condition in\n     H 1 (Gx ; Z/2) at each unit, and the obstruction region is the support of that class. One\n     new result is stated and fully proved: the obstruction region commutes with restriction\n     of a family of identi\u001ccations to a region, so that obstruction-freeness can be checked\n     on any \u001cnite cover of the units. The note claims no universality for any cohomological\n     criterion and no predictive content beyond the dictionary.\n\n\n1    Status and scope\nThe monograph is the single source of de\u001cnitions and proofs for the speci\u001ccation. This note\nadds vocabulary. Everything said here about the monograph is either cited by chapter and\nresult, or is a de\u001cnition made in this note, or is proved in this note. The single new result\nis Theorem 4 in Section 5. The only other statements with proofs given here are one-line\nveri\u001ccations, marked as such.\n\nThe vocabulary is o\u001bered for readers who think in terms of posets, presheaves and sheaves,\nand who may \u001cnd the structure of scopes, restriction and pooling easier to hold in those\nterms. It is not o\u001bered because the speci\u001ccation needs it. Nothing in the protocol or in the\nlabeling of the monograph depends on anything here. Where the dictionary does not \u001ct, the\ntext says so, because the places where it fails to \u001ct are informative.\n\n\n\n\n2    The scope site\nChapter 4 de\u001cnes a unit space \u2126 and the set B(\u2126) of regions, the \u001cnite unions of boxes. It is\na Boolean algebra under inclusion, with meet \u2229, join \u222a, top \u2126, bottom \u2205 and complement\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-30T16:59:06-03\nModDate:         2026-09-30T16:59:06-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       254428 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260930165906-03'00'\nModDate:         D:20260930165906-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       254428 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8c9b114473c3445b80fb22315fa44e954dbe418f261f63aa19b9ce2909ba3d85",
+  "size_bytes": 182059,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-24T06:45:13-04",
+  "modification_date": "2026-11-24T06:45:13-04",
+  "raw_creation_date": "D:20261124064513-04'00'",
+  "raw_modification_date": "D:20261124064513-04'00'",
+  "pages": "19",
+  "first_page_text": "          Computational Dispossession: Resource Utilization,\n   Infrastructural Dependency, and the Erosion of Independent\n                                      Productive Capacity\n                                                Flyxion\n                                         Independent Researcher\n\n                                              November 2026\n\n\n                                                   Abstract\n\n      A recent video essay by the channel Non-Compete argues that rising prices for memory and graph-\n      ics hardware, together with the rapid construction of centralized data centres, should be read as\n      a class phenomenon: an attempt by owners of large-scale infrastructure to withdraw computing\n      capacity from freelancers, gig workers and small businesses and to replace independent ownership\n      with metered access. This essay takes that argument seriously as a structural claim while separating\n      it from the stronger assertion that scarcity is deliberately manufactured. Three results are devel-\n      oped. First, the claim that ownership of a productive instrument confers independence is shown\n      to fail whenever the decisive dependencies of a worker are controlled elsewhere, a point the video\n      makes through the example of ride-hailing drivers and which extends directly to programmers, de-\n      signers and editors. Second, an engineering argument for pooling scarce memory in centralized\n      facilities, which appears in a clip embedded in the video, is shown to be correct about aggregate\n      utilization and silent about autonomy, and a simple formal framework distinguishes utilization,\n      authorization independence, operational availability and dependency as separate quantities that no\n      general theorem relates monotonically. Third, the historical shift from mainframe terminals to\n      personal computers is used to argue that idle, privately held capacity carries option value that uti-\n      lization metrics cannot register, and that the more promising responses are engineering efficiency,\n      cooperative governance of pooled equipment, and preserved portability, rather than individual ab-\n      stention. The essay also identifies a general pattern, the privatization of risk without the decen-\n      tralization of authority, which explains how nominal independence coexists with infrastructural\n      dependency. A further section, drawing on Catherine Liu\u2019s account of the professional managerial\n      class, considers how credentialed administration of access lends moral legitimacy to permission\n      regimes. The argument does not require a conspiracy, and it does not require acceptance of the\n      video\u2019s historiography.\n\n\n\nKeywords: computational autonomy; infrastructural dependency; resource utilization; means of pro-\nduction; platform labour; option value; cooperative computing; professional managerial class.\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-24T06:45:13-04\nModDate:         2026-11-24T06:45:13-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       182059 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261124064513-04'00'\nModDate:         D:20261124064513-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       182059 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

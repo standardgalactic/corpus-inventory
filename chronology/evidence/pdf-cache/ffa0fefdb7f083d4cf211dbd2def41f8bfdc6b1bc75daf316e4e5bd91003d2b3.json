@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ffa0fefdb7f083d4cf211dbd2def41f8bfdc6b1bc75daf316e4e5bd91003d2b3",
+  "size_bytes": 31647,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.2",
+  "creation_date": "2026-10-24T11:59:10-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261024115910-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "                    100\n\n                   10\u22121\n\n                   10\u22122\nPr[Re\u27e8u, v\u27e9 \u2265 a]\n\n\n\n\n                   10\u22123\n\n                   10\u22124\n\n                   10\u22125      n = 16\n                             n = 32\n                   10\u22126\n                             n = 64\n                        \u22127\n                   10\n                             0.1      0.2        0.3         0.4   0.5   0.6\n                                            overlap threshold a\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    2026-10-24T11:59:10-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       388.8 x 208.8 pts\nPage rot:        0\nFile size:       31647 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    D:20261024115910-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       388.8 x 208.8 pts\nPage rot:        0\nFile size:       31647 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

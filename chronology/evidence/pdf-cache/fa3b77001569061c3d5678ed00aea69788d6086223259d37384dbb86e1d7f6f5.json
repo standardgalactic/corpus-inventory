@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fa3b77001569061c3d5678ed00aea69788d6086223259d37384dbb86e1d7f6f5",
+  "size_bytes": 109683,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The Price of Transcendence",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-01T20:31:36-03",
+  "modification_date": "2026-09-01T20:31:36-03",
+  "raw_creation_date": "D:20260901203136-03'00'",
+  "raw_modification_date": "D:20260901203136-03'00'",
+  "pages": "15",
+  "first_page_text": "                     The Price of Transcendence\n           Utopia, Colonial Administration, and Species Death in\n                    Arthur C. Clarke\u2019s Childhood\u2019s End\n\n                                       Flyxion\n                                Independent Researcher\n\n                                      September 2026\n\n\n                                             Abstract\n\n         Arthur C. Clarke\u2019s Childhood\u2019s End (1953) is often described as a narrative of tran-\n     scendence, yet the apparent elevation of humanity into the Overmind coincides with\n     the destruction of human embodiment, culture, reproduction, and individual con-\n     sciousness. This essay argues that the novel cannot be adequately classified as either\n     utopian or dystopian because it distributes value across three mutually incompatible\n     scales: the welfare of existing persons, the historical continuity of human culture,\n     and the evolutionary expansion of cosmic mind. The Overlords achieve the first,\n     suspend the second, and prepare humanity for the third, although they themselves\n     are permanently excluded from it. Their rule is therefore best understood as custodial\n     colonialism: an administration that is benevolent in its immediate effects but absolute\n     in its authority, secretive in its purposes, and terminal in its relation to the governed\n     species. Through delayed revelation, demonic iconography, temporal displacement,\n     and the contrast between Karellen and Jan Rodricks, Clarke converts evolutionary\n     futurity into tragic irony. The novel\u2019s final ambiguity lies in its refusal to establish a\n     common measure by which comfort, freedom, creativity, personhood, and transcen-\n     dence can be ranked. What ends is not merely childhood but the subject capable of\n     valuing maturity.\n\nKeywords: Arthur C. Clarke; science fiction; utopia; posthumanism; colonialism; evolu-\ntion; transcendence; personhood\n\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Price of Transcendence\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-01T20:31:36-03\nModDate:         2026-09-01T20:31:36-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       109683 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Price of Transcendence\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260901203136-03'00'\nModDate:         D:20260901203136-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       109683 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

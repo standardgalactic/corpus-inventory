@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "51c7865d5dfd0850f24c33f2896e8c5fd72e902c92e7899fc14a5b5c7e4227fc",
+  "size_bytes": 25263,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:43-03",
+  "modification_date": "2026-08-29T14:07:43-03",
+  "raw_creation_date": "D:20260829140743-03'00'",
+  "raw_modification_date": "D:20260829140743-03'00'",
+  "pages": "3",
+  "first_page_text": "A Resonant Cavity Is Not a New Category: The Nassikas Thruster\n            and the EmDrive Family Resemblance\n                                                Flyxion\n                                         Independent Researcher\n\n\n\n                                                 Abstract\n         The Nassikas thruster, proposed by John Nassikas and collaborators, claims that a super-\n     conducting resonant electromagnetic cavity can produce net thrust through an asymmetric in-\n     teraction with a magnetic field, framed by its proponents as distinct from and more theoretically\n     grounded than the EmDrive. This paper argues that despite differences in claimed mechanism,\n     the device shares the EmDrive\u2019s core evidentiary weakness, a reported thrust at or near the\n     noise floor of the measuring apparatus, no independent replication under improved isolation,\n     and a theoretical justification that, on close reading, reduces to the same kind of appeal to an\n     asymmetric force within a closed system that momentum conservation forbids regardless of the\n     specific field configuration invoked to produce it.\n\n\n1   Introduction\nThe Nassikas thruster proposes using a superconducting resonant cavity through which a magnetic\nfield is passed, claiming that the interaction between a time-varying magnetic flux and the cavity\u2019s\nsuperconducting boundary produces a net force distinct in origin from the microwave radiation\npressure asymmetry claimed by Shawyer\u2019s original EmDrive, and its proponents have specifically\nframed it as theoretically cleaner and less speculative, appealing to established superconductor\nelectrodynamics rather than the more informally justified microwave cavity mechanics of the original\nEmDrive proposal. Reported thrust measurements remain in the micronewton range, comparable\nto and in some cases smaller than the EmDrive measurements addressed elsewhere in this series.\n\n\n2   The Family Resemblance the Framing Obscures\nWhatever specific electromagnetic interaction is invoked, superconducting boundary condition, mi-\ncrowave radiation pressure gradient, or any other asymmetric field effect, a closed system with\nno propellant expelled and no external force applied cannot experience a net change in its center\nof mass momentum, a consequence of momentum conservation that does not depend on which\ninternal mechanism is proposed to evade it. Reframing the internal mechanism from microwave\ncavity asymmetry to superconducting flux interaction changes the physics being invoked without\nchanging the conservation-law objection that applies regardless, since the objection concerns the\nsystem\u2019s boundary condition, closed, no propellant, no external force, rather than the specific\ninternal process claimed to produce the resulting force.\n\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:43-03\nModDate:         2026-08-29T14:07:43-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       25263 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140743-03'00'\nModDate:         D:20260829140743-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       25263 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

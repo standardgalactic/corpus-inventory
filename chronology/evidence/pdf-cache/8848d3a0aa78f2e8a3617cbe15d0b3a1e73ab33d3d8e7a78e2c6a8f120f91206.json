@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8848d3a0aa78f2e8a3617cbe15d0b3a1e73ab33d3d8e7a78e2c6a8f120f91206",
+  "size_bytes": 147064,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2026-03-24T10:24:12-03",
+  "modification_date": "2026-03-24T10:24:12-03",
+  "raw_creation_date": "D:20260324102412-03'00'",
+  "raw_modification_date": "D:20260324102412-03'00'",
+  "pages": "36",
+  "first_page_text": "         De Architectvra\nIntellectvs Vniversalis Artificialis\n\n\n              Tractatvs lvdicrosvs sed gravis\n                   de machina cogitante\n             ex principiis entropiae, historiae,\n                        et selectionis\n\n\n\n                           \u22c6\u22c6\u22c6\n\n\n                         avctore\n                          Flyxion\n\n\n\n\n                   Anno Domini mmxxvi\n\n\n\n\n      Omnia fluunt. Nihil bis in idem flumen descenditur.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    2026-03-24T10:24:12-03\nModDate:         2026-03-24T10:24:12-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           36\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       147064 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20260324102412-03'00'\nModDate:         D:20260324102412-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           36\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       147064 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

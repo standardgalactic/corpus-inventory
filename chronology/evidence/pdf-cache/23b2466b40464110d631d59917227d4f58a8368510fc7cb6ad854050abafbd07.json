@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "23b2466b40464110d631d59917227d4f58a8368510fc7cb6ad854050abafbd07",
+  "size_bytes": 150806,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-30T17:07:17-03",
+  "modification_date": "2026-09-30T17:07:17-03",
+  "raw_creation_date": "D:20260930170717-03'00'",
+  "raw_modification_date": "D:20260930170717-03'00'",
+  "pages": "8",
+  "first_page_text": "                      Reader's Guide to a Claim Page\n\n\n\n                                            Flyxion\n                                    Independent Researcher\n\n\n\n                                     30 September 2026\n\n\n                                           Abstract\n     A claim page in the system described by the monographAdversaria: A Speci\u001ccation\n     for a Public Claim Graph is meant to be read by people who have never seen the\n     mathematics behind it. This guide explains, in plain language, the four ideas a reader\n     needs: the claim, its scope, the objections to it, and its status. It works through one\n     annotated drawing of a claim page, built around an invented claim about roof coverings,\n     and it explains why the page shows a row of separate facts in place of a single score.\n     The page is a drawing made for this guide and not a screenshot.      No real interface\n     is described, no reader was tested, and nothing here shows that readers will \u001cnd the\n     layout easier than another. The formal statements behind the page are proved in the\n     monograph; the guide states them in words.\n\n\n\n\n1    Who this guide is for\nMost people who meet a disputed question online meet it as a page of prose, or as a single\n\u001cgure beside a name. A claim page is a third thing. It is a place where one claim, the region\nit is asserted over, the evidence o\u001bered, the challenges raised and the present state of play\nare laid out together, so that a reader can see where the claim stands and where it does not.\n\nThis guide is for a reader who arrives at such a page for the \u001crst time.          It assumes no\nmathematics and no vocabulary.      It introduces seven words, all of them in ordinary use:\nclaim, scope, grounds, warrant, objection, reply and status.        Each gets a plain-language\nversion \u001crst and a precise one second. After that comes a drawing of a page with its parts\nnumbered, a short routine for reading it, and a list of things the page does not tell you.\n\nA caution belongs at the start. The page in the drawing is invented, and so is its subject.\nNothing in it reports a \u001cnding about roofs or about anything else. The drawing is a teaching\ndevice. A real page may arrange the same facts di\u001berently.\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-30T17:07:17-03\nModDate:         2026-09-30T17:07:17-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       150806 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260930170717-03'00'\nModDate:         D:20260930170717-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       150806 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

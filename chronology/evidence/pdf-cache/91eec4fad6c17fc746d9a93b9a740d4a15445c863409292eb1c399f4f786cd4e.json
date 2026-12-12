@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "91eec4fad6c17fc746d9a93b9a740d4a15445c863409292eb1c399f4f786cd4e",
+  "size_bytes": 122718,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-11T15:28:19-04",
+  "modification_date": "2025-12-11T15:28:19-04",
+  "raw_creation_date": "D:20251211152819-04'00'",
+  "raw_modification_date": "D:20251211152819-04'00'",
+  "pages": "14",
+  "first_page_text": "      Abstraction as Reduction: Philosophical Version\n\n\n                                    December 11, 2025\n\n\n1    Introduction\nAbstraction is often described as a movement away from particularity, a lifting of the con-\ncrete into some more general mode of comprehension. Yet this gesture has always carried\nwith it a structural ambiguity: whether abstraction adds a layer of ideality or removes a\nlayer of complexity. In the present treatment, abstraction will be understood not as an as-\ncent but as a reduction\u2014a contraction of informational detail that nevertheless retains the\noperative structure needed for inference, predication, and semantic continuity. The thesis of\nthe manuscript is that abstraction, so construed, can be captured through a precise logical\nmechanism grounded in type-theoretic predication, Carnap\u2019s property\u2013object interchange,\nand a meta-theorem exhibiting reduction as the invariant form of nominalisation.\n    The guiding intuition is simple: whenever we claim that an individual instantiates a\nproperty, we may equivalently claim that the property itself is a kind of reified object whose\nexistence is certified by that instantiation. That \u201cSocrates is wise\u201d and \u201cWisdom is instanti-\nated by Socrates\u201d express the same informational content signals the reversible relationship\nbetween a predicate and the event of its application. Abstraction, in this account, is a\ndisciplined suppression of syntactic asymmetry: the predicate and the instance enter a sym-\nmetrical relation once the correct formal transformation is applied. This symmetry is what\nmotivates the reductionist interpretation.\n    This introductory section situates the problem of abstraction within the broader logical\nframework. Later sections will refine this conceptual core, beginning with the structure of\npredication, advancing through Carnap\u2019s hat operator, and culminating in a formal theorem\ncharacterising abstraction as the unique minimal reduction compatible with the semantics of\ninstantiation. Corollaries then illustrate how this reduction interacts with fixed-point phe-\nnomena, semantic flow, and the invariants that emerge when properties are treated as reified\noperators. The geometric and transcendental interpretations that conclude the manuscript\nserve not as embellishments but as clarifications, showing that abstraction-as-reduction is\nthe structural basis underlying these broader conceptual dynamics.\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-11T15:28:19-04\nModDate:         2025-12-11T15:28:19-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       122718 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251211152819-04'00'\nModDate:         D:20251211152819-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       122718 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

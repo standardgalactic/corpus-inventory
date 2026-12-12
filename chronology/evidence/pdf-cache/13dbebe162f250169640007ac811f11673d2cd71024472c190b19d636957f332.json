@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "13dbebe162f250169640007ac811f11673d2cd71024472c190b19d636957f332",
+  "size_bytes": 45917,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)",
+  "creation_date": "2024-06-17T09:43:36-03",
+  "modification_date": "2024-06-17T05:44:31-07",
+  "raw_creation_date": "D:20240617094336-03'00'",
+  "raw_modification_date": "D:20240617054431-07'00'",
+  "pages": "2",
+  "first_page_text": "Though I speak with the\ntongues of men and angels...\nI was wondering the other day,\nwhy on earth can't you upload\nmp3s to YouTube?\nIt's probably for the same\nreason that I have to keep my\nscreen on in order to listen to\nYouTube.\nThey want you to pay someone.\nA mp3 clearly is way smaller\nthan a video so they are\nwanting you to \"associate\"\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    2024-06-17T09:43:36-03\nModDate:         2024-06-17T05:44:31-07\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       45917 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    D:20240617094336-03'00'\nModDate:         D:20240617054431-07'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       45917 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

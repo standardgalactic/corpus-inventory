@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8c0eb9c34a89785b7797683495211cecd85ab4a9aca7d602a07fbfdf25466293",
+  "size_bytes": 1158428,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Representational Simplicity",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-01T16:26:06-03",
+  "modification_date": "2026-09-01T16:26:06-03",
+  "raw_creation_date": "D:20260901162606-03'00'",
+  "raw_modification_date": "D:20260901162606-03'00'",
+  "pages": "264",
+  "first_page_text": "                             Representational Simplicity\nSufficient Projection, Obstruction-Sensitive Routing, and Repair Under Finite Attention\n\n\n                                                      Flyxion\n                                             Independent Researcher\n\n\n                                                   August 2026\n\n                                                       Abstract\n\n        This treatise develops a mathematical architecture for many-to-one intellectual communi-\n    cation under finite recipient attention. The central problem is not merely to rank incoming\n    messages, retrieve related documents, or suppress repetition. It is to transform a heterogeneous\n    submission into a representation that preserves every distinction required by authorized down-\n    stream decisions, to assemble that representation with participant-specific, archive-specific, and\n    recipient-specific context, to detect when the resulting local structures fail to form a coherent\n    global state, and to allocate scarce human attention without making unfamiliarity itself a reason\n    for suppression.\n        The proposed architecture integrates three previously distinct frameworks, building on\n    earlier interface and protocol designs for structuring many-to-one and small-group conversation\n    [1, 2, 3, 8]. The Attention Compiler supplies the institutional and conversational problem:\n    many participants submit questions, objections, conjectures, evidence, corrections, and partially\n    formed ideas toward a recipient whose attention budget is finite. CLIO supplies a theory\n    of admissibility-relative projection: a submission may be compressed only through a quotient\n    sufficient for the full class of routing, explanation, testing, escalation, audit, and appeal operations\n    the institution authorizes. HYDRA supplies a theory of structured assembly: the projected\n    submission, participant-state estimate, prerequisite graph, archive neighborhood, provenance\n    record, recipient model, and ambient relevance fields must glue into a coherent routing state\n    before any disposition is treated as warranted.\n        The resulting system is formalized as a context-indexed composite\n\n                 A(xi | r, t) = D[H (colimCir Air (qcir (xi ), Kr , \u03b8i , G, Mi,0:j ) ; \u03a6t , vt , St )] ,\n\n    where qcir is a CLIO projection indexed by participant, recipient, archive, and time; colimCir Air is\n    a HYDRA gluing of locally defined conversational structures; H is a transition operator governed\n    by relevance, memory, and RSVP field semantics; and D returns an authorized disposition such\n    as answer, clarification, prerequisite instruction, adversarial test, escalation, random audit, or\n    appeal review.\n        Two principal failure classes are derived. Projection collapse occurs when the quotient\n    identifies submissions that require different authorized dispositions. Gluing obstruction occurs\n    when locally coherent archive, participant, prerequisite, and recipient states cannot be assembled\n    under the declared compatibility maps. These failures are shown to require different forms of\n    repair. Projection collapse may require restoration of a discarded distinction or expansion of the\n    quotient space. Gluing obstruction requires revision of compatibility maps, contextual indexing,\n\n\n\n                                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Representational Simplicity\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-01T16:26:06-03\nModDate:         2026-09-01T16:26:06-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           264\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1158428 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Representational Simplicity\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260901162606-03'00'\nModDate:         D:20260901162606-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           264\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1158428 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

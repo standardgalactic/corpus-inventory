@@ -1,0 +1,11 @@
+{
+  "version": "authorial-registry-v3",
+  "previously_admitted": 1508,
+  "supplementary_admitted": 124,
+  "combined_population": 1632,
+  "supplementary_pdf_candidates": 119,
+  "previous_registry_sha256": "da152fb0fad00bd6485ed7016c98cedff9164ea0f551dfb0e5d00b7b74af828b",
+  "candidate_inventory_sha256": "a26fa2f5c8c37c8eec1e5198e386b4fb1c8a2785e41d78edcfac0efe93344839",
+  "source_inventory_sha256": "62c7afcbf833cf25a2ff2a61533761c57278ae70d247371f1deb51450123ac62",
+  "admission_basis": "explicit_authorial_attestation"
+}

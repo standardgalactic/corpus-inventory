@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ced7c9bcbb6d4adb1c332646a1ff0d3472009142cbbed9a52e4626e2985d192a",
+  "size_bytes": 190151,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-19T08:06:21-03",
+  "modification_date": "2026-10-19T08:06:21-03",
+  "raw_creation_date": "D:20261019080621-03'00'",
+  "raw_modification_date": "D:20261019080621-03'00'",
+  "pages": "20",
+  "first_page_text": "           Consistency Without Contribution:\n       Fees, Selection, and the Accounting of Work\n\n                                       Flyxion\n                                Independent Researcher\n\n                                       October 2026\n\n\n                                           Abstract\n\nA distributed ledger enforces consistency with a recorded history, and consistency is a\ndifferent property from usefulness. This essay separates three tests that discussions of\ncryptocurrency routinely run together: a test of cash conservation, a test of productive\nbenefit, and a test of responsibility after an operator exits. Productivity is defined as the net\nreduction in the resource cost of delivering a bundle of needs at a stated level of assurance,\nmeasured against the cheapest accessible alternative that does not use the system and\ncounting costs over every party affected. Three conditional results are then proved. First,\nfor a specified group of participants and a specified cash pool, the aggregate net cash\nposition of the group, counting recoverable balances, equals minus the costs it pays to\noutsiders, so internal transfers cannot create a cash surplus; this is a statement about cash,\nand it says nothing by itself about trading profit, social waste, or who wins. Second, price\ninformation has no value to a decision problem when the state that matters is independent\nof the price, and it has value only if it changes the choice, so whether a market\u2019s prices\nare useless to everyone depends on a closure condition that has to be argued case by\ncase. Third, selection among admissible states is neutral with respect to productivity\nwhen fitness and productivity are statistically independent under the reference measure,\nand is negative when the two depend on expenditure in opposite monotone directions.\nPublished evidence on retail losses, wash trading, mining energy and electronic waste is\nused to ask where the premises hold. The argument is conditional: the energy objection\ndepends on the consensus mechanism and not on the ledger, and the claims that survive\nthat concession concern closure and the accounting of costs. Four cases from a recent\ndocumentary and from court reporting are examined, and a final section develops what\nsurvives the exit of an operator, including the observation that portfolio diversification lets\ninvestors tolerate failures whose costs remain concentrated on the people who depend on\nindividual ventures.\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-19T08:06:21-03\nModDate:         2026-10-19T08:06:21-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       190151 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261019080621-03'00'\nModDate:         D:20261019080621-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       190151 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

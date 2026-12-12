@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "91f5331c12bfb795faeb9c285d8e81cedabf63b44d2df396c9ac18f73ee01943",
+  "size_bytes": 18461794,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The Line",
+  "author": "James Boyle",
+  "subject": null,
+  "creator": "Adobe InDesign CS6 (Windows)",
+  "producer": "Adobe PDF Library 10.0.1; modified using iTextSharp 4.1.6 by 1T3XT",
+  "creation_date": "2024-07-26T10:42:12+08",
+  "modification_date": "2025-06-20T15:30:49Z",
+  "raw_creation_date": "D:20240726104212+08'00'",
+  "raw_modification_date": "D:20250620153049+00'00'",
+  "pages": "336",
+  "first_page_text": "Downloaded from http://direct.mit.edu/books/book-pdf/2475996/book_9780262379670.pdf by guest on 20 June 2025\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Line\nAuthor:          James Boyle\nCreator:         Adobe InDesign CS6 (Windows)\nProducer:        Adobe PDF Library 10.0.1; modified using iTextSharp 4.1.6 by 1T3XT\nCreationDate:    2024-07-26T10:42:12+08\nModDate:         2025-06-20T15:30:49Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           336\nEncrypted:       no\nPage size:       432 x 648 pts\nPage rot:        0\nFile size:       18461794 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Line\nAuthor:          James Boyle\nCreator:         Adobe InDesign CS6 (Windows)\nProducer:        Adobe PDF Library 10.0.1; modified using iTextSharp 4.1.6 by 1T3XT\nCreationDate:    D:20240726104212+08'00'\nModDate:         D:20250620153049+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           336\nEncrypted:       no\nPage size:       432 x 648 pts\nPage rot:        0\nFile size:       18461794 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

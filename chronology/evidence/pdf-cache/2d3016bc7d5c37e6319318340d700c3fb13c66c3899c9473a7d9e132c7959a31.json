@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2d3016bc7d5c37e6319318340d700c3fb13c66c3899c9473a7d9e132c7959a31",
+  "size_bytes": 260360,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-25T16:27:39-03",
+  "modification_date": "2026-09-25T16:27:39-03",
+  "raw_creation_date": "D:20260925162739-03'00'",
+  "raw_modification_date": "D:20260925162739-03'00'",
+  "pages": "19",
+  "first_page_text": "                             Continuable Suitability\n            Output, Persistence, and Acquisition in the Attribution of Capacity\n\n                                                Flyxion\n                                        Independent Researcher\n\n                                           September 2026\n\n\n                                               Abstract\n          A favorable state, a correct output, or a momentary conjunction of conditions does not by\n      itself establish that a system possesses the capacity attributed to it. This essay argues that\n      a capacity term applies only when the mechanism producing a result remains valid across\n      the inputs, perturbations, and durations that the term implicitly claims. The condition\n      is called continuable suitability. Three cases develop it. A quantum device that prepares\n      one Gibbs state is not thereby a thermalizer; a recent information-theoretic proof of the\n      Planckian bound obtains its universality only by requiring one fixed process to succeed across\n      a neighborhood of Hamiltonians. A Hadean environment briefly compatible with biomolecules\n      is not thereby an environment for cumulative prebiotic development; what matters is volume\n      that is never subsequently sterilized. A buoy reached by wave energy is not thereby an\n      absorber; a graded array achieves broadband capture through an ordered, multiply scattering\n      conversion path. From these cases the essay builds a capacity tuple whose components the\n      cases exercise in turn, separates robustness from the warrant for a capacity term, and states\n      an evidential criterion for loss channels. A climate\u2013carbon regime study extends the account\n      to the perturbation class. For historical systems, continuability is often demonstrable only\n      retrospectively.\n\n\n1     The Favorable Instant\nConsider four capacity claims that sound reasonable on first hearing. A machine produced the\ncorrect thermal state, so it thermalizes. A region of early crust could preserve RNA, so it could\nsupport an RNA world. Wave energy reached an energy converter, so that energy was available\nfor collection. A biosphere survived a climatic fluctuation of some magnitude, so fluctuations of\nthat magnitude are tolerable.\n    Each inference moves from an observed or modeled conjunction to a dispositional claim.\nWhat has been shown is that a result occurred, or could occur, under one arrangement. What is\nbeing asserted is that the system can reliably produce, preserve, or exploit that result across\nsome class of conditions. The gap between the two is usually silent, because ordinary capacity\nwords carry their scope implicitly.\n\n1.1   State predicates and capacity predicates\nA state predicate describes what holds at an instant:\n\n                                              S(x, t) = 1.                                             (1)\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-25T16:27:39-03\nModDate:         2026-09-25T16:27:39-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       260360 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260925162739-03'00'\nModDate:         D:20260925162739-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       260360 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

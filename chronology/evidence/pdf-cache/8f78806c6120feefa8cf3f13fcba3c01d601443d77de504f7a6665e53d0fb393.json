@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8f78806c6120feefa8cf3f13fcba3c01d601443d77de504f7a6665e53d0fb393",
+  "size_bytes": 963111,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Programming in C",
+  "author": "Pankaj Gill",
+  "subject": "Handbook of C Language",
+  "creator": "Acrobat PDFMaker 10.1 for Word",
+  "producer": "Adobe PDF Library 10.0",
+  "creation_date": "2012-06-29T12:44:09+05:30",
+  "modification_date": "2012-06-29T12:54:01+05:30",
+  "raw_creation_date": "D:20120629124409+05'30'",
+  "raw_modification_date": "D:20120629125401+05'30'",
+  "pages": "167",
+  "first_page_text": "Programming\nin                                   C\n     Handbook | \u00a9 Pankaj Gill 2012\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Programming in C\nSubject:         Handbook of C Language\nKeywords:        C; C Language; Study Notes of C; Programming in C; Programming; Handbook of C; Ebook of C; Ebook; Handbook; Study Notes\nAuthor:          Pankaj Gill\nCreator:         Acrobat PDFMaker 10.1 for Word\nProducer:        Adobe PDF Library 10.0\nCreationDate:    2012-06-29T12:44:09+05:30\nModDate:         2012-06-29T12:54:01+05:30\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           167\nEncrypted:       yes (print:yes copy:yes change:no addNotes:no algorithm:AES)\nPage size:       595.32 x 841.92 pts (A4)\nPage rot:        0\nFile size:       963111 bytes\nOptimized:       yes\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Programming in C\nSubject:         Handbook of C Language\nKeywords:        C; C Language; Study Notes of C; Programming in C; Programming; Handbook of C; Ebook of C; Ebook; Handbook; Study Notes\nAuthor:          Pankaj Gill\nCreator:         Acrobat PDFMaker 10.1 for Word\nProducer:        Adobe PDF Library 10.0\nCreationDate:    D:20120629124409+05'30'\nModDate:         D:20120629125401+05'30'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           167\nEncrypted:       yes (print:yes copy:yes change:no addNotes:no algorithm:AES)\nPage size:       595.32 x 841.92 pts (A4)\nPage rot:        0\nFile size:       963111 bytes\nOptimized:       yes\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

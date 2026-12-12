@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "91874ed364869f0722c0f3f12de0f2de8a6fda2f8c05e907af3ceb56d33c7120",
+  "size_bytes": 166886,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Correction Log for Self-Report and the Underdetermination of Mechanism",
+  "author": null,
+  "subject": null,
+  "creator": "Chromium",
+  "producer": "Skia/PDF m153",
+  "creation_date": "2026-11-03T11:39:01Z",
+  "modification_date": "2026-11-03T11:39:01Z",
+  "raw_creation_date": "D:20261103113901+00'00'",
+  "raw_modification_date": "D:20261103113901+00'00'",
+  "pages": "10",
+  "first_page_text": "Correction Log for Self-Report and the Underdetermination of Mechanism\n\n\n\n\n  Correction Log for Self-Report and the\n  Underdetermination of Mechanism\n    Nov 3, 2026\n\n  This log records the corrections made to the essay from the first draft to the current 18-\n  page version, grouped by what prompted them. The essay argues that language model\n  reports of internal states underdetermine the mechanism that produces them. It draws\n  on Lindsey (2025), Singh, Linzen, and Ravfogel (2026), Macar et al. (2026), and Lederman\n  and Mahowald (2026).\n\n  Corrections came from two places: checking the sources, including the full text of Singh\n  et al., and successive rounds of review comments pasted into the conversation. The four\n  sections below cover source checks, main-text changes by section, appendix changes,\n  and review suggestions that were declined. A last section lists what remains unverified.\n\n\n  Corrections from checking the sources\n  Reading the full text of Singh et al. (version 2, COLM 2026) and searching for Macar et al.,\n  Lederman and Mahowald, and Lindsey changed the essay in eleven places.\n\n\n     Topic                                      First draft                    Correction\n\n     Singh et al. on                            Said they argue behavioral     The final version says task\n     behavioral evidence                        evidence alone is inherently   performance alone cannot\n                                                insufficient, taken from the   satisfy the second-order\n                                                first version's abstract       condition; it needs designs with\n                                                                               divergent predictions and,\n                                                                               ultimately, converging\n                                                                               mechanistic evidence. The essay\n                                                                               now says its standard is\n                                                                               compatible with that\n\n     Source specificity                         Placed as a middle rung of a   The paper's fourth footnote says\n                                                ladder of inferences           specificity is neither necessary\n                                                                               nor sufficient for second-order\n                                                                               representation. The essay now\n                                                                               treats it as an orthogonal\n                                                                               diagnostic\n\n\n\n\n                                                                                                           Page 1 of 10\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Correction Log for Self-Report and the Underdetermination of Mechanism\nCreator:         Chromium\nProducer:        Skia/PDF m153\nCreationDate:    2026-11-03T11:39:01Z\nModDate:         2026-11-03T11:39:01Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       166886 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Correction Log for Self-Report and the Underdetermination of Mechanism\nCreator:         Chromium\nProducer:        Skia/PDF m153\nCreationDate:    D:20261103113901+00'00'\nModDate:         D:20261103113901+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       166886 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

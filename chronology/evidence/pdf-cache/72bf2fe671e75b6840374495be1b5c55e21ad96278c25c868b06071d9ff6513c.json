@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "72bf2fe671e75b6840374495be1b5c55e21ad96278c25c868b06071d9ff6513c",
+  "size_bytes": 338408,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-21T19:06:27-03",
+  "modification_date": "2026-10-21T19:06:27-03",
+  "raw_creation_date": "D:20261021190627-03'00'",
+  "raw_modification_date": "D:20261021190627-03'00'",
+  "pages": "42",
+  "first_page_text": "                                       Entropy\u2019s Edge\n A Specification for a Game of Organized Structure, Costly Time, Nested Boundaries,\n                              and Delayed Consequence\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                            October 2026\n\n\n                                               Abstract\n     Entropy\u2019s Edge is a space strategy and space-flight game whose central problem is main-\n     taining organized structure against the processes that dissipate it. The world is a simulated\n     environment of three interacting fields, a scalar constraint density, a directional flow, and\n     an entropy density, and the calendar is a resource, every boundary is a potential trigger,\n     and nothing a player does to another player is visible until its consequences have had time\n     to arrive. This document specifies the field substrate, the game\u2019s time model, its world of\n     nested scopes, the strategic layer of stars, corridors, fleets, factions and victory conditions,\n     the visual direction, the control scheme, the global reset and its inoculations, the blink\n     mechanism and its automated tiers, the placement and defusal of core triggers, the minefield\n     economy, the guide bot that doubles as tutorial and screensaver, the multiplayer rules that\n     follow from isolation across interstellar distances, and the status of the existing prototypes\n     together with the gap that remains between them and the design. The design began as a\n     response to a defect in ordinary social platforms, where a date attached to a post or a page\n     is a free-form field that readers nevertheless treat as evidence. The game takes the opposite\n     position: a date is a coordinate in a recorded tree of choices, every movement along the\n     date axis has a price, and what one player learns about another is always an effect and\n     never a claim. The document also states the rules by which events cross between the branch\n     histories of different players, separates the several protections against a global reset, fixes\n     the eligibility and propagation rules for core triggers, and records, with a status label for\n     each, which parts of the design are recorded decisions, which are proposals made here, and\n     which describe verified code.\n\n\nContents\n1 Motivation and Design Stance                                                                          5\n  1.1 A second motivation: ecological proxies and collective selection . . . . . . . . .                5\n  1.2 Conventions for status . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            6\n\n2 The Time Model                                                                                        6\n  2.1 The calendar and its endpoints . . . . . . . . . . . . . . . . . . . . . . . . . . .              6\n  2.2 The tree of choices . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           7\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-21T19:06:27-03\nModDate:         2026-10-21T19:06:27-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           42\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       338408 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261021190627-03'00'\nModDate:         D:20261021190627-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           42\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       338408 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

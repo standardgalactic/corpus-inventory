@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f5d534e3efe419f46293e0d25c2625d99f51891be090277861967bf7925ce33e",
+  "size_bytes": 40303,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2026.09.01:1013",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-09-01T10:13:27Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260901101327-00'00'",
+  "raw_modification_date": null,
+  "pages": "15",
+  "first_page_text": "            SPROLL 00\n\n             A Difference\n\n\n\n\n           The Sproll Curriculum\nCycle I: Pops \u2014 Things, Differences, and Counting\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2026.09.01:1013\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-09-01T10:13:27Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       40303 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2026.09.01:1013\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20260901101327-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       40303 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

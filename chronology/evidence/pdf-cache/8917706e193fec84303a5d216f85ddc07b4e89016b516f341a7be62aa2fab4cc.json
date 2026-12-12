@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8917706e193fec84303a5d216f85ddc07b4e89016b516f341a7be62aa2fab4cc",
+  "size_bytes": 214824,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-04T20:27:35-04",
+  "modification_date": "2026-11-04T20:27:35-04",
+  "raw_creation_date": "D:20261104202735-04'00'",
+  "raw_modification_date": "D:20261104202735-04'00'",
+  "pages": "18",
+  "first_page_text": "Magnificent Monotony and the Non-Player Character:\n Swotting, Grinding, and the Supervision of Purpose\n                                     Flyxion\n                              Independent Researcher\n\n                                   November 2026\n\n\n                                       Abstract\nA passage in the posthumous notes collected as The Will to Power names the classical\nphilologist as the educator par excellence, on the ground that his work offers the best\npattern of magnificent monotony in action and that under his banner the young learn\nto swot. The passage describes in the vocabulary of nineteenth-century schooling what\ncontemporary players call grinding: the repeated performance of a low-reward task for\nthe sake of a later capacity. This essay develops the resemblance into an argument.\nIt holds that Nietzsche\u2019s observation that nothing is more rare than a personal act\nis best read as a claim about the relation of an agent to its purposes and not about\nbehavioral richness, that the figure of the non-player character captures this relation\nmore exactly than the figure of the unconscious automaton, and that the relation cannot\nbe read from the routine itself. It offers a modular account of why such regimens\npersist: repetition reduces the deliberative cost of routine operations, which can free\nhigher-order judgment or leave it subordinated to the routine, so that automaticity and\nautonomy are not opposites. It relates the criterion to Nietzsche\u2019s rejection of requital,\narguing that a system of equivalence presupposes interchangeable role-occupants and\nthat responsiveness permits contributions a role\u2019s specification cannot fully capture,\nwithout treating uniqueness as a condition of autonomy. The essay separates three\nachievements that are easily run together, originating a purpose, endorsing it, and\nremaining able to revise it, and argues that the third is the one that matters. It\nproposes responsiveness as the working criterion, defined operationally as sensitivity\nto relevant changes in evidence, consequences, and available alternatives, where the\nresponse may be persistence, modification, or abandonment. It then separates the\nquestion of authorship from the question of what an activity does in the world, since\nan independently chosen activity may destroy what an assigned one preserves.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-04T20:27:35-04\nModDate:         2026-11-04T20:27:35-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       214824 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261104202735-04'00'\nModDate:         D:20261104202735-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       214824 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

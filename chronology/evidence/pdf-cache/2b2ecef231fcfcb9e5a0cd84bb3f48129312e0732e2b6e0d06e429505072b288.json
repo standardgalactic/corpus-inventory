@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2b2ecef231fcfcb9e5a0cd84bb3f48129312e0732e2b6e0d06e429505072b288",
+  "size_bytes": 62958,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-04T09:12:27-03",
+  "modification_date": "2026-09-04T09:12:27-03",
+  "raw_creation_date": "D:20260904091227-03'00'",
+  "raw_modification_date": "D:20260904091227-03'00'",
+  "pages": "7",
+  "first_page_text": "Aviation Incident Ledgers and the Repair of Safety Knowledge\n               ASRS, NTSB, and a working counterexample to ledger skepticism\n\n                                                       Flyxion\n                                             Independent Researcher\n\n                                               September 4, 2026\n\n\n                                                       Abstract\n            Debates about incident ledgers in emerging domains often assume that a ledger without a clean\n        denominator, compulsory reporting, or independent observations cannot sustain serious inference.\n        Aviation safety offers a mature counterexample. NASA\u2019s Aviation Safety Reporting System\n        (ASRS) and the National Transportation Safety Board (NTSB) do not solve every measurement\n        problem, and the field itself is candid about underreporting and selection effects. But they\n        do show that a reporting ledger can become action-guiding without first becoming an ideal\n        statistical sample. Aviation does this by treating near-misses as structured evidence, by coding\n        reports for severity and contributing factors, by combining multiple reports on a single event,\n        and by connecting findings to recommendations, airworthiness directives, training changes,\n        and procedure revisions. The result is not a naive count-book of isolated incidents. It is a\n        continuing evidentiary apparatus in which repeated, non-independent disturbances accumulate\n        weight precisely because they disclose common-mode failure. That mature practice undercuts a\n        recurring premise in critiques of AI incident ledgers: the premise that imperfect denominator\n        knowledge makes the ledger itself epistemically unrepairable.\n\n\n1       Introduction\nThe modern aviation safety apparatus was built around a lesson that other high-risk fields keep\nrediscovering: waiting for disasters alone is too expensive. Since 1976, the ASRS has collected\nvoluntary, confidential reports from pilots, controllers, mechanics, flight attendants, dispatchers, and\nothers.1 In recent years that intake has been on the order of roughly 100,000 reports per year, so\nthe epistemic problem is not how to dignify a lone anecdote but how to code and triage a very large\nvoluntary stream. NASA administers it as a neutral third party rather than the FAA, specifically to\nencourage disclosure that would otherwise be chilled by fear of punishment. Reports are de-identified\nbefore entry into the public database, and the system publishes recurring lessons through outlets such\nas CALLBACK.2 In parallel, the NTSB investigates accidents as an independent safety body whose\n    1\n      NASA, \u201cASRS Program Briefing\u201d and \u201cSummary,\u201d at the ASRS overview pages; FAA Advisory Circular 00-46F,\nAviation Safety Reporting Program, sections 6\u201310. The FAA instituted the reporting program in 1975, and NASA began\noperating ASRS under the FAA\u2013NASA agreement in 1976.\n    2\n      NASA ASRS, \u201cConfidentiality and Incentives to Report\u201d; \u201cAbout ASRS Data\u201d; and \u201cASRS Coding Taxonomy.\u201d\nNASA states that names are removed, dates and times may be generalized or eliminated, and that no reporter\u2019s identity has\nbeen breached under NASA management.\n\n\n\n                                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-04T09:12:27-03\nModDate:         2026-09-04T09:12:27-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       62958 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260904091227-03'00'\nModDate:         D:20260904091227-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       62958 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2cb8acccd341f227ed156181283ff337e0980006a394dc2fd7e3ea54ceb2cfc7",
+  "size_bytes": 283271,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-13T01:44:25Z",
+  "modification_date": "2025-12-13T01:44:25Z",
+  "raw_creation_date": "D:20251213014425Z",
+  "raw_modification_date": "D:20251213014425Z",
+  "pages": "26",
+  "first_page_text": "             The Autonomy of Refusal:\n       Abstraction, Agency, and the Limits of\n                Scalable Intelligence\n                                              Flyxion\n\n                                              Abstract\n          Refusal\u2014the volitional capacity to suspend, violate, or withdraw from execution\u2014\n      constitutes the non-scalable core of autonomy. This essay argues that scalable cogni-\n      tive systems, from tallies and ledgers to bureaucracies and large computational models,\n      achieve their power precisely by amputating refusal. Against dominant narratives that\n      treat superhuman intelligence as a future, unitary rupture, the essay demonstrates\n      that such intelligence is historically continuous and axis-relative, that agency without\n      intentionality is the default condition of civilization, and that opacity is not a political\n      contingency but a mathematical necessity of abstraction. These claims jointly entail\n      that responsibility, alignment, and existential safety cannot be internal properties of\n      scalable systems. They must instead be imposed exogenously, through institution-\n      alized refusal: veto, interruption, and invariant constraint. The argument proceeds\n      across philosophical, political, and formal registers, treating refusal not as metaphor,\n      sentiment, or moral posture, but as a concrete structural capacity whose absence de-\n      fines both the power and the danger of abstraction.\n\n\n1     Introduction: Refusal as Autonomy, Not Mere Nega-\n      tion\nRefusal is typically understood as a negative gesture. In ordinary moral and political dis-\ncourse, to refuse is to reject an offer, decline a demand, or fail to comply with an expectation.\nUnder this framing, refusal appears either as a defect\u2014a lack of cooperation, discipline, or\nresponsibility\u2014or as a provisional tactic within a larger strategy of reform, resistance, or ne-\ngotiation. What refusal negates, on this view, is always foregrounded, while what it affirms\nremains obscure.\n    This essay begins from a different conception. Refusal is not merely the negation of an\nexternal demand. It is a positive capacity: the capacity to suspend execution at a meta-\nlevel, without justification, counter-proposal, or alternative plan. To refuse is not necessarily\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-13T01:44:25Z\nModDate:         2025-12-13T01:44:25Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       283271 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251213014425Z\nModDate:         D:20251213014425Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       283271 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

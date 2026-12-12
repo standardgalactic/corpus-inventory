@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "aaf9aa18a2bc09bbdfbbf3ee3c17e8fcb0e72ece32489512318522f81d79462b",
+  "size_bytes": 407620,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-23T09:33:46-04",
+  "modification_date": "2026-11-23T09:33:46-04",
+  "raw_creation_date": "D:20261123093346-04'00'",
+  "raw_modification_date": "D:20261123093346-04'00'",
+  "pages": "25",
+  "first_page_text": "       Conditional Optimality under Scalar Objectives:\n Expected Value, Candidate Sets, and Institutional Thresholds\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                          November 2026\n\n\n\n\n                                              Abstract\n\n     Effective altruism ranks interventions by estimated good per unit of resource and recommends\n     the highest-ranked option. This essay examines the formal structure of that procedure and\n     separates four kinds of difficulty that discussions often run together: inconsistency, invalid\n     inference, underdetermination of inputs by evidence, and disagreement over ethical axioms.\n     Only the middle two are treated as mathematical results, and the assumptions each requires\n     are stated. Eight lines of argument are developed, supported by nineteen formal results:\n     sixteen propositions, one theorem, and two corollaries. First, with unbounded benefits and\n     any positive probability admissible, an additive expected-value rule lets a large enough\n     hypothetical benefit outweigh any finite certain harm. Second, a sum of individual welfare\n     representations is not determined without interpersonal comparability assumptions. Third,\n     the maximum over a restricted candidate set is certified as globally optimal only under\n     a bound on excluded alternatives, and enlarging the set can raise the upward bias of the\n     winning estimate. Fourth, an intervention has a context-independent marginal contribution\n     only under additive separability. Fifth, observed success under an existing allocation need\n     not identify the causal ranking of interventions. Sixth, uncertainty about the location of\n     the optimum can be summarized by a perplexity, reported with the probability that the\n     optimum was never evaluated, which depends on the prior and not on the evidence alone.\n     Seventh, an institution that optimizes a measured objective can degrade the verification\n     on which the measure depends, and a maximum confers no permission to act. Eighth, the\n     same structure arises when a scalar predictive loss is used as a threshold for coordinating\n     decisions about frontier AI development: average loss does not determine capability, and\n     a threshold rule detects every hazardous model only under a bound on capability among\n     models above it. The essay concludes that expected good, taken alone, underdetermines a\n     legitimate decision procedure, and that bounded utility, robust criteria, side constraints,\n     and verification requirements each relocate normative weight rather than eliminate it.\n\n\n\nKeywords: effective altruism; expected value; candidate sets; interpersonal comparability;\noptimizer\u2019s curse; cluelessness; institutional verification; perplexity; capability thresholds.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-23T09:33:46-04\nModDate:         2026-11-23T09:33:46-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       407620 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261123093346-04'00'\nModDate:         D:20261123093346-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       407620 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

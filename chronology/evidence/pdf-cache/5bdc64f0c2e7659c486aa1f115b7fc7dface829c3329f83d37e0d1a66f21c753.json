@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5bdc64f0c2e7659c486aa1f115b7fc7dface829c3329f83d37e0d1a66f21c753",
+  "size_bytes": 237995,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-12T20:28:55-03",
+  "modification_date": "2026-08-12T20:28:55-03",
+  "raw_creation_date": "D:20260812202855-03'00'",
+  "raw_modification_date": "D:20260812202855-03'00'",
+  "pages": "23",
+  "first_page_text": "                          Hall of Monitors\n              Coordination Without Identical Information\n\n                                       Flyxion\n\n                                    August 2026\n\n\n                                       Abstract\n\n    A working band offers an unusually clean architecture for a problem most person-\nalized systems get wrong. Each musician hears a different mix through their monitor,\nand the differences are not a failure of shared experience but the condition of it: the\ndrummer needs the bassist and a little vocal, the singer needs their own voice and\nthe keyboard, the guitarist wants almost none of themselves. This essay treats that\narrangement as a general theory of coordination rather than a curiosity of stage en-\ngineering. It develops a distinction between a hall of monitors, in which personalized\nprojections remain recoverable views of one shared state, and a hall of mirrors, in which\nprojections quietly become the reality against which further projections are built. It\nthen introduces a result with more reach than ordinary personalization theory: produc-\ning a signal and needing to perceive it are different scheduling problems, coordinated\nthrough their coupling rather than their identity, and a system\u2019s perception routing\ncan be understood as local, dynamic manipulation of what each participant\u2019s noise\nfloor allows them to detect. The essay closes by asking who, if anyone, is positioned\nto notice when a hall of monitors has begun to close on itself.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-12T20:28:55-03\nModDate:         2026-08-12T20:28:55-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       237995 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260812202855-03'00'\nModDate:         D:20260812202855-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       237995 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

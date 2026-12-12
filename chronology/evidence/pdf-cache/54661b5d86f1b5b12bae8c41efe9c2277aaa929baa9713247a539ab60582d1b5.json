@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "54661b5d86f1b5b12bae8c41efe9c2277aaa929baa9713247a539ab60582d1b5",
+  "size_bytes": 388223,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-08T14:45:00-04",
+  "modification_date": "2026-11-08T14:45:00-04",
+  "raw_creation_date": "D:20261108144500-04'00'",
+  "raw_modification_date": "D:20261108144500-04'00'",
+  "pages": "24",
+  "first_page_text": "             The Obligation to Grow\n\n                                      Flyxion\n                             Independent Researcher\n\n\n                                  November 2026\n\n                                   Abstract\n\nEngagement platforms present the pursuit of an audience as one option among\nseveral, yet their defaults, tutorials, milestone notices, and showcase stories treat\nit as the natural meaning of participation. This essay argues that the shift from\noption to expectation is best understood at the level of the population rather than\nthe individual. A tactic that improves one account\u2019s competitive position can be\naccurately recommended without that recommendation being justified when everyone\nadopts it, because prominent visibility is substantially positional, while the aggregate\nexpenditure devoted to securing it can grow without a corresponding growth in\naudience attention. The essay connects this argument to three earlier ones: one\nconcerning the social pressure that casts every person as a founder, one concerning\nthe archive as a setting in which an artifact can be encountered without invitations\nto circulate it, and one concerning the advertising-supported platform as the revenue\ncontext for the growth prompts described here. The essay closes by proposing a\ncriterion for assessing interfaces: whether they support the activities people came\nto undertake, as distinct from whether they generate activity. Three formal sections\nmodel the generalization argument as a positional adoption game, restate it in\ncategorical and sheaf-theoretic terms, and examine a contest over fixed attention.\nThree appendices specify archival invariance, derive an externality-correcting charge,\nand show how repeated solicitation can induce adoption without increasing the user\u2019s\nvaluation of the promoted activity.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-08T14:45:00-04\nModDate:         2026-11-08T14:45:00-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       388223 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261108144500-04'00'\nModDate:         D:20261108144500-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       388223 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a4dedcb6ebd2971e6018ae68c0805871fd9aa62cfc05bb975bf109fac47aed43",
+  "size_bytes": 236370,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-27T08:01:51-03",
+  "modification_date": "2026-10-27T08:01:51-03",
+  "raw_creation_date": "D:20261027080151-03'00'",
+  "raw_modification_date": "D:20261027080151-03'00'",
+  "pages": "10",
+  "first_page_text": "                           The Publication Projection\n                          Public Utility Without Public Access\n\n                                          Flyxion\n                                   Independent Researcher\n\n                                         October 2026\n\n\n                                            Abstract\n     Debates over public data usually treat the choice as one between releasing an obser-\n     vation and withholding it. This essay argues that the more useful object of analysis\n     is the publication projection, the map from what an instrument observes to what an\n     institution is authorized to release. Public utility, on this view, does not require pub-\n     lic access to the underlying observation. It requires a defensible transformation from\n     observations into outputs sufficient for a specified public purpose, and any claim of\n     public-domain status attaches to those outputs rather than to the apparatus or its raw\n     take, with authorization to release an output kept distinct from the legal rights that\n     govern its later use. Roadside hazard reporting for connected vehicles serves as the\n     principal worked example, radiographic quality assessment as a secondary case, and\n     genomic statistics as the limiting case in which the principle strains. The essay states\n     a constrained information-minimization model, shows that the model by itself settles\n     none of the questions that matter, and separates four properties, output minimization,\n     non-retention of source observations, non-acquisition of identifying information, and\n     verifiable enforcement, none of which entails the others. It does not claim that the\n     principle resolves ownership, consent, or surveillance. It closes on a question it leaves\n     open: whether an institution can legitimately claim to operate a publication-only instru-\n     ment while retaining the technical capability to turn that instrument into a surveillance\n     device.\n\n\n1    Observation and Publication\nA sensor observes more than anyone needs to know. A camera mounted above a highway\nrecords every vehicle, every plate, every face behind a windshield, and the condition of the\npavement besides. A radiograph records a skeleton, a set of implants, a date, and sometimes\na name burned into a corner of the film. A sequencer records the whole inherited text of a\nperson and, implicitly, a portion of the texts of their relatives. In each case the instrument\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-27T08:01:51-03\nModDate:         2026-10-27T08:01:51-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       236370 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261027080151-03'00'\nModDate:         D:20261027080151-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       236370 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

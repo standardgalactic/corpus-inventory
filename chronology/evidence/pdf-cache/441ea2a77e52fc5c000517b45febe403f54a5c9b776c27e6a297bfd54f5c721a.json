@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "441ea2a77e52fc5c000517b45febe403f54a5c9b776c27e6a297bfd54f5c721a",
+  "size_bytes": 42772,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-16T18:48:50-04",
+  "modification_date": "2025-12-16T18:48:50-04",
+  "raw_creation_date": "D:20251216184850-04'00'",
+  "raw_modification_date": "D:20251216184850-04'00'",
+  "pages": "7",
+  "first_page_text": "             Abstraction Before Representation:\nDeterministic Replay, Semantic Equivalence, and the Ontology\n                        of Intelligence\n\n                                                   Flyxion\n\n                                            December 16, 2025\n\n\n                                                    Abstract\n\n         Contemporary debates about intelligence, abstraction, and understanding are often framed\n     in terms of representation, optimization, or statistical compression. While these approaches have\n     yielded practical successes, they obscure a deeper structural question: what must a system be like\n     in order for abstraction to be possible at all? In this paper, we argue that abstraction is not a matter\n     of representation choice or descriptive economy, but of causal structure. We develop a memory-\n     first, event-based framework in which abstraction arises through deterministic replay, semantic\n     equivalence, and stability under perturbation. Compression, on this view, is neither sufficient nor\n     identical to abstraction. Instead, abstraction corresponds to the formation of equivalence classes\n     over construction histories\u2014structures that permit future reuse, counterfactual reasoning, and\n     semantic invariance. We show that this framework resolves long-standing confusions between\n     memorization and understanding, avoids the limitations of language-centric reasoning models,\n     and provides a principled substrate-neutral account of intelligence applicable across biological\n     and artificial systems.\n\n\n1   Introduction\nWhat distinguishes genuine understanding from mere compression? This question has re-emerged\nwith renewed urgency in light of recent advances in machine learning systems that achieve re-\nmarkable performance while exhibiting fragile generalization, shallow abstraction, and unreliable\nreasoning. These systems excel at compressing vast corpora of data into compact parameterizations,\nyet their failures suggest that compression alone is insufficient to account for intelligence.\n    Philosophical discussions of intelligence have traditionally focused on outward behavior, internal\nrepresentations, or normative rationality. From Turing\u2019s imitation game to symbolic accounts of\ncognition and contemporary optimization-based frameworks, intelligence is often characterized by\nwhat a system does rather than by how its internal structure supports abstraction. However, such\napproaches presuppose an ontology\u2014of symbols, goals, or states\u2014that is rarely interrogated.\n    This paper advances a different starting point. Rather than asking what intelligence represents,\nwe ask what structural conditions must hold for abstraction to be possible at all. We argue that\n\n\n                                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-16T18:48:50-04\nModDate:         2025-12-16T18:48:50-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       42772 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251216184850-04'00'\nModDate:         D:20251216184850-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       42772 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

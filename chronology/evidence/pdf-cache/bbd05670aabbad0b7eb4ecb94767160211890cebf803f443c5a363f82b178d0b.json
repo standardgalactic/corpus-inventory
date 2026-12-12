@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "bbd05670aabbad0b7eb4ecb94767160211890cebf803f443c5a363f82b178d0b",
+  "size_bytes": 1120329,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Artificial General Intelligence",
+  "author": "Julian Togelius",
+  "subject": null,
+  "creator": "calibre 7.4.0",
+  "producer": "calibre 7.4.0",
+  "creation_date": "2024-09-26T20:24:33Z",
+  "modification_date": "2024-09-26T20:24:33Z",
+  "raw_creation_date": "D:20240926202433+00'00'",
+  "raw_modification_date": "D:20240926202433+00'00'",
+  "pages": "147",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Artificial General Intelligence\nAuthor:          Julian Togelius\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    2024-09-26T20:24:33Z\nModDate:         2024-09-26T20:24:33Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           147\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1120329 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Artificial General Intelligence\nAuthor:          Julian Togelius\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    D:20240926202433+00'00'\nModDate:         D:20240926202433+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           147\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1120329 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

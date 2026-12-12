@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b21e2f49fde41f7742d4c924254d239fa128d75628c8420aeff1b48002387bc2",
+  "size_bytes": 215254,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-27T04:28:17-03",
+  "modification_date": "2026-09-27T04:28:17-03",
+  "raw_creation_date": "D:20260927042817-03'00'",
+  "raw_modification_date": "D:20260927042817-03'00'",
+  "pages": "77",
+  "first_page_text": "                                    Open Threads Ledger\n                      Where the Essays Need References, Proofs, and Detail\n\n                                               Flyxion\n                                        Independent Researcher\n\n                                           September 26, 2026\n\n\n                                                   Abstract\n\n         A static scan of 602 essays (6,013,351 words), each represented by its most recent draft,\n      drawn from 36 public repositories, identifies places where the writing asserts empirical results\n      without citation, names prior work without citing it, states formal results without proof, or leaves\n      sections skeletal. The median document carries 0.00 citations per thousand words, and 291\n      documents longer than 1,500 words cite nothing. The report ranks documents by gap density\n      and lists each flagged location by file and line, so the work can be divided among contributors or\n      handed to automated passes one bounded task at a time.\n\n\n\n1    Purpose\n\nMost of these documents are active projects that were published as they were written. What they\nlack is mostly not argument but apparatus: references for claims that rest on outside work, proofs\nfor stated results, and development of sections that were outlined and left short. That kind of\nwork divides well. A contributor who knows a literature can supply citations for one essay without\nunderstanding the whole corpus, and an automated pass does far better with a list of specific gaps\nthan with an instruction to improve a document in general. This report is that list.\n\n\n2    Method\n\nA document is any .tex file containing a document class declaration. Files it pulls in with input\nor include commands are expanded in place, so chapter-based monographs are scanned as one\ndocument. Only the most recent draft of each essay is scanned. Drafts are grouped when their paths\nmatch once draft and version markers are removed (draft-01/, draft 03, -v2, (3)) or when they\nshare a title. The draft kept is the one whose content was edited last according to the repository\nhistory, following moves and exact copies back to the edit that produced them. When drafts were\ncommitted together, the highest draft number wins unless another draft is clearly more developed\n(half again as large, counting each citation as forty words), since references tend to be added in the\nlast version. 229 earlier drafts were set aside this way; each is listed with the essay it belongs to.\nDocuments under 800 words are skipped. Six kinds of gap are flagged:\nUncited claims\n Sentences with empirical wording (studies show, has been shown, recent work, evidence suggests,\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-27T04:28:17-03\nModDate:         2026-09-27T04:28:17-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           77\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       215254 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260927042817-03'00'\nModDate:         D:20260927042817-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           77\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       215254 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

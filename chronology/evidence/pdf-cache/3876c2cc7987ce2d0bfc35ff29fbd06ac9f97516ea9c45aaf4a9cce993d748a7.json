@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3876c2cc7987ce2d0bfc35ff29fbd06ac9f97516ea9c45aaf4a9cce993d748a7",
+  "size_bytes": 97871,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-15T19:45:25-03",
+  "modification_date": "2026-09-15T19:45:25-03",
+  "raw_creation_date": "D:20260915194525-03'00'",
+  "raw_modification_date": "D:20260915194525-03'00'",
+  "pages": "9",
+  "first_page_text": "  Epistemic Transport and Its Failure: Fragmentation, Migration,\n          and the Loss of Common Epistemic Authority\n                                               Flyxion\n                                        Independent Researcher\n\n                                             September 2026\n\n\n                                                  Abstract\n         The phrase \u201ctrust apocalypse\u201d names a real cluster of phenomena, popular disillusionment\n     with science, journalism, medicine, and the courts, alongside the paradoxical growth of demand-\n     ing traditional institutions amid the decline of looser ones, but the phrase itself is analytically\n     too coarse to explain what it names. It compresses at least three separable processes: a decline in\n     confidence in a given institution across a population, a fragmentation in which different groups\n     converge on incompatible sets of trusted authorities, and a migration of trust away from broad,\n     low-commitment institutions toward narrower, higher-commitment ones. This essay argues that\n     the evidence assembled to support a general collapse of trust more precisely supports a narrower\n     and more tractable claim: that common epistemic authority, the capacity for a claim certified\n     in one social location to remain usable in another, has broken down in identifiable ways, while\n     trust considered locally, within enclaves and dense communities, has not disappeared and may\n     in some cases be intensifying. The essay develops this distinction, calls the capacity that is fail-\n     ing epistemic transport, proposes a recursive-suspicion mechanism that explains why transport\n     specifically fails rather than ordinary skepticism increasing, and closes by applying the resulting\n     framework to a case, public disagreement over vaccine safety, where an individually narratable\n     harm and a statistically reconstructed benefit compete for public credibility under conditions of\n     degraded transport.\n\n\n1 The Claim That Needs Replacing\n\nA cluster of observations has recently been gathered under the label \u201ctrust apocalypse,\u201d developed\nchiefly by Keiron McCammon in dialogue with John Vervaeke and Jordan Hall, and elaborated\nby Vervaeke in relation to the co-emergence of religion and cognition: declining confidence in\njournalism, medicine, and the courts, alongside a puzzling countertrend in which some of the most\ndemanding and doctrinally traditional religious institutions, Eastern Orthodoxy and Traditional\nLatin Mass Catholicism prominent among them, report renewed interest even as looser, more\necumenical denominations continue to lose adherents [11, 18]. The label is vivid and has done real\nwork in drawing attention to the pattern. It is nonetheless too coarse to serve as an explanation,\nfor two reasons.\n    First, \u201capocalypse\u201d suggests a single event, or at least a single underlying process, whereas\nthe phenomena in question are more plausibly the visible effects of several distinct and separable\nprocesses operating at different rates in different domains. Second, the word \u201ctrust,\u201d left unana-\nlyzed, elides a family of related but distinct attitudes, confidence in competence, belief in honesty,\nwillingness to rely on an output despite low affective trust, and perceived legitimacy, that can move\nindependently of one another and that ordinary survey instruments frequently fail to distinguish.\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-15T19:45:25-03\nModDate:         2026-09-15T19:45:25-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       97871 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260915194525-03'00'\nModDate:         D:20260915194525-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       97871 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

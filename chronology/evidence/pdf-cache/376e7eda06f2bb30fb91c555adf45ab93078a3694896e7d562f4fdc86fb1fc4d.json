@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "376e7eda06f2bb30fb91c555adf45ab93078a3694896e7d562f4fdc86fb1fc4d",
+  "size_bytes": 117161,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-15T21:21:27-03",
+  "modification_date": "2026-09-15T21:21:27-03",
+  "raw_creation_date": "D:20260915212127-03'00'",
+  "raw_modification_date": "D:20260915212127-03'00'",
+  "pages": "11",
+  "first_page_text": "    Repartitioning Convention: Pebbles, Punched Cards, and the\n                       Migration of Schema\n                                                 Flyxion\n                                          Independent Researcher\n\n                                            September 2026\n\n\n                                                 Abstract\n         A punched card is often described as a binary medium: a position either holds a hole or it\n     does not. This description is correct at the level of physical sensing and almost useless as an\n     account of what the card represents. This essay argues that discreteness and symbolic notation\n     are separable achievements, and that a data record\u2019s computability never entails that every com-\n     putable operation upon it is meaningful. Beginning with a pre-symbolic accounting procedure,\n     pebbles matched one-to-one against sheep passing through a gate, the essay traces a progression\n     in which discrete correspondence becomes progressively enriched: tally marks, positional numer-\n     als, the multi-field punched card introduced by IBM in 1928, the header-bearing CSV file, and\n     the explicitly typed database or JSON schema. What changes across this sequence is not the\n     presence of discreteness, which is constant from the first pebble onward, but the location of the\n     convention that assigns meaning to a discrete state. In the pebble bowl, convention resides al-\n     most entirely in an embodied procedure. In the punched-card installation, it is distributed across\n     card design, printed headings, plugboard wiring, operating manuals, and trained personnel. In\n     CSV and in typed schema formats, part of that convention migrates into the machine-readable\n     channel itself. At no stage does the artifact fully explain itself. The essay proposes a three-gate\n     notion of admissibility, distinguishing what a machine can mechanically execute upon a field,\n     what a declared type licenses, and what the context of a calculation actually warrants, and\n     argues that the gap between these gates does not close as formats become more sophisticated.\n     It is instead repartitioned: portions of it are absorbed into type systems and validation logic,\n     while the deepest layer, contextual warrant, remains dependent on documentation, institutional\n     practice, and trained judgment at every stage considered here.\n\n\n1   Introduction\nAsk what a punched card stores and the first answer is usually binary: at each of several hundred\npossible positions, a hole is present or it is not. A standard IBM card of the format introduced in\n1928 carries eighty columns and twelve rows, for 960 possible punch positions; the earlier round-\nhole cards it superseded carried fewer. This is true, and it explains almost nothing about what the\ncard represents. A punched card used in mid-twentieth-century business machines did not encode a\nsingle large binary number. It encoded a transaction, understood as a heterogeneous tuple of typed\nvalues: a date, a customer code, a town code, a salesperson code, a quantity, a commodity code, a\nprice, a cost, and a freight charge. Each of these fields has its own domain of legitimate values and\nits own set of operations that make sense to perform upon it. Quantities can be summed. Freight\ncharges can be summed. A state or town code can be grouped but not meaningfully averaged. A\ncustomer code can be sorted and counted but not added. The physical substrate, a hole or the\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-15T21:21:27-03\nModDate:         2026-09-15T21:21:27-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       117161 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260915212127-03'00'\nModDate:         D:20260915212127-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       117161 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

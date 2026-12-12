@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ed7924c6ada28beb79d607098c30f634b9e607ba27175cacb5c807ca94c58edd",
+  "size_bytes": 140257,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-21T23:01:14-03",
+  "modification_date": "2026-08-21T23:01:14-03",
+  "raw_creation_date": "D:20260821230114-03'00'",
+  "raw_modification_date": "D:20260821230114-03'00'",
+  "pages": "11",
+  "first_page_text": "                            The Latency of Evidence\n    Why Facts Can Exist Before a System Becomes Capable of Knowing Them\n\n\n                                              Flyxion\n                                      Independent Researcher\n\n                                                2026\n\n\n                                              Abstract\n          Traces can be preserved long before an epistemic system possesses the concepts,\n      methods, access, or incentives required to use them as evidence for a particular propo-\n      sition. A record may already sit in a log, a photograph, a measurement, a testimony, or a\n      physical residue, and remain practically unusable not because it is hidden but because\n      nothing yet connects it to a question. This essay develops that claim precisely rather\n      than loosely. It distinguishes a trace\u2019s material availability from its recoverability, its\n      recoverability from its warranted evidential bearing on a proposition, its warranted\n      bearing from an institution\u2019s willingness to admit it toward a judgment, and its admis-\n      sion from any actual downstream consequence. These four statuses, availability, legi-\n      bility, admissibility, and consequence, are not mutually independent; each later status\n      ordinarily presupposes the one before it. What the essay argues is narrower and more\n      defensible: earlier statuses do not guarantee later ones, and the gap between them can\n      be large, can persist indefinitely, and can close only when a later interpreter supplies\n      a query, a method, or an institutional willingness that did not previously exist. The\n      essay develops a formal apparatus for this structure, applies it to scientific anomalies,\n      software debugging, forensic and legal evidence, and machine learning, connects it to\n      a companion analysis of context reification in generative systems by treating both as\n      opposite errors of a single evidential support relation, and closes with a qualified ar-\n      gument about preservation: uncertain present relevance does not imply zero expected\n      future value, though this consideration must be weighed against the genuine costs, in-\n      cluding privacy, security, storage, and the paradoxical risk that indiscriminate preser-\n      vation buries the traces that matter under those that do not.\n\n\n1   The Interval Between Existence and Knowledge\nIt is tempting to treat discovery as a moment at which something new comes into being. A\npreviously unnoticed entry in a maintenance log is read for the first time and a mechanical\nfailure is explained; a photograph taken decades earlier is re-examined and a disputed\nsequence of events is settled; a sample preserved for one purpose is reanalyzed under a\nlater technique and yields a result no one had thought to ask for. In each case it is natural to\nsay that something was found. It is more accurate, though less natural, to say that nothing\nwas found in the sense of having newly come into existence. The log entry, the photograph,\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-21T23:01:14-03\nModDate:         2026-08-21T23:01:14-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       140257 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260821230114-03'00'\nModDate:         D:20260821230114-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       140257 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

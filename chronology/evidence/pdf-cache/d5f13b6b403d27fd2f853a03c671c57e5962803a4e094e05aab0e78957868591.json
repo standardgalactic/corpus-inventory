@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d5f13b6b403d27fd2f853a03c671c57e5962803a4e094e05aab0e78957868591",
+  "size_bytes": 11609,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.1, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.1",
+  "creation_date": "2026-11-26T03:46:32-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261126034632-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "                               Monthly\n2022-01\n2022-02\n2022-03\n2022-04\n2022-05\n2022-06\n2022-08\n2022-09\n2022-10\n2022-11\n2022-12\n2023-02\n2023-03\n2023-04\n2023-05\n2023-06\n2023-07\n2023-08\n2023-09\n2023-10\n2023-11\n2023-12\n2024-01\n2024-02\n2024-03\n2024-04\n2024-05\n2024-10\n2024-11\n2025-02\n2025-05\n2025-06\n          0   50   100   150       200   250   300   350\n                               Commits\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.1, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.1\nCreationDate:    2026-11-26T03:46:32-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       720 x 432 pts\nPage rot:        0\nFile size:       11609 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.1, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.1\nCreationDate:    D:20261126034632-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       720 x 432 pts\nPage rot:        0\nFile size:       11609 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e02973192d2f6fe6f63d3ed45e01880cf2a444debd63c5aa95b84f3f26c1936b",
+  "size_bytes": 166277,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-29T20:51:44-03",
+  "modification_date": "2026-04-29T20:51:44-03",
+  "raw_creation_date": "D:20260429205144-03'00'",
+  "raw_modification_date": "D:20260429205144-03'00'",
+  "pages": "20",
+  "first_page_text": "                  Manufacturing Credulity\n          Credential Laundering, Hagiographic Genre,\n    and Infrastructural Epistemology in the AI Public Sphere\n\n                                        Flyxion\n                                 Independent Researcher\n\n                                     April 29, 2026\n\n\nAbstract. This essay proposes and theorizes the concept of manufacturing credulity\nas distinct from the better-documented phenomenon of manufacturing credibility.\nWhere credibility manufacture concerns the construction of an appearance of trust-\nworthiness in a source, credulity manufacture operates one level deeper: it cultivates\nin the audience a prior disposition to accept authoritative-sounding synthesis with-\nout demanding source constraints or internal consistency. Three instantiations of\nthis mechanism are examined. First, the compiled lecture reel of Mo Gawdat, for-\nmer Chief Business Officer of Google X, is analyzed as a recomposable fragment\nstructure\u2014a rhetorical form optimized for virality precisely through the decoupling\nof individually shareable claims from the constraints of coherent argument. Sec-\nond, the hagiographic biography of Demis Hassabis is examined as a genre-level\noperation that launders expertise in simplified formal domains into civilizational\nauthority, while systematically reframing structural complicity as personality texture.\nThird, and prefatorily, a Google AI-generated summary of the phrase \u201cmanufactur-\ning credulity\u201d itself\u2014synthesized from a single Chinese-language graduate seminar\nabstract and presented as settled conceptual vocabulary\u2014is treated as a real-time\ndemonstration of credulity manufacture at infrastructural scale. These three cases\nare argued to be not individual failures but genre-level features of the current AI\nattention economy, unified by a shared deep structure: the simulation of constraint\nclosure without the operative work of domain-specific constraint satisfaction. The\nessay draws on platform critique, Goodhart dynamics, proxy integrity collapse, and\nvisibility field theory to develop this diagnosis, before arguing that genuine epistemic\nauthority requires what these performances systematically suppress: accountability\nto the constraints that constitute expertise in the first place.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-29T20:51:44-03\nModDate:         2026-04-29T20:51:44-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       166277 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260429205144-03'00'\nModDate:         D:20260429205144-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       166277 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

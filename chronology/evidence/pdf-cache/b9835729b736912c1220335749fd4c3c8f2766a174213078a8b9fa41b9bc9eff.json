@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b9835729b736912c1220335749fd4c3c8f2766a174213078a8b9fa41b9bc9eff",
+  "size_bytes": 1746693,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Moral AI",
+  "author": "Jana Schaich Borg & Walter Sinnott-Armstrong & Vincent Conitzer",
+  "subject": null,
+  "creator": "calibre 7.4.0",
+  "producer": "calibre 7.4.0",
+  "creation_date": "2025-07-22T01:17:20Z",
+  "modification_date": "2025-07-22T01:17:20Z",
+  "raw_creation_date": "D:20250722011720+00'00'",
+  "raw_modification_date": "D:20250722011720+00'00'",
+  "pages": "225",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Moral AI\nAuthor:          Jana Schaich Borg & Walter Sinnott-Armstrong & Vincent Conitzer\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    2025-07-22T01:17:20Z\nModDate:         2025-07-22T01:17:20Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           225\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1746693 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Moral AI\nAuthor:          Jana Schaich Borg & Walter Sinnott-Armstrong & Vincent Conitzer\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    D:20250722011720+00'00'\nModDate:         D:20250722011720+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           225\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1746693 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

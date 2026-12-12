@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f608a4f8dc03de23e093c8c8e7a19c97477ad0cec5ca55aea2a4410bb077674c",
+  "size_bytes": 39008,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.2",
+  "creation_date": "2026-10-24T12:59:53-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261024125953-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "              fixed points\n                                   basins, \u03b2 = 2   basins, \u03b2 = 6\n       1.0\n\n\n\n       0.5\n             stable\na\u2212b\n\n\n\n\n             unstable\n       0.0\n\n\n\n      \u22120.5\n             2.5       5.0   7.5\n                   \u03b2\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    2026-10-24T12:59:53-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       460.8 x 180 pts\nPage rot:        0\nFile size:       39008 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    D:20261024125953-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       460.8 x 180 pts\nPage rot:        0\nFile size:       39008 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

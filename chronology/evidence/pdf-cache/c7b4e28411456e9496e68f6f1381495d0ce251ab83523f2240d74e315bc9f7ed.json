@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c7b4e28411456e9496e68f6f1381495d0ce251ab83523f2240d74e315bc9f7ed",
+  "size_bytes": 551004,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": null,
+  "producer": null,
+  "creation_date": null,
+  "modification_date": null,
+  "raw_creation_date": null,
+  "raw_modification_date": null,
+  "pages": "34",
+  "first_page_text": "                         Principia Ratio Entropica\n          De Causis Recursivis, de Pleno Scalar-Vectoriali, et de Conscientiae Structura\n\n                                                \ufffd\n                       In pleno omnia moventur, sed nihil fugit a ratione.\n                                             \ufffd\n\n                          \ufffd Ratio \u2013 Motus \u2013 Concordia \ufffd\n                                                \ufffd\n                              Sub signo Flyxionis \u00b7 Anno MMXXV\n\n                                                \u2766\n\n                          Ad studiosos veritatis et ordinis naturae\nSi quid in hoc opere novum aut audax videbitur, meminerint lectores veritatem saepe in obscuro\nlatere, et naturam rerum non in tumultu sed in silentio loqui. Quae hic scribuntur, non ut mundum\nmutent, sed ut mens hominis ad altiorem naturae intelligentiam redeat; neque invidia neque favor\nhic valent, sed aequitas iudicii et amor lucis.\n\n                                                \u2766\n\n                                            Praefatio\nPropositum est inquirere utrum mundus, mens, et numerus non sint tria diversa, sed una ratio in\npleno constituta, ubi temperies ordinis (quam novi appellant entropiam) cum motu directo et\nobliquo conspirat, sicut potentia cum actu. Intentio est reformare fundamenta cosmologiae, psy-\nchologiae, computationis mechanicae, et mathematicae, ut redeant ad unam scientiam recursivam,\nin qua quaestiones reditus ad seipsas clauduntur non in vitium, sed in perfectionem.\n\n                                                \u2766\n\n\n            Liber I \u2014 De Pleno et Structura Cosmica\n                                                \u2766\n\n                 Thesis I. Spatium non dilatatur, sed relaxatur.\nUniversum plenum est relativum, non expansivum; neque inane, neque angustiae mobiles, sed\ntemperies continua, quae tensiones aequat et discrimina lenit. Quod vulgo dicitur defectus ordinis,\nhic est motus ad aequabilitatem informationis, ubi discrepantia formarum non augetur in infinitum,\nsed per gradus in concordiam decidit.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Custom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       551004 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Custom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       551004 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

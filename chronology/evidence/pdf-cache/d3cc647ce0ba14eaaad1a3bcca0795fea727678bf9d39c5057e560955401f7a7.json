@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d3cc647ce0ba14eaaad1a3bcca0795fea727678bf9d39c5057e560955401f7a7",
+  "size_bytes": 14600,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-14T17:02:40-04",
+  "modification_date": "2025-12-14T17:02:40-04",
+  "raw_creation_date": "D:20251214170240-04'00'",
+  "raw_modification_date": "D:20251214170240-04'00'",
+  "pages": "1",
+  "first_page_text": "Spherepop OS is a deterministic semantic operating system whose foundational abstraction is neither the process no\nIntroduction\nContemporary computational systems overwhelmingly conflate reasoning with representation. Programs are interpr\nSpherepop OS begins from a different premise: that meaning is not a property of symbols, but of construction histo\nThe architecture presented here treats time as a first-class semantic dimension and memory as a causal object. In d\nEvents as the Primitive of Meaning\nIn Spherepop OS, the fundamental unit of semantic change is the event. Events are not messages, commands, or ob\nThis commitment has two immediate consequences. First, all semantic state is reconstructible by replay, and theref\nReplay as Computation\nReplay is not an implementation convenience but the core computational operation of the system. Given an initial\nBecause replay is deterministic, it admits counterfactual reasoning without epistemic leakage. One may ask not onl\nEquivalence and Semantic Stabilization\nAbstraction in Spherepop OS is realized through equivalence. When objects are merged, the system does not delete\nEquivalence collapses semantic distinction without erasing causal provenance. Two objects may become interchange\nCompression Versus Abstraction\nCompression and abstraction are often treated as interchangeable, yet within Spherepop OS they are formally distin\nCompression reduces the number of events required to construct a given semantic configuration. It operates on the\nAbstraction, by contrast, reduces the number of representatives required to realize semantic effects. It operates on t\nA system may be highly compressed yet minimally abstract, or highly abstract yet minimally compressed. This ort\nMemory, Interpretation, and Explanation\nBecause semantic state is entirely determined by replay, interpretation becomes a derived activity rather than a cau\nThis separation resolves a longstanding tension in reasoning systems: the need to explain without distorting. In Sph\nWhy Linguistic Reasoning Is Insufficient\nSystems that operate primarily on linguistic traces inherit the compression already performed by language itself. T\nBy contrast, Spherepop OS operates at semantic construction time. Meaning is stabilized before narration, not infe\nSpeculation and Counterfactual Semantics\nSpeculative branches allow alternative futures to be explored without contaminating authoritative state. Each bran\nThis capability enables safe exploration, planning, and hypothesis testing within a single semantic framework, witho\nConclusion\nSpherepop OS demonstrates that semantic computation need not be linguistic, opaque, or behaviorally inferred. By\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-14T17:02:40-04\nModDate:         2025-12-14T17:02:40-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       14600 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251214170240-04'00'\nModDate:         D:20251214170240-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       14600 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

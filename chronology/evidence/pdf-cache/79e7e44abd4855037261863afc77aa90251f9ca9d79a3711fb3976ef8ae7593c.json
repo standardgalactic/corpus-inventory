@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "79e7e44abd4855037261863afc77aa90251f9ca9d79a3711fb3976ef8ae7593c",
+  "size_bytes": 350430,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-15T19:32:59-03",
+  "modification_date": "2026-10-15T19:32:59-03",
+  "raw_creation_date": "D:20261015193259-03'00'",
+  "raw_modification_date": "D:20261015193259-03'00'",
+  "pages": "25",
+  "first_page_text": "               Legibility Under a Better Vocabulary\n    Description, Instruments, and Development in Neural Interpretability\n\n                                         Flyxion\n                                Independent Researcher\n\n                                      October 2026\n\n\n                                         Abstract\n    An apparently incoherent neuron can become intelligible when its responses are de-\nscribed differently, observed with a better instrument, or reconstructed through their de-\nvelopment. These possibilities carry different evidential obligations: a coherent description\ndoes not by itself establish a causal role, and a legible final mechanism does not uniquely\nidentify the process that produced it. Drawing on Nick Cammarata\u2019s working hypothesis\nthat neural networks are already clean, this essay distinguishes descriptive plurality from\nmechanistic plurality, probe behavior from model behavior, and developmental continuity\nfrom a simple final-state meaning. It examines the capacity-reduction experiments, weak-\nactivation ablations, comparisons with sparse dictionaries, and audit procedures on which\nthe hypothesis rests, asking in each case what the observation licenses and which rival\naccounts remain compatible with it. Particular attention is given to the asymmetry be-\ntween developmental evidence from retrained vision models and interpretations of finished\nlanguage models, and to the difference between evidence for a hypothesis and reasons to\npursue the research program it motivates.\n    The resulting account treats interpretability as the construction of experimentally an-\nswerable descriptions whose scope remains attached to the observations and interventions\nthat support them. It proposes interventional predictive adequacy as an operational crite-\nrion for evaluating an explanation together with a declared prediction procedure, relative\nto specified contexts, interventions, outcomes, and tolerances. The criterion evaluates pre-\ndicted intervention effects alongside absolute outcomes, while requiring explicit limits on\nauxiliary computation and access to the original model. Predictive adequacy remains dis-\ntinct from mechanistic understanding, which additionally requires grounding explanatory\nclaims in identifiable components and their causal relations. Failures can motivate changes\nin contextual scope, operating regime, information route, or explanatory unit, rather than\nautomatically requiring a finer decomposition into features. Two experimental applications\naddress developmental dependence on intermediate associations and whether a validated\ncircuit map improves prediction of unexplained mechanisms. These proposals have not been\nexperimentally validated and are distinct from the evidence reviewed for Cammarata\u2019s hy-\npothesis. The essay concludes that the reported findings warrant greater optimism about\nuseful mechanistic investigation than about comprehensive coverage, recovery of develop-\nmental history, or reliable control of extended behavior. An appendix collects the claims,\ntheir evidential sources, and the tests that would sharpen them.\n\n\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-15T19:32:59-03\nModDate:         2026-10-15T19:32:59-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       350430 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261015193259-03'00'\nModDate:         D:20261015193259-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       350430 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

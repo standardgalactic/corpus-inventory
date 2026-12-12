@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "94ffc86cf9755a6dea32ae1d90420cda51d88224a464072093946f2533d7fd9d",
+  "size_bytes": 111014,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-29T08:57:42-03",
+  "modification_date": "2026-10-29T08:57:42-03",
+  "raw_creation_date": "D:20261029085742-03'00'",
+  "raw_modification_date": "D:20261029085742-03'00'",
+  "pages": "18",
+  "first_page_text": "                The Manufacture of Significance:\n     Corporate AI Research and the Interpretation of Human\n                           Judgment\n\n                                           Flyxion\n                                    Independent Researcher\n\n                                           October 2026\n\n\n                                              Abstract\n\n     Three documents, two from 2026 and one from 2024, approach the question of how humans\n     and AI systems share intellectual work: a randomized experiment from Anthropic-affiliated\n     authors on how an agent\u2019s assigned preferences shape experts\u2019 analytical choices, a position\n     paper from Mitchell, Ghosh, and Passi arguing that current agent design degrades the\n     human oversight it relies on, and Aschenbrenner\u2019s Situational Awareness, which expresses\n     the expectations of the environment in which much frontier research is done. This essay\n     asks how an industry\u2019s expectations about its own technology become research questions,\n     experimental interpretations, and public evidence of that technology\u2019s importance. It holds\n     throughout that demonstrating an effect, interpreting its mechanism, and establishing its\n     importance are separate achievements, and that a study can succeed at the first while the\n     surrounding prose attempts the third. The essay does not allege dishonesty, suppressed\n     studies, or deliberate advertising, and it argues that none of these is needed to explain the\n     pattern it examines. It credits the experiment with real causal evidence, delimits what that\n     evidence can bear, treats the position paper\u2019s account of oversight as an organizational\n     problem worth solving whether or not its broader claims of cognitive degradation hold,\n     and proposes that accepting assistance, exerting less effort, and contributing fewer original\n     choices do not individually settle whether a person is thinking well.\n\n\n\n1   Introduction: The Discovery That Customers Use the Prod-\n    uct\n\nConsider a film studio that has produced an absorbing film, observes that audiences remain in\ntheir seats until the closing credits, and publishes the observation as a consequential discovery\nabout the power of cinema. The observation is accurate, and the audience\u2019s behavior is a\ngenuine effect of the film. What remains open is the step from the behavior to its significance,\nsince people who sit through an engrossing film are doing what the film was built to make\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-29T08:57:42-03\nModDate:         2026-10-29T08:57:42-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       111014 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261029085742-03'00'\nModDate:         D:20261029085742-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       111014 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

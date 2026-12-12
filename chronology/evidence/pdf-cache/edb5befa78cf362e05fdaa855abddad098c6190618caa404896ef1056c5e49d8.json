@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "edb5befa78cf362e05fdaa855abddad098c6190618caa404896ef1056c5e49d8",
+  "size_bytes": 79169,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-24T22:20:13-03",
+  "modification_date": "2026-09-24T22:20:13-03",
+  "raw_creation_date": "D:20260924222013-03'00'",
+  "raw_modification_date": "D:20260924222013-03'00'",
+  "pages": "10",
+  "first_page_text": "                             The Rerouted Observable\n     Self-Interaction, Scalar Sirens, and the Inverse Probe of Invisible Populations\n\n\n                                               Flyxion\n                                       Independent Researcher\n\n\n                                          September 2026\n\n\n                                               Abstract\n\n         Gavilan-Martin, Simon, Krishna, Jackson Kimball, Budker, and Wickenbrock propose\n     that rotating black holes surrounded by a self-interacting ultralight scalar can settle into a\n     long-lived state in which angular momentum is continuously carried from the hole to infinity\n     by coherent, nonrelativistic scalar radiation. They call such objects black hole scalar sirens,\n     and they compute the aggregate scalar background expected from the roughly 108 isolated\n     stellar-mass black holes in the Milky Way. This essay reads the proposal as an instance of a\n     general structural pattern: an interaction that suppresses the conventional observable of a\n     process reorganizes that process into a different, persistent channel, and the new channel\n     carries information the old one could not. Three levels are kept separate throughout: what the\n     paper computes, what remains physically and observationally unresolved, and what general\n     architecture the result exemplifies. Because the intermediary stores so little of the conserved\n     quantity, the siren also separates persistence of a state from persistence of the regime that\n     regenerates it. A criterion is proposed for when a claim of this kind (\u201csuppression is really\n     rerouting\u201d) is substantive rather than rhetorical: there must be a conserved quantity whose\n     extraction continues, an identified exit channel with a computable flux, and a projection\n     under which that flux is observable.\n\n\n\n1   Suppression Under a Projection\n\nA physical process is almost never observed directly. It is observed through a projection: a\ndetector, a coupling, a frequency band, a statistical estimator. When the projection returns less\nthan expected, the natural inference is that the process has weakened. That inference is valid only\nif the process has a single exit. If it has several, a reduction in one output may be the signature\nof increased traffic through another.\n    The superradiant instability of rotating black holes has, for more than a decade, been studied\nmainly through two projections. The first is the black hole\u2019s spin: if an ultralight boson exists in\nthe right mass range, rapidly rotating holes should have been spun down, so the observation\nof high-spin holes constrains the boson [3, 4]. The second is gravitational radiation from the\nbosonic cloud, emitted as a nearly monochromatic signal while the cloud slowly dissipates.\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-24T22:20:13-03\nModDate:         2026-09-24T22:20:13-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       79169 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260924222013-03'00'\nModDate:         D:20260924222013-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       79169 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

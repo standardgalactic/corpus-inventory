@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fbb5f6a37bf2afae85addee598cdb33ab2272149dc7633528858c778e88f5fa7",
+  "size_bytes": 45642,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2026-02-03T20:31:53-04",
+  "modification_date": "2026-02-03T20:31:53-04",
+  "raw_creation_date": "D:20260203203153-04'00'",
+  "raw_modification_date": "D:20260203203153-04'00'",
+  "pages": "7",
+  "first_page_text": " Never Bored: Voluntary Constraint, Didactic Framing,\n      and the Mythology of Productive Attention\n                                              Flyxion\n\n                                       February 3, 2026\n\n\n                                              Abstract\n\n         This essay examines a personal founding mythology: the persistent claim of never\n      experiencing boredom. Rather than treating this as a psychological peculiarity or a\n      marker of temperament, the essay reframes it as an emergent consequence of constraint-\n      driven learning practices, voluntary handicapping, and a sustained orientation toward\n      generality. Boredom is argued to arise not from insufficient stimulation but from\n      poorly structured option spaces. By contrast, an environment deliberately shaped\n      through limitation, abstraction, and didactic reframing generates inexhaustible cogni-\n      tive work even under restricted conditions. The analysis situates this mythology within\n      broader theories of constraint, irreversibility, and productive difficulty, suggesting that\n      the absence of boredom reflects a successful internalization of learning as an ongoing\n      structural project rather than a sequence of consumable tasks.\n\n\n\nIntroduction\nBoredom is often treated as a deficit condition, whether of attention, stimulation, or moti-\nvation. Within educational psychology and cultural discourse, it is commonly assumed that\nboredom signals either insufficient novelty or an individual failure to engage. Against this\nbackground, the claim of never experiencing boredom appears either implausible or patho-\nlogical. This essay argues for a different interpretation. The absence of boredom can be\nunderstood not as a surplus of novelty or energy, but as the outcome of a long-standing\norientation toward constraint, generality, and self-imposed difficulty. What appears sub-\njectively as inexhaustible interest is, on closer inspection, a structured relation to learning\nin which situations are persistently reframed as didactic problems and option spaces are\nintentionally narrowed rather than expanded.\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    2026-02-03T20:31:53-04\nModDate:         2026-02-03T20:31:53-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       45642 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20260203203153-04'00'\nModDate:         D:20260203203153-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       45642 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

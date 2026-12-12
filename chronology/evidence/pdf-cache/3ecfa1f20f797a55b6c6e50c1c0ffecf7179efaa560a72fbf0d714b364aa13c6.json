@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3ecfa1f20f797a55b6c6e50c1c0ffecf7179efaa560a72fbf0d714b364aa13c6",
+  "size_bytes": 208188,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-07T17:03:26Z",
+  "modification_date": "2025-12-07T17:03:26Z",
+  "raw_creation_date": "D:20251207170326Z",
+  "raw_modification_date": "D:20251207170326Z",
+  "pages": "5",
+  "first_page_text": "                                   Unidimary Numbers:\n                        Base 23 , the 3 \u2192 2 Box, and Examples\n\n                                                     Flyxion\n\n                                              December 7, 2025\n\n\n\n1    What Are Unidimary Numbers?\n\nIn ordinary positional notation, we choose an integer base b and write every nonnegative integer N\nin the form                                      m      X\n                                                   N=         dk bk ,\n                                                        k=0\n\nwhere the digits dk are integers in {0, 1, . . . , b \u2212 1}.\nUnidimary numbers are the same idea carried over to a non\u2013integer base. Here the base is:\n                                                          3\n                                                        b= ,\n                                                          2\nso we are working in \u201cbase one and a half.\u201d Remarkably, every nonnegative integer still has a finite\npositional representation, but now the digits are restricted to {0, 1, 2}:\n                                        m          \u0012 \u0013k\n                                        X           3\n                                  N=          dk          ,       dk \u2208 {0, 1, 2}.\n                                        k=0\n                                                    2\n\n\nThis system was explored by Jim Propp using a 2 \u2190 3 exploding dot machine. We refer to this\nrepresentation as the unidimary system.\n\n\n2    The 3 \u2192 2 Exploding Box Rule\n\nThe most intuitive way to generate unidimary representations is the \u201cexploding dots\u201d or 3 \u2192 2 box\nrule.\nPlace N dots in the rightmost box (box 0). Repeatedly apply:\n\n\n      Whenever a box contains 3 or more dots, remove 3 dots and add 2 dots one box to the\n      left.\n\n\n                                                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-07T17:03:26Z\nModDate:         2025-12-07T17:03:26Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       208188 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251207170326Z\nModDate:         D:20251207170326Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       208188 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

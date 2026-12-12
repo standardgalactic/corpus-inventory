@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f01d99d74dd446165fb631ef11581821ea10649c50bda0a58fdf14c6f353313f",
+  "size_bytes": 550467,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-21T19:56:02-03",
+  "modification_date": "2026-09-21T19:56:02-03",
+  "raw_creation_date": "D:20260921195602-03'00'",
+  "raw_modification_date": "D:20260921195602-03'00'",
+  "pages": "47",
+  "first_page_text": "                               Ablation Invariance\n                What Null Ablations Reveal About Hidden Architecture\n\n                                           Flyxion\n                                    Independent Researcher\n\n                                         September 2026\n\n\n                                             Abstract\n\n    The experimental sentence \u201cwe removed C, and nothing happened\u201d is usually read as ev-\n    idence that C is unimportant. This essay argues that the sentence supports far less than\n    that, and that in many cases it supports something more interesting. A null ablation cer-\n    tifies only that one finite intervention, applied under specific conditions and read through\n    one observable, failed to move that observable. It does not establish that the sensitivity\n    \u2202O/\u2202C vanishes, that C is dispensable, or that the system after the intervention is the sys-\n    tem with C subtracted. Adaptive, redundant, and degenerate systems answer an ablation\n    by reconfiguring, so the object actually measured is R(S, do(C = 0)) and not S \u2212 C. We\n    give a formal treatment of this gap. We separate component necessity from path necessity,\n    define a compensation gap that lower-bounds hidden rerouting, prove that single-ablation\n    nulls are compatible with exponentially many distinct architectures, show that joint abla-\n    tions expose the interaction structure that singles conceal, and prove that the same nulls\n    become fully informative once the observable is enriched from a scalar to a residual vector.\n    The last result outlines a form of structural tomography in which sequences of ablations\n    and their compensations reconstruct an invisible network. Invariance is reframed as change\n    confined to a fibre of the observation map, so that a null ablation reports motion within\n    the observational quotient and not the absence of motion, and the null is shown to be com-\n    patible with unchanged output at nonzero cost and reduced margin. A minimal reporting\n    standard is proposed.\n\n\nContents\n\n1 The Statement                                                                                     5\n\n2 Formal Setting                                                                                    6\n  2.1   Systems, interventions, observables . . . . . . . . . . . . . . . . . . . . . . . . .       6\n  2.2   Effects . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   7\n\n3 Four Readings of a Null Ablation                                                                  7\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-21T19:56:02-03\nModDate:         2026-09-21T19:56:02-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           47\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       550467 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260921195602-03'00'\nModDate:         D:20260921195602-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           47\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       550467 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

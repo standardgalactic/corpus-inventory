@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9da8bcaf5f27d757a55a78a8bc56ec3160c3a91f8b6bdbb97a3eda2ebe6da9eb",
+  "size_bytes": 1252763,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3",
+  "creation_date": "2023-07-04T08:05:29-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20230704080529-03'00'",
+  "raw_modification_date": null,
+  "pages": "711",
+  "first_page_text": "Understanding Aboulomania\nGalactromeda\nJuly 4, 2023\nWhat do you think of this?\nAboulomania From Wikipedia, the free\nencyclopedia 83 revisions since 2011-\n09-30 (+48 days), 55 editors, 35\nwatchers, 4,151 pageviews (30 days),\ncreated by: Caitlynsummereden (1) \u00b7\nSee full page statistics For lack of\nwill, see Aboulia. Aboulomania (from\nGreek a\u2013 'without', and boul\u0113 'will')\n[1] is a mental disorder in which the\npatient displays pathological\nindecisiveness.[2][3] The term was\ncreated in 1883 by the neurologist\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    2023-07-04T08:05:29-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           711\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1252763 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    D:20230704080529-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           711\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1252763 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

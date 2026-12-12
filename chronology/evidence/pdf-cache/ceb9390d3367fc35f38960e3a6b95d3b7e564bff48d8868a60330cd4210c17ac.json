@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ceb9390d3367fc35f38960e3a6b95d3b7e564bff48d8868a60330cd4210c17ac",
+  "size_bytes": 95554,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-04T16:26:38-03",
+  "modification_date": "2026-09-04T16:26:38-03",
+  "raw_creation_date": "D:20260904162638-03'00'",
+  "raw_modification_date": "D:20260904162638-03'00'",
+  "pages": "10",
+  "first_page_text": "                 Access Before Storage:\n     A Continuation-Ontology Reading of Parametric\n                       Factuality\n\n                                            Flyxion\n                                    Independent Researcher\n\n\n                                            Abstract\n     Ordinary factuality benchmarks ask whether a model\u2019s answer matches a ground truth,\n     and when it does not, they attribute the failure to the model without asking which of\n     several distinct things could have failed. A recent benchmark, WikiProfile, sharpens\n     this by separating two conditions: whether a fact can be produced under a strongly\n     primed, source-like prompt (\u201cencoding\u201d), and whether it can be produced under four\n     differently phrased, minimally supported questions (\u201cknowing\u201d). The gap between\n     these two conditions is real, measurable, and large even in frontier models. But the\n     paper\u2019s language for the gap\u2014shelves and keys, storage and retrieval\u2014imports a con-\n     tainer ontology that the behavioral evidence does not require and does not fully sup-\n     port. This essay develops an alternative: parameters as a compressed residue of train-\n     ing trajectories, and a produced answer as evidence of a locally admissible continuation\n     from a particular prompt-state, not evidence of an object retrieved from a place. Read\n     this way, the WikiProfile results become a single, useful worked example of a more gen-\n     eral claim\u2014that competence is not a property of a stored state considered alone, but a\n     property of whether historically formed distinctions can be preserved, reactivated, re-\n     constructed, and carried forward through an admissible continuation into a warranted\n     output.\n\n\n1   The container ontology and its costs\nWhen a language model fails to produce a fact it was earlier shown to produce under a\ndifferent prompt, the natural vocabulary is spatial. The fact was \u201cthere\u201d and is now \u201clost.\u201d\nIt sits on a \u201cshelf\u201d that is either empty or blocked by a \u201clost key.\u201d This vocabulary is not\ndecorative. It carries a specific empirical commitment: that somewhere in the parameters\nthere exists a discrete, addressable object corresponding to the proposition, and that the\nvarious prompts which do or do not produce the proposition are better or worse addresses\npointing at that object.\n     The commitment is worth stating plainly because it is almost never tested directly. What\nis tested, in essentially every factuality benchmark including the most careful ones, is be-\nhavior under a finite set of prompts. A model is given a question, it produces or fails to\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-04T16:26:38-03\nModDate:         2026-09-04T16:26:38-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       95554 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260904162638-03'00'\nModDate:         D:20260904162638-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       95554 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

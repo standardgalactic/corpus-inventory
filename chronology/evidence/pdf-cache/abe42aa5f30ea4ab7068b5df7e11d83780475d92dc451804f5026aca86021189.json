@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "abe42aa5f30ea4ab7068b5df7e11d83780475d92dc451804f5026aca86021189",
+  "size_bytes": 326373,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-10-17T21:40:56-03",
+  "modification_date": "2026-10-17T21:40:56-03",
+  "raw_creation_date": "D:20261017214056-03'00'",
+  "raw_modification_date": "D:20261017214056-03'00'",
+  "pages": "48",
+  "first_page_text": "SCIENCE\n Book 7                         Sorting\n                                   the\n                                  Living\n\n\n\n\n     Look closely. Ask yes\n      or no. Test your key.\n      Puzzles, projects and\n      Multix the guide robot\n\n\n\n\n                               Ages 9 to 11\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-10-17T21:40:56-03\nModDate:         2026-10-17T21:40:56-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           48\nEncrypted:       no\nPage size:       504 x 720 pts\nPage rot:        0\nFile size:       326373 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261017214056-03'00'\nModDate:         D:20261017214056-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           48\nEncrypted:       no\nPage size:       504 x 720 pts\nPage rot:        0\nFile size:       326373 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

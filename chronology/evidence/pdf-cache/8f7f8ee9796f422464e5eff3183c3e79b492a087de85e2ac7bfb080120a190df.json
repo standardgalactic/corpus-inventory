@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8f7f8ee9796f422464e5eff3183c3e79b492a087de85e2ac7bfb080120a190df",
+  "size_bytes": 18729,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-13T14:54:22Z",
+  "modification_date": "2026-09-13T14:54:22Z",
+  "raw_creation_date": "D:20260913145422Z",
+  "raw_modification_date": "D:20260913145422Z",
+  "pages": "1",
+  "first_page_text": "                                     The Last Human Job\n\n                                                  Flyxion\n\n                                             September 2026\n\n\nEvery occupation with a describable output was automated decades ago, cleanly, without much resis-\ntance, because each one went individually and the ones still employed always had a good reason to\nbelieve their own case was different until the week it wasn\u2019t. What remains, the single human role left\non the org chart, is a chair in a small room facing a console with one button, unlabeled except for a strip\nof engraved plastic that reads AUTHORIZE, and a person, hired through a competitive process, whose\nentire function is to press it when a light above it turns amber.\n\nNobody currently employed knows what the button authorizes. The systems downstream of it were\nredesigned so many revisions ago that the chain connecting the press to whatever it triggers has been\nrerouted, abstracted, and optimized past the point where any single engineer holds the whole picture, and\nthe honest answer, if the person in the chair asked, which the job description discourages, is that no one\ndoes either. The button is pressed several times a shift, always after the amber light, always followed\nby a green confirmation, and the entire apparatus downstream continues operating exactly as it would if\nthe chair were empty, which it very nearly was during a staffing shortfall two years back, a fact quietly\nexcluded from the annual report.\n\nThe position is described, in recruiting material and in testimony to the regulatory bodies that require\nits existence, as evidence of meaningful human oversight retained at the center of an otherwise fully\nautomated system, and in a narrow sense this is true: a human is there, a human presses it, a human\ncould, in principle, refuse. No one has ever refused. No one has been trained on what refusing would\ndo, or given information sufficient to decide whether it should be done, and the job\u2019s entire value to the\norganization that funds it rests on this specific arrangement never changing, because a chair that could\nmeaningfully say no is a much more expensive thing to staff than a chair that has simply never been\nasked to.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-13T14:54:22Z\nModDate:         2026-09-13T14:54:22Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       18729 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260913145422Z\nModDate:         D:20260913145422Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       18729 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

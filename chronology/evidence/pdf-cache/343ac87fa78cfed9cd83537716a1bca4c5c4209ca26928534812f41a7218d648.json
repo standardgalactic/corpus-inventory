@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "343ac87fa78cfed9cd83537716a1bca4c5c4209ca26928534812f41a7218d648",
+  "size_bytes": 171729,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-16T15:25:27-03",
+  "modification_date": "2026-06-16T15:25:27-03",
+  "raw_creation_date": "D:20260616152527-03'00'",
+  "raw_modification_date": "D:20260616152527-03'00'",
+  "pages": "16",
+  "first_page_text": " The Substance and Accident of Reasoning\n       Admissibility, Repair, and the Geometry of Verbosity\n\n                                    Flyxion\n                            Independent Researcher\n\n                                   June 2026\n\n\n                                    Abstract\n\nThe central result of Shorter but not Worse [1] is often presented as an efficiency\nfinding: models trained on a curriculum containing moderately easy mathe-\nmatical problems produce substantially shorter solutions while preserving or\nimproving reasoning performance. Yet the deeper significance of the result is\nnot computational but geometric. The paper reveals a form of representational\ncollapse in which an accidental property of successful reasoning becomes mis-\ntaken for an essential one. This essay analyses the failure through the lens of\nadmissibility theory. A representation is admissible when it preserves distinc-\ntions required for future action. The hard-only training curriculum induces\ninadmissibility by systematically suppressing evidence that correct solutions\ncan be short. The resulting policy identifies correctness with length\u2014a pro-\njection collapse in which two properties that ought to be orthogonal become\nconflated. The easy-problem repair restores admissibility not by adding infor-\nmation but by expanding the fiber of successful trajectories to include compact\nones. The information-theoretic argument in the paper explains why verbosity\nemerges under length-unpenalised training but misidentifies the goal: entropy\nreduction is not intelligence. The verbosity error is one of three instances of\nthe same deeper mistake\u2014the identification of a proxy metric with the target\nitself\u2014alongside the latent-compression error (lower dimensionality as better\nrepresentation) and the reasoning-length error (more steps as deeper thought).\nAll three are projection collapses in which accidental properties of training\ndistributions are mistaken for substantial properties of the task. The solution\nin each case is not additional optimisation pressure but representational repair:\nintroducing training evidence that demonstrates the admissibility of the target\nwithout the proxy.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-16T15:25:27-03\nModDate:         2026-06-16T15:25:27-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       171729 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260616152527-03'00'\nModDate:         D:20260616152527-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       171729 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

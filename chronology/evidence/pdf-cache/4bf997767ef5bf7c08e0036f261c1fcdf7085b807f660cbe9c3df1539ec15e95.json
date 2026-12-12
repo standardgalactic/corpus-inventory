@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4bf997767ef5bf7c08e0036f261c1fcdf7085b807f660cbe9c3df1539ec15e95",
+  "size_bytes": 42122105,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "cubic-rhombus-comic\u0000",
+  "author": null,
+  "subject": null,
+  "creator": null,
+  "producer": "https://legacy.imagemagick.org",
+  "creation_date": "2026-10-09T02:26:03Z",
+  "modification_date": "2026-10-09T02:26:03Z",
+  "raw_creation_date": "D:20261009022603",
+  "raw_modification_date": "D:20261009022603",
+  "pages": "11",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           cubic-rhombus-comic\u0000\nProducer:        https://legacy.imagemagick.org\nCreationDate:    2026-10-09T02:26:03Z\nModDate:         2026-10-09T02:26:03Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       1024 x 1536 pts\nPage rot:        0\nFile size:       42122105 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           cubic-rhombus-comic\u0000\nProducer:        https://legacy.imagemagick.org\nCreationDate:    D:20261009022603\nModDate:         D:20261009022603\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       1024 x 1536 pts\nPage rot:        0\nFile size:       42122105 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a49296bd5de86df2348dad8a2d7f2bceee8a4f2b64f15e7802895885109fdc0a",
+  "size_bytes": 182578,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-12-05T19:36:55-04",
+  "modification_date": "2026-12-05T19:36:55-04",
+  "raw_creation_date": "D:20261205193655-04'00'",
+  "raw_modification_date": "D:20261205193655-04'00'",
+  "pages": "28",
+  "first_page_text": "     The Abolition of Employment Without the\n                 Abolition of Work\nAlgorithmic Management, Occupational Precarity, and the Externalization\n                     of Human Maintenance\n\n\n                                        Flyxion\n                                 Independent Researcher\n\n                                      December 2026\n\n                                            Abstract\n\n\n     Discussion of automation usually concerns the quantity of human labour that remains\n     once machines have taken over a share of the tasks. A separate question concerns the\n     form of the relation under which the remaining activity is acquired. This essay argues\n     that the principal danger of contemporary automation may lie in the second question.\n     Computational systems lower the cost of supervising, evaluating, and allocating human\n     activity at a distance, and thereby allow a purchaser of activity to retain the authority\n     historically associated with employment while declining the obligations that employ-\n     ment once carried. The costs of maintaining a person\u2019s capacity to work, including\n     training, equipment, periods of low demand, insurance, retirement, and the continual\n     production of evidence of competence, are relocated to the individual, where they are\n     pooled less efficiently and borne with less bargaining power. A further consequence is\n     that the continuity that matters to the purchaser becomes that of its supply of labour\n     and not of the persons who compose it, so that a sustainable labour supply can coexist\n     with unsustainable working lives. The resulting arrangement combines the insecurity\n     of independent contracting with the subordination of conventional employment. The\n     argument is structural and conditional. It does not require that employment disappear,\n     and it is compatible with optimistic forecasts of future job counts. It requires only that\n     the obligations attached to acquiring labour attenuate while the dependence of persons\n     on that labour does not.\n\n\nKeywords: employment relation, algorithmic management, externalization of costs, occu-\npational continuity, credentials, contingent work, boundary of the firm\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-12-05T19:36:55-04\nModDate:         2026-12-05T19:36:55-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       182578 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261205193655-04'00'\nModDate:         D:20261205193655-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       182578 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

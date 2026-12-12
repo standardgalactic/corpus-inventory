@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2aa059d28ab8620111b55c298ed30eb4ba462c31f8fcd1527f3a8d3fb4fbafa2",
+  "size_bytes": 216980,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-04-27T13:56:32Z",
+  "modification_date": "2026-04-27T13:56:32Z",
+  "raw_creation_date": "D:20260427135632Z",
+  "raw_modification_date": "D:20260427135632Z",
+  "pages": "30",
+  "first_page_text": "         RSVP\u2013Polyxan:\nA Unified Field Theory of Semantic\n         Hyperstructures\n                                            Flyxion\n                                   Independent Researcher\n\n\n                                              2026\n\n\n                                            Abstract\n\n    This paper develops a unified theoretical framework coupling the Relativistic Scalar\u2013Vector\nPlenum (RSVP) field system, defined on a semantic manifold of embeddings, with the Polyxan\nhypermedia substrate, a typed, bidirectionally linked graph of content atoms and media quines\nin the Xanadu tradition. We construct an action functional for RSVP fields over semantic\nspace, derive Euler\u2013Lagrange equations, and introduce a geometric interpretation of polyse-\nmantic clusters. The framework is then extended from a static semantic field theory into a\ndynamical world model with persistent latent memory, projection-based observation, and con-\nstrained field evolution. Constraint projection is internalized into the variational structure via\nLagrange multipliers, yielding a principled dynamics in which neural components act as gen-\neralized forcing terms rather than unconstrained updates. Noether\u2019s theorem applied to the\naugmented action produces semantic conservation laws for coherence, directional agency, and\ncausal residue. The system is then reformulated in Hamiltonian phase-space terms, equipped\nwith gauge symmetries corresponding to semantically equivalent representations, and finally\nextended to a stochastic path-integral formulation that subsumes diffusion generative models as\na special case. A sheaf-theoretic treatment of galaxy-local worldviews is refined into a derived\nsheaf valued in \u221e-groupoids, and the Polyxan category is lifted to an \u221e-category in which\nsemantic inconsistency is characterized by non-vanishing cohomology. The framework is then\nbrought into precise contact with MultiGen, a concrete diffusion-based generative game engine,\nwhich is shown to be a degenerate projection of RSVP\u2013Polyxan obtained by collapsing the full\nlatent field to a static scalar substrate and eliminating the write operator. The factored update\n\u03a0C \u25e6 N\u03c8 is specified with six explicit field-level constraint equations governing mass consistency,\nenergy budgets, topological admissibility, causal write locality, entropy accounting, and identity\npersistence. Fast and slow update cadences, event-typed operator decomposition, read-write\ncycle closure, and a four-phase training curriculum complete the operational architecture. Mul-\ntiplayer interaction is characterized as causal field synchronization over a shared substrate, with\nconcurrent edits resolved by constraint projection rather than consensus protocol. Through-\nout, we present proofs, lemmas, and structural invariants that guarantee coherence between\ncontinuous semantic fields and discrete hypergraphs.\n\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-04-27T13:56:32Z\nModDate:         2026-04-27T13:56:32Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           30\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       216980 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260427135632Z\nModDate:         D:20260427135632Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           30\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       216980 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

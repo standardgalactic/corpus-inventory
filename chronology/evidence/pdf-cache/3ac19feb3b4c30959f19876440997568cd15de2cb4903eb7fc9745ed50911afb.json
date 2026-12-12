@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3ac19feb3b4c30959f19876440997568cd15de2cb4903eb7fc9745ed50911afb",
+  "size_bytes": 212076,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-22T19:42:41-03",
+  "modification_date": "2026-06-22T19:42:41-03",
+  "raw_creation_date": "D:20260622194241-03'00'",
+  "raw_modification_date": "D:20260622194241-03'00'",
+  "pages": "25",
+  "first_page_text": "Meta-Ontological Reproduction and the Ecology of Visible Seams\n          What Civilizations Reproduce When They Reproduce Themselves\n\n                                                  Flyxion*\n\n                                                 June 2026\n\n\n\n                                                   Abstract\n\n      Civilizations reproduce themselves through institutions, technologies, stories, laws,\n      and educational systems. Most analyses of social continuity ask what is reproduced:\n      values, beliefs, identities, norms, infrastructures. This essay asks a prior question. It\n      distinguishes ontological reproduction \u2013 the reproduction of a specific distinction system,\n      the categories through which a population is trained to partition the world \u2013 from meta-\n      ontological reproduction \u2013 the reproduction of the capacity to inspect, revise, repair, and\n      replace distinction systems themselves. The two are not merely different in degree; meta-\n      ontological reproduction strictly contains ontological reproduction as the degenerate\n      case in which no alternative framework is ever reachable. The essay develops this\n      distinction through a single recurring image, the reproductive ecology of the automobile\n      \u2013 roads, toy cars, cartoons, driving schools, zoning law \u2013 and then applies it to Cory\n      Doctorow\u2019s account of the \u201creverse centaur,\u201d a human reduced to a peripheral of\n      a machine-managed system [6]. Read through this lens, a reverse centaur is best\n      understood not primarily as a labor category but as an instance of distinction collapse: a\n      person represented through a low-dimensional projection \u2013 a quota, a dashboard, a KPI\n      \u2013 which management treats as the whole of what there is to manage. The essay argues\n      that critique alone does not prevent this pathology, since skepticism can itself ossify\n      into a new orthodoxy, and that the deeper requirement is the preservation of what it\n      calls representation-shifting capacity: the ongoing ability to move between descriptions of\n      a system rather than the permanent possession of any one good description. This yields\n      a three-level hierarchy of reproduction \u2013 answers, questions, and the capacity to change\n      the framework within which answers and questions are posed \u2013 and a closing claim\n      that the most general reproductive organ of a regenerative civilization is the visible seam:\n      any accessible feature of a system that reveals it to have been constructed, and therefore\n      revisable.\n       Keywords: distinction theory; meta-ontology; reproduction; reachability; admissibility;\n       generativity; projection; Goodhart\u2019s law; free energy principle; reverse centaur; visible\n       seams\n\n\n   * Independent researcher; no institutional affiliation. This essay extends the reachability and admissibility\napparatus of a companion essay, Beyond the Cognitive Light Cone [2], to the space of representations rather than\nthe space of states, and draws on the distinction-theoretic vocabulary of a longer companion monograph, The\nEcology of Distinctions [1]. Working paper; comments and corrections welcome.\n\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-22T19:42:41-03\nModDate:         2026-06-22T19:42:41-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       212076 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260622194241-03'00'\nModDate:         D:20260622194241-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       212076 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

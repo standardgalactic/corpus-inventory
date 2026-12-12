@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a26ac6f08cbbcbb169056dbf5aae94b0d9c702bf05f4b35d0e813b949715d14c",
+  "size_bytes": 189110,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-21T19:56:06-03",
+  "modification_date": "2026-09-21T19:56:06-03",
+  "raw_creation_date": "D:20260921195606-03'00'",
+  "raw_modification_date": "D:20260921195606-03'00'",
+  "pages": "13",
+  "first_page_text": "                            Decadence as Transformation:\n               Nietzsche, Voltaire, and Rousseau on Decline\n                                               Flyxion\n                                        Independent Researcher\n\n                                          September 2026\n\n\n                                               Abstract\n\n      Nietzsche is often read as a theorist of civilizational fall, a thinker who mourns a lost\n      health and blames modern society for its loss. The reading fails at exactly the point\n      where he sets Voltaire against Rousseau. This essay argues that Nietzsche\u2019s vocabulary\n      of decadence, sickness, and degeneration operates inside a framework with no conserved\n      original state, so that decline means a change in the organization of forces and never an\n      expulsion from innocence. Three claims are developed. First, Rousseau\u2019s genealogy and\n      Nietzsche\u2019s differ in structure: one has an invariant object that is corrupted, the other\n      has transformation throughout. Second, Nietzsche reads Rousseau\u2019s doctrine of natural\n      goodness as the conversion of a grievance into a universal principle, an operation that gives\n      resentment the standing of insight. Third, Nietzsche treats doctrines as symptoms, so that\n      the appeal of Rousseau to the suffering is itself evidence to be interpreted. An appendix\n      applies the internal criterion to contemporary cases (protective upbringing, entertainment,\n      religion) as extensions and not as claims about Nietzsche\u2019s own text. The essay closes by\n      marking where the Nietzschean reading is partial, both as an account of Rousseau and as a\n      self-description, since Nietzsche\u2019s own diagnosis can be read as a symptom by the method\n      he recommends.\n\n\n1   The Misplaced Fall\nA reader who meets Nietzsche\u2019s language of exhaustion, herd morality, and the last man may\nreasonably conclude that he holds a narrative of decline with a recognizable shape: something\nwas once whole, something intervened, and the present is the wreckage. That shape is the\nshape of Rousseau\u2019s story, and Nietzsche\u2019s contrast between Rousseau and Voltaire exists in\nlarge part to refuse it.\n    The refusal is not a refusal to speak of decline. Nietzsche says that cultures weaken, that\nvaluations turn against the conditions that produced them, and that some forms of life become\nexhausted. What he denies is the background assumption that makes decline a fall. There\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-21T19:56:06-03\nModDate:         2026-09-21T19:56:06-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       189110 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260921195606-03'00'\nModDate:         D:20260921195606-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       189110 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

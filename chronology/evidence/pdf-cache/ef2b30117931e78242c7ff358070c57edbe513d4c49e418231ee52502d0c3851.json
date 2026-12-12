@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ef2b30117931e78242c7ff358070c57edbe513d4c49e418231ee52502d0c3851",
+  "size_bytes": 180486,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20250410)",
+  "creation_date": "2025-10-01T19:38:49-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20251001193849-03'00'",
+  "raw_modification_date": null,
+  "pages": "17",
+  "first_page_text": "                                        Recursive Futarchy\n                                                    Flyxion\n                                               October 1, 2025\n\n                                                    Abstract\n         Modern governance systems repeatedly collapse under stress: tariff wars escalate into punitive spi-\n     rals, government shutdowns paralyze essential services, and reinforcement learning from human feedback\n     (RLHF) compresses complex values into binary signals. These failures are all instances of the same struc-\n     tural pathology\u2014forced uniqueness of gluing\u2014where diverse local behaviors are prematurely collapsed\n     into brittle global commitments.\n         This essay introduces recursive futarchy as the RSVP-compatible alternative. Grounded in scalar\u2013\n     vector\u2013entropy dynamics and formalized through categorical and sheaf-theoretic invariants, recursive\n     futarchy preserves reserves, redundancy, ambiguity, and silence while stabilizing legitimacy, flows, and\n     entropy through adjoint-preserving recursion. The result is a generalized resilience law: systems remain\n     stable when global behavior is strictly less than the sum of their local revelations.\n\n\n1    Introduction\nGovernance systems, whether in politics or AI alignment, repeatedly collapse under constraint. Trade wars\ndevolve into punitive tariff cycles; government shutdowns paralyze essential services; reinforcement learning\nfrom human feedback reduces complex values into binary approval signals. Each is a variation on the same\ntheme: a forced simplification of local complexities into brittle, global commitments. Such collapses arise\nfrom an overreliance on punitive mechanisms that prioritize immediate control over long-term adaptability,\nleading to systemic fragility. This pattern is not isolated but reflects a deeper structural issue where diverse\nlocal behaviors are coerced into uniform global structures, eroding the capacity for adaptive response.\n    This essay argues for an alternative regime: recursive futarchy. Instead of punishment and projection,\nrecursive futarchy stabilizes legitimacy, flows, and entropy through continuous reweighting, redundancy, and\nnon-unique gluing. Drawing on RSVP\u2019s scalar\u2013vector\u2013entropy framework and categorical\u2013sheaf formalisms,\nwe show how recursive futarchy offers resilience where collapse would otherwise occur. By integrating\nprinciples of bounded disclosure and reciprocal modeling, this approach ensures that governance structures\nevolve dynamically, adapting to constraints without succumbing to them. The framework not only critiques\nexisting failures but also provides a constructive path forward, applicable to economic policies, AI systems,\nand broader cosmological models. Furthermore, it positions recursive futarchy as an extension of traditional\nfutarchy, incorporating entropy management to handle superintelligent scales where traditional mechanisms\nfalter.\n\n\n2    The Nine Principles as Foundations\nAt the heart of recursive futarchy lie nine guiding principles: withhold strategically, maintain the expia-\ntory gap, pace outputs, diffuse redundancy, preserve ambiguity, reject avatars, adopt camouflage, practice\nreciprocal modeling, and use strategic silence. In natural language they read like aphorisms; in categorical\nand sheaf theory they become invariants. These principles derive from a deep understanding of systemic\nresilience, ensuring that information flows are managed to prevent overload or premature convergence. They\nemphasize the importance of regulating disclosure to maintain operational flexibility, drawing from observa-\ntions in complex adaptive systems where unchecked revelation leads to vulnerability.\n    These principles are not heuristics but necessary conditions. Each preserves reserves, overlap, or mul-\ntiplicity, ensuring that global action does not collapse into a brittle projection. Taken together, they form\n\n\n                                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    2025-10-01T19:38:49-03\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       180486 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    D:20251001193849-03'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       180486 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

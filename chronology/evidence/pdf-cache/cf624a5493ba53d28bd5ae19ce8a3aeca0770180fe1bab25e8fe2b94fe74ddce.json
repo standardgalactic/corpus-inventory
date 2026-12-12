@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "cf624a5493ba53d28bd5ae19ce8a3aeca0770180fe1bab25e8fe2b94fe74ddce",
+  "size_bytes": 248234,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "Mechachleopteryx",
+  "subject": "",
+  "creator": "WPS Writer",
+  "producer": "",
+  "creation_date": "2021-09-24T15:47:41+18:47",
+  "modification_date": "2021-09-24T15:47:41+18:47",
+  "raw_creation_date": "D:20210924154741+18'47'",
+  "raw_modification_date": "D:20210924154741+18'47'",
+  "pages": "53",
+  "first_page_text": "        The Little\n         Mermaid\n                by\n     Hans Christian Andersen\n\n\n\n\n  from Hans Andersen Forty-Two\nStories in 1930, translated by\n  M. R. James -Original story was\n     published in 1837.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Mechachleopteryx\nCreator:         WPS Writer\nProducer:        \nCreationDate:    2021-09-24T15:47:41+18:47\nModDate:         2021-09-24T15:47:41+18:47\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           53\nEncrypted:       no\nPage size:       595.3 x 841.9 pts (A4)\nPage rot:        0\nFile size:       248234 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Mechachleopteryx\nCreator:         WPS Writer\nProducer:        \nCreationDate:    D:20210924154741+18'47'\nModDate:         D:20210924154741+18'47'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           53\nEncrypted:       no\nPage size:       595.3 x 841.9 pts (A4)\nPage rot:        0\nFile size:       248234 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

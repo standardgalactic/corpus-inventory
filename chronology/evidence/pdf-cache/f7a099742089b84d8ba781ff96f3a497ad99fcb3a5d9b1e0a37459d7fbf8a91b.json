@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f7a099742089b84d8ba781ff96f3a497ad99fcb3a5d9b1e0a37459d7fbf8a91b",
+  "size_bytes": 182254,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-21T16:46:02-04",
+  "modification_date": "2025-12-21T16:46:02-04",
+  "raw_creation_date": "D:20251221164602-04'00'",
+  "raw_modification_date": "D:20251221164602-04'00'",
+  "pages": "4",
+  "first_page_text": "         Two-Channel Causal Mediation, Regime Structure, and\n          Resilience in Mechanistic and Knowledge Networks\n                                                 Flyxion\n\n                                            December 2025\n\n\n                                                Abstract\n\n         Causal mediation analysis provides a principled framework for decomposing how the effect\n     of an intervention propagates through intermediate variables. In mechanistic interpretability,\n     this framework has been adapted to neural networks through techniques such as causal tracing,\n     which identify internal components sufficient to transmit information from input to output.\n     However, existing approaches implicitly conflate two distinct kinds of mediation: mediation by\n     instantaneous values and mediation by structural or regime-level commitments. This paper\n     formalizes that distinction by introducing a typed causal framework with two classes of nodes:\n     texture-nodes, which carry values, and event-nodes, which encode irreversible or semi-irreversible\n     structural constraints on future computation. We prove a two-channel mediation theorem that\n     decomposes total causal effects into texture-mediated and event-mediated components, clarifying\n     when standard causal tracing is sufficient and when it is provably incomplete. We further show\n     how event-nodes induce graph rewrite semantics analogous to generator selection in procedural\n     graphics, and we extend the framework to the analysis of large-scale knowledge networks, where\n     resilience under targeted perturbation depends critically on event-level structure rather than\n     value-level redundancy alone.\n\n\n1    Introduction\nCausal reasoning has long provided the conceptual backbone for understanding complex systems\nacross disciplines, from medicine and economics to social science. In recent years, similar tools have\nbeen imported into the study of neural networks under the banner of mechanistic interpretability.\nThe central aim of this research program is not merely to observe correlations between internal\nactivations and behavior, but to identify which internal components are causally responsible for\nparticular outputs.\n    One of the earliest and most influential bridges between classical causality and mechanistic\ninterpretability is causal mediation analysis. Mediation analysis decomposes the total effect of an\nintervention into components that flow through intermediate variables. In neural networks, these\nintermediates are neurons, attention heads, residual streams, or learned representations. Techniques\nsuch as causal tracing operationalize this idea by corrupting inputs and selectively restoring internal\nstates to measure their causal contribution.\n\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-21T16:46:02-04\nModDate:         2025-12-21T16:46:02-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       182254 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251221164602-04'00'\nModDate:         D:20251221164602-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       182254 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

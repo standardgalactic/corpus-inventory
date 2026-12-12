@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2278d0874d5dab18cb315d01056a98b4a3c8e421af7b5347aad8dbe329a5b09d",
+  "size_bytes": 101319,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-08-24T10:20:16Z",
+  "modification_date": "2026-08-24T10:20:16Z",
+  "raw_creation_date": "D:20260824102016Z",
+  "raw_modification_date": "D:20260824102016Z",
+  "pages": "11",
+  "first_page_text": "                         Rain on the Parade\n    Why Wanting Affection Is Not the Same as Craving Oxytocin\n\n                                      Flyxion\n                               Independent Researcher\n\n                                   August 2026\n\n                                       Abstract\n         Oxytocin has acquired an unusual position in popular accounts of human\n     social life. Affection, physical touch, romantic attachment, parental bonding,\n     loneliness, and even the desire for companionship are frequently explained\n     through a simple neurochemical vocabulary: people seek contact because they\n     are \u201ccraving oxytocin.\u201d The expression sounds scientific because oxytocin\n     genuinely participates in mammalian social physiology. Yet the inference from\n     participation to motivation is unwarranted. A molecule can mediate, modu-\n     late, or accompany a behavior without becoming the object that the organ-\n     ism seeks. This essay examines the conceptual error underlying the idea of\n     an oxytocin craving and the empirical evidence that makes the simple model\n     difficult to sustain. Human social interaction does not produce a uniform en-\n     dogenous oxytocin response, oxytocin does not exert uniformly prosocial ef-\n     fects, peripheral measurements do not transparently reveal central signaling,\n     and social motivation emerges from interacting neural, physiological, devel-\n     opmental, and environmental systems. The larger problem is explanatory:\n     biochemical description is often mistaken for causal reduction. To say that\n     oxytocin participates in attachment does not mean that attachment is secretly\n     a desire for oxytocin. Rain participates in the growth of a garden. The garden\n     is not therefore trying to obtain rain.\n\n\n1    The Attractive Explanation\nThere is something irresistible about the phrase the love hormone. It takes an enor-\nmous domain of human experience and gives it a molecule.\n    People embrace one another. Oxytocin is involved. Parents hold infants. Oxy-\ntocin is involved. Romantic partners touch. Oxytocin is involved. Social isolation\nfeels unpleasant, while reunion can feel relieving. Once these observations have\nbeen assembled, a tempting compression presents itself:\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-08-24T10:20:16Z\nModDate:         2026-08-24T10:20:16Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       101319 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260824102016Z\nModDate:         D:20260824102016Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       101319 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

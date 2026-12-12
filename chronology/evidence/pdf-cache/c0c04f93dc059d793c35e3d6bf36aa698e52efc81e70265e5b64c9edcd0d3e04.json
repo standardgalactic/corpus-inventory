@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c0c04f93dc059d793c35e3d6bf36aa698e52efc81e70265e5b64c9edcd0d3e04",
+  "size_bytes": 96350,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-01-04T23:53:38Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260104235338-00'00'",
+  "raw_modification_date": null,
+  "pages": "21",
+  "first_page_text": "            VineRail Facility Control Specification:\n    UML/SysML-Style Pipeline Model, PLC Hierarchy, and Safety\n                       Circuit Topology\n                                                   Flyxion\n\n                                              January 4, 2026\n\n\n                                                   Abstract\n          This document specifies the VineRail sorting and recycling pipeline as a hierarchical set of as-\n      semblies controlled by programmable logic controllers (PLCs) and safety PLCs, with distributed\n      I/O, deterministic fieldbus networking, and explicit state-machine semantics for robotic traversal\n      cycles, tool exchange, staging, recursive dismantling loops, and fluidized separation in a graded-\n      sieve centrifuge. A UML/SysML-style model is provided via renderable text diagrams (PlantUML)\n      and corresponding implementation-oriented PLC function-block interfaces. A facility-level \u201ccir-\n      cuit diagram\u201d is provided as a safety power-and-interlock topology with dual-channel emergency\n      stop, safety gates, torque-off (STO) drive inhibit, and contactor feedback monitoring suitable for\n      industrial certification workflows.\n\n\n1    Scope and Assumptions\nThis specification covers the facility-level automation for a VineRail installation comprising over-\nhead traversal lanes, docking/tool-change stations, staging tables and conveyors, hazard isolation cells,\nrobotic-assisted dismantling cells, wash loops, and a kelp/baleen-inspired graded-sieve centrifuge (Cen-\nterfuge) for continuous bulk separation.\n    The robotic ball-bots are treated as managed mobile resources with bounded capabilities, whose\nsafety-critical motion remains constrained to infrastructure-defined corridors. High-level task alloca-\ntion is performed by supervisory control (SCADA/MES), while all safety interlocks, motion permissives,\nand actuator-level sequencing are implemented in PLC logic with hardwired safety paths.\n\n\n2    System Decomposition into Hierarchical Assemblies\nThe facility is modeled as an assembly tree. Each assembly exposes a finite set of interfaces: power,\nsafety, comms, discrete I/O, analog I/O, and a function-block API.\n\nTop-Level Assemblies\n\n\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-01-04T23:53:38Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       96350 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260104235338-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       96350 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

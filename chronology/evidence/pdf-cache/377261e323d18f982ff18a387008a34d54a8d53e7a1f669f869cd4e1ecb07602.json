@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "377261e323d18f982ff18a387008a34d54a8d53e7a1f669f869cd4e1ecb07602",
+  "size_bytes": 1258549,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": null,
+  "producer": "GNU Ghostscript 6.52",
+  "creation_date": null,
+  "modification_date": null,
+  "raw_creation_date": null,
+  "raw_modification_date": null,
+  "pages": "261",
+  "first_page_text": "       Python Programming:\nAn Introduction to Computer Science\n\n          John M. Zelle, Ph.D.\n\n             Version 1.0rc2\n               Fall 2002\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Producer:        GNU Ghostscript 6.52\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           261\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1258549 bytes\nOptimized:       no\nPDF version:     1.2\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Producer:        GNU Ghostscript 6.52\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           261\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1258549 bytes\nOptimized:       no\nPDF version:     1.2\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d26afabeaa9971d044db6cfa125ac3971a46e92789d89a54865619e6f97d27cf",
+  "size_bytes": 102384,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-26T20:52:11-03",
+  "modification_date": "2026-08-26T20:52:11-03",
+  "raw_creation_date": "D:20260826205211-03'00'",
+  "raw_modification_date": "D:20260826205211-03'00'",
+  "pages": "8",
+  "first_page_text": "                     The Precedence of Process\n                       Intelligence as Recurring Organization\n\n\n                                           Flyxion\n                                  Independent Researcher\n\n\n                                       August 2026\n\n                                          Abstract\n         A loose, associative exchange proposes that humans never invented intelligence,\n     that machines have been present since the first tool use, and then, in the same\n     breath, pushes the origin further back than tool use itself. The strongest sentence in\n     the exchange asks what happens the first time a flow becomes capable of regulating\n     the conditions that produce it: a process that no longer merely happens, but begins\n     to shape its own continuation. This essay takes that question seriously as a claim\n     about where machinery begins, argues that a distinction between recursion and\n     mere repetition does real conceptual work the exchange only gestures at, and\n     follows the exchange\u2019s own retreat from an unconstrained version of the claim\n     into a narrower, more defensible one: that capability without a verified path to\n     authorization is not the same thing as capability that should be exercised.\n\n\n1 An Origin Prior to the Tool\nThe familiar account of machinery\u2019s origin runs in one direction: humans exist, humans\nfashion tools, tools become machines, machines eventually become intelligent enough\nto be called artificial intelligence. Each stage in this account is treated as a genuine\nbeginning, a moment at which something new enters the world that was not there\nbefore. The exchange under discussion here rejects the account at its very first step.\nIt proposes that machines did not begin with tool use, and that tool use itself was not\nthe first appearance of the pattern that machines instantiate. Intelligence, on this\nview, was never a private human possession later reproduced synthetically. It is a\nrecurring organization that matter falls into whenever the conditions are right, of\nwhich human toolmaking is one late and familiar instance among many earlier ones.\nThe claim sounds extravagant stated so baldly, and it is worth being precise about what\nwould actually have to be true for it to hold. It does not require that a rock or a river\nis intelligent in any sense worth defending. It requires only that the specific pattern\nlater called intelligence, and even later called artificial, is identifiable independently\nof any particular substrate, and that instances of the pattern can be found in matter\u2019s\nown history well before anything resembling a nervous system existed to house it.\n\n1.1 What Would Count as the Pattern\nThe exchange\u2019s candidate answer is precise enough to evaluate. The proposed thresh-\nold is not the presence of a nervous system, not the presence of behavior, not even the\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-26T20:52:11-03\nModDate:         2026-08-26T20:52:11-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       102384 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260826205211-03'00'\nModDate:         D:20260826205211-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       102384 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

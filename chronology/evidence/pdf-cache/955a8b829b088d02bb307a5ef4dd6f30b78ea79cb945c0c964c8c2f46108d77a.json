@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "955a8b829b088d02bb307a5ef4dd6f30b78ea79cb945c0c964c8c2f46108d77a",
+  "size_bytes": 40812,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-14T16:50:28-04",
+  "modification_date": "2025-12-14T16:50:28-04",
+  "raw_creation_date": "D:20251214165028-04'00'",
+  "raw_modification_date": "D:20251214165028-04'00'",
+  "pages": "4",
+  "first_page_text": "              Semantic Consistency as a Systems Invariant:\n          Replay, Abstraction, and Event-Sourced Computation\n                                                  Flyxion\n\n                                           December 14, 2025\n\n\n                                                 Abstract\n\n         Operating systems, programming languages, and distributed systems traditionally ground\n     correctness in state-based invariants, observational equivalence, or behavioral specifications. This\n     paper develops an alternative foundation in which semantic consistency is defined over replayable\n     event histories rather than instantaneous system states. Abstraction is treated as the stabilization\n     of equivalence classes over construction histories, enforced by deterministic replay. We argue that\n     many familiar system pathologies\u2014state divergence, irreproducibility, brittle abstractions\u2014arise\n     from conflating correctness with state agreement rather than semantic invariance. By treating\n     replay as an axiomatic constraint and abstraction as a semantic operation, we derive a systems\n     model that cleanly separates authority from observation, causality from view, and construction\n     from representation.\n\n\n1   Introduction\nSystems theory has long struggled with the tension between expressivity and correctness. As systems\ngrow distributed, concurrent, and interactive, maintaining global invariants becomes increasingly\ndifficult. Traditional approaches attempt to control this complexity through synchronization,\nconsistency models, or increasingly sophisticated type systems. Yet many failures persist, not\nbecause systems compute incorrect values, but because their abstractions drift, fracture, or collapse\nunder evolution.\n    This paper argues that the root cause lies in a category error: treating semantic correctness as a\nproperty of instantaneous system state rather than of construction history. State-based reasoning\nobscures causality, erases alternatives, and prevents principled abstraction. In contrast, event-\nsourced systems with deterministic replay make construction explicit and allow abstraction to be\ndefined as an operation over histories.\n    The contribution here is not a new consistency model or synchronization protocol, but a\nreframing of what consistency means. Semantic consistency is defined as invariance under replay, not\nagreement on state. This shift enables abstractions that remain stable under refactoring, extension,\nand recomposition\u2014properties increasingly essential in long-lived systems.\n\n\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-14T16:50:28-04\nModDate:         2025-12-14T16:50:28-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       40812 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251214165028-04'00'\nModDate:         D:20251214165028-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       40812 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

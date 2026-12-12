@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2708b5797dde54a00ad02c6928c4bf23da0e567ab5c8ad253f146345d21353a5",
+  "size_bytes": 144459,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-10-12T11:28:44Z",
+  "modification_date": "2025-10-12T11:28:44Z",
+  "raw_creation_date": "D:20251012112844Z",
+  "raw_modification_date": "D:20251012112844Z",
+  "pages": "8",
+  "first_page_text": "     Deriving Paradigms of Intelligence from the Relativistic Scalar\n              Vector Plenum: A Field-Theoretic Approach\n                                             Flyxion\n                                         October 12, 2025\n\n\n\nContents\n\nI    RSVP Foundations and Attention Mechanisms                         1\n1 Introduction to Part I                                               1\n\n2 Ontological Foundations of RSVP                                      1\n\n3 RSVP Dynamics                                                        2\n\n4 Attention as Green\u2019s Function (Theorem 1)                            2\n\n5 Proof of Theorem 1                                                   2\n\n6 Numerical Validation                                                 3\n\n7 Testable Predictions                                                 3\n\n8 Conclusion to Part I                                                 3\n\n\nII   Bifurcation and Creative Intelligence                             3\n9 Introduction to Part II                                              3\n\n10 RSVP Dynamics in Creative Regime                                    3\n\n11 Bifurcation Analysis (Corollary II)                                 3\n\n12 Proof                                                               4\n\n13 Multimodal Green\u2019s Function                                         4\n\n14 Numerical Validation                                                4\n\n15 Testable Predictions                                                4\n\n16 Conclusion to Part II                                               4\n\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-10-12T11:28:44Z\nModDate:         2025-10-12T11:28:44Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       144459 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251012112844Z\nModDate:         D:20251012112844Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       144459 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

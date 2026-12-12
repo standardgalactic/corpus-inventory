@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a2b7203deee722188f843496745124b8433ab99b074ae72842b353706cbfc8e9",
+  "size_bytes": 35110,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.06.12:2124",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-06-12T21:24:36Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250612212436-00'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "    Symbolic Derivation of GU-RSVP Stress-Energy Tensor and\n                       Christoffel Symbols\n\n\n\n\n1   Action and Variation\nThe GU-RSVP action is:\n        \u222b\n              \u221a     [                                                               ]\n     S = d14 x \u2212G \u03b1Reff (GAB , v C , S) + \u03b2\u2207A S\u2207A \u03a6 \u2212 \u03b3(\u2207A vB )(\u2207A v B ) \u2212 V (\u03a6, S)\n                       ( \u03b4S )2\nwhere Reff = R + \u03bb1     \u03b4\u03a6       + \u03bb2 v A v B RAB , and V (\u03a6, S) = \u00b5\u03a62 + \u03bdS 2 + \u03be\u03a62 S 2 .\nVarying w.r.t. GAB :               (           )\n                             \u03b4S          1\n                                = \u03b1 RAB \u2212 GAB R \u2212 TAB = 0\n                           \u03b4GAB          2\nThe stress-energy tensor is:\n         (                                 )   (                                            )\nTAB = \u03b2 \u2207A S\u2207B \u03a6 + \u2207B S\u2207A \u03a6 \u2212 GAB \u2207C S\u2207C \u03a6 +\u03b3 \u2207A vC \u2207B v C + \u2207B vC \u2207A v C \u2212 GAB \u2207D vE \u2207D v E \u2212GAB\n\n2   Christoffel Symbols\nFor the effective metric GAB :\n                                  1 CD\n                             \u0393C\n                              AB = G   (\u2202A GDB + \u2202B GDA \u2212 \u2202D GAB )\n                                  2\nIn a 4D projection (e.g., G\u00b5\u03bd ):\n                                 1\n                         \u0393\u03c1\u00b5\u03bd = G\u03c1\u03c3 (\u2202\u00b5 G\u03c3\u03bd + \u2202\u03bd G\u03c3\u00b5 \u2212 \u2202\u03c3 G\u00b5\u03bd )\n                                 2\nThese are computed numerically in lattice simulations using finite differences.\n\n\n3   Symbolic Implementation\nUsing SymPy:\nfrom sympy import symbols, Function, diff, Matrix, IndexedBase\nG, beta, gamma, mu, nu, xi = symbols('G beta gamma mu nu xi')\nA, B, C, D = symbols('A B C D', cls=Idx)\nPhi = Function('Phi')(x[C])\nS = Function('S')(x[C])\nv = IndexedBase('v')\nV = mu * Phi**2 + nu * S**2 + xi * Phi**2 * S**2\nT_AB = beta * (diff(S, x[A]) * diff(Phi, x[B]) + diff(S, x[B]) * diff(Phi, x[A]) -\n               G[A,B] * diff(S, x[C]) * diff(Phi, x[C])) + \\\n       gamma * (diff(v[C], x[A]) * diff(v[C], x[B]) + diff(v[C], x[B]) * diff(v[C], x[A]) -\n                G[A,B] * diff(v[D], x[E]) * diff(v[E], x[D])) - G[A,B] * V\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.06.12:2124\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-06-12T21:24:36Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       35110 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.06.12:2124\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250612212436-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       35110 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

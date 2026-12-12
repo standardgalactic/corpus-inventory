@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "caa063dd6e124d41334179fe60137f8c0e64c17aabf9dcbcbb2cf67494a4362c",
+  "size_bytes": 154478,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2026-02-03T20:32:28-04",
+  "modification_date": "2026-02-03T20:32:28-04",
+  "raw_creation_date": "D:20260203203228-04'00'",
+  "raw_modification_date": "D:20260203203228-04'00'",
+  "pages": "30",
+  "first_page_text": "Meritocracy and Beauty: Normality, Bodily Averaging,\n          and the Aesthetics of Exemption\n                                         Flyxion\n\n                                   February 3, 2026\n\n\n                                          Abstract\n\n      Meritocracy is commonly defended as a moral and institutional framework that\n  rewards talent, effort, and responsibility. Yet in practice, contemporary meritocratic\n  cultures rely on a pervasive aesthetic regime that systematically confuses material\n  privilege with personal worth. This essay argues that the visual presentation of success\n  in advertising, entertainment, professional media, and influencer economies depends\n  on bodies that appear unmarked by age, labor, injury, disability, or environmental\n  exposure. Such bodies are not the natural outcome of discipline or virtue but the\n  result of sustained financial investment, medical intervention, environmental control,\n  and insulation from physical risk.\n      Drawing on sociological accounts of conspicuous consumption and leisure (Veblen\n  1899), anthropological analyses of bodily signaling and purity (Douglas 1966), post-\n  colonial critiques of skin tone hierarchies and colorism (Glenn 2008; Hunter 2011),\n  and historical comparisons across regimes of legitimacy, the essay shows how bodily\n  perfection functions as a secularized analogue of sacrificial purity. Features such as\n  flawless skin, idealized teeth, impractical clothing, stylized grooming, and controlled\n  fragility operate as visible markers of exemption from dangerous or physically demand-\n  ing work. Practices such as skin whitening, the stigmatization of sun exposure, and\n  the differential valuation of bodily wear are shown to encode distance from necessity\n  while presenting that distance as merit.\n      The analysis further demonstrates that these aesthetic judgments form a self-\n  reinforcing feedback loop. Bodily conformity to statistical norms functions as a proxy\n  for wealth and insulation, granting access to visibility, controlled presentation, and\n  algorithmic amplification, which in turn generate further resources for bodily mainte-\n  nance. Contemporary platform cultures are shown to operate as post-sovereign courts,\n  generalizing earlier systems of divine right, aristocratic lineage, and merit-based legit-\n  imacy into probabilistic regimes of visibility governed by aesthetic projection.\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2026-02-03T20:32:28-04\nModDate:         2026-02-03T20:32:28-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           30\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       154478 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20260203203228-04'00'\nModDate:         D:20260203203228-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           30\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       154478 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

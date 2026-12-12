@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ad1eda2f5ba1bb75e943b288f50252a142e2f249751865676e500eee740ebd10",
+  "size_bytes": 670602,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-19T08:42:19-04",
+  "modification_date": "2025-11-19T08:42:19-04",
+  "raw_creation_date": "D:20251119084219-04'00'",
+  "raw_modification_date": "D:20251119084219-04'00'",
+  "pages": "181",
+  "first_page_text": "                                                                                      1\n\n    references.bib\n    nyt/global//global/global/global      0merker2007consciousness 00merker2007conscious-\nness 0solms2021hidden 00solms2021hidden 0panksepp1998affective 00panksepp1998affec-\ntive 0solms2021hidden 00solms2021hidden          0cheng2025cognitive 00cheng2025cognitive\n0solms2021hidden 00solms2021hidden 0panksepp1998affective 00panksepp1998affective 0bar-\nrett2017interoception 00barrett2017interoception 0cheng2025cognitive 00cheng2025cognitive\n0friston2010free 00friston2010free 0cheng2025cognitive 00cheng2025cognitive 0solms2021hid-\nden 00solms2021hidden 0solms2021hidden 00solms2021hidden 0cheng2025cognitive 00cheng2025cog-\nnitive 0panksepp1998affective 00panksepp1998affective 0solms2021hidden 00solms2021hid-\nden 0cheng2025cognitive 00cheng2025cognitive 0solms2021hidden 00solms2021hidden 0fris-\nton2017active 00friston2017active 0solms2021hidden 00solms2021hidden 0cheng2025cognitive\n00cheng2025cognitive 0panksepp1998affective 00panksepp1998affective 0panksepp2012arche-\nology 00panksepp2012archeology 0solms2021hidden 00solms2021hidden             0friston2017ac-\ntive 00friston2017active 0cheng2025cognitive 00cheng2025cognitive         0solms2021hidden\n00solms2021hidden 0solms2021hidden 00solms2021hidden 0solms2021hidden 00solms2021hid-\nden 0panksepp1998affective 00panksepp1998affective 0panksepp2012archeology 00panksepp2012arche-\nology 0cheng2025cognitive 00cheng2025cognitive      0khalsa2018interoception 00khalsa2018in-\nteroception 0solms2021hidden 00solms2021hidden 0friston2017active 00friston2017active\n0solms2021hidden 00solms2021hidden 0cheng2025cognitive 00cheng2025cognitive 0cheng2025cog-\nnitive 00cheng2025cognitive 0solms2021hidden 00solms2021hidden 0friston2017active 00fris-\nton2017active 0cheng2025cognitive 00cheng2025cognitive 0solms2021hidden 00solms2021hid-\nden 0panksepp2012archeology 00panksepp2012archeology 0corr2016psychology 00corr2016psy-\nchology 0cheng2025cognitive 00cheng2025cognitive 0cheng2025cognitive 00cheng2025cog-\nnitive      0solms2021hidden 00solms2021hidden 0cheng2025cognitive 00cheng2025cogni-\ntive     0varela1991embodied 00varela1991embodied 0clark2015surfing 00clark2015surfing\n0solms2021hidden 00solms2021hidden         0cheng2025cognitive 00cheng2025cognitive 0mon-\ntague2012computational 00montague2012computational 0cheng2025cognitive 00cheng2025cog-\nnitive 0solms2021hidden 00solms2021hidden       0panksepp1998affective 00panksepp1998affec-\ntive 0barrett2017emotions 00barrett2017emotions 0barrett2020interoception 00barrett2020in-\nteroception 0khalsa2018interoception 00khalsa2018interoception 0li2019emotion 00li2019emo-\ntion 0glimcher2011foundations 00glimcher2011foundations 0rao1999predictive 00rao1999pre-\ndictive 0friston2005theory 00friston2005theory 0barlow1961possible 00barlow1961possible\n0n2001mismatch 00n2001mismatch 0bendixen2014update 00bendixen2014update 0kawato1999in-\nternal 00kawato1999internal 0mountcastle1997column 00mountcastle1997column 0douglas2004neu-\nronal 00douglas2004neuronal 0stein2008new 00stein2008new 0friston2016active 00fris-\nton2016active 0corlett2019hallucinations 00corlett2019hallucinations 0posner2012attention\n00posner2012attention 0huang2011predictive 00huang2011predictive            0hafting2005grid\n00hafting2005grid 0rogers2004semantic 00rogers2004semantic 0eichenbaum2017prefrontal\n00eichenbaum2017prefrontal 0zimmermann2018predictive 00zimmermann2018predictive 0o2005hip-\npocampal 00o2005hippocampal 0moser2008place 00moser2008place 0collins1969retrieval\n00collins1969retrieval 0lambon2007semantic 00lambon2007semantic 0sala2020representation\n00sala2020representation 0frank2005dynamic 00frank2005dynamic 0place2016bidirectional\n00place2016bidirectional 0miller2001integrative 00miller2001integrative 0dehaene2005con-\nscious 00dehaene2005conscious        0baddeley2003working 00baddeley2003working 0hercu-\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-19T08:42:19-04\nModDate:         2025-11-19T08:42:19-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           181\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       670602 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251119084219-04'00'\nModDate:         D:20251119084219-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           181\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       670602 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

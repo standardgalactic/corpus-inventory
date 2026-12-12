@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5faf9755da695e191eceecb83ccaa56a286235d03caf91b7b28a4d3402527253",
+  "size_bytes": 191545,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-03-01T13:11:00Z",
+  "modification_date": "2026-03-01T13:11:00Z",
+  "raw_creation_date": "D:20260301131100Z",
+  "raw_modification_date": "D:20260301131100Z",
+  "pages": "35",
+  "first_page_text": "                       Identity After Authenticity:\nPhysiological Realism, Invariant Structure, and the Social\n                                 Representation\n\n                                         Flyxion\n\n\n                                     March 1, 2026\n\n\n                                        Abstract\n\n    This essay begins with a moral injunction encountered in adolescence: Esse quam\n videri to be rather than to seem. What initially appears as a character ideal is reinter-\n preted as a structural problem that anticipates a central tension in modern social theory.\n In The Society of the Spectacle, Guy Debord diagnoses a historical condition in which\n being is displaced by appearing and social relations are mediated by images. His critique\n unfolds across semiotics, political economy, and ontology, culminating in a narrative of\n lost authenticity.\n    The present study reframes that diagnosis by grounding the distinction between\n being and seeming in the physiology of perception and the mathematics of invariance.\n The visual system does not passively record images but learns to detect transformation-\n invariant structurecurvature, depth, shadow geometry, and material reflectance. Sparse\n coding renders cognition metabolically efficient yet structurally vulnerable to camouflage\n and mimicry. Under this interpretation, the spectacle functions as a socio-cognitive\n analogue of biological camouflage: it exploits compression constraints to simulate\n invariants without preserving generative substrate.\n    By introducing a divergence functional that measures the gap between social signals\n and their structural or energetic basis, the argument shifts from moral exhortation\n to formal constraint. The imperative to be rather than to seem becomes a demand\n for structural congruence between representation and generative process. The essay\n concludes by situating this framework alongside the theory of profilicity, which rejects\n nostalgia for an unmediated past while recognizing that identity is technologically\n scaffolded. The aim is not a recovery of pre-representational immediacy, but the\n preservation of coherence under transformation.\n\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-03-01T13:11:00Z\nModDate:         2026-03-01T13:11:00Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           35\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       191545 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260301131100Z\nModDate:         D:20260301131100Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           35\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       191545 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

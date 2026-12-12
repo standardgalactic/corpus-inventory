@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "414442101c8ae15c2388af48352d600d0ba73682b22790d840e4e936a6f5c68d",
+  "size_bytes": 84928,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-11-06T13:00:37Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251106130037-00'00'",
+  "raw_modification_date": null,
+  "pages": "13",
+  "first_page_text": "       Fixed-Point Causality: Physics,\n      Consciousness, and Computation\n  in the Relativistic Scalar\u2013Vector Plenum\n\n                                         Flyxion\n\n                                    November 2025\n\n                                         Abstract\n\n         Modern theories of physics, cognition, and computation face a common im-\n     passe: evaluation appears to require an external frame. The Relativistic Scalar\u2013\n     Vector Plenum (RSVP) treats energy, information, and meaning as co-evolving\n     fields whose stability\u2014rather than motion through a background\u2014constitutes\n     reality. Within this setting, causality is not a chain of prior events but a condi-\n     tion of equilibrium: an event occurs when further evaluation no longer alters its\n     outcome. We formalize this as Fixed\u2013Point Causality (FPC): processes persist\n     insofar as they are invariant under their own transformation. FPC links (i) a\n     physical layer, where scalar potential \u03a6, vector flow v, and entropy \ud835\udc46 mutually\n     relax; (ii) a cognitive layer (CLIO), where predictive inference halts when ex-\n     pected and observed information coincide; and (iii) a computational\u2013semantic\n     layer (TARTAN), where lazy continuation and categorical tiling converge on\n     idempotent meanings. Meaning is identified with the stable coincidence of ob-\n     servation and existence, summarized by the invariant: \ud835\udc39 [\u03a8] = \u03a8 \u21d4 \ud835\udc46 \u0307 = 0.\u03011\u02d8\n\nKeywords: RSVP \u00b7 Fixed-Point Causality \u00b7 CLIO \u00b7 TARTAN \u00b7 Semantic Infras-\ntructure \u00b7 Environmental Recursion \u00b7 Lazy Evaluation \u00b7 Cognitive Closure\n\n\n\nPreface / Motivation\n\nRSVP arose from dissatisfaction with expansion cosmologies and recursive theories of\nmind, both of which rely on ungrounded externalities. RSVP replaces these with a\nsingle plenum whose scalar potential \u03a6, vector flux v, and entropy \ud835\udc46 seek fixed points\nof mutual consistency. The guiding thesis is that stability\u2014not kinematics\u2014grounds\nexistence, and that evaluative closure is the universal halting principle across physics,\ncognition, and computation.\u03012\u02d8\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-11-06T13:00:37Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       84928 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251106130037-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       84928 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

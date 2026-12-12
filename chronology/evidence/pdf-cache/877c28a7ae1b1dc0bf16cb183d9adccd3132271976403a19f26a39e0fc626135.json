@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "877c28a7ae1b1dc0bf16cb183d9adccd3132271976403a19f26a39e0fc626135",
+  "size_bytes": 26444,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:08:21-03",
+  "modification_date": "2026-08-29T14:08:21-03",
+  "raw_creation_date": "D:20260829140821-03'00'",
+  "raw_modification_date": "D:20260829140821-03'00'",
+  "pages": "3",
+  "first_page_text": "     The Engineers Who Left No Drawings: Electrogravitic UFO\n                  Reverse-Engineering Narratives\n                                                 Flyxion\n                                          Independent Researcher\n\n\n\n                                                 Abstract\n         A persistent narrative, most associated with the writings of Philip Corso and later popu-\n     larized across a wide range of alternative-history media, holds that recovered non-terrestrial\n     craft, most famously from the 1947 Roswell incident, were reverse engineered by classified gov-\n     ernment and defense-contractor programs, seeding decades of subsequent electrogravitic and\n     antigravity aerospace research. This paper argues that the narrative\u2019s structure, a technology\n     transfer alleged to explain real subsequent engineering advances while leaving no recoverable\n     engineering trail of its own, is unfalsifiable by design, that the specific antigravity claims it\n     is invoked to explain are independently addressed and found wanting elsewhere in this series\n     without requiring an extraterrestrial origin story, and that the pattern of attributing unrelated\n     real technologies to a single hidden source is a recognizable feature of conspiratorial rather than\n     evidentiary reasoning.\n\n\n1   Introduction\nLieutenant Colonel Philip Corso\u2019s 1997 book The Day After Roswell claimed that debris recovered\nfrom a 1947 crash near Roswell, New Mexico, was distributed by a classified Army program to\ndefense contractors, seeding the development of integrated circuits, fiber optics, Kevlar, and, in\nsome tellings, antigravity and directed-energy propulsion research. The narrative has since been\nextended, elaborated, and cross-referenced with the various antigravity and free-energy claims\nsurveyed elsewhere in this series, treating a common secret origin as an explanation that ties\notherwise unrelated fringe technology claims together.\n\n\n2   The Structural Problem: Explanation Without a Trail\nA reverse-engineering program, if real, would necessarily leave an internal trail: procurement\nrecords, engineering notes, contractor invoices, prototype hardware, and personnel with techni-\ncal, verifiable expertise gained from the program, none of which has surfaced in any form subject\nto independent verification despite decades of Freedom of Information Act requests, congressional\ninquiry, and investigative journalism specifically directed at Roswell-related claims. The narrative\u2019s\ndefenders account for this absence by appeal to compartmentalized, above-top-secret classification\nexceeding any oversight mechanism, a structure that, whatever its plausibility for genuinely sensi-\ntive defense programs, is also precisely the structure that makes a claim permanently unfalsifiable,\nsince any absence of evidence is reinterpreted as confirmation of how well the secret has been kept\nrather than as evidence against the secret\u2019s existence.\n\n\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:08:21-03\nModDate:         2026-08-29T14:08:21-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26444 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140821-03'00'\nModDate:         D:20260829140821-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26444 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9fdd1dde3d6212afc8320d5f52c46b64e988402e562b160a14cc267de9aace54",
+  "size_bytes": 136421,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-08-07T16:03:30Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250807160330-00'00'",
+  "raw_modification_date": null,
+  "pages": "17",
+  "first_page_text": "        Semantic Infrastructure: Entropy-Respecting\n           Computation in a Modular Universe\n\n\n                                        August 2025\n\n                                          Abstract\n          This monograph establishes a rigorous framework for semantic modular compu-\n      tation, grounded in the Relativistic Scalar Vector Plenum (RSVP) theory, higher\n      category theory, and sheaf-theoretic structures. Departing from syntactic version\n      control systems like GitHub, we define a symmetric monoidal \u221e-category of se-\n      mantic modules, equipped with a homotopy-colimit-based merge operator that\n      resolves divergences through higher coherence. Modules are entropy-respecting\n      constructs, encoding functions, theories, and transformations as type-safe, sheaf-\n      gluable, and obstruction-aware structures. A formal merge operator, derived from\n      obstruction theory, cotangent complexes, and mapping stacks, enables multi-way\n      semantic merges. The framework integrates RSVP field dynamics, treating code\n      as flows within a semantic energy plenum. We propose Haskell implementations\n      using dependent types, lens-based traversals, and type-indexed graphs, alongside\n      blockchain-based identity tracking and Docker-integrated deployment. Formal\n      proofs ensure well-posedness, coherence, and composability, with extensive dia-\n      grams visualizing categorical structures, field interactions, and topological tilings.\n      This work provides a robust infrastructure for open, modular, intelligent computa-\n      tion where meaning composes, entropy flows, and semantic structure is executable.\n\n\n1     Introduction\n1.1    Motivation\nModern software development platforms, such as GitHub, are constrained by syntactic\nlimitations that obstruct meaningful collaboration. Symbolic namespaces cause colli-\nsions, version control prioritizes textual diffs over conceptual coherence, merges resolve\nsyntactic conflicts without semantic awareness, and forks fragment epistemic lineages.\nThese challenges necessitate a semantic, compositional, entropy-respecting framework,\ngrounded in mathematical physics, higher category theory, and sheaf theory, to redefine\ncomputation as structured flows of meaning. This monograph constructs such a frame-\nwork, supported by formal proofs, extensive diagrams, and practical implementations in\nHaskell, blockchain, and Docker systems.\n\n1.2    Philosophical and Mathematical Foundations\nThe Relativistic Scalar Vector Plenum (RSVP) theory models computation as dynamic\ninteractions of scalar coherence fields \u03a6, vector inference flows \u20d7v , and entropy fields S\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-08-07T16:03:30Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       136421 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250807160330-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       136421 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

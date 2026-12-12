@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ab64984f24fda66e454a8c85c82a624838c4b1cf4d04fd23fa36b24d97d554c6",
+  "size_bytes": 27183,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:06:57-03",
+  "modification_date": "2026-08-29T14:06:57-03",
+  "raw_creation_date": "D:20260829140657-03'00'",
+  "raw_modification_date": "D:20260829140657-03'00'",
+  "pages": "3",
+  "first_page_text": "    A Weak Force Is Still a Force, Not a Cosmic Antenna: Philip\n                 Callahan\u2019s Soil Paramagnetism\n                                                  Flyxion\n                                          Independent Researcher\n\n\n\n                                                  Abstract\n         Philip Callahan, an entomologist, proposed from the 1980s that soil paramagnetism, a real\n     and measurable magnetic property arising from iron-bearing minerals, functions as a plant-\n     growth-enhancing mechanism by which soil and specially constructed round towers, echoing\n     ancient Irish round tower architecture, receive and channel weak cosmic and atmospheric elec-\n     tromagnetic energy to benefit crops, an extension considerably beyond the established, mun-\n     dane physical chemistry of why paramagnetic soil minerals correlate with fertility. This paper\n     argues that the correlation between certain paramagnetic mineral content and soil fertility is\n     adequately and more parsimoniously explained by these minerals\u2019 association with volcanic ori-\n     gin and associated trace nutrient content rather than by any energy-channeling function, that\n     paramagnetism itself, a genuine and well understood magnetic property in which a material\u2019s\n     unpaired electrons cause weak, temporary magnetization only in the presence of an external\n     field, provides no basis for the claimed reception of cosmic energy since paramagnetic materials\n     do not generate or transmit energy but merely respond weakly to fields already present, and that\n     the round tower energy-channeling claims specifically have not been demonstrated through any\n     controlled agricultural trial isolating the tower\u2019s specific effect from ordinary variables including\n     soil composition, irrigation, and researcher expectation.\n\n\n1   Introduction\nPhilip Callahan, drawing on his background in insect sensory biology, proposed that soil para-\nmagnetism, measured using a simple magnetic susceptibility meter he helped popularize among\nalternative agriculture practitioners, correlates with soil fertility because paramagnetic minerals in\nsoil act as a kind of antenna or resonator for weak, low-frequency electromagnetic energy from the\natmosphere and cosmos, which he proposed could stimulate plant growth and soil microbial activity,\nand further proposed that specially constructed towers using paramagnetic stone, modeled loosely\non ancient round towers found in Ireland, could concentrate and beneficially direct this energy over\na surrounding field.\n\n\n2   What Paramagnetism Actually Is and Does Not Do\nParamagnetism is a genuine and well understood magnetic property of materials whose atoms or\nions possess unpaired electrons, causing the material to become weakly magnetized in alignment\nwith an externally applied magnetic field and to lose that magnetization once the external field\nis removed, a property entirely dependent on and responsive to an external field rather than one\nthat generates, radiates, or channels energy of any kind on its own. A paramagnetic soil mineral\ndoes not, by virtue of its paramagnetism, receive, concentrate, or transmit atmospheric or cosmic\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:06:57-03\nModDate:         2026-08-29T14:06:57-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27183 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140657-03'00'\nModDate:         D:20260829140657-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27183 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

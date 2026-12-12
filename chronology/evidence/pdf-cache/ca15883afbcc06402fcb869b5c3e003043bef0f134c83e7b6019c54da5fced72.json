@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ca15883afbcc06402fcb869b5c3e003043bef0f134c83e7b6019c54da5fced72",
+  "size_bytes": 1948879,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3",
+  "creation_date": "2024-03-29T14:37:15-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20240329143715-03'00'",
+  "raw_modification_date": null,
+  "pages": "436",
+  "first_page_text": "The creative act :\na way of being\nRick Rubin, with Neil\nStrauss.\nPENGUIN PRESS\nAn imprint of Penguin Random House LLC\npenguin random house.com\nCopyright \u00a9 2023 by Rick Rubin\nPenguin Random House supports copyright.\nCopyright fuels creativity, encourages\ndiverse voices,\npromotes free speech, and creates a\nvibrant culture. Thank you for buying an\nauthorized edition of this\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    2024-03-29T14:37:15-03\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           436\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1948879 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    D:20240329143715-03'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           436\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1948879 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

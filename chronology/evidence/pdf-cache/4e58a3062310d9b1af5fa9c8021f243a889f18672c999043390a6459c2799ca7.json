@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4e58a3062310d9b1af5fa9c8021f243a889f18672c999043390a6459c2799ca7",
+  "size_bytes": 142551,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-22T18:50:40-03",
+  "modification_date": "2026-08-22T18:50:40-03",
+  "raw_creation_date": "D:20260822185040-03'00'",
+  "raw_modification_date": "D:20260822185040-03'00'",
+  "pages": "9",
+  "first_page_text": "Depth Before Derivation: Meta-Level Modification in Orthographic\n                and Morphological Stabilization\n                                                  Flyxion\n\n                                               August 2026\n\n\n                                                 Abstract\n          Embodied Constraint and Minimal Assembly models the stabilization of the Arabic script as a\n      cost\u2013distinctness optimization: graphemes persist when a proposed modification\u2019s informational\n      gain exceeds its production cost. The model is powerful but flat. It treats every stabilizing\n      event in the script\u2019s history as an instance of the same operation: a single-level trade between\n      C and D applied directly to a grapheme. This essay argues that the script\u2019s own history\n      contains at least two operations of different kind, not merely different degree. Dotting a letter\n      and regularizing a script\u2019s joining rules are not the same type of event. The first modifies a\n      grapheme. The second modifies the rule that generates a grapheme\u2019s possible forms. Read\n      through an admissibility-dynamics framework, in which a modificatory operation is classified\n      by its meta-depth k, the distinction becomes visible as a structural fact about the script rather\n      than a stylistic observation about it. The same distinction reappears in Arabic derivational\n      morphology, where the traditional measures built on the paradigm root fa\u2018ala show the pattern\n      with unusual clarity: applying a known measure to a root is depth-0, while the historical fixing\n      of the measure set itself is depth-1. This reframing does not replace the cost\u2013distinctness model;\n      it adds an axis the model does not have, and the resulting picture predicts which parts of a\n      script\u2019s, or a morphology\u2019s, history should be irreversible in a different sense than others.\n\n\n1   A Flat Model of a Layered History\nEmbodied Constraint treats the stabilization of a writing system as an equilibrium condition. A\ngrapheme g persists in a stable configuration when, for every available augmentation a, the ratio\nof informational gain to production cost fails to justify adopting a:\n\n                                              S = \u03b1D \u2212 \u03b2C,\n\nwith the script settling near local maxima of S. Section 4 of that essay applies this model to dotting:\na minimal graphic addition to a skeletal base that yields a categorical phonemic distinction, at very\nlow additional cost. Section 14 applies structurally the same model to a different phenomenon:\nthe historical replacement of unbounded, context-sensitive ligature forms with a fixed four-way\npositional system (isolated, initial, medial, final). Both are described as instances of the same\nunderlying dynamic, compression under constraint, cost against distinctness, equilibrium found\nand held.\n    The description is not wrong. But it collapses two operations that differ in what they act on.\nDotting changes a grapheme. Positional regularization changes the rule that assigns a grapheme its\npermissible shapes. The cost\u2013distinctness formalism, as stated, has no way to mark this difference;\nC(a) and D(g1 , g2 ) are defined at the level of individual graphemes throughout, and the model\noffers no separate variable for modifications that operate one level up, on the generative rule itself.\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-22T18:50:40-03\nModDate:         2026-08-22T18:50:40-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       142551 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260822185040-03'00'\nModDate:         D:20260822185040-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       142551 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

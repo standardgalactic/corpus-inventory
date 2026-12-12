@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a3a1444a96254556da49333a5576d43bb9bb23cec6d3025daeb973b17d0dd728",
+  "size_bytes": 115130,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-06T11:35:24-03",
+  "modification_date": "2026-09-06T11:35:24-03",
+  "raw_creation_date": "D:20260906113524-03'00'",
+  "raw_modification_date": "D:20260906113524-03'00'",
+  "pages": "10",
+  "first_page_text": "                                 Ensemble Before Selection\n              Redundancy, Random Sampling, and the Limits of Recoverability\n\n                                                  Flyxion\n                                          Independent Researcher\n\n                                             September 2026\n\n\n                                                  Abstract\n         A gas at equilibrium permits its temperature and pressure to be estimated from a sufficiently\n     large representative sample of microscopic degrees of freedom, without a demon that first sorts\n     fast from slow, useful from useless. A recent empirical result in machine learning, Random At-\n     tention, reports the same structural fact in an unrelated substrate: a language model\u2019s key-value\n     cache can be evicted uniformly at random, discarding the majority of its stored reasoning trace,\n     without loss of downstream accuracy, provided the original prompt is protected. A third case,\n     drawn from a large language model for RNA, extends the principle further: a population that is\n     not live at query time, but was consumed once during pretraining and compressed into a model\u2019s\n     parameters, can still supply a bounded, measurable fraction of the same kind of recoverability.\n     All three results are instances of a single principle, one older than any of these fields and rarely\n     stated in general form: random sampling reliably estimates a target quantity when that quantity\n     is distributed redundantly across many sufficiently exchangeable carriers, whether those carriers\n     are live or amortized into a learned representation, and it becomes unreliable, in the limit unable\n     to reconstruct the quantity from the surrounding population at all, once recovery depends on\n     preserving one particular, non-interchangeable carrier. This essay develops that principle, using\n     thermodynamic ensembles as the founding case, the passcode experiment inside Random Atten-\n     tion as the decisive counterexample marking its boundary, and single-sequence coevolutionary\n     inference in a pretrained RNA model as the case that reveals a third, intermediate regime. The\n     result is a general criterion for determining when selection mechanisms, understood broadly as\n     importance scorers or other procedures that rank candidates before discarding most of them, are\n     doing genuine epistemic work, and when they are elaborate machinery for a task that uniform\n     sampling, live or amortized, already solves.\n\n\n1   Introduction\nTwo questions are easy to conflate and worth separating from the outset. The first is whether a\nsystem\u2019s macroscopic behavior can be predicted from a sample of its microscopic constituents. The\nsecond is whether that sample must be chosen carefully, by some scoring rule that identifies which\nconstituents matter, or whether an arbitrary subset will do. Statistical mechanics answered the sec-\nond question for physical ensembles more than a century ago: equilibrium macroscopic observables\ncan be estimated from a sufficiently large representative sample of microscopic degrees of freedom,\nsubject to standard ergodicity conditions, with sampling error contracting as the sampled popula-\ntion grows. No molecule needs to be flagged in advance as important. Although molecules occupy\ndistinct microstates, none has a privileged identity relative to the macroscopic observable being\nestimated. The macroscopic observable is recoverable because it is not, in any meaningful sense, a\nproperty of individual particles at all; it is a property of the distribution, and the distribution is\nwhat a sufficiently large random subsample already approximates.\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-06T11:35:24-03\nModDate:         2026-09-06T11:35:24-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       115130 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260906113524-03'00'\nModDate:         D:20260906113524-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       115130 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

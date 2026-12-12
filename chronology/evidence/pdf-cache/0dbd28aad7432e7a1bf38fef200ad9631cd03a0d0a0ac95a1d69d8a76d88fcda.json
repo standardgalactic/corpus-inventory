@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0dbd28aad7432e7a1bf38fef200ad9631cd03a0d0a0ac95a1d69d8a76d88fcda",
+  "size_bytes": 75937,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-05-04T11:41:20Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260504114120-00'00'",
+  "raw_modification_date": null,
+  "pages": "19",
+  "first_page_text": "The Author as Customer                                                           Flyxion\n\n\n                   The Author as Customer\n    Vanity Publishing and the Structural Inversion of the Press\n\n                                       Flyxion\n                               Independent Researcher\n                                     May 4, 2026\n\n\n\n\n                                       Abstract\n\n      This essay argues that vanity publishing is not best understood as a quality\n      problem but as an economic inversion. In conventional publishing, revenue\n      flows from readers to publishers, which aligns the publisher\u2019s financial in-\n      terest with the public circulation of work. In vanity publishing, the author\n      replaces the reader as the primary revenue source, decoupling editorial se-\n      lection from audience demand and transferring risk from the institution\n      to the creator. The essay develops a structural account of this inversion,\n      distinguishes it from legitimate self-publishing and service provision, and\n      situates it within a broader platform pattern in which participation itself\n      becomes the billable surface. It further argues that generative AI platforms\n      represent the most complete form of this inversion, in which the user pays\n      for access while simultaneously performing the labor of system improve-\n      ment that the platform would otherwise have to purchase.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-05-04T11:41:20Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       75937 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260504114120-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       75937 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

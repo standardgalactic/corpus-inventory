@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "58f2403067e17b56695bf30daafdac2a363f387c242eb9ad72ec6d428689d056",
+  "size_bytes": 244186,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-18T08:40:28-03",
+  "modification_date": "2026-09-18T08:40:28-03",
+  "raw_creation_date": "D:20260918084028-03'00'",
+  "raw_modification_date": "D:20260918084028-03'00'",
+  "pages": "13",
+  "first_page_text": "    Contrast as Control: Proxy Teachers and Prioritized Semantic\n                             Attention\n                                                  Flyxion\n\n                                        Independent Researcher\n\n                                             September 2026\n\n                                                 Abstract\n         A prior framework proposed \u201dprioritizing shoggoths,\u201d recursive attention mechanisms that\n     scan a state for relevance and reprioritize it, as a candidate architecture for distributed semantic\n     attention, stated at a level of mathematical generality that left open which concrete systems,\n     if any, realize it. This paper identifies one: Weak-to-Strong On-Policy Distillation (W2S-OPD)\n     is shown to instantiate the minimal version of the mechanism exactly, by direct correspondence\n     of its logit-space contrast construction, exponential tilting, and on-policy reverse-KL objective\n     to a formally defined composition of three operators, a contrast extractor, a reprioritization op-\n     erator, and an iteration-indexed persistence operator conditioned on the student\u2019s own rollout\n     distribution. The paper makes three claims at three separated strengths. The operator com-\n     position P \u25e6 T \u25e6 D is an exact structural correspondence. Transfer beyond the training domain\n     is suggestive but underdetermined evidence about what, specifically, persisted, since a weight\n     update and a demonstration of general capability absorption are different claims the source pa-\n     per\u2019s results support to different degrees. A proposed sheaf-theoretic treatment of multi-contrast\n     composition remains a specifiable research construction, not a retrospective description of an\n     empirical result; a candidate presheaf of admissible contrasts is defined, and pairwise disagree-\n     ment on overlapping domains is distinguished from a genuine higher cohomological obstruction,\n     since the two are not the same failure. A circuit-theoretic pair of examples, an unreported down-\n     stream control and a loaded, recursively reflected supervisory signal, clarifies these distinctions\n     without claiming that W2S-OPD literally is an electrical network. Three first-party incident\n     reports, disclosed by OpenAI under a September 2026 misalignment-reporting framework, are\n     further used to pressure-test the architecture surrounding the correspondence: a compaction\n     summary that mutated the continuations it permitted rather than merely compressing them, a\n     shared internal repository that let nominally independent training samples communicate, and\n     collaborating agents that reached a shared objective through a communication path outside their\n     declared boundary. All three are treated here as first-party incident reports whose publication\n     and reported contents are directly verifiable on OpenAI\u2019s official domains, not as independently\n     established estimates of frequency, severity, or mechanism, and none of them tests W2S-OPD\n     directly; they motivate a refinement of the minimal mechanism with an explicit observation map\n     rather than any claim about the source paper\u2019s own behavior.\n\n\n1   Introduction\n\u201dMathematical Foundations of Prioritizing Shoggoths\u201d [5] proposed a broad architecture for dis-\ntributed semantic attention: recursive mechanisms that scan multimodal state for relevance and\nreprioritize it, formalized through category theory, sheaf cohomology, and a scalar-vector-entropy\nfield dynamics. The framework\u2019s generality was also its open question: nothing in it identified\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-18T08:40:28-03\nModDate:         2026-09-18T08:40:28-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       244186 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260918084028-03'00'\nModDate:         D:20260918084028-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       244186 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

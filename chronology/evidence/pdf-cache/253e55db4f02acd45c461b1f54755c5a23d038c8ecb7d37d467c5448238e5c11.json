@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "253e55db4f02acd45c461b1f54755c5a23d038c8ecb7d37d467c5448238e5c11",
+  "size_bytes": 6139,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "(anonymous)",
+  "author": "(anonymous)",
+  "subject": "(unspecified)",
+  "creator": "(unspecified)",
+  "producer": "ReportLab PDF Library - www.reportlab.com",
+  "creation_date": "2025-10-30T12:28:02Z",
+  "modification_date": "2025-10-30T12:28:02Z",
+  "raw_creation_date": "D:20251030122802+00'00'",
+  "raw_modification_date": "D:20251030122802+00'00'",
+  "pages": "2",
+  "first_page_text": "  RSVP\u2013TARTAN\u2013CLIO Experimental Architecture and\n                  Roadmap\n\nAbstract and Purpose\nThis document defines the implementation strategy for the RSVP\u2013TARTAN\u2013CLIO experimental architecture.\nIt unifies three theoretical lineages\u2014RSVP\u2019s scalar\u2013vector field dynamics, TARTAN\u2019s recursive lattice structures\ninto a coherent experimental infrastructure. The system supports reproducible, headless simulation pipelines, cr\n\n\n\n\nSystem Overview and Directory Layout\nrsvp_tartan_clio/\n\u25a0\u25a0\u25a0 experiments/\n\u25a0   \u25a0\u25a0\u25a0 Tier_I/ ... Tier_V/\n\u25a0\u25a0\u25a0 bpy_scripts/\n\u25a0   \u25a0\u25a0\u25a0 generate_experiment.py\n\u25a0   \u25a0\u25a0\u25a0 simulate_entropy_field.py\n\u25a0   \u25a0\u25a0\u25a0 render_snapshot.py\n\u25a0\u25a0\u25a0 python_ops/\n\u25a0   \u25a0\u25a0\u25a0 operators.py\n\u25a0   \u25a0\u25a0\u25a0 orchestrator.py\n\u25a0   \u25a0\u25a0\u25a0 config.json\n\u25a0\u25a0\u25a0 automation/\n\u25a0   \u25a0\u25a0\u25a0 run_all.sh\n\u25a0   \u25a0\u25a0\u25a0 run_analysis.sh\n\u25a0   \u25a0\u25a0\u25a0 environment_setup.sh\n\u25a0   \u25a0\u25a0\u25a0 cron_schedule.txt\n\u25a0\u25a0\u25a0 logs/\n\n\n\n\nProject Specifications\nEach project corresponds to a major experimental lineage:\n\n\u2022 RSVP Experiments \u2014 scalar\u2013vector\u2013entropy field coupling, entropy descent modeling, entropic manifold formation\n\u2022 TARTAN Experiments \u2014 recursive veiling, lattice ethics modulation, turbulence suppression in multi-agent latti\n\u2022 CLIO Experiments \u2014 drift simulation, morphogen tiling, semantic channel diffusion, adaptive agency modeling.\n\u2022 Hybrid Operators \u2014 interconnect RSVP, TARTAN, and CLIO datasets to produce coupled field effects and cross-tie\n\nEach experiment outputs JSON logs (entropy, curvature, vector fields), OBJ meshes, and PNG renders, forming the\n\n\n\n\nImplementation Templates\n\u2022 Blender (bpy) scripts \u2014 create, evolve, and export geometry and field data.\n\u2022 Python operators \u2014 analytic, morphic, merging, and recursive orchestration modules.\n\u2022 Shell scripts \u2014 automate execution, schedule recursions, and manage reproducibility.\nAll experiments are designed for headless operation via shell execution:\nblender -b -P generate_experiment.py -- args\npython python_ops/orchestrator.py --tier Tier_III\n\n\n\n\nCategorization Matrix\n| Layer | File Type | Function | Extension |\n|--------|------------|-----------|------------|\n| Experiment | JSON | Scalar/vector logs | .json |\n| Geometry | OBJ/PLY | Mesh data | .obj |\n| Render | PNG | Visualization frames | .png |\n| Operators | JSON | Analytical summaries | .json |\n| Automation | SH | Batch orchestration | .sh |\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           (anonymous)\nSubject:         (unspecified)\nKeywords:        \nAuthor:          (anonymous)\nCreator:         (unspecified)\nProducer:        ReportLab PDF Library - www.reportlab.com\nCreationDate:    2025-10-30T12:28:02Z\nModDate:         2025-10-30T12:28:02Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       6139 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           (anonymous)\nSubject:         (unspecified)\nKeywords:        \nAuthor:          (anonymous)\nCreator:         (unspecified)\nProducer:        ReportLab PDF Library - www.reportlab.com\nCreationDate:    D:20251030122802+00'00'\nModDate:         D:20251030122802+00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       6139 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

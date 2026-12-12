@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4e4ae91d30faf7979f431ed0db8e55509e81c3777041c60cc8af2cd7ad8dbdff",
+  "size_bytes": 11537584,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Student study guide, Calculus and analytic geometry, 7th, Thomas/Finney",
+  "author": "Weir, Maurice D",
+  "subject": null,
+  "creator": "Digitized by the Internet Archive",
+  "producer": "Recoded by LuraDocument PDF v2.28",
+  "creation_date": "2011-10-26T01:37:45Z",
+  "modification_date": "2011-10-26T02:27:26Z",
+  "raw_creation_date": "D:20111026013745Z",
+  "raw_modification_date": "D:20111026022726Z00'00'",
+  "pages": "228",
+  "first_page_text": "             PARTI\n      STUDENT STUDY\n\nCALCULUS7\nAND GEOMETRY \u00ab\n      ANALYTIC\n^ A\n        THOMAS FINNEY\n\n\n\n\n        MAURICE D. WEIR\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Student study guide, Calculus and analytic geometry, 7th, Thomas/Finney\nKeywords:        http://www.archive.org/details/studentstudyguid00weir\nAuthor:          Weir, Maurice D\nCreator:         Digitized by the Internet Archive\nProducer:        Recoded by LuraDocument PDF v2.28\nCreationDate:    2011-10-26T01:37:45Z\nModDate:         2011-10-26T02:27:26Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           228\nEncrypted:       no\nPage size:       715 x 892 pts\nPage rot:        0\nFile size:       11537584 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Student study guide, Calculus and analytic geometry, 7th, Thomas/Finney\nKeywords:        http://www.archive.org/details/studentstudyguid00weir\nAuthor:          Weir, Maurice D\nCreator:         Digitized by the Internet Archive\nProducer:        Recoded by LuraDocument PDF v2.28\nCreationDate:    D:20111026013745Z\nModDate:         D:20111026022726Z00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           228\nEncrypted:       no\nPage size:       715 x 892 pts\nPage rot:        0\nFile size:       11537584 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

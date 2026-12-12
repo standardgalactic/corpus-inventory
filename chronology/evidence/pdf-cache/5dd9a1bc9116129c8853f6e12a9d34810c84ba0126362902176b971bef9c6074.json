@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5dd9a1bc9116129c8853f6e12a9d34810c84ba0126362902176b971bef9c6074",
+  "size_bytes": 139364,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20210609)",
+  "creation_date": "2025-09-14T00:19:17-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20250914001917-02'00'",
+  "raw_modification_date": null,
+  "pages": "26",
+  "first_page_text": "    Relativistic Scalar Vector Plenum: Unified\n      Encodings Across Physics, Cognition, and\n                  Semantic Systems\n                                      Flyxion\n                               September 14, 2025\n\n                                         Abstract\n          The Relativistic Scalar Vector Plenum (RSVP) proposes a three-field substrate\u2014\n     scalar capacity \u03a6, vector flow v, and entropy S \u2014that unifies descriptions of\n     cosmology, cognition, computation, and semantic systems. RSVP reframes gravi-\n     tational redshift as an entropic path integral, neural dynamics as PDEs driven\n     by entropy and negentropic flows, replicator dynamics as RSVP-modulated gra-\n     dient systems, and semantic infrastructures as sheaf-theoretic gluing con-\n     strained by entropy budgets. What first appeared as protocol encodings can thus\n     be interpreted as a consistent mathematical framework with BV/AKSZ closure.\n     We survey cosmological tests, neural models, semantic operators, ethical impli-\n     cations, and governance strategies under entropic constraints.\n\n\n1   Introduction\nThe aspiration to develop a unified framework that spans cosmology, cognition, and\ncomputation is not new, but it has become increasingly urgent as distinct domains of\ntheory begin to display overlapping structures. The drive to unify arises from the\nrecognition that all three domains\u2014physical spacetime, neural dynamics, and infor-\nmational or computational processes\u2014share a common reliance on entropic regulation,\nscalar capacities, and vectorial flows. To treat them separately risks missing the\ndeeper substrate in which they are embedded.\n   Mainstream approaches have already laid much of the groundwork. In cosmol-\nogy, the idea that gravitational dynamics can be derived from thermodynamic and\nentropic principles has been explored extensively Jacobson (1995); Verlinde (2011);\nPadmanabhan (2010); Carney et al. (2022). These works interpret spacetime geome-\ntry not as a primitive structure but as an emergent consequence of entropy gradi-\nents and horizon thermodynamics. In neuroscience and cognitive science, predictive\nprocessing and the free-energy principle Friston (2010); Hohwy (2013); Parr et al.\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20210609)\nCreationDate:    2025-09-14T00:19:17-02\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       139364 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20210609)\nCreationDate:    D:20250914001917-02'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       139364 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

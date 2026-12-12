@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e5ec481af0936942ab1f95a926a84ed1c19dcdb6b06837cf59ef2bcae1f3a663",
+  "size_bytes": 117062,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-18T08:40:31-03",
+  "modification_date": "2026-09-18T08:40:31-03",
+  "raw_creation_date": "D:20260918084031-03'00'",
+  "raw_modification_date": "D:20260918084031-03'00'",
+  "pages": "7",
+  "first_page_text": "      Disposable Ceremony: Destruction, Consumption, and the\n                     Recursion of Recognition\n                                                  Flyxion\n\n                                        Independent Researcher\n\n                                             September 2026\n\n                                                 Abstract\n         Material disappearing after a ceremony does not by itself show that its disappearance was the\n     message. This paper separates three relations between destruction and value that an earlier draft\n     conflated: instrumental destruction, which defends an exchange value and could be replaced by\n     a non-destructive instrument (the companion paper Artificial Scarcity\u2019s domain); consumptive\n     production, in which consuming material is simply how a service, light, sound, spectacle, is\n     technologically generated, with no independent symbolic weight attached to the consumption\n     itself; and expressive destruction, in which publicly observed non-recovery is part of what a signal\n     consists in, so that recovery, even where physically possible, would degrade the very capability\n     being produced. Wedding flowers and public fireworks, on examination, are diagnostic contrasts\n     rather than clean cases of the third category: flowers demonstrate that visible abundance carries\n     a signal largely independent of unobserved post-event disposal, and fireworks are better described\n     as a consumptive medium whose combustion produces spectacle rather than communicates\n     indifference to residual value. Champagne sprayed rather than drunk on a winner\u2019s podium,\n     witnessed, broadcast, and specifically wasteful of a product whose ordinary value lies in being\n     consumed, is the paper\u2019s clean positive case. A second part of the paper extends the apparatus\n     to ceremonial recursion, the recognition industry, awards, prestige events, and their broadcast\n     apparatus, that an entertainment or sporting sector stages to represent its own importance, and\n     to the way recognition itself reallocates future capital rather than merely reporting on present\n     quality.\n\n\n1   Introduction\nMaterial vanishing after an event is compatible with at least three different relations to the value\nthat event produced, and an earlier treatment of this subject ran them together. A firm that\ndestroys unsold stock to keep a discount channel from undercutting full-price sales is engaged in\ninstrumental destruction, already treated in Artificial Scarcity, and would use a non-destructive\ninstrument, a resale restriction, a licensing term, if one were cheaper. A fireworks shell consumed\nin producing light and sound is engaged in consumptive production: the combustion is how the\nspectacle is made, not a claim about the sponsor\u2019s indifference to the shell\u2019s cost. Only a third\ncategory, expressive destruction, in which publicly witnessed non-recovery is part of the signal\u2019s\ncontent and recovery would weaken rather than merely fail to strengthen it, supports this paper\u2019s\noriginal thesis, and it is a narrower category than the first draft claimed.\nSection 2 states the three-part taxonomy formally, with observability as an explicit term rather\nthan an implicit assumption. Section 3 gives the revised substitutability test. Sections 4 and 5\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-18T08:40:31-03\nModDate:         2026-09-18T08:40:31-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       117062 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260918084031-03'00'\nModDate:         D:20260918084031-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       117062 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

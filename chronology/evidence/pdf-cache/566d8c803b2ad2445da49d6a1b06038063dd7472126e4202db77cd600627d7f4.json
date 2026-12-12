@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "566d8c803b2ad2445da49d6a1b06038063dd7472126e4202db77cd600627d7f4",
+  "size_bytes": 42420,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-14T16:50:08-04",
+  "modification_date": "2025-12-14T16:50:08-04",
+  "raw_creation_date": "D:20251214165008-04'00'",
+  "raw_modification_date": "D:20251214165008-04'00'",
+  "pages": "4",
+  "first_page_text": "        Replayable Construction and the Computational Basis of\n                             Abstraction\n                                                   Flyxion\n\n                                            December 14, 2025\n\n\n                                                   Abstract\n          Despite recent progress in large-scale learning systems, abstraction remains poorly character-\n      ized as a computational capability. Many systems exhibit strong compression, generalization,\n      and pattern completion while failing to demonstrate robust abstraction under distributional\n      shift or structural perturbation. This paper argues that the missing ingredient is not scale, data,\n      or expressivity, but replayable construction. We formalize abstraction as the stabilization of\n      semantic equivalence across alternative construction histories and show that such stabilization\n      requires access to replayable causal traces. Compression alone is insufficient in principle. We\n      present a minimal formal framework that distinguishes abstraction from representation learning,\n      clarifies the limits of current architectures, and provides a diagnostic criterion for abstraction in\n      artificial systems.\n\n\n1   Introduction\nModern artificial intelligence systems achieve impressive performance across a wide range of tasks,\noften surpassing human benchmarks in perception, control, and language processing. These\nsuccesses are frequently attributed to advances in representation learning, large-scale optimization,\nand statistical generalization. Yet despite these gains, a persistent gap remains between systems\nthat interpolate effectively within known regimes and systems that exhibit robust abstraction.\n    This gap manifests in familiar ways: sensitivity to spurious correlations, brittle failure under\nminor perturbations, difficulty transferring knowledge across domains, and limited capacity for\nprincipled recombination. These shortcomings persist even in systems that exhibit strong compression\nand generalization by conventional metrics.\n    This paper argues that these failures are not accidental but structural. The prevailing paradigm\nequates abstraction with compression, dimensionality reduction, or representational efficiency. While\nthese properties are necessary for scalable learning, they are not sufficient for abstraction. Abstraction\nrequires an additional capability: the ability to recognize and stabilize semantic equivalence across\ndistinct construction histories.\n    We introduce a formal framework in which abstraction is defined operationally rather than\nbehaviorally. The central claim is that abstraction depends on replayable construction: the capacity\nto reconstruct, inspect, and compare the causal processes by which internal structures were formed.\nSystems lacking this capacity may generalize statistically, but they cannot reliably abstract.\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-14T16:50:08-04\nModDate:         2025-12-14T16:50:08-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       42420 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251214165008-04'00'\nModDate:         D:20251214165008-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       42420 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

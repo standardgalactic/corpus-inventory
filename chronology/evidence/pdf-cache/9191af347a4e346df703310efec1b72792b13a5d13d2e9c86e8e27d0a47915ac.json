@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9191af347a4e346df703310efec1b72792b13a5d13d2e9c86e8e27d0a47915ac",
+  "size_bytes": 323830,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-23T18:42:02-03",
+  "modification_date": "2026-04-23T18:42:02-03",
+  "raw_creation_date": "D:20260423184202-03'00'",
+  "raw_modification_date": "D:20260423184202-03'00'",
+  "pages": "20",
+  "first_page_text": "Constraint Regimes and the Structure of Surviving\n                    Objects\n On the Invariance of Selection Pressure Across Censorship, Feed\n               Dynamics, and Cognitive Strategy\n\n                                      Flyxion\n\n\n                                      Abstract\n\n       Three phenomena that appear historically and culturally unrelated\u2014the\n   formal properties of Soviet-era science fiction, the structural dynamics of feed-\n   optimized media platforms, and the cognitive trajectory of agents who volun-\n   tarily adopt high-discipline intellectual regimes\u2014are shown to be instances of\n   a single underlying mechanism. In each case, a selection environment imposes\n   a fragment-level survivability condition, and the global form of what survives\n   is determined by that condition rather than by the intentions of the agents\n   involved. We formalize this through the coupled variables of binding force\n   \u03c6(c)\u2014the degree to which a piece of content retains semantic identity under\n   arbitrary decomposition\u2014and recomposability \u03c1(c)\u2014the degree to which its\n   affective or functional charge survives context-switching. Systems that select\n   for high \u03c1 converge to structurally shallow, fragment-safe outputs. Systems\n   that select for high \u03c6 converge to internally coherent but low-circulation\n   objects. Neither outcome depends on stated intent. The invariant is the\n   constraint structure. As a corollary, voluntary adoption of a high-binding\n   regime functions as an exit from recomposability-dominated selection envi-\n   ronments, and the colloquial description of this strategy as \u201cgalaxy brain\u201d\n   discipline masks a formal structural shift. We conclude that the full version\n   of this claim cannot itself propagate without transformation, which is not a\n   paradox but a fixed point of the framework.\n\n\n\n\n                                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-23T18:42:02-03\nModDate:         2026-04-23T18:42:02-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       323830 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260423184202-03'00'\nModDate:         D:20260423184202-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       323830 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

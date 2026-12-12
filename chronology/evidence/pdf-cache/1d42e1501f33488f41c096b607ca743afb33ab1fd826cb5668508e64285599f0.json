@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1d42e1501f33488f41c096b607ca743afb33ab1fd826cb5668508e64285599f0",
+  "size_bytes": 173130,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-07T19:07:52-03",
+  "modification_date": "2026-09-07T19:07:52-03",
+  "raw_creation_date": "D:20260907190752-03'00'",
+  "raw_modification_date": "D:20260907190752-03'00'",
+  "pages": "12",
+  "first_page_text": "                              Grounding Before Collapse\n      Formulation Gaps, Verifier Gates, and the Limits of Self-Contained Judgment\n\n                                                   Flyxion\n                                           Independent Researcher\n\n                                              September 2026\n\n\n                                                   Abstract\n      Two recent papers, one empirical, one formal, independently name a failure mode this corpus\n      has previously described only qualitatively: a system commits to an output before the infor-\n      mational state it occupies actually justifies commitment. Ge et al. document this as premature\n      formulation in language-model agents performing operations-research modeling and propose a\n      persistent gap ledger, Dynamic Gap Search, as a partial remedy [2]. Chen et al. prove, for a con-\n      structed class of environments, that a judge restricted to its own generated text cannot reliably\n      license the kind of commitment at stake, regardless of how sophisticated that judge becomes,\n      unless a signal from outside the text channel is supplied [1]. Read through this corpus\u2019s own\n      admissibility vocabulary, both papers describe instances of collapse, the resolution of an admis-\n      sible family of continuations into one realized output, firing without the grounding that would\n      license it. Collapse itself is not the defect; unwarranted collapse is. This essay states each formal\n      and empirical claim at the strength its source actually supports, distinguishes several kinds of\n      missingness a two-state gap ledger cannot represent, works a concrete ambiguous-pair exam-\n      ple, separates the informational necessity of grounding from the further conditions needed for\n      exact convergence, and closes with the proposition the formal result actually licenses together\n      with an explicit caution that grounding is a solution to an information-channel problem, not a\n      guarantee of correctness on its own.\n\n\n1   Introduction\nA system commits to an output before its informational state actually justifies commitment. Ge\net al. name this premature formulation and document it in language-model agents tasked with\ninterpreting an underspecified operations-research request: a plausible-sounding formulation is\nproduced and declared ready before the space of task-relevant alternatives has actually narrowed\nto one [2]. Chen et al. name a structurally related failure at a different level of a system: a self-\ncontained gate, a judge that evaluates only the text it and its counterpart have generated, is asked\nto decide whether to commit an update to a persistent memory, and the paper proves that such\na gate can be made to fail this decision reliably, not merely occasionally, whenever the update\u2019s\ncorrectness depends on a fact the text channel does not carry [1].\n    This corpus has a name for the general operation both failures involve. Collapse is the reso-\n                                                                                         \u2217\nlution of an admissible family of continuations, \u0393(At ), into one realized output, \u03b3[t,t+\u2206t]    , and the\nrecurring diagnostic question this corpus has asked of any system that performs collapse is whether\nthe resolution was licensed by evidence adequate to the commitment being made, or merely by the\nappearance of adequacy. Read in this vocabulary, Ge et al.\u2019s premature formulation is collapse fir-\ning while \u0393(At ) still contains more than one task-relevant class. Chen et al.\u2019s gate failure is collapse,\n\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-07T19:07:52-03\nModDate:         2026-09-07T19:07:52-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       173130 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260907190752-03'00'\nModDate:         D:20260907190752-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       173130 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

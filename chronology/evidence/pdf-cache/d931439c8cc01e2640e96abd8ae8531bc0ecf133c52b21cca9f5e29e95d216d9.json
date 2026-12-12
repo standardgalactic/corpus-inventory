@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d931439c8cc01e2640e96abd8ae8531bc0ecf133c52b21cca9f5e29e95d216d9",
+  "size_bytes": 3742941,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)",
+  "creation_date": "2024-05-13T00:12:59-03",
+  "modification_date": "2024-05-12T20:14:22-07",
+  "raw_creation_date": "D:20240513001259-03'00'",
+  "raw_modification_date": "D:20240512201422-07'00'",
+  "pages": "765",
+  "first_page_text": "Wittgenstein's Ladder\nPoetic Language and the Strangeness of the\nOrdinary\nMarjorie Perloff\nThe University of Chicago Press Chicago and\nLondon ISBN: 0-226-66060-5\n(paper)contents\n2\n3\n4\n5\n6\ncoda\nIllustrations VII\nAbbreviations for Works by Wittgenstein ix\nPreface xi\nIntroduction\nThe Making of the Tractatus: Russell,\nWittgenstein, and the\n\"Logic\" of War 25\nThe \"Synopsis of Trivialities\": The Art of\nthe Philosophical\nInvestigations 5 I\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    2024-05-13T00:12:59-03\nModDate:         2024-05-12T20:14:22-07\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           765\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       3742941 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    D:20240513001259-03'00'\nModDate:         D:20240512201422-07'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           765\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       3742941 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

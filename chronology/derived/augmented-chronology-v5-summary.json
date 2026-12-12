@@ -1,0 +1,26 @@
+{
+  "version": "augmented-chronology-v5",
+  "title_groups": 1473,
+  "git_source_records": 122,
+  "counts": {
+    "previously_dated_groups": 1390,
+    "remaining_undated_groups": 3,
+    "newly_dated_groups": 80,
+    "local_git_path_history": 40,
+    "remote_git_path_history": 40
+  },
+  "date_basis_distribution": {
+    "pdf_metadata_creation": 1255,
+    "source_date_declaration": 53,
+    "candidate_pdf_metadata_creation": 82,
+    "local_git_path_history": 40,
+    "remote_git_path_history": 40,
+    "undated": 3
+  },
+  "input_sha256": {
+    "chronology/derived/augmented-chronology-v4.jsonl": "b189d0c95b1389f36afb1b1636dbcb74f74527d4b41e3bcd7cbb471f6efc39da",
+    "chronology/derived/git-temporal-evidence-v2.jsonl": "70834c5a51a4fa90d7fe0c87ccb8201721725ef9868ccc48c71707c92005e9f5"
+  },
+  "output_sha256": "e38ec92a12f67d1433cab8723ab367baaadbb89c48c430d6eff927e9bdf78e24",
+  "composition_dates_verified": false
+}

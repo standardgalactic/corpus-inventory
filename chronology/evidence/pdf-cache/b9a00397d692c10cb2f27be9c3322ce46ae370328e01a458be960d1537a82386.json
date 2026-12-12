@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b9a00397d692c10cb2f27be9c3322ce46ae370328e01a458be960d1537a82386",
+  "size_bytes": 112189,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-23T18:42:09-03",
+  "modification_date": "2026-04-23T18:42:09-03",
+  "raw_creation_date": "D:20260423184209-03'00'",
+  "raw_modification_date": "D:20260423184209-03'00'",
+  "pages": "7",
+  "first_page_text": "                      T HE T OPOLOGY OF I NTENTION\n                  Process-Based Identity and the Geometric Binding of the Self\n\n\n                                              Flyxion\n\n                                          April 23, 2026\n\n                                            A BSTRACT\n   What persists when the physical substrate changes? Traditional accounts of identity rely on\n   material or psychological continuity. This paper develops an alternative: identity as a dy-\n   namical fixed point, defined by the persistence of context-sensitive constraint structures rather\n   than by the conservation of matter or memory. Drawing on Alicia Juarrero\u2019s framework of\n   interlevel causality, we interpret information as the reduction of possibility, intentions as\n   attractor basins in neural phase space, and the self as a recursive closure of constraints that\n   reproduces its own organizational conditions under transformation. The distinction between\n   context-free and context-sensitive constraints is formalized as a duality between recompos-\n   ability recomp(c) and binding force bind(c), yielding a geometric picture in which identity\n   occupies regions of deep attractor topology while noise and decomposability correspond to\n   flat manifolds. We conclude that meaning, action, and selfhood are unified instances of a\n   single structural phenomenon: the survival of a constraint across transformation.\n\n\n1. I NTRODUCTION : F ROM F ORCE TO C ONSTRAINT\nModern philosophy of action inherits a tacit commitment to Newtonian efficient causality.\nOn this picture, intentions act as internal forces: they push behaviors from behind, transfer-\nring energy across a causal gap between mind and body. The explanatory burden falls on\nspecifying the mechanism of impact.\nAlicia Juarrero, in Dynamics in Action (1999), rejects this framework at the root. In its place\nshe proposes an account of interlevel causality mediated not by force but by the operation\nof constraints. A constraint does not shove a system from one state to another; it restricts\nwhich transitions are possible, thereby reshaping the system\u2019s probability distribution over\nfuture states.\nThis reorientation enables a precise definition of information: not a substance or content,\nbut the reduction of possibility at a source. When the trajectory of a physical system is\nfully constrained by the internal organization of a mental structure, the resulting behav-\nior qualifies as action. Action is the unequivocal transmission of intentional information\nfrom a cognitive origin to a behavioral terminusan information flow across levels without\nequivocation.\nThe present paper develops this framework into a general account of process-based identity.\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-23T18:42:09-03\nModDate:         2026-04-23T18:42:09-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       112189 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260423184209-03'00'\nModDate:         D:20260423184209-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       112189 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

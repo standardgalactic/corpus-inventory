@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ccd2014cdd4a3bef543e6695a4cc3323ba232799aaf65bf1480819d247775cb3",
+  "size_bytes": 130584,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "untitled",
+  "author": "anonymous",
+  "subject": "unspecified",
+  "creator": "anonymous",
+  "producer": "ReportLab PDF Library - (opensource)",
+  "creation_date": "2026-09-13T18:55:32Z",
+  "modification_date": "2026-09-13T18:55:32Z",
+  "raw_creation_date": "D:20260913185532+00'00'",
+  "raw_modification_date": "D:20260913185532+00'00'",
+  "pages": "8",
+  "first_page_text": "The signal arrived on schedule, faint but\nunmistakable, and the crew began the long work of\nconfirming what they already suspected.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           untitled\nSubject:         unspecified\nKeywords:        \nAuthor:          anonymous\nCreator:         anonymous\nProducer:        ReportLab PDF Library - (opensource)\nCreationDate:    2026-09-13T18:55:32Z\nModDate:         2026-09-13T18:55:32Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       130584 bytes\nOptimized:       no\nPDF version:     1.3\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           untitled\nSubject:         unspecified\nKeywords:        \nAuthor:          anonymous\nCreator:         anonymous\nProducer:        ReportLab PDF Library - (opensource)\nCreationDate:    D:20260913185532+00'00'\nModDate:         D:20260913185532+00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       130584 bytes\nOptimized:       no\nPDF version:     1.3\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

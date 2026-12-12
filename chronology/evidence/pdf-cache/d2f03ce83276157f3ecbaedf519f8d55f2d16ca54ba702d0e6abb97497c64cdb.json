@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d2f03ce83276157f3ecbaedf519f8d55f2d16ca54ba702d0e6abb97497c64cdb",
+  "size_bytes": 141607,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-20T21:08:30Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251220210830-00'00'",
+  "raw_modification_date": null,
+  "pages": "23",
+  "first_page_text": "                         Throwing the Game:\n      Refusal, Event-Driven Cognition, and the Survival of Value\n                  Beyond Autoregressive Intelligence\n                                               Flyxion\n\n                                         December 20, 2025\n\n\n\n1    Introduction\nRecent advances in generative artificial intelligence have challenged many assumptions that struc-\ntured twentieth-century cognitive theory. Large autoregressive models\u2014whether applied to lan-\nguage, images, audio, or video\u2014now produce behavior that appears coherent, context-sensitive,\nand purposive without relying on explicit symbolic representations of world structure, causal re-\nlations, or articulated goals. These systems generate fluent dialogue, physically plausible motion,\nand socially legible action by learning to extend statistical regularities in data.\n    The success of such systems has inspired a strong thesis: cognition may fundamentally consist\nin deep autoregressive generation over learned sequences. On this view, intelligence is not grounded\nin explicit internal world models but in the ability to capture long-range dependencies that encode\nlatent structure. Memory exists to compensate for partial observability, and cognitive power scales\nwith the depth and richness of temporal context an agent can maintain. In the limit, the argument\ngoes, the ability to compress and extend sequential regularities is sufficient for much of what we\nordinarily treat as world understanding [1].\n    Yet this picture leaves a striking class of human behaviors unexplained. Agents frequently\nand deliberately choose actions that knowingly degrade performance, restrict future options, or\nincur irreversible loss. Whistleblowers sacrifice careers to preserve integrity; artists reject lucrative\ncontracts to protect aesthetic autonomy; individuals refuse opportunities that would increase power\nat the expense of relationships. These actions are not mistakes, nor products of ignorance, nor\nmere cases of bounded rationality. They are refusals: deliberate acts of irreversible commitment\nundertaken with full awareness of their cost.\n    This paper argues that refusal constitutes a fundamental boundary for sequence-based accounts\nof cognition. Refusal is not a preference, constraint, or auxiliary objective layered onto optimization.\nIt is an event: an irreversible operation that eliminates admissible futures and binds the agent\nto a specific history. While autoregressive systems preserve optionality, refusal spends it. While\nsequence learning generates trajectories through possibility space, refusal generates worlds in which\ncertain paths are no longer available.\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-20T21:08:30Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       141607 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251220210830-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       141607 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

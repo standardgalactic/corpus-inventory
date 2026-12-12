@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3a7d0e8229c6e8554e01307458516527b2cacadcee27b6d067ce5fb0843fbbfa",
+  "size_bytes": 243552,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-16T15:25:34-03",
+  "modification_date": "2026-06-16T15:25:34-03",
+  "raw_creation_date": "D:20260616152534-03'00'",
+  "raw_modification_date": "D:20260616152534-03'00'",
+  "pages": "34",
+  "first_page_text": "         Why Distinctions Survive\n    A Reachability Theory of Lexical Preservation\n\n                               Flyxion\n                       Independent Researcher\n\n                             June 2026\n\n\n                               Abstract\n\nLanguages do not merely communicate information. They also pre-\nserve the distinctions required to keep a community\u2019s future navigable.\nA recent large-scale study of colexification across nearly two thousand\nlanguages explains lexical organisation through the interaction of two\npressures: lexical compression and lexical differentiation. The account\nis empirically powerful but structurally incomplete. It predicts which\nlexical structures should exist; it cannot predict which should persist.\n   We identify the missing variable as reachability divergence\u2014the de-\ngree to which two meanings, once distinguished, open different future\ntrajectories of action, inference, repair, or error. Reachability diver-\ngence is formalised via an explicit measurable performance function\non domain-indexed future spaces, making the construct well-defined\nand operationally grounded. We show that reachability divergence is\nlogically independent of contextual confusability: the critical dissocia-\ntion occurs precisely among meaning pairs that are cross-linguistically\nattested as colexification candidates\u2014high semantic similarity, low\ncontextual confusability, yet high domain-specific reachability diver-\ngence, the (H, L, H) cell that is invisible to the compression account.\nWe introduce a domain-indexed formal framework and derive four\nprincipal theorems and one structural proposition: the Navigational\nCollapse Theorem, the Stability Theorem (derived from explicit dynamical\nassumptions including a repair cost trade-off that explains why partial\ncolexification is preferred to full differentiation), the Repair Theorem\n(as an optimality result over admissibility-restoring repairs, with an\nexplicit scope remark on the uniqueness claim), the Domain Divergence\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-16T15:25:34-03\nModDate:         2026-06-16T15:25:34-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       243552 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260616152534-03'00'\nModDate:         D:20260616152534-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       243552 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

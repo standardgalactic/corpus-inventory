@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "adc15ac78e1548cdbb2ec279d95cc44f4b5b1af03eed1416aaa115a72d727bf1",
+  "size_bytes": 217305,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-11T11:20:30-03",
+  "modification_date": "2026-10-11T11:20:30-03",
+  "raw_creation_date": "D:20261011112030-03'00'",
+  "raw_modification_date": "D:20261011112030-03'00'",
+  "pages": "33",
+  "first_page_text": "            Transformational Familiarity:\nFood Neophobia, Autonomy, and the Construction of Taste\n\n                                                Flyxion\n                                        Independent Researcher\n\n                                            October 2026\n\n\n                                                Abstract\n      Children who refuse unfamiliar foods are usually described as picky, a label that treats\n      a heterogeneous set of behaviors as a single defect to be corrected. This essay argues\n      that the label obscures at least five distinct processes: neophobia toward novelty, sensory\n      aversion to particular properties, a stable preference for familiar foods, ordinary variation\n      in appetite, and resistance to coercion. These produce similar behavior at the table but call\n      for different responses, and some of them are made worse by the interventions that work\n      for others. Drawing on the literature on exposure, social modeling, responsive feeding, and\n      food categorization, the essay develops a framework in which acceptance of a food depends\n      on how that food is connected to the child\u2019s existing categories and on how much control\n      the child retains over the pace of approach. It proposes the Transformational Familiarity\n      Hypothesis: under safe, voluntary, and pace-controlled conditions, an unfamiliar food\n      becomes more approachable when it is introduced through a sequence of preparations that\n      preserve recognizable features of an already accepted food. The hypothesis is formalized,\n      distinguished from the established findings on repeated exposure, and paired with a\n      worked example, a typology of sensory, procedural, and causal familiarity, and a protocol\n      by which it could be tested. Its conclusion is that food acceptance depends in part on the\n      flexibility of the surrounding food environment, and not solely on the flexibility of the\n      eater.\n\n\n\nContents\n\n1   Introduction                                                                                       4\n\n2   Picky Eating Is Not a Unitary Phenomenon                                                           5\n\n3 What the Evidence Establishes: Exposure, Modeling, and Pressure                                      7\n    3.1   Repeated exposure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      7\n    3.2   Social modeling . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    8\n    3.3   Pressure and restriction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   8\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-11T11:20:30-03\nModDate:         2026-10-11T11:20:30-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       217305 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261011112030-03'00'\nModDate:         D:20261011112030-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       217305 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

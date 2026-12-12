@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "06345d708cb1c58c50df7bd2ee6dd6cae611dca8a1a3f4c79d3b3732264d9747",
+  "size_bytes": 194114,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-03T11:32:31Z",
+  "modification_date": "2026-06-03T11:32:31Z",
+  "raw_creation_date": "D:20260603113231Z",
+  "raw_modification_date": "D:20260603113231Z",
+  "pages": "69",
+  "first_page_text": "The Geometry of Closure\n    Admissibility, Obstruction,\n   and Ontological Enlargement\n\n\n              Flyxion\n        Independent Researcher\n\n\n\n\n             June 3, 2026\n\n\n\n\n             Working draft.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-03T11:32:31Z\nModDate:         2026-06-03T11:32:31Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           69\nEncrypted:       no\nPage size:       432 x 648 pts\nPage rot:        0\nFile size:       194114 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260603113231Z\nModDate:         D:20260603113231Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           69\nEncrypted:       no\nPage size:       432 x 648 pts\nPage rot:        0\nFile size:       194114 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

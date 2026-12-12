@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8fc4c336f3412df783aa6b089df2f9cf3b9392cff8439770b0794f18fa06e687",
+  "size_bytes": 69571,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-22T15:32:28-03",
+  "modification_date": "2026-09-22T15:32:28-03",
+  "raw_creation_date": "D:20260922153228-03'00'",
+  "raw_modification_date": "D:20260922153228-03'00'",
+  "pages": "5",
+  "first_page_text": "                                  Evidentiary Decoupling\nSignal-Outcome Alignment in Neurodevelopmental Regulation and Capability Assessment\n\n                                                 Flyxion\n                                         Independent Researcher\n\n                                            September 2026\n\n\n                                                 Abstract\n     A 2026 management article warns that generative AI is producing a \u201ccapability mirage\u201d: pol-\n     ished work output that no longer reliably indicates the underlying skill of the person who\n     produced it. A separate 2026 neurodevelopmental paper argues that spoken words such as \u201cno\u201d\n     regulate behavior not through meaning but through a learned, precisely timed mapping between\n     acoustic signal and consequence, a mapping that can fail under inconsistent caregiving or com-\n     peting signals even while comprehension remains intact. Read side by side, these two literatures\n     describe the same formal event in different substrates. Both concern a signal that keeps its\n     surface form while losing its informational grip on the state it once reliably indexed. This essay\n     makes that structural identity explicit, shows that the developmental account supplies a mech-\n     anism, precision-weighting collapse under misaligned predictive input, that the organizational\n     account only describes statistically, and proposes evidentiary decoupling as a domain-general\n     principle: a signal\u2019s regulatory or evidentiary force is a property of a currently maintained in-\n     verse mapping, not of the signal itself, and that mapping can fail silently, leaving the signal\n     intact and functionally hollow.\n\n\n1 Two Unrelated Papers\n\nTwo texts, read independently, have nothing to do with each other. The first is an organizational-\npsychology article warning that AI-assisted work output is starting to function as a facade: teams\nlook capable, and the underlying skill that used to be legible through their output has become\nuncertain, possibly eroding, possibly intact, possibly never having existed (Swift, Andreu, & Her-\nnandez, 2026). The second is a neurodevelopmental paper arguing that language regulates behavior\nthrough sound, timing, and predictive alignment rather than through meaning, using the acquisi-\ntion of \u201cyes\u201d and \u201cno\u201d as a case study in how a spoken signal becomes, and can stop being, an\neffective trigger for a specific neural response (Kamecka, 2026).\n    Nothing about subject matter connects a discussion of AI-augmented legal memoranda to a\ndiscussion of a toddler learning that \u201cno\u201d means stop. But both papers, independently and without\nshared vocabulary, arrive at the same underlying claim: a signal can remain perfectly well formed\nwhile the relationship between that signal and the state it is supposed to indicate quietly comes\napart. This essay treats that convergence as evidence of a real, substrate-independent phenomenon\nrather than a coincidence of two people writing about regulation in the same year, and argues\nthat the developmental paper, read carefully, supplies a mechanism for the organizational paper\u2019s\ncentral claim that the organizational paper does not itself possess.\n\n\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-22T15:32:28-03\nModDate:         2026-09-22T15:32:28-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       69571 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260922153228-03'00'\nModDate:         D:20260922153228-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       69571 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

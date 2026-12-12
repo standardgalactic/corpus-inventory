@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9221d61fb4fb582c5c7d65912b5a4e69f40690a8c3b787f20cec829a8f89390e",
+  "size_bytes": 3359,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": null,
+  "producer": "PyFPDF 1.7.2 http://pyfpdf.googlecode.com/",
+  "creation_date": "2025-03-22T12:38:32Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250322123832",
+  "raw_modification_date": null,
+  "pages": "3",
+  "first_page_text": "                         THE GOSPEL OF THE BLATHERSKITE\n\nEpilogue: The Gospel According to Gizmo Duck\n\nIn praise of blatherskites, transformation, and the sacred power of nonsense.\n\n\n\n\n\"Blathering Blatherskite!\" -Fenton Crackshell, Duckburg prophet\n\n\n\n\nFor most of this paper, we've taken our thinkers seriously-critically, even\n\nreverently. But now, at the end, we offer one final figure: Gizmo Duck. Born\n\nfrom babble. Forged in folly. Activated by absurdity.\n\n\n\n\nFenton Crackshell is, by all appearances, a blatherskite: a fumbling accountant\n\nwhose catchphrase is an untranslatable word salad. But when he speaks that\n\nnonsense,     he   transforms      into   Gizmo   Duck,   a   one-wheeled    juggernaut    of\n\nimprovisation and unlikely competence.\n\n\n\n\nHe is our model for epistemic permission: to explore, to ramble, to get it\n\n\"wrong\" before we get it right.\n\n\n\n\nBlatherskite isn't just a funny word. It's a threshold-a ritual. It's the sound\n\nof   the    mind   letting   go,    and   trusting   emergence   to   take   over.   Fenton's\n\ntransformation doesn't come through logic-it comes through surrender to the\n\nabsurd.\n\n\n\n\nLet us speak nonsense sometimes. Let us invoke our own strange passwords. Let us\n\nall transform-not through mastery, but through madness and momentum.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Producer:        PyFPDF 1.7.2 http://pyfpdf.googlecode.com/\nCreationDate:    2025-03-22T12:38:32Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       3359 bytes\nOptimized:       no\nPDF version:     1.3\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Producer:        PyFPDF 1.7.2 http://pyfpdf.googlecode.com/\nCreationDate:    D:20250322123832\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       3359 bytes\nOptimized:       no\nPDF version:     1.3\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

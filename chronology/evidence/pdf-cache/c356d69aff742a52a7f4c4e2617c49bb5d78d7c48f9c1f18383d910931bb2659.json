@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c356d69aff742a52a7f4c4e2617c49bb5d78d7c48f9c1f18383d910931bb2659",
+  "size_bytes": 26398,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:08:24-03",
+  "modification_date": "2026-08-29T14:08:24-03",
+  "raw_creation_date": "D:20260829140824-03'00'",
+  "raw_modification_date": "D:20260829140824-03'00'",
+  "pages": "3",
+  "first_page_text": "A Memo Is Not a Measurement: Wilbert Smith and Project Magnet\n                                                 Flyxion\n                                          Independent Researcher\n\n\n                                                  Abstract\n          Wilbert Smith, a Canadian Department of Transport radio engineer, initiated Project Mag-\n      net in 1950, a government-sanctioned investigation into geomagnetic effects that Smith pri-\n      vately hoped would lead to an antigravity propulsion breakthrough, and wrote an internal 1950\n      memorandum, later declassified, describing purported high-level American conversations char-\n      acterizing flying saucer technology as \u201dthe most highly classified subject in the United States\n      government, rating higher even than the hydrogen bomb.\u201d This paper argues that Smith\u2019s memo\n      documents his own secondhand account of a conversation, not an independently verified gov-\n      ernment finding, that Project Magnet\u2019s actual multi-year experimental program, including a\n      dedicated observatory built specifically to detect anomalous magnetic disturbances associated\n      with claimed unidentified aerial phenomena, concluded without confirming Smith\u2019s hoped-for\n      antigravity effect or detecting the anomalies it was built to find, and that the memo\u2019s continued\n      circulation as evidence of confirmed American antigravity research rests on treating a single\n      individual\u2019s account of a private conversation as though it were independently corroborated\n      government testimony, which it has never been shown to be.\n\n\n1   Introduction\nWilbert B. Smith, a senior radio engineer with the Canadian Department of Transport, became\ninterested in the physics of unidentified flying object reports in 1950 and, after what he described as\nan informal conversation during a Washington visit, wrote an internal memorandum to his superiors\nstating that he had learned flying saucers were real, were the subject of the most highly classified\nresearch program in the United States government, and that research on the underlying propulsion\nprinciple was being conducted, a memo that led to Canadian government approval of Project\nMagnet, a multi-year program under Smith\u2019s direction using a dedicated geomagnetic observatory\nat Shirley Bay, Ontario, intended to detect and study magnetic anomalies Smith believed might\nbe associated both with unidentified aerial phenomena and with a genuine underlying antigravity-\nadjacent propulsion physics he hoped his own theoretical work could help formalize.\n\n\n2   What the Memo Actually Documents\nThe 1950 memo, since declassified and widely circulated, records Smith\u2019s own account of an infor-\nmal conversation, not a transcript, recording, or independently corroborated briefing, and names\nno specific American official as its source in a way that permitted subsequent independent verifica-\ntion of the claimed characterization; no American government document from the same period or\nsubsequently declassified has been identified that corroborates the specific characterization Smith\nattributed to his unnamed American contacts, leaving the memo\u2019s content resting entirely on\nSmith\u2019s own secondhand and unverified account of what he was told, a considerably weaker evi-\ndentiary status than its frequent citation as documentary proof of confirmed high-level American\nantigravity research would suggest.\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:08:24-03\nModDate:         2026-08-29T14:08:24-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26398 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140824-03'00'\nModDate:         D:20260829140824-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26398 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

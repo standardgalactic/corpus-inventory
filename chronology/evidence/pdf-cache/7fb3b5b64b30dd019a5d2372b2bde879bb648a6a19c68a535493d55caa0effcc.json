@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7fb3b5b64b30dd019a5d2372b2bde879bb648a6a19c68a535493d55caa0effcc",
+  "size_bytes": 42233,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.06.13:0006",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-06-13T00:06:17Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250613000617-00'00'",
+  "raw_modification_date": null,
+  "pages": "2",
+  "first_page_text": "     Daily Research Summary: GU-RSVP Cosmological Fitting\n                           Pipeline\n\n                                              [Redacted]\n\n                                            June 12, 2025\n\n                                               Abstract\n           This summary outlines progress on the Geometric Unity (GU) and Relativistic Scalar\n       Vector Plenum (RSVP) synthesis, transitioning from a simulation framework to a cosmo-\n       logical data-fitting pipeline. The pipeline operationalizes Weinstein\u2019s critique of General\n       Relativity\u2019s static formalism by implementing a computable alternative to \u039bCDM, grounded\n       in RSVP\u2019s entropic dynamics. Key deliverables include a Python-based pipeline integrat-\n       ing \u039beff (z) extraction, redshift mapping, and Cobaya fitting against DESI BAO (2024) and\n       Pantheon+ SNIa datasets, with static visualization outputs.\n\n\n1 Summary\nToday\u2019s session finalized a cosmological fitting pipeline for the GU-RSVP framework, enabling\nfalsifiable tests of its predictions. The pipeline includes:\n    \u2022 Numerical extraction of \u039beff (t) \u223c \u2202t (\u2207 \u00b7 \u20d7v ) \u2212 \u2202t S from 3+1D RSVP simulation traces (S,\n      v).\n                                                                     (\u222b       )\n    \u2022 Mapping of simulation time t to redshift z via z(t) = exp H(t\u2032 ) dt\u2032 \u2212 1, with H(t) \u2248\n      \u2207 \u00b7 \u20d7v /3.\n    \u2022 Spline interpolation of \u039beff (z) for flexible parametrization.\n    \u2022 Cobaya-based MCMC fitting against DESI BAO (2024) and Pantheon+ SNIa datasets.\n    \u2022 Posterior sampling for \u039b0 , \u03b3, H0 , \u2126m , and derived w(z).\nThe pipeline supports tests of deviations from a constant \u039b, consistency with DESI\u2019s w0 > \u22121,\nwa < 0, and potential reconciliation of the Hubble tension.\n\n\n2    Framework Alignment\n    \u2022 RSVP Dynamics: Scalar (\u03a6), vector (\u20d7v ), and entropy (S) fields evolve via local updates,\n      with \u039beff driven by \u2207 \u00b7 \u20d7v and S gradients.\n    \u2022 Emergent Geometry: Metric structure encoded in Reff \u223c R+\u03bb1 (\u03b4S/\u03b4\u03a6)2 +\u03bb2 v A v B RAB .\n    \u2022 GU Symmetries: TARTAN lattice and \u20d7v degeneracy intended to yield Standard Model\n      gauge groups (future implementation).\n    \u2022 Testability: \u039beff (z) compared directly to \u039bCDM using cosmological data.\n\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.06.13:0006\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-06-13T00:06:17Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       42233 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.06.13:0006\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250613000617-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       42233 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

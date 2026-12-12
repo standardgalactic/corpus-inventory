@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8cad47e95b70e9229b929c1b7b125a26e9c1f2aefbf0cae4056af5af7760f4f6",
+  "size_bytes": 223677,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-11T09:36:38-04",
+  "modification_date": "2026-11-11T09:36:38-04",
+  "raw_creation_date": "D:20261111093638-04'00'",
+  "raw_modification_date": "D:20261111093638-04'00'",
+  "pages": "12",
+  "first_page_text": "Sufficiency Without Standing: Corporate Law and the Sale of a\n                                         Public Square\n                                             Flyxion\n                                      Independent Researcher\n\n                                           November 2026\n\n\n                                                Abstract\n\n      Ann Lipton\u2019s Every Billionaire Is a Policy Failure reads the 2022 acquisition of Twitter as\n      a case in which corporate law performed exactly as designed and still produced a public\n      failure. This essay restates that result in a constraint-first vocabulary. A sale is treated as\n      a transition between states of a system, and a legal procedure is treated as a projection\n      that retains some features of the transition and discards others. The projection used by\n      Delaware merger law is sufficient for the question it was built to answer, which is whether\n      the selling shareholders received the agreed price, and it is silent on the question the public\n      needed answered, which is who is authorized to hold the power that the sale transfers.\n      Shareholder primacy is then analysed as a division of labour in which the sale procedure\n      gave shareholders a recognized role while leaving the people subject to the transferred\n      powers without a comparable avenue to contest the terms of transfer. The wealth that\n      financed the transition is analysed as the output of an earlier process in which enforcement\n      lagged, and a possible feedback between concentrated wealth and attenuated oversight is\n      described as a loop rather than an event. Authority to complete a sale and legitimacy to\n      exercise the powers it transfers are distinct, and a legitimate transfer of a communications\n      platform would have to assign standing and the obligations of stewardship at the point\n      where the capacities change hands.\n\n\n1    Introduction\nThe usual account of the Twitter acquisition is a story about a person. A wealthy buyer made\nan offer, regretted it, attempted to withdraw, was sued, and eventually closed at the agreed price\nof $54.20 per share. Lipton\u2019s article declines to tell it that way. Her subject is the institutional\narrangement in which the story could occur at all, and her finding is uncomfortable because it\ndoes not depend on anyone behaving badly [7]. The board accepted an offer of $54.20 per share,\na price that became a windfall for shareholders, an overpayment relative to standalone value by\nas much as $24 billion on the estimates Lipton cites, once the market fell. When the buyer tried\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-11T09:36:38-04\nModDate:         2026-11-11T09:36:38-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       223677 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261111093638-04'00'\nModDate:         D:20261111093638-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       223677 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

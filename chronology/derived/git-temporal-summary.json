@@ -1,0 +1,16 @@
+{
+  "records": 123,
+  "counts": {
+    "local_path_evidence": 54,
+    "local_blob_change_evidence": 54,
+    "local_git_path_history": 54,
+    "remote_path_evidence": 69,
+    "remote_git_path_history": 69
+  },
+  "input_sha256": {
+    "chronology/derived/undated-git-evidence.jsonl": "14fa8fec0c5a50b8e4533235385b465441da2b60f31f35654f94b19801fa436b",
+    "chronology/derived/undated-remote-git-evidence.jsonl": "70a5fa16f1db746396bb071d5cd13183c10869d1694bbea9bc698b8741d3b509"
+  },
+  "output_sha256": "e3a3bdc7dd7734d51cf7f0c788b0ad604967b27422abd9d8d3fe2a6cb6fd862d",
+  "composition_dates_verified": false
+}

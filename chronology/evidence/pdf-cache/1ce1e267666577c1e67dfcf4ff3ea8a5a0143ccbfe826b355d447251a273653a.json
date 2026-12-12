@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1ce1e267666577c1e67dfcf4ff3ea8a5a0143ccbfe826b355d447251a273653a",
+  "size_bytes": 278343,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-10T06:51:37-04",
+  "modification_date": "2025-11-10T06:51:37-04",
+  "raw_creation_date": "D:20251110065137-04'00'",
+  "raw_modification_date": "D:20251110065137-04'00'",
+  "pages": "20",
+  "first_page_text": "Policy Selection in the Latent Action Space: A Unifying Theory of\n              Thought, Inference, and Sparse Agency\n                                                Flyxion\n\n                                         November 10, 2025\n\n\n                                                Abstract\n          All cognitive processes are formalized as sparse Bayesian policy selection within a latent\n      action space (Friston & Kiebel, 2009). Commencing with the foundational conceptual-\n      ization of thought as Bayesian inference over policies, the exposition progresses through\n      sparsity constraints (Tibshirani, 1996), variational approximations, equivalence to active\n      inference via expected free energy minimization (Friston et al., 2011, 2017), integration with\n      control-as-inference paradigms (Kappen, 2005; Levine, 2018; Todorov, 2009), neurobiologi-\n      cal implementations (Beggs & Plenz, 2004; Buzs\u00e1ki & Moser, 2013; Raichle et al., 2001),\n      epistemic\u2013pragmatic trade-offs (Pezzulo et al., 2015; Schwartenbeck et al., 2015), and broader\n      implications for cognition and psychopathology. A concrete instantiation is provided within\n      the Relativistic Scalar\u2013Vector Plenum (RSVP) dynamical substrate, deriving exact LASSO\n      thresholds for policy activation and demonstrating phase transitions in cognitive agency. Ex-\n      tensions cover nonlinear atom interference (binding), temporal recursion (working memory),\n      cognitive criticality, and thermodynamic computation. The synthesis demonstrates that\n      perception, reasoning, planning, imagination, and decision-making constitute a singular com-\n      putational principle: the constrained selection of latent policies under uncertainty, optimized\n      through free-energy minimization with enforced parsimony (Clark, 2013). Twenty-seven\n      falsifiable predictions and five experimental protocols are presented.\n\n\n1 Policy Selection in the Latent Action Space: Foundational\n  Theory\nCognitive activity, in its entirety, may be construed as the selection of a policy\u2014a mapping from\nstates to actions\u2014within a space that encompasses both external motor outputs and internal\nlatent operations (Friston et al., 2011). A policy \u03c0 \u2208 \u03a0 defines a trajectory of transitions,\nwhether manifest in overt behavior or confined to internal simulations such as conceptual\nchaining, memory retrieval, or attentional reallocation.\n    Under conditions of uncertainty, policy selection adheres to Bayesian principles, conditioned\non observational history o1:T :\n\n                                       \u03c0 \u2217 = arg max P (\u03c0 | o1:T ),\n                                                 \u03c0\u2208\u03a0\n\n    where the posterior P (\u03c0 | o1:T ) \u221d P (o1:T | \u03c0)P (\u03c0). Here, P (\u03c0) encodes prior inductive biases,\nhabits, or structural constraints, while P (o1:T | \u03c0) evaluates the policy\u2019s capacity to predict or\nexplain observations, including counterfactual outcomes derived from internal rollouts (Friston\n& Kiebel, 2009).\n    This formulation posits that thought is not a distinct computational module but inference\nover latent causes (policies) in a generative model of the world (Clark, 2013). The brain functions\nas a policy pruner, not an enumerator, selecting among a sparse library of stochastic policy\natoms via amortized inference, predictive coding, and neuromodulatory precision weighting (Parr\n& Friston, 2019).\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-10T06:51:37-04\nModDate:         2025-11-10T06:51:37-04\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       278343 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251110065137-04'00'\nModDate:         D:20251110065137-04'00'\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       278343 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

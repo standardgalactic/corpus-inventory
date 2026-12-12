@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a0706f5fc3bfcad137e3ac12002650f5fafe7dcab66786abcd03c57a047a7fc9",
+  "size_bytes": 163137,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-06T08:51:58-03",
+  "modification_date": "2026-09-06T08:51:58-03",
+  "raw_creation_date": "D:20260906085158-03'00'",
+  "raw_modification_date": "D:20260906085158-03'00'",
+  "pages": "14",
+  "first_page_text": "    Gravity as Entropic Descent: The RSVP Plenum, Coherent\n    Polarization, Symbolic Provenance, and the Magnetization\n                              Bridge\n\n                                                Flyxion\n                                        Independent Researcher\n\n\n                                                Abstract\n         Entropic approaches to gravity treat gravitation as a macroscopic consequence of thermo-\n     dynamic or statistical structure rather than as a fundamental interaction on the same footing\n     as electromagnetism. This essay distinguishes three established routes through that landscape,\n     Jacobson\u2019s derivation of the Einstein equations from local horizon thermodynamics, Verlinde\u2019s\n     entropic-force construction and its extension to apparent dark matter, and apparent-horizon\n     derivations of the Friedmann equations, and develops the distinct RSVP proposal, in which en-\n     tropy is assigned not to a boundary but to a volume-filling scalar-vector-entropy plenum whose\n     relaxation produces effective gravitational dynamics. It surveys the program\u2019s variational, cos-\n     mological, propagation, and structure-formation branches; interprets horizon entropy through\n     an admissibility volume; and states plainly that RSVP\u2019s entropy-density, torsion-vorticity, and\n     reconstruction-obstruction treatments of dark-matter phenomenology remain plural rather than\n     unified. Three further threads, developed independently within the same research program,\n     are drawn in and connected explicitly to the gravitational proposal rather than left as sepa-\n     rate case studies: a treatment of coupled-oscillator synchronization establishing how coherent\n     macroscopic order can arise from local coupling without erasing individual history, which mo-\n     tivates and disciplines the magnetization bridge proposed here; a treatment of symbolic defer-\n     ral, drawn from symbolic algebra and a genesis-envelope architecture for deterministic replay,\n     which supplies the provenance discipline the program\u2019s simulation infrastructure needs; and a\n     treatment of replayable history under feedback, which resolves directly whether a magnetiza-\n     tion order parameter that feeds back into local plenum dynamics threatens the reconstructibility\n     of that dynamics\u2019 own history. Throughout, formal results are separated from phenomenolog-\n     ical proposals and open questions, and no inference from thermodynamic emergence to the\n     local engineering of gravity is assumed.\n\n\n1    Introduction\nSeveral of the deepest results connecting gravitation to thermodynamics, black-hole mechanics,\nHawking radiation, the Unruh effect, and horizon entropy, hold together well enough to motivate\na serious question: whether gravitation is better understood as an emergent statistical regularity\nthan as a fundamental interaction. The most influential approaches do not, however, all make\nthe same claim. Jacobson derives the Einstein field equations from a local thermodynamic consis-\ntency condition [1]. Verlinde presents gravitational force as entropic and later proposes an elastic\nresponse of de Sitter entropy as an account of apparent dark matter [2, 3]. Padmanabhan, Cai,\nKim, and others recover cosmological evolution equations from apparent-horizon thermodynam-\nics [4, 5]. These approaches assign entropy to a horizon or boundary and derive gravitational\ndynamics by imposing consistency there.\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-06T08:51:58-03\nModDate:         2026-09-06T08:51:58-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       163137 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260906085158-03'00'\nModDate:         D:20260906085158-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       163137 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

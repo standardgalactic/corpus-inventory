@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6fa0909e35181d1ea1176b8bb7cdd359b84d45800d5678009dbaf1b311e9cd91",
+  "size_bytes": 293720,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The Binding Invariant: Synthetic Grounding as Cohomological Gradient Flow",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-23T18:41:51-03",
+  "modification_date": "2026-04-23T18:41:51-03",
+  "raw_creation_date": "D:20260423184151-03'00'",
+  "raw_modification_date": "D:20260423184151-03'00'",
+  "pages": "27",
+  "first_page_text": "                       The Binding Invariant\n            Synthetic Grounding as Cohomological Gradient Flow\n  Constraint Persistence, Derived Ambiguity, Process-Algebraic Equivalence,\n          and Neural Garbage Collection as Semantic Renormalization\n\n\n                                         Flyxion\n                                        April 2026\n\n\n                                         Abstract\n\nEvery system that undergoes irreversible transformation faces the same question: what, if\nanything, carries through? This essay introduces the binding invariant as the structured\nproperty that persists under constraint closure when a system passes from one regime of\npossibility to another.\n     We formalize this notion using constraint sheaves over partially ordered time and\nprove the Binding Invariant Theorem: a system possesses a binding invariant if and only\nif its constraint history admits a coherent section in the topos of feasible trajectories.\nThis yields precise criteria for uniqueness, stability, and rupture.\n     We then extend the framework using derived algebraic geometry, modeling ambiguity\nas higher homotopy in a derived stack of semantic states. In this setting, the binding\ninvariant emerges as a homotopy-stable minimum of a cohomological energy functional,\nand synthetic grounding is interpreted as a gradient flow that minimizes obstruction\nacross scales.\n     Bridging to concurrency theory, we show that Linear Logic Concurrent Constraint\n(LCC) programming provides the operational counterpart of this geometry: constraint\nconsumption corresponds to obstruction reduction, and observational equivalence (bisim-\nulation and barbed congruence) corresponds to equivalence classes of descent trajectories.\n     We further formalize CLIO as a monoidal endofunctor on a category of semantic\nstates and prove two central results: the associated energy functional is a bisimulation-\ninvariant Lyapunov function, and LCC bisimulation corresponds to homotopy equivalence\nof descent trajectories.\n     Finally, we show that Neural Garbage Collection (NGC) provides an empirical\nrealization of the framework: its learned memory eviction dynamics implement constraint-\ndriven descent, its uncertainty signal behaves as a Lyapunov function, and its graph-based\nreasoning approximates a homotopy colimit. A finite worked example with diagrammatic\nproof grounds the abstract theory.\n     Taken together, these results establish a unified view in which identity is not a static\nproperty of states, but the Lyapunov-stable equivalence class of trajectories that remain\ncoherent under irreversible constraint accumulation.\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Binding Invariant: Synthetic Grounding as Cohomological Gradient Flow\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-23T18:41:51-03\nModDate:         2026-04-23T18:41:51-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       293720 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Binding Invariant: Synthetic Grounding as Cohomological Gradient Flow\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260423184151-03'00'\nModDate:         D:20260423184151-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       293720 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

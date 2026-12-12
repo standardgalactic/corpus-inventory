@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "770a5514dee83ece5934896fe0b835d1689117bd3e481e7930eb479de28c91e7",
+  "size_bytes": 201161,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-26T19:46:42-03",
+  "modification_date": "2026-09-26T19:46:42-03",
+  "raw_creation_date": "D:20260926194642-03'00'",
+  "raw_modification_date": "D:20260926194642-03'00'",
+  "pages": "22",
+  "first_page_text": "                             Status at Zero Inspection Cost\n                              Filenames as a Deliberately Built Berm\n\n                                               Flyxion\n                                        Independent Researcher\n\n                                          September 26, 2026\n\n\n                                                  Abstract\n          An assistant scanning a shared drive flagged a file titled \u201cincomplete report\u201d as a to-do item.\n      Nothing in the file asked for this; the title alone did it. This essay turns that accident into a\n      method. A small vocabulary of status words placed at the front of filenames (OPEN, TODO,\n      EXPERIMENT, VERIFY, EXTEND, SYNTHESIZE, REVIEW, META, BLOCKED, ARCHIVE)\n      makes the state of a body of work readable by any person or agent from a directory listing,\n      before a single file is opened. Read through the framework of the stigmergic berm, such\n      a convention is a deliberately built attraction berm: a modification of shared terrain that\n      lowers the cost of every later action taken on it. The essay gives the vocabulary a semantics\n      in which each word names the transformation it licenses, a lifecycle, and a grammar that\n      keeps renames recoverable as history. It supplies a working tool, measures the savings and\n      the failure modes by simulation, and sets out what an agent should and should not infer\n      from names in namespaces it does not own. Two findings organize the practical advice.\n      Narrow queries become seven to ten times cheaper, and stale names fail in two directions\n      with different costs: a name that lags the work hides it, while a name that leads the work\n      licenses building on results nobody has checked.\n\n\n1   The nearest surface\nEvery file has several surfaces, and they differ in what it costs to read them. The name is returned\nby a single directory listing, for every file at once, by every tool that touches a filesystem: the\nshell, a file manager, a version-control client, a cloud drive\u2019s web view, an agent\u2019s first exploratory\ncall. The first line of a file costs one open per file. The body costs one open and a read, and\nfor anything long, some judgment about what matters in it. An agent orienting itself in an\nunfamiliar directory pays these costs in that order, and so does a person returning to their own\nwork after a month.\n    That ordering is why a title like \u201cincomplete report\u201d could turn a file into a task. The\nassistant had not read the report. It had read the cheapest available surface and found a claim\nabout the file\u2019s state on it. The claim was accidental; the mechanism was not. Whatever is\nwritten on the nearest surface is read first, by everyone, for free. In Gibson\u2019s terms it is an\naffordance: a property of the environment that offers an action to whoever perceives it [3], and\none whose design determines which actions seem available [6].\n    The method proposed here is to write on that surface on purpose. Put a status word at the\nfront of every filename in a working directory, give each word a precise meaning, change the word\nwhenever the work changes state, and the directory listing becomes a status board that no one\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-26T19:46:42-03\nModDate:         2026-09-26T19:46:42-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       201161 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260926194642-03'00'\nModDate:         D:20260926194642-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       201161 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

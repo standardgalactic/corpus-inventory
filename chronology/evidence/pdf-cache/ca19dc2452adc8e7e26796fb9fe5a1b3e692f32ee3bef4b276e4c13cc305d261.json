@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ca19dc2452adc8e7e26796fb9fe5a1b3e692f32ee3bef4b276e4c13cc305d261",
+  "size_bytes": 65395,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-04T09:12:30-03",
+  "modification_date": "2026-09-04T09:12:30-03",
+  "raw_creation_date": "D:20260904091230-03'00'",
+  "raw_modification_date": "D:20260904091230-03'00'",
+  "pages": "6",
+  "first_page_text": "                          Unconformity as a Legible Gap\n        Deep time, stratigraphic repair, and the record of inadmissible continuation\n\n                                                  Flyxion\n                                         Independent Researcher\n\n                                           September 4, 2026\n\n\n                                                  Abstract\n          Stratigraphy is often taught as a science of positive layers: beds accumulate, superposition\n      orders them, and geological history is reconstructed from what remains. Unconformities then\n      appear as regrettable interruptions in an otherwise continuous record. This essay argues, using\n      Hutton\u2019s 1788 encounter with the angular unconformity at Siccar Point, Playfair\u2019s 1805 expo-\n      sition, the Great Unconformity of the Grand Canyon and wider North American craton, and\n      the tectonic machinery of orogeny and subduction, that such gaps are not merely absences. An\n      unconformity is a legible boundary where stratigraphic continuation became inadmissible under\n      prevailing conditions: uplift, tilting, erosion, metamorphism, or non-deposition prevented the\n      direct persistence of a coherent depositional sequence. The later resumption of deposition is\n      therefore not just \u201cmore rock after missing rock.\u201d It is a repair event in which a new sequence\n      is admitted across a surface that encodes real information about elapsed time, deformation,\n      exposure, and landscape history. The argument has limits: some paraconformities and poorly\n      constrained hiatuses approach pure absence. But the history of geology itself suggests that the\n      interpretive force of unconformities lies precisely in the fact that a gap can be more informative\n      than another intact bed.\n\n\n1    The anchor: Hutton at Siccar Point\nThe anchor is a real historical episode with unusually clear inferential content: James Hutton\u2019s\n1788 observation of the angular unconformity at Siccar Point on the Berwickshire coast of Scotland,\nlater made famous through John Playfair\u2019s 1805 exposition. At Siccar Point, steeply tilted Silurian\ngraywackes and associated sediments are truncated and overlain by much more gently dipping\nDevonian Old Red Sandstone. The visual geometry is so stark because two distinct regimes meet\nat one surface. An older marine sequence was deposited, lithified, deformed, uplifted, and eroded\nbefore a younger package was laid down above it.\n    Hutton\u2019s importance was not that he discovered missing time in the abstract. It was that he saw a\nboundary at which missing time had become positively legible. For the lower beds to exist in their\nobserved attitude, they had to be laid down, buried, hardened, tilted, exposed, and planed off. For the\nupper beds to exist as they do, deposition had to resume after all that. The unconformity therefore\ncondensed an enormous history into a single contact. Playfair\u2019s reaction, later written up in 1805,\nrecognized that the boundary forced the imagination beyond ordinary human chronology into what\nbecame the geological sense of deep time.\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-04T09:12:30-03\nModDate:         2026-09-04T09:12:30-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       65395 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260904091230-03'00'\nModDate:         D:20260904091230-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       65395 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

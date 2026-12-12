@@ -19,10 +19,10 @@ SOURCE = (
     "documents.jsonl"
 )
 
-OUTPUT = ROOT / "chronology/artifacts/manuscript-provenance.jsonl"
-SUMMARY = ROOT / "chronology/artifacts/manuscript-provenance-summary.json"
+OUTPUT = ROOT / "chronology/artifacts/manuscript-provenance-v2.jsonl"
+SUMMARY = ROOT / "chronology/artifacts/manuscript-provenance-v2-summary.json"
 
-VERSION = "manuscript-provenance-v1"
+VERSION = "manuscript-provenance-v2"
 
 MONTHS = {
     name.lower(): number
@@ -262,6 +262,29 @@ date_types = Counter()
 pdf_paths = set()
 verified_source_hashes = set()
 
+AUTHORITY = (
+    ROOT / "chronology/artifacts/"
+    "authorial-document-registry.jsonl"
+)
+
+admitted = {}
+
+with AUTHORITY.open(encoding="utf-8") as handle:
+    for line in handle:
+        record = json.loads(line)
+
+        assert record["decision"] == "include"
+
+        document_id = record["document_id"]
+
+        assert document_id not in admitted
+
+        admitted[document_id] = record
+
+assert len(admitted) == 1508, (
+    f"Unexpected admitted population: {len(admitted)}"
+)
+
 OUTPUT.parent.mkdir(parents=True, exist_ok=True)
 
 with SOURCE.open(encoding="utf-8") as inp, \
@@ -270,12 +293,12 @@ with SOURCE.open(encoding="utf-8") as inp, \
     for line in inp:
         doc = json.loads(line)
 
-        author = doc.get("author") or ""
+        authority = admitted.get(doc["id"])
 
-        if not re.match(
-            r"^Flyxion", author, re.IGNORECASE
-        ):
+        if authority is None:
             continue
+
+        author = authority.get("original_author") or ""
 
         counts["authorial_documents"] += 1
 
@@ -425,6 +448,9 @@ with SOURCE.open(encoding="utf-8") as inp, \
             "document_id": doc["id"],
             "title": doc.get("title"),
             "author": author,
+            "attribution_type": authority["attribution_type"],
+            "authority_version": authority["authority_version"],
+            "corpus_identity": authority["corpus_identity"],
             "provisional_family_id":
                 doc.get("provisional_family_id"),
             "previous_extracted_date": doc.get("date"),
@@ -441,6 +467,10 @@ with SOURCE.open(encoding="utf-8") as inp, \
 summary = {
     "inventory_version": VERSION,
     "source_inventory": str(SOURCE),
+    "authority_registry": str(AUTHORITY),
+    "authority_registry_sha256":
+        sha256(AUTHORITY.read_bytes()),
+    "admitted_population": len(admitted),
     "source_inventory_sha256":
         sha256(SOURCE.read_bytes()),
     "counts": dict(counts),

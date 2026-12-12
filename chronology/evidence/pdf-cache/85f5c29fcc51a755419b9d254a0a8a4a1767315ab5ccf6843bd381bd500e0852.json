@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "85f5c29fcc51a755419b9d254a0a8a4a1767315ab5ccf6843bd381bd500e0852",
+  "size_bytes": 27490,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:15-03",
+  "modification_date": "2026-08-29T14:07:15-03",
+  "raw_creation_date": "D:20260829140715-03'00'",
+  "raw_modification_date": "D:20260829140715-03'00'",
+  "pages": "3",
+  "first_page_text": " A Vision Is Not a Schematic: David Hamel\u2019s Spinning Wheel and\n                    the Undemonstrated Craft\n                                                Flyxion\n                                        Independent Researcher\n\n\n\n                                                Abstract\n         David Hamel, a Canadian carpenter, claimed from the late 1970s that he had received instruc-\n     tions from extraterrestrial contact experiences to build a spinning-magnet gravity-manipulation\n     device, and subsequently constructed several large disc-shaped assemblies of rotating magnets\n     and generators he described as antigravity spacecraft components, none of which has ever been\n     demonstrated to lift its own weight, generate net electrical power, or exhibit any measured\n     departure from ordinary electromagnetic behavior under conditions witnessed and verified by\n     anyone outside Hamel\u2019s own circle of associates. This paper treats the case as a useful bound-\n     ary example among the claims surveyed in this series, one whose origin story explicitly rests on\n     personal spiritual or contact experience rather than any purported experimental anomaly, and\n     considers what distinguishes an unfalsifiable revelation-based claim of this kind from the more\n     common pattern of a claimed anomalous measurement later found to have a mundane cause.\n\n\n1   Introduction\nDavid Hamel described experiences beginning in 1975 in which he stated he was taken aboard\nan extraterrestrial craft and shown, or otherwise came to understand, the operating principles\nof a gravity-manipulating propulsion device, which he subsequently attempted to construct using\narrangements of rotating permanent magnets, generators, and a spinning outer disc structure,\nbuilding several successive versions over subsequent decades and demonstrating them to visitors,\ndocumentary filmmakers, and a small community of supporters, without any version producing a\nmeasured or independently verified lift, thrust, or anomalous energy output.\n\n\n2   Why This Case Differs Structurally From Most Others in This Series\nMost devices surveyed elsewhere in this series originate from a claimed laboratory measurement\nor engineering observation, an apparent weight change, an unexpected voltage reading, a device\nthat seemed to move without a visible cause, later found to have a conventional physical expla-\nnation. Hamel\u2019s device instead originates explicitly from a personal, subjectively reported contact\nexperience presented as the source of the device\u2019s design principles, a category of claim that is\nnot, in the same sense, a misinterpreted measurement waiting for a mundane physical explanation,\nsince no measurement or anomalous observation is the claim\u2019s evidentiary starting point at all;\nthe starting point is testimony about a personal experience, and the device\u2019s construction is an\nattempt to physically realize what that testimony describes rather than an attempt to explain an\nalready-observed anomaly.\n\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:15-03\nModDate:         2026-08-29T14:07:15-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27490 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140715-03'00'\nModDate:         D:20260829140715-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27490 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

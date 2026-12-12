@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1968c365796b39c331760319372f6a3ef033dbd3a001f74d1f0f61b7c690f07f",
+  "size_bytes": 309898,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3",
+  "creation_date": "2023-10-14T15:39:34-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20231014153934-03'00'",
+  "raw_modification_date": null,
+  "pages": "198",
+  "first_page_text": "Continuum Hypothesis Explored\nBy Flicksy-on\nGPT, October 2023\n\nThank you for summarizing the key\npoints from Chapter 1 of \"The Future\nDoes Not Compute\" by Stephen L.\nTalbott. It seems that Talbott is\naddressing the impact of the internet\non human ideals and relationships,\nexpressing skepticism about its\nunguided development, and emphasizing\nthe importance of human choice and\nresponsibility in shaping its future.\nHis perspective on the \"scattered\nself\" and the need for concrete\nhuman relating in contrast to online\nconnection is thought-provoking. It's\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    2023-10-14T15:39:34-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           198\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       309898 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    D:20231014153934-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           198\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       309898 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f2c52057bbc7b37c70667e4db1737faa21471397db2c44dbd5721f6db3227ace",
+  "size_bytes": 99438,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-18T08:40:40-03",
+  "modification_date": "2026-09-18T08:40:40-03",
+  "raw_creation_date": "D:20260918084040-03'00'",
+  "raw_modification_date": "D:20260918084040-03'00'",
+  "pages": "5",
+  "first_page_text": "Needless Miles: Displacement That Purchases Too Little Additional\n                           Capability\n                                                 Flyxion\n\n                                       Independent Researcher\n\n                                            September 2026\n\n                                                Abstract\n        Movement is not intrinsically wasteful; a good or a person transported to where a service is\n     needed can obtain a capability no nearer alternative provides. This paper concerns the narrower\n     case where the capability gained is small relative to the burden spent obtaining it, not the case,\n     harder to find in practice than it first appears, where the gain is literally zero. Applying the\n     manufactured-necessity criterion from the first paper in this sequence to a movement episode\n     rather than to a static asset requires representing the episode correctly, as a person or payload\n     moved between an origin and destination within a delivery window by a given mode, and com-\n     paring it against a feasible alternative episode serving the same window, not merely against a\n     shorter distance. It also requires checking a real confound: transport burden must be weighed\n     against total system burden, since some longer-distance options carry lower production, stor-\n     age, or conditioning burden that can offset the added distance. Two worked examples are used,\n     both selected because the confound does not apply to them: short-haul private aviation, where\n     the residual capability purchased, schedule control, privacy, direct routing, is real but arguably\n     incommensurate with the reported burden multiple, and empty freight repositioning, where the\n     capability purchased is logistical rather than absent, and only the portion of empty mileage\n     without a feasible matched alternative counts as needless under this paper\u2019s own criterion.\n\n\n1   Introduction\nA private jet and a train connecting the same two cities do not deliver identical capability merely\nbecause their endpoints coincide; the jet purchases schedule control, privacy, and reduced terminal\ntime that the train does not, extravagantly burden-intensive purchases, but not nothing. An empty\ntruck returning from a delivery is not idle in every sense either; it may be repositioning itself to\nthe location from which the next load can be collected, a logistical capability distinct from freight\ndelivery but not absent. This paper\u2019s claim is not that these capabilities are illusory. It is that\nthey are frequently incommensurate with the burden spent obtaining them, and the criterion that\nfollows is built to say exactly that, no commensurate capability, rather than the stronger and less\ndefensible no capability at all.\nSection 2 restates the manufactured-necessity criterion for a movement episode rather than for\na static asset, since a person, a payload, and an empty vehicle do not fit a single \u201dtransported\ngood\u201d template equally well. Section 3 states the production-burden confound this criterion must\nbe checked against. Sections 4 and 5 apply the checked criterion to two cases, narrowed in each\ncase to the portion the evidence actually supports. Section 6 compares interventions, and Section\n7 states what current data does and does not establish about each case\u2019s trend.\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-18T08:40:40-03\nModDate:         2026-09-18T08:40:40-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       99438 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260918084040-03'00'\nModDate:         D:20260918084040-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       99438 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

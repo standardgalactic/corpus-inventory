@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "371a6c1e44db380f076e4b73020150b884b4cbe1ef8ec9e86062ec2d0e0626b9",
+  "size_bytes": 750815,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "Mechachleopteryx",
+  "subject": "",
+  "creator": "WPS Writer",
+  "producer": "",
+  "creation_date": "2023-06-25T17:33:05+20:33",
+  "modification_date": "2023-06-25T17:33:05+20:33",
+  "raw_creation_date": "D:20230625173305+20'33'",
+  "raw_modification_date": "D:20230625173305+20'33'",
+  "pages": "194",
+  "first_page_text": "Active Inference and Embodied\nCognition\nEmbodied cognition is a theory that\nsuggests that cognitive processes are\ndeeply intertwined with our physical\nbodies and sensory-motor experiences.\nAccording to this perspective, our\nunderstanding of the world is not solely\nbased on abstract reasoning or mental\nrepresentations, but also on the\ninteractions between our bodies and the\nenvironment. Embodied cognition\nemphasizes the importance of perception,\naction, and bodily experiences in shaping\nour thoughts, emotions, and\nunderstanding of concepts. This theory\nchallenges traditional views of cognition\nthat prioritize the mind as a separate\nand disembodied entity.\n\nMusic appreciation is a complex\nphenomenon that involves the perception,\ninterpretation, and emotional response\nto musical stimuli. It encompasses a wide\nrange of cognitive and emotional\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Mechachleopteryx\nCreator:         WPS Writer\nProducer:        \nCreationDate:    2023-06-25T17:33:05+20:33\nModDate:         2023-06-25T17:33:05+20:33\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           194\nEncrypted:       no\nPage size:       595.3 x 841.9 pts (A4)\nPage rot:        0\nFile size:       750815 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Mechachleopteryx\nCreator:         WPS Writer\nProducer:        \nCreationDate:    D:20230625173305+20'33'\nModDate:         D:20230625173305+20'33'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           194\nEncrypted:       no\nPage size:       595.3 x 841.9 pts (A4)\nPage rot:        0\nFile size:       750815 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

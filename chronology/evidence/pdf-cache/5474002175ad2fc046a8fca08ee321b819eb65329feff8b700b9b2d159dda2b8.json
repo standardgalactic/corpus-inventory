@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5474002175ad2fc046a8fca08ee321b819eb65329feff8b700b9b2d159dda2b8",
+  "size_bytes": 30280848,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Machines who think : a personal inquiry into the history and prospects of artificial intelligence",
+  "author": "McCorduck, Pamela, 1940-",
+  "subject": "Artificial intelligence -- History",
+  "creator": "Internet Archive (Scribe Version 5.2-initial-90-g3e70aadf)",
+  "producer": "Internet Archive PDF 1.4.16; including mupdf and pymupdf/skimage",
+  "creation_date": "2022-08-23T17:57:23Z",
+  "modification_date": "2022-08-23T17:57:23Z",
+  "raw_creation_date": "D:20220823175723Z",
+  "raw_modification_date": "D:20220823175723Z",
+  "pages": "604",
+  "first_page_text": "a\nee\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Machines who think : a personal inquiry into the history and prospects of artificial intelligence \nSubject:         Artificial intelligence -- History\nKeywords:        https://archive.org/details/machineswhothink0000mcco\nAuthor:          McCorduck, Pamela, 1940-\nCreator:         Internet Archive (Scribe Version 5.2-initial-90-g3e70aadf)\nProducer:        Internet Archive PDF 1.4.16; including mupdf and pymupdf/skimage\nCreationDate:    2022-08-23T17:57:23Z\nModDate:         2022-08-23T17:57:23Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           604\nEncrypted:       no\nPage size:       406.8 x 621.6 pts\nPage rot:        0\nFile size:       30280848 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Machines who think : a personal inquiry into the history and prospects of artificial intelligence \nSubject:         Artificial intelligence -- History\nKeywords:        https://archive.org/details/machineswhothink0000mcco\nAuthor:          McCorduck, Pamela, 1940-\nCreator:         Internet Archive (Scribe Version 5.2-initial-90-g3e70aadf)\nProducer:        Internet Archive PDF 1.4.16; including mupdf and pymupdf/skimage\nCreationDate:    D:20220823175723Z\nModDate:         D:20220823175723Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           604\nEncrypted:       no\nPage size:       406.8 x 621.6 pts\nPage rot:        0\nFile size:       30280848 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1af93dcf2440e711f515bcb3cdb694ff0b001bfc357d01fab14dc404999ecbbc",
+  "size_bytes": 291829,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-03-05T21:00:27Z",
+  "modification_date": "2026-03-05T21:00:27Z",
+  "raw_creation_date": "D:20260305210027Z",
+  "raw_modification_date": "D:20260305210027Z",
+  "pages": "52",
+  "first_page_text": "Evolutionary Development in the Relativistic Scalar\n                 Vector Plenum:\n  An Entropic Field Theory of Complex Systems\n                                         Flyxion\n\n                                    March 5, 2026\n\n\n                                         Abstract\n    This essay develops a unified interpretation of evolutionary developmental dynamics\n within the framework of the Relativistic Scalar Vector Plenum (RSVP). The analysis\n begins with the evolutionary developmental theory of complex systems articulated\n by Smart [28, 29] and situates it within a rigorous thermodynamic and dynamical\n systems perspective. In Smart\u2019s account, complex systems are governed simultaneously\n by exploratory evolutionary processes and by developmental constraints that drive\n convergence toward stable configurations\u2014a duality between variation and constraint\n that appears across scales of natural organization, from protein folding and embryolog-\n ical development [18, 14] to technological evolution and the emergence of planetary\n information networks [5, 24].\n    The RSVP framework provides a field-theoretic language capable of expressing\n these processes mathematically. In RSVP, the universe is described as a continuous\n plenum characterized by interacting scalar, vector, and entropy fields. The scalar field\n \u03a6 represents structural density or potential organization, the vector field v represents\n directional flows through the plenum, and the entropy field S captures dispersion and\n informational structure. Perturbations in these coupled fields generate exploratory\n dynamics that continually expand the configuration space of the system, while constraint-\n driven relaxation processes\u2014here termed lamphrodyne relaxation\u2014guide the system\n toward stable attractor structures [32, 26].\n    By translating evolutionary developmental theory into the language of scalar\u2013vector\u2013\n entropy dynamics, it becomes possible to interpret biological, technological, and cognitive\n evolution as manifestations of the same underlying physical processes. Autopoietic\n structures [23] appear as persistent vortices of energy and information flow within\n the plenum, while hormetic responses arise from perturbations that deepen attractor\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-03-05T21:00:27Z\nModDate:         2026-03-05T21:00:27Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           52\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       291829 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260305210027Z\nModDate:         D:20260305210027Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           52\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       291829 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

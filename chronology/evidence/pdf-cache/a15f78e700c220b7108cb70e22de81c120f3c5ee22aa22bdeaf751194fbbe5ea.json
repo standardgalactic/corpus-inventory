@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a15f78e700c220b7108cb70e22de81c120f3c5ee22aa22bdeaf751194fbbe5ea",
+  "size_bytes": 623521,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3",
+  "creation_date": "2023-11-09T14:02:48-04",
+  "modification_date": null,
+  "raw_creation_date": "D:20231109140248-04'00'",
+  "raw_modification_date": null,
+  "pages": "195",
+  "first_page_text": "Proactive Inference Examples\nBy Flyxion\nGPT \u2013 November 2023\n\n\nIs there a name for the principle\nwhere the term to be defined should\nnot be in the definition\nChatGPT\nYes, the principle that a definition\nshould not include the term being\ndefined is called \"circular\ndefinition,\" and avoiding such a\ndefinition is an aspect of good\nlexicographic practice. It's also\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    2023-11-09T14:02:48-04\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           195\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       623521 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    D:20231109140248-04'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           195\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       623521 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

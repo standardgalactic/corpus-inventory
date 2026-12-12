@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e123dd186750a977135880db459a6f53de8ec23ad6760b2df7d51cf66c76b444",
+  "size_bytes": 18955,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-10T21:12:37Z",
+  "modification_date": "2025-12-10T21:12:37Z",
+  "raw_creation_date": "D:20251210211237Z",
+  "raw_modification_date": "D:20251210211237Z",
+  "pages": "1",
+  "first_page_text": "                                                            Proto-Doctorow\n                                                              Archetype\n                                                            (c. 14,600 CY)\n\n\n\n\n                  Basal Nar-                                   Bilingual\n                                       Proto-Magic-                                   Ghostsheet-\n                 rative Layer                                Eloi\u2013Morlock                             Reconstruction\n                                         Kingdom                                       Penetrated\n                   \u201cLife of                                  Harmonized                                  Stratum\n                                      Computational                                      Layer\n                  Doctorow\u201d                                     Edition                                 (462,000\u2013\n                                           Folio                                       (190,000\u2013\n                   (14,612\u2013                                    (15,012\u2013                                480,000 CY)\n                                       (14,901 CY)                                    300,000 CY)\n                 14,650 CY)                                   15,047 CY)\n\n\n\n                                                                                                              \u2019\n                   a                  Attraction-Grid                                Orange-Stained    Consolidated\n                                                              Subsurface\n             Hill Revision            Expansion Copy                                   Palimpsest      Canon Copy\n                                                             Morlock Drift\n             (14,688 CY)                 (14,930\u2013                                     Residue of a,   Basis of Modern\n                                                             (15,047 CY)\n                                        14,970 CY)                                   MK-III\u2013A, L, Q       Editions\n\n\n\n                            MK-III\u2013A\n     Drift-                   Queue-\n                                Spectral-             MK-IV\n                                                       L                          Q\nContaminated                Obstruction\n                              Stable Copy             Parade-\n                                                  Fragment L                 Fragment Q\n   Layer of a                   Mapin 15k\n                              Used                  Braid Codex\n                                                  (15,061 CY)                (15,083 CY)\n(c. 15,047 CY)               (Early fu-\n                               Assemblies         (ca. 15,012 CY)\n                             sion leaf)\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-10T21:12:37Z\nModDate:         2025-12-10T21:12:37Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       18955 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251210211237Z\nModDate:         D:20251210211237Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       18955 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e6fb9c99be1a7c1e3a171fa3e7bbdb48b21eefc23c185306c7dd450d02dc4763",
+  "size_bytes": 287193,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-10T05:38:40-04",
+  "modification_date": "2025-11-10T05:38:40-04",
+  "raw_creation_date": "D:20251110053840-04'00'",
+  "raw_modification_date": "D:20251110053840-04'00'",
+  "pages": "22",
+  "first_page_text": "      PlenumHub: A Formal Semantic Compute Substrate for\n                 Modular Knowledge Systems\n                                               Flyxion\n\n                                        November 10, 2025\n\n\n                                               Abstract\n         Contemporary knowledge systems\u2014social networks, version control, and machine learn-\n     ing repositories\u2014optimize for exchange or prediction, but not for the structured evolution of\n     meaning. Recent theoretical work argues that intelligence, artificial or collective, depends on\n     recovering the latent symmetries and factorization structure of the world. Unified factored\n     representation theory shows that gradient descent alone does not reliably discover these\n     regularities, while open-ended evolutionary and curriculum-driven processes do, producing\n     modular, interpretable, and transferable representations.\n         We argue that collaborative knowledge systems must similarly treat ideas as structured\n     objects governed by symmetry, factorization, and entropy, rather than as sequential edits,\n     untyped messages, or embedding vectors. To this end, we introduce the Semantic Plenum\n     model, in which knowledge objects are multimodal spheres transformed by typed rule mor-\n     phisms, composed through entropy-constrained merges, and completed under a Media-Quine\n     closure principle ensuring cross-modal completeness.\n         This paper formalizes the mathematical requirements for such systems, establishes the\n     operational semantics of rule composition and semantic merging, and situates these mech-\n     anisms within a thermodynamic theory of representational entropy. The result is a com-\n     putable substrate for collaborative intelligence that favors structural coherence over syntac-\n     tic convenience, and semantic stability over unregulated accumulation\u2014offering a principled\n     successor to both feed-based and diff-based paradigms.\n\n\nContents\n1 Introduction                                                                                         4\n  1.1 The Crisis of Semantic Drift . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         4\n  1.2 The Platonic Thesis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          4\n  1.3 Contributions of This Work . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           4\n  1.4 Paper Organization . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         5\n\n2 Motivation: Semantic Fragmentation and the Need for a Coherence-First\n  Substrate                                                                                   5\n  2.1 The Pathologies of Current Systems . . . . . . . . . . . . . . . . . . . . . . . . . 5\n  2.2 Knowledge as Field States . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5\n  2.3 Design Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5\n  2.4 Why Classical Substrates Fail . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6\n\n3 Mathematical Preliminaries                                                                           6\n  3.1 Category Theory Foundations . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            6\n  3.2 Information Theory and Entropy . . . . . . . . . . . . . . . . . . . . . . . . . . .             6\n  3.3 Type Theory Foundations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            6\n  3.4 Topology and Homotopy . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            6\n  3.5 Algebraic Structures . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         7\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-10T05:38:40-04\nModDate:         2025-11-10T05:38:40-04\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       287193 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251110053840-04'00'\nModDate:         D:20251110053840-04'00'\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       287193 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

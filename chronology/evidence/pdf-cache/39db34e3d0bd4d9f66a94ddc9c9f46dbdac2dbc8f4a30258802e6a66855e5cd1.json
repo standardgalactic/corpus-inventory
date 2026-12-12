@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "39db34e3d0bd4d9f66a94ddc9c9f46dbdac2dbc8f4a30258802e6a66855e5cd1",
+  "size_bytes": 132853,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Three Comic Series Development Plans",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-30T13:40:00-03",
+  "modification_date": "2026-05-30T13:40:00-03",
+  "raw_creation_date": "D:20260530134000-03'00'",
+  "raw_modification_date": "D:20260530134000-03'00'",
+  "pages": "22",
+  "first_page_text": "        Three Comic Series\n        Development Plans\nAn Interconnected Graphic Narrative Universe\n\n\n                      Flyxion\n               Independent Researcher\n\n\n                      May 2026\n\n\n\n\nSeries I: Cosmic Expansion Instability (RSVP Framework)\n      Series II: Babylonian Tooth Worm Invocation\n          Series III: Orphic Mystery Comics\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Three Comic Series Development Plans\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-30T13:40:00-03\nModDate:         2026-05-30T13:40:00-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       132853 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Three Comic Series Development Plans\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260530134000-03'00'\nModDate:         D:20260530134000-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       132853 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

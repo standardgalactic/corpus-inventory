@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d126dd866dd601f5930df90a595bb23c89c4a1c4f3036346a0cc0538fe39b3df",
+  "size_bytes": 177434,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Evolving Dark Energy from the QCD Vacuum: Technical Assessment",
+  "author": null,
+  "subject": null,
+  "creator": "Chromium",
+  "producer": "Skia/PDF m158",
+  "creation_date": "2026-11-20T19:58:40Z",
+  "modification_date": "2026-11-20T19:58:40Z",
+  "raw_creation_date": "D:20261120195840+00'00'",
+  "raw_modification_date": "D:20261120195840+00'00'",
+  "pages": "8",
+  "first_page_text": "Evolving Dark Energy from the QCD Vacuum: Technical Assessment\n\n\n\n\nEvolving Dark Energy from the QCD\nVacuum: Technical Assessment\nFlyxion, Independent Researcher \u00b7 \u200bNov 20, 2026\n\n\nSummary\nThe background-level result of Lee et al. (2026) is reproducible and internally coherent,\nbut the data do not identify the physical feature that gives the paper its title, and the\ntheoretical step from the QCD vacuum to the fitted evolution is assumed, not derived.\nThe proposal replaces a dark-energy component with a vacuum response of the form\nrho_DE = c_H Lambda_QCD^3 H beta(z), where the amplitude and the de Sitter limit\ncome from the QCD scale and the whole interpolation in redshift comes from a two-\nparameter logistic function beta(z) that the authors describe as phenomenological. The\nassessment below rests on independent calculations: a numerical check of the published\nequations, a reproduction of the late-time fit with DESI DR2 and DES-Dovekie, a mimicry\ntest against alternative response functions, and a test of the omitted dark-energy\nperturbations in the authors' own modified CLASS code.\n\nFour findings carry the argument. First, the adiabatic condition that motivates the\nvacuum response fails across the redshift range where the data constrain the model\n(section 3). Second, DESI DR2 plus Dovekie reaches the same chi-square floor with the\nQCD form and with a two-parameter CPL fluid, so the identical improvement reported in\nthe paper is a property of the data and not of either model (section 4). Third, H-linear\nmodels with differently chosen transition variables, and CPL without any H factor,\nreproduce the published observables to within a fraction of the forecast error (section 5).\nFourth, treating dark energy as background only shifts the matter clustering amplitude\nby about 0.7 percent, comparable to the quoted uncertainty on sigma8 (section 7). The\nBayesian preference of about two units in log evidence over LambdaCDM is modest and\ndepends on prior volume (section 6), and a matched-prior recomputation is prepared but\nnot yet run.\n\n\nBackground construction\nThe modified Friedmann equation follows exactly from the assumed density law, and the\npublished expressions for the expansion rate and its derivative are mutually consistent.\nWith rho_DE proportional to beta H, the background obeys\n\n  H^2 = \\frac{8\\pi G}{3}\\rho_t + \\bar H\\,\\beta(z)\\,H, \\qquad \\bar H =\n  \\frac{8\\pi G}{3}\\,c_H\\,\\Lambda_{\\rm QCD}^3 ,\n\n\n\n\n                                                                                      Page 1 of 8\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Evolving Dark Energy from the QCD Vacuum: Technical Assessment\nCreator:         Chromium\nProducer:        Skia/PDF m158\nCreationDate:    2026-11-20T19:58:40Z\nModDate:         2026-11-20T19:58:40Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       595.92 x 842.88 pts (A4)\nPage rot:        0\nFile size:       177434 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Evolving Dark Energy from the QCD Vacuum: Technical Assessment\nCreator:         Chromium\nProducer:        Skia/PDF m158\nCreationDate:    D:20261120195840+00'00'\nModDate:         D:20261120195840+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       595.92 x 842.88 pts (A4)\nPage rot:        0\nFile size:       177434 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

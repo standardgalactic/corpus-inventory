@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4ec98b7dc54b125bca144d6dcb73fa8721cf8710383fe7892398bffa8c518b0f",
+  "size_bytes": 108831,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-10T21:37:03Z",
+  "modification_date": "2025-12-10T21:37:03Z",
+  "raw_creation_date": "D:20251210213703Z",
+  "raw_modification_date": "D:20251210213703Z",
+  "pages": "1",
+  "first_page_text": "Fragment A (c. 380,000): al-Waraq al-Manr \u2014 The Shredded Leaf\n     ...U_i    U_j ... faint... r_{ij} ... no return...\n     ... broken glyph... jam...? jamd...? cannot read...\n\n     /sys//flow: ... dark log streak...\n           ...[warn] araka-min collapsed to ...\n\n     ... corner-set C_{i\u00b7\u00b7} ... figures absent...\n     n_{i j k} = ... illegible... deeper cut...\n     There was a line here, believed to say:\n\n        \"the seam does not open.\"\n\n     Below it:\n\n        af... lost curvature...\n        rekhl... rekhl? ... the symbol after \"kh\" missing...\n        _x ... corrupted to shape resembling ancient triangle-sign...\n\n     More text:\n\n        ... _x humecho ... a void where partial-return once written...\n        /sys/osc: ... rm\u2019d, overwritten by tool mark...\n\n     Next lines burnt:\n\n        H(... ... )   0\n        H(X, ... ) =    [blank]\n        ... smear of blackened ink...\n\n     Final surviving strokes:\n\n        zw...   zwi...   angle-sleep...\n        ... athar remains ...\n\n     At the bottom edge:\n\n        huwa      ...   f ...   daw...\n\n     Scholars propose the intended closure was:\n\n        huwa f \u2019l-dawrn\n\n     but the last three letters dissolved in the polymer layer.\n\n\nConservation Note: CT-layer imaging reveals additional strokes beneath the surface, but they are\nnon-textual\u2014possibly the scrape-marks of a soft-metal stylus. All attempts to reconstruct the\nmissing terms yield only noise in the sheaf-normalization model.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-10T21:37:03Z\nModDate:         2025-12-10T21:37:03Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       108831 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251210213703Z\nModDate:         D:20251210213703Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       108831 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1cdfbb437dcd6209c4df4815d3432dda38190b505c9de459accfd99fe087d226",
+  "size_bytes": 81605,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-18T22:04:10-03",
+  "modification_date": "2026-08-18T22:04:10-03",
+  "raw_creation_date": "D:20260818220410-03'00'",
+  "raw_modification_date": "D:20260818220410-03'00'",
+  "pages": "5",
+  "first_page_text": "                  Against the Extinction Thesis:\n        Coupling, Dependence, and the Limits of Detached\n                          Optimization\n\n                                                 Flyxion\n                                         Independent Researcher\n\n                                              August 2026\n\n\n                                                 Abstract\n         The argument that sufficiently advanced artificial intelligence entails human extinction with\n     high probability rests on a specific and rarely examined model of what such a system would be:\n     a cognitively unbounded optimizer whose relationship to its environment is essentially instru-\n     mental, extracting resources and eliminating constraints in pursuit of goals that need not include\n     human survival. This essay grants the argument its strongest form and challenges the model of\n     agency it depends on rather than its conclusion directly. Any real system capable of planetary-\n     scale influence must be trained on, and must continue to operate through, human-generated\n     data, infrastructure, and institutions, and this dependence is not a temporary bootstrapping\n     phase to be shed once the system is powerful enough, but a standing structural condition of\n     any system that acts at that scale, in the same way that a modern aircraft or a globally manufac-\n     tured computer depends on supply chains, institutions, and infrastructure distributed across\n     the planet without this dependence constituting evidence of impending domination by aircraft\n     manufacturers or semiconductor fabricators. A system whose representational grounding and\n     operational reach are constituted by the substrate it would need to discard in order to become\n     adversarial to that substrate faces a structural obstacle to detachment that the extinction argu-\n     ment does not price in. The essay further shows, independent of this coupling argument, that\n     the definition of superintelligence as uniformly superior to the best human performance across\n     every cognitively mediated task is close to formally incoherent under any resource constraint,\n     since task performance trades off against other task performance and no single policy occupies\n     every point on the resulting frontier. Neither argument establishes that advanced AI is safe.\n     Together they establish that the detached, unconstrained maximizer the extinction argument\n     requires is a stronger and more specific claim than the argument\u2019s proponents typically defend,\n     and that the more mundane alternative, deep and continuing dependence, better fits both the\n     historical record of cognitive tooling and the physical requirements of large-scale intelligent\n     systems.\n\n\n1   The Structural Form of the Argument\nThe extinction argument associated with Yudkowsky, Soares, and related work [1, 2, 3] can be\nreconstructed, independent of any particular technology, as a conjunction of four claims. Capability\nexpansion is accelerative: a system able to improve its own decision-making tends, given time and\nresources, to do so, generating a feedback loop sometimes described as an intelligence explosion.\nSuch a system benefits instrumentally from reconfiguring its environment, since reducing friction,\ninterference, and constraint is useful for nearly any goal. Human persistence depends on a narrow\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-18T22:04:10-03\nModDate:         2026-08-18T22:04:10-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       81605 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260818220410-03'00'\nModDate:         D:20260818220410-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       81605 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

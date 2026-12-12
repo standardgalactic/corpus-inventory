@@ -1,0 +1,11 @@
+{
+  "version": "fulltext-correspondence-v1",
+  "input_sha256": "31e8fb0733fcb7477180324726adfa98502f2dca8af4c6316899c02df9b0504c",
+  "counts": {
+    "relationships_examined": 134,
+    "strong_fulltext_agreement": 70,
+    "partial_fulltext_agreement": 51,
+    "weak_fulltext_agreement": 11,
+    "errors": 2
+  }
+}

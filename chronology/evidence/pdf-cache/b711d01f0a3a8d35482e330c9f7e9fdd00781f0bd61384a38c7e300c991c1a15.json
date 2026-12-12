@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b711d01f0a3a8d35482e330c9f7e9fdd00781f0bd61384a38c7e300c991c1a15",
+  "size_bytes": 354022,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-22T13:47:41-04",
+  "modification_date": "2026-11-22T13:47:41-04",
+  "raw_creation_date": "D:20261122134741-04'00'",
+  "raw_modification_date": "D:20261122134741-04'00'",
+  "pages": "18",
+  "first_page_text": "       Self-Triggerable Reward and Motor Resonance:\n A Dynamical Account of Attraction Without Specified Targets\n                                            Flyxion\n                                     Independent Researcher\n\n                                          November 2026\n\n\n                                              Abstract\n     Accounts of attraction usually treat the objects that attract as fixed by selection, either\n     directly, as templates for reproductively relevant features, or indirectly, as consequences of\n     the biases of the receiver\u2019s sensory system. This paper develops a third class of account\n     in which the reward circuit is reachable from internal states alone, so that reward can\n     be generated without any external object, and external objects acquire value through the\n     trajectories they induce in the observer\u2019s own sensorimotor dynamics. The account is\n     formalized with a state space for the body, a reward functional on trajectories, a percept\n     map into that state space, and separate functionals for resonance and for reward. Four\n     groups of results are given. Trajectory equivalence of objects refines reward equivalence,\n     and value factors through the observer\u2019s induced trajectory. Classes of value function\n     that do not depend on the observer\u2019s motor parameters are invariant under intervention on\n     those parameters, whereas an explicit frequency-tuning law derived from the Adler equation\n     shows that a resonance account is not. Under replicator dynamics on preference weights,\n     satiation determines whether preference concentrates on one resonance class or remains\n     plural. A comparison-lemma bound gives a persistence regime in which a self-sustained\n     rewarding attractor survives any admissible outcome signal, and a contraction bound limits\n     the outcome sensitivity of observable action, which together define a sphexish regime that\n     a slow reinforcement law for the coupling strength drives the system toward. The paper\n     states what each class of account forbids, specifies interventions that would discriminate\n     among them, and states the conditions under which they cannot be distinguished. It does\n     not claim that selection is irrelevant to attraction, only that the evolution of a reward\n     system does not entail that the objects capable of activating it are evolutionarily specified.\n\n\n\nKeywords: reward, motor resonance, attraction, receiver bias, synchronization, replicator\ndynamics, stereotyped behavior, identifiability\n\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-22T13:47:41-04\nModDate:         2026-11-22T13:47:41-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       354022 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261122134741-04'00'\nModDate:         D:20261122134741-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       354022 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

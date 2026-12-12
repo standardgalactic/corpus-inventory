@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "25b2c6907edc3ff482e541ef9d172012c96fb75d6ff9edbb6e036ada514d7f49",
+  "size_bytes": 24950871,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": null,
+  "producer": "Pdftools SDK",
+  "creation_date": null,
+  "modification_date": "2025-07-14T17:56:09Z",
+  "raw_creation_date": null,
+  "raw_modification_date": "D:20250714175609Z",
+  "pages": "149",
+  "first_page_text": "                                                                                                               Principles\nRapid advances in large language models (LLMs) have\n\n\n\n\n                                                                            Principles of Building AI Agents\nmade new kinds of AI applications, known as agents,\npossible. Written by a veteran of web development,\nPrinciples of Building AI Agents focuses on the substance\n\n\n\n                                                                                                               of Building\nwithout hype or buzzwords. This book walks through:\n\n\u2022 The key building blocks of agents:\n  providers, models, prompts, tools, memory\n\n\n\n                                                                                                               AI Agents\n\u2022 How to break down complex tasks\n  with agentic workflows\n\u2022 Giving agents access to knowledge bases\n  with RAG (retrieval-augmented generation)\n\n\nUnderstanding frontier tech is essential for building the\n                                                                                                               2nd Edition\nfuture. Sam has done it once with Gatsby, and now again\nwith Mastra - Paul Klein, CEO of Browserbase\n\nIf you\u2019re trying to build agents or assistants into your\nproduct, you need to read \u201cPrinciples\u201d ASAP - Peter\nKazanjy, Author of Founding Sales and CEO of Atrium\n\n\n\n\n                         Sam Bhagwat is the founder of Mastra, an\n                         open-source JavaScript agent framework,\n                         and previously the co-founder of Gatsby, the\n                         popular React framework.\n                                                                            Sam Bhagwat\n\n\n\n\n                                                                                                                           Sam Bhagwat\n                                                  Get a free digital copy\n                                                  for your e-reader:                                                  Cofounder & CEO Mastra.ai\n                                                  mastra.ai/book\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Producer:        Pdftools SDK\nModDate:         2025-07-14T17:56:09Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           149\nEncrypted:       no\nPage size:       761.976 x 594 pts\nPage rot:        0\nFile size:       24950871 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Producer:        Pdftools SDK\nModDate:         D:20250714175609Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           149\nEncrypted:       no\nPage size:       761.976 x 594 pts\nPage rot:        0\nFile size:       24950871 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

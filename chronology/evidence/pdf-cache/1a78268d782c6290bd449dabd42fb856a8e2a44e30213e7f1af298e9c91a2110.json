@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1a78268d782c6290bd449dabd42fb856a8e2a44e30213e7f1af298e9c91a2110",
+  "size_bytes": 64734,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-07-15T12:37:42Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250715123742-00'00'",
+  "raw_modification_date": null,
+  "pages": "9",
+  "first_page_text": "         Three-Tier Dynamics for\n          Controlled AI Takeoff\n\n                                 By Flyxion\n\n                                  July 15, 2025\n\n\n\n\n1. Abstract\n\nThis essay proposes a three-tiered conceptual framework\u2014drawing from\ncriticality in neural systems, predictive coding in cortical inference, and the\nRelativistic Scalar Vector Plenum (RSVP) theory\u2014for dynamically modulating AI\ndevelopment rates in alignment with collective preferences and system\nstability. By grounding AI governance in principles of thermodynamic\nself-regulation, epistemic inference, and semantic coherence, the model offers a\nsystem-theoretic approach to pause, accelerate, or guide AI takeoff, ensuring\ntrajectories that balance societal adaptability, foresight, and meaning\npreservation.\n\n\n2. Introduction: Why Takeoff Control Requires New\n   Foundations\n\nThe trajectory of artificial intelligence (AI) development, often termed \u201dAI\ntakeoff,\u201d can unfold gradually (slow takeoff) or rapidly with abrupt shifts (fast\ntakeoff). This trajectory raises a critical tension: how to balance rapid\ninnovation, as advocated by optimists like Drexler and Carlsmith, with safety\nconcerns, as emphasized by Yudkowsky\u2019s alignment-focused caution. Static\ncontrols, such as kill switches or international treaties, are inadequate for\nmanaging the emergent, dynamic nature of AI systems. A new approach, rooted\n\n\n                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-07-15T12:37:42Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       64734 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250715123742-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       64734 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

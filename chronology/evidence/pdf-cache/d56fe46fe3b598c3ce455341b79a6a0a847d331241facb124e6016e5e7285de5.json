@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d56fe46fe3b598c3ce455341b79a6a0a847d331241facb124e6016e5e7285de5",
+  "size_bytes": 284184,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-04T09:17:50Z",
+  "modification_date": "2025-12-04T09:17:50Z",
+  "raw_creation_date": "D:20251204091750Z",
+  "raw_modification_date": "D:20251204091750Z",
+  "pages": "17",
+  "first_page_text": "Cortical Columns as Amplistwistor Cascades:\n  A Recursive Field-Theoretic Account of\n           Cortical Computation\n                                            Flyxion\n                                     December 4, 2025\n\n\n                                            Abstract\n\n         This paper develops a unified mathematical model of cortical computation in which\n     semantic representation emerges from recursive field dynamics. The theoretical sub-\n     strate consists of a relativistic tri-field system comprising a scalar potential field, a\n     vector inference field, and an entropy field. These fields interact through nonlinear\n     differential equations defined on a geometric manifold. Local cortical transforma-\n     tions are implemented by amplistwistors, a class of nonlinear operators generalizing\n     complex-analytic amplitwists to high-dimensional fields. Temporal evolution is driven\n     by a recursion operator that performs multiscale semantic refinement, while global\n     synchronization arises from stationary eigenmodes of the cortical sheet, interpreted as\n     cymatic resonance. The resulting model portrays cortical computation as a resonance-\n     gated sequence of nonlinear transformations, consistent with electrophysiological stud-\n     ies demonstrating hierarchical temporal processing and with ultrafast fMRI evidence for\n     standing-wave cortical modes. Mathematical derivations establish the well-posedness\n     of the field equations, the approximation capacity of amplistwistor cascades, and the\n     spectral properties of resonance modes.\n\n\n1    Introduction\nCortical computation unfolds across multiple temporal and spatial scales. Sensory responses\nin primary regions arise within tens of milliseconds, whereas higher-order processes such as\nsyntactic parsing and semantic integration may extend across intervals of several hundred\nmilliseconds. Recent studies using electrocorticography have demonstrated that the tempo-\nral evolution of neural activity during language comprehension exhibits a graded hierarchy,\nwith deeper representational transformations occurring systematically later in time. Comple-\nmentary findings from ultrafast functional magnetic resonance imaging have revealed that\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-04T09:17:50Z\nModDate:         2025-12-04T09:17:50Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       284184 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251204091750Z\nModDate:         D:20251204091750Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       284184 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

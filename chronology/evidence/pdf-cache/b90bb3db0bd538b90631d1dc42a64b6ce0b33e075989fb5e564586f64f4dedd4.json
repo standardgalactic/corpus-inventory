@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b90bb3db0bd538b90631d1dc42a64b6ce0b33e075989fb5e564586f64f4dedd4",
+  "size_bytes": 87691,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.09.12:1254",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-09-12T12:54:30Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250912125430-00'00'",
+  "raw_modification_date": null,
+  "pages": "6",
+  "first_page_text": " Memory as Generative Influence: Unifying Cognition,\nCosmology, and Spectroscopy Through Non-Markovian\n             Autoregressive Dynamics\n                                            Flyxion\n\n                                       September 2025\n\n\nAbstract                                               by Cecilia Payne-Gaposchkin (?). These fields\n                                                       face a common challenge: reconciling dis-\nThis paper proposes that memory is not a sys-          crete events\u2014episodic memories, halo spins,\ntem of episodic storage but a process of gen-          or spectral lines\u2014with continuous processes\nerative influence, where past states exert con-        like attention, entropy flows, and ionization\ntinuous, weighted effects on future configura-         equilibria. The tension between static stor-\ntions through non-Markovian dynamics. By               age and dynamic influence suggests a need for\nsynthesizing cognitive science (??), cosmology         a unified framework that transcends domain-\n(??), and spectroscopy (?), we demonstrate             specific paradigms, integrating insights from\nthat autoregression unifies these domains. An-         cognitive autoregression (?), cosmological dy-\nchored in the Rapid Serial Visual Presentation         namics (?), and thermodynamic spectroscopy\n(RSVP) paradigm reinterpreted cosmologically,          (?).\nBarenholtz\u2019s autoregressive cognition, and Ce-\ncilia Payne-Gaposchkin\u2019s thermodynamic spec-\ntroscopy, we argue that cognition, galaxy for-\n                                                       1.2   Description\nmation, and spectral features are driven by            We propose that memory is a process of gen-\nhistory-dependent processes. Contributions in-         erative influence, where past states shape fu-\nclude an entropic damping model for little red         ture configurations through weighted, non-\ndots (LRDs), discriminative predictions against        Markovian dynamics. This reframes cogni-\n\u039bCDM, and applications to cognitive pathology          tive buffers as autoregressive loops (?), galac-\nand enhancement. Predictions include halo-             tic spins as dynamically quenched trajectories\nspin decoupling, filament entropy alignment,           (?), and spectral features as entropy-driven sig-\nspectral-entropy correlations, and cognitive in-       natures (?). By viewing memory as a continu-\nfluence metrics, testable with JWST (?) and            ous, history-dependent process, we bridge cog-\nneuroimaging (?).                                      nition, cosmology, and spectroscopy, replacing\n                                                       static storage with recursive generation and of-\n                                                       fering a paradigm that unifies disparate phe-\n1     Introduction: Memory as a                        nomena under a single theoretical lens.\n      Universal Problem\n                                                       1.3   Explanation\n1.1   Background\n                                                       Mischaracterizing memory as storage leads to\nMemory is a cornerstone of intellectual in-            flawed models across domains. In cognition,\nquiry, shaping our understanding of human              the modal model fails to explain non-episodic\ncognition, cosmic evolution, and physical sys-         retention in amnesia, such as H.M.\u2019s pro-\ntems. In cognitive science, memory has been            cedural skills (?). In cosmology, static spin\nmodeled as a storage system, with information          models miss dynamical pathways to compact\norganized into discrete compartments for re-           galaxies like LRDs, as observed by JWST (??).\ntrieval, as in the Atkinson-Shiffrin model (?).        In spectroscopy, assuming fixed compositions\nThis archival metaphor resonates in cosmol-            overlooks thermodynamic histories shaping\nogy, where initial density perturbations \u201cen-          spectral features (?). A generative framework\ncode\u201d the formation of galaxies and large-scale        explains emergent phenomena\u2014working-\nstructures (??). In spectroscopy, spectral lines       memory span, LRD compactness, Balmer\nreflect thermodynamic histories, as pioneered          breaks\u2014as outcomes of continuous influence,\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.09.12:1254\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-09-12T12:54:30Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       87691 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.09.12:1254\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250912125430-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       87691 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

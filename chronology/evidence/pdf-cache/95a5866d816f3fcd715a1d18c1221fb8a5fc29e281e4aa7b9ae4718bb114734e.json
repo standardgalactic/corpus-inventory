@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "95a5866d816f3fcd715a1d18c1221fb8a5fc29e281e4aa7b9ae4718bb114734e",
+  "size_bytes": 100983,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-26T20:52:13-03",
+  "modification_date": "2026-08-26T20:52:13-03",
+  "raw_creation_date": "D:20260826205213-03'00'",
+  "raw_modification_date": "D:20260826205213-03'00'",
+  "pages": "9",
+  "first_page_text": "                  The Custodian\u2019s Paired Operators:\n    How Silence and Reorientation Prevent Compulsory\n                                       Propagation\n\n                                            Flyxion\n\n\n                                            Abstract\n\n         Silence and reorientation are not independent operations but complementary guards\n\n      against different failure modes in systems that preserve historical information. Silence\n\n      prevents a reachable transition from advancing merely because it is available. Reori-\n\n      entation allows information to advance while transforming the context in which its\n\n      consequences are legible and actionable. Together they implement non-destructive\n\n      propagation control: the ability to maintain a complete, faithful history without forc-\n\n      ing that history to have compulsory force over all future decisions.\n\n         This paper develops the architectural relationship between these operations and\n\n      shows how they address two distinct but related threats to a learning system\u2019s coher-\n\n      ence.\n\n\n\n1    The Two Failure Modes\n\nA system that preserves historical information faces two critical dangers.\n    The first is compulsory continuation: the system discovers that a route is traversable\nand automatically traverses it. The mere availability of an operation creates the pressure\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-26T20:52:13-03\nModDate:         2026-08-26T20:52:13-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       100983 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260826205213-03'00'\nModDate:         D:20260826205213-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       100983 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

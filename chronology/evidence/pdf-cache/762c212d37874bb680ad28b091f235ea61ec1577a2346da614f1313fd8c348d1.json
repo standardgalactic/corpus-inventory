@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "762c212d37874bb680ad28b091f235ea61ec1577a2346da614f1313fd8c348d1",
+  "size_bytes": 64036,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.07.20:0139",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-07-20T01:39:35Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250720013935-00'00'",
+  "raw_modification_date": null,
+  "pages": "4",
+  "first_page_text": "       Sleep, Central Pattern Generators, and the Mitochondrial\n                   Imperative: A Unified Framework\n\n\n                                                  July 2025\n\n                                                    Abstract\n         We propose a unifying model in which sleep paralysis and the sleep-wake transition are governed\n      by the partial or failed reactivation of evolutionarily conserved central pattern generators (CPGs),\n      derived from primitive swimming motions, coupled with mitochondrial recovery dynamics. Within\n      the Relativistic Scalar Vector Plenum (RSVP) framework, sleep is interpreted as a desynchronization\n      of binocular and proprioceptive pulses, with waking as the reentrainment of high-order locomotor\n      rhythms built upon a foundational aquatic waveform. A mathematical model captures this process\n      as a transition across symmetry-broken projections of a generalized scalar field (\u03a6), with coupled\n      vector dynamics (\u20d7v ) and entropy fields (S). The model integrates mitochondrial ATP recovery and\n      oxidative stress, providing predictive insight into sleep paralysis, jaw clenching, eye saccades, and\n      the bootstrapping of complex motor coordination during waking.\n\n\n1     Introduction\nSleep paralysis, a phenomenon historically shrouded in mystery, offers a unique window into the layered\narchitecture of motor control and consciousness. We propose that sleep paralysis is not a pathologi-\ncal anomaly but a snapshot of interrupted re-synchronization of ancestral motor schemas embedded in\nthe nervous system. Our core hypothesis posits that running, brachiating, and flying are evolutionary\nvariants of swimming, and waking involves bootloading a distributed, swinging, swimming motor pro-\ngram via intermodular CPG entrainment. This process is coupled to a mitochondrial imperative, where\nsleep facilitates metabolic recovery through systemic stillness. Recent findings (Nature, 2025) under-\nscore the role of mitochondrial dynamics in sleep, motivating a unified framework that integrates motor\ncoordination, metabolic repair, and consciousness transitions.\n\n\n2     Evolutionary and Neurophysiological Foundations\nPrimitive vertebrate movement, as observed in lampreys and fish, is governed by sinusoidal spinal CPGs.\nThese oscillatory circuits are conserved across mammals and birds, adapted for walking, flying, and\nbrachiating. During REM sleep, these patterns are reactivated without motor output due to glycinergic\nand GABAergic inhibition. The vestibulo-ocular system, jaw tension, neck flexion, and proprioceptive\npulses contribute to coordinating these entrained fields, with disruptions manifesting as sleep paralysis\nor delayed waking.\n\n\n3     RSVP Field Framing\nWithin the RSVP framework, motor schemas are modeled as vector and scalar field structures defined\nover a body-space manifold. We define:\n    \u2022 \u03a6(x, t): Scalar CPG phase field representing primitive oscillation.\n    \u2022 \u20d7v (x, t): Motor vector flow field governing muscle activation and limb torque.\n    \u2022 S(x, t): Entropy/damping field capturing inhibition or loss of coherence.\n\n\n\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.07.20:0139\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-07-20T01:39:35Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       64036 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.07.20:0139\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250720013935-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       64036 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

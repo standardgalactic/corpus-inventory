@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7c909a5d1e5160f240c751639a1eaddf33a67d13423a6b2a4fd14a76102487ec",
+  "size_bytes": 251566,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-21T16:44:37-04",
+  "modification_date": "2025-12-21T16:44:37-04",
+  "raw_creation_date": "D:20251221164437-04'00'",
+  "raw_modification_date": "D:20251221164437-04'00'",
+  "pages": "11",
+  "first_page_text": "        Causal Mediation, Event Structure, and Regime-Sensitive\n                      Mechanistic Interpretability\n                                              Flyxion\n\n                                           December 2025\n\n\n\n1     Introduction\nMechanistic interpretability has increasingly converged on causal language as a means of moving\nbeyond correlational inspection of neural network internals. Among the most influential tools\nadopted from the broader causal inference literature is causal mediation analysis, a framework\noriginally developed in domains such as medicine and the social sciences to decompose the effect of\none variable on another into intermediate pathways.\n    In parallel, recent work in mechanistic interpretability has introduced experimental paradigms\nsuch as causal tracing, activation restoration, and interchange interventions. These techniques\nare often presented as novel, model-specific inventions. However, when examined carefully, they\ninstantiate classical causal ideas under conditions that strain purely state-based interpretations.\n    This essay develops a minimal but rigorous extension of causal mediation analysis suitable for\nmechanistic interpretability. The extension introduces two typed classes of causal variablestexture-\nnodes and event-nodesand shows how standard mediation, causal tracing, and abstraction can be\nunified within a single regime-sensitive causal framework.\n    The goal is not to replace existing methods, but to make explicit the structural assumptions\nthey already rely on.\n    \u2014\n\n\n2     Causal Mediation Analysis\nCausal mediation analysis addresses the following question: given a variable X that causally\ninfluences a variable Y , through what intermediate variables does this influence flow?\n    Let Z be a candidate mediator. The total effect of X on Y can be decomposed into:\n\n    \u2022 a direct effect, which bypasses Z;\n\n    \u2022 an indirect effect, which flows through Z.\n\n    Operationally, this decomposition is evaluated via counterfactual interventions. The direct effect\nis estimated by varying X while holding Z fixed to the value it would have taken under a reference\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-21T16:44:37-04\nModDate:         2025-12-21T16:44:37-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       251566 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251221164437-04'00'\nModDate:         D:20251221164437-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       251566 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

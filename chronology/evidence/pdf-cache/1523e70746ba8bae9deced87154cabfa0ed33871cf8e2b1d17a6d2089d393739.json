@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1523e70746ba8bae9deced87154cabfa0ed33871cf8e2b1d17a6d2089d393739",
+  "size_bytes": 502762,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-05T08:47:24-03",
+  "modification_date": "2026-10-05T08:47:24-03",
+  "raw_creation_date": "D:20261005084724-03'00'",
+  "raw_modification_date": "D:20261005084724-03'00'",
+  "pages": "44",
+  "first_page_text": "          Rebuilding the Foundations of Logic:\n         Sets, Type Theory, and Reproducibility\n                   Developed from Pop, Refuse, Bind, and Collapse\n\n                                            Flyxion\n                                    Independent Researcher\n\n                                        October 2026\n\n\n                                           Abstract\n    Three foundational vocabularies dominate current practice: first-order logic with its\n    Boolean semantics, Zermelo\u2013Fraenkel set theory with choice (ZFC), and the dependent\n    type theories implemented in proof assistants such as Lean. They are usually intro-\n    duced separately, with separate primitives and separate informal pictures of what a\n    mathematical object is. This monograph rebuilds all three from one small base. The\n    base is four operators, Pop (introduce a distinguished item), Refuse (restrict a domain\n    of admissible items), Bind (relate or abstract over items), and Collapse (evaluate or\n    identify). With these operators the untyped lambda calculus is recovered by renaming,\n    the classical and intuitionistic propositional logics appear as two disciplines of Refuse,\n    the axioms of ZFC appear as closure conditions on the four operators, and the kernel\n    of a Lean-style dependent type theory appears as the internalization of Refuse inside\n    Bind. The development includes the missing floors: first-order logic with structures, sat-\n    isfaction and soundness; simply typed lambda calculus with an explicit Curry\u2013Howard\n    theorem; a worked derivation in the kernel; and the diagonal arguments of Cantor,\n    Russell, and G\u00f6del, kept distinct. Reproducibility is treated as part of the foundations:\n    each statement carries a status label, each verified theorem is reported with its axiom\n    footprint, and the layers at which a formal statement can fail are classified, so that\n    a reader can tell what was established, relative to what, and by what kind of check.\n    The axioms of ZFC, and the axioms added to a kernel, are treated as conventions:\n    arbitrary at the base, and valuable because they give everyone a common language in\n    which results can be checked, combined, and reused. Each chapter separates what is\n    defined, what is proved here, what is cited from the literature, and what is only an\n    analogy. The aim is a single ground-up account in which the differences between the\n    three foundations are located precisely, at the point where each decides how Refuse\n    may be used.\n\n\nContents\n\n1 Scope, conventions, and status vocabulary                                                      5\n  1.1 What this document is . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          5\n  1.2   Status vocabulary . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        5\n  1.3   Scope and warrant . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        5\n  1.4   Content of a correspondence . . . . . . . . . . . . . . . . . . . . . . . . . . .        5\n  1.5   Notation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     6\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-05T08:47:24-03\nModDate:         2026-10-05T08:47:24-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           44\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       502762 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261005084724-03'00'\nModDate:         D:20261005084724-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           44\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       502762 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

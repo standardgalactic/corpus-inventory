@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f920dc9c9672c111aa1a464ddee56cd7702daf426496a7eec096283b916c23d4",
+  "size_bytes": 196283,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-12-11T13:58:16-04",
+  "modification_date": "2026-12-11T13:58:16-04",
+  "raw_creation_date": "D:20261211135816-04'00'",
+  "raw_modification_date": "D:20261211135816-04'00'",
+  "pages": "25",
+  "first_page_text": "                                          Authored Titles\n                                                Flyxion\n                                         Independent Researcher\n                                              December 2026\n\n\nA                                                        Admissibility and Renormalization: Geometry as an\nAblation Invariance: What Null Ablations Reveal            Effective Interface\n  About Hidden Architecture                              Admissibility and the Structure of Physical Symmetry:\n                                                           From Groups to Groupoids\nThe Abolition of Employment Without the Abolition of\n  Work: Algorithmic Management, Occupational         Admissibility Certificates: Trust as a Property of\n  Precarity, and the Externalization of Human          System Histories\n  Maintenance                                        The Admissibility Crisis: On the Collapse of Future\nThe Abolition of the Button: A Treatise on the         Option Space\n  Conservation of Interface Work                     Admissibility Distortion in Latent State Encoders: A\nAbstraction as Reduction: A Proof\u2013Theoretic and        Reachability-Geometric Framework for Fault-Critical\n  Computational Perspective                            Mechatronic Systems\n\nAbstraction as Reduction: A Unified Account of           Admissibility Geometry and the MOND Transition:\n  Evaluation, Structure, and Proof                         Reconstruction Obstruction as an Alternative to\n                                                           Dark Matter\nAbstraction as Reduction: Philosophical Version\n                                                         The Admissibility Log: Resolution, Commitment, and\nAbstraction as Stabilized Replay: Memory, Equivalence,     the Geometry of Action\n  and Semantic Depth\n                                                         Admissible Continuation: A Mathematical Theory of\nAbstraction Before Representation: Deterministic           Persistent Systems\n  Replay, Semantic Equivalence, and the Ontology of      Admissible Degradation: A Mathematical Theory of\n  Intelligence                                             Priority, Refusal, Recovery, and Continuation Under\nAccess Before Storage: A Continuation-Ontology             Constraint\n  Reading of Parametric Factuality                     Admissible Histories and the Neural Structure of Error\nAccessibility Relaxation and Friedmann Instability: An Admissible Histories and the Structure of Physical\n  RSVP Reinterpretation of Cosmological Saddle           Theory: Geometric Foundations of Dynamics,\n  Geometry                                               Irreversibility, and Observation\nAccommodation Before Prediction                        Admissible Histories as a Unifying Principle of Neural\nAcoustic Occupation: Salience, Recovery, and the         Decision-Making\n  Temporal Organization of Film Sound                  Admissible Histories: Incongruent Neurons and the\nActive Geodesic Inference: Reasoning as Field            Temporal Structure of Decision-Making\n    Dynamics, Synchronization, and Semantic Folding      Admissible Histories: The Incongruent Neuron and the\nAdaptive Trust Dynamics: Complete Corpus: First            Ontological Structure of Error\n  Cycle (Essays 1\u201320) \u00b7 Renewal Sequence (Essays         Admissible Reconstruction\n  1\u201320)                                                  The Admissible Subspace: Reductions, Representations,\nAdaptive Trust Dynamics Corpus                             and the Counterfeit Possibilities of Transformed\n                                                           Spaces\nAdaptive Trust Dynamics Exhibit Hysteresis:\n  Implications for AI Governance and Institutional       Adversaria: A Specification for a Public Claim Graph\n  Design                                                 Adversaria in Forty Frames\nAddress Before Operator: How the Physical Line           Adversarial Epistemic Closure: Independent Criticism,\n  Became a Grammar                                         Correlated Error, and the Conditions of Theoretical\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-12-11T13:58:16-04\nModDate:         2026-12-11T13:58:16-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       196283 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261211135816-04'00'\nModDate:         D:20261211135816-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       196283 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

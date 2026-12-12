@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "de736cec4cf3a6babf277d69e8351c28e51788ae5925295dbe349a4b3d2cbb35",
+  "size_bytes": 223388,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-12T08:03:41-03",
+  "modification_date": "2026-08-12T08:03:41-03",
+  "raw_creation_date": "D:20260812080341-03'00'",
+  "raw_modification_date": "D:20260812080341-03'00'",
+  "pages": "29",
+  "first_page_text": "      The Right to Remain Unmediated\n   Reversibility, Delegation, and the Contraction of the Personal\n\n                                       Flyxion\n\n                                 August 12, 2026\n\n\n                                       Abstract\n\n    Three recent developments in consumer artificial intelligence appear, on their sur-\nface, to concern different products and different complaints. A major social platform\nhas embedded an AI assistant inside an advertising-funded feed that shows little inter-\nest in reducing how much time a person spends inside that feed. The chief executive\nof the same company has published a vision of universal personal agents that manage\nrelationships, health, finances, hobbies, and household life on a person\u2019s behalf. A\ncompeting AI company has proposed generating a personalized news podcast for the\ndrive to school, synthesized from a family\u2019s calendar and a child\u2019s declared interests.\nThis essay argues that these are not three complaints but one, examined at three\ndifferent scales, and that the underlying failure has a precise structure. Drawing on\na distinction between architectural, behavioral, and institutional mediation, the essay\ndevelops the idea that assistance becomes dangerous not when it is extensive but when\nit becomes difficult to undo. The essay imports a construction from an earlier work on\nrefusal, exclusion distance, and specializes it into a recovery margin between a person\u2019s\npresent, mediated relationship to an activity and their practical capacity to return to\nan unmediated one. The result is a design criterion for personal artificial intelligence\nconsiderably narrower than either uncritical adoption or blanket suspicion: preserve\nthe paths back.\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-12T08:03:41-03\nModDate:         2026-08-12T08:03:41-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       223388 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260812080341-03'00'\nModDate:         D:20260812080341-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       223388 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

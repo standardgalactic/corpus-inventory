@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6559dfe7ec48242e18f42781f0537b1a94229657451ee0f20b95e7313c8aaa91",
+  "size_bytes": 285451,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20250410)",
+  "creation_date": "2025-09-26T17:42:28-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20250926174228-03'00'",
+  "raw_modification_date": null,
+  "pages": "39",
+  "first_page_text": "  Consciousness as Gait: The RSVP\u2013CPG Framework for Cyclical\n                   Cognition, Memory, and Sleep\n                                                      Flyxion\n\n                                              September 26, 2025\n\n                                                      Abstract\n         Recent magnetoencephalography studies have revealed that large-scale cortical networks activate in\n     robust cyclical sequences, with asymmetric transitions, stable ordering, and strong heritability of cycle\n     rate (Van Es et al., 2025). These findings call for a framework that explains not only the existence of cycles\n     but also their role in cognition, memory, and sleep. Global Workspace Theory interprets consciousness as\n     selective broadcast, while Active Inference frames it as predictive equilibrium. We propose an alternative:\n     consciousness as gait.\n         In the RSVP\u2013CPG framework, cortical cycles function as chained central pattern generators, memory\n     persists as proxy loops entrained to the cortical gait, and paradoxical sleep arises from desynchronization\n     of chains. Drawing on Arnie Cox\u2019s work on music as embodied cognition (Cox, 2016) and Barbara\n     Tversky\u2019s account of mind as fundamentally shaped by spatial motion (Tversky, 2019), we argue that\n     cognition is best understood as rhythmic, embodied progression rather than spotlight or balance. Our\n     Bayesian generative model recovers cycle order, asymmetry, and rate from MEG data, linking cortical\n     cycles to behavior, memory replay, and dream phenomenology.\n         By positioning cortical cycles as non-equilibrium oscillatory attractors, RSVP\u2013CPG reframes cogni-\n     tion as perpetual rhythmic motion: a gait of thought in which consciousness is carried forward step by\n     step, constrained and enabled by entropy itself.\n\n\nContents\n\nContents                                                                                                              1\n\n1 Introduction: Thinking in Motion                                                                                    4\n\n2 Conceptual Lineage: From Peripatetic Thought to Cyclical Cognition                                                  4\n  2.1 From Static Models to Dynamic Flows . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .               5\n  2.2 Integration of Temporal Dimensions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              5\n\n3 Gesture, Motion, and the Origins of Cognition                                                                       6\n  3.1 Evolutionary Perspectives on Rhythmic Cognition . . . . . . . . . . . . . . . . . . . . . . . .                 6\n  3.2 Ontogenetic Development of Gait Patterns . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              6\n\n4 Gait, Agency, and the Spectrum of Self/Other                                                                        6\n  4.1 Social Implications of the Self/Other Spectrum . . . . . . . . . . . . . . . . . . . . . . . . . .              7\n  4.2 Technological Extensions and Human-Computer Interaction . . . . . . . . . . . . . . . . . . .                   7\n\n5 Markov Blankets, Gait, and the Self/Other Spectrum                                                                  7\n  5.1 AI Applications of Markov Blanket Dynamics . . . . . . . . . . . . . . . . . . . . . . . . . . .                8\n\n6 Embodiment, Peripatetics, and the Rhythms of Thought                                                                8\n  6.1 The Role of Phenomenology in Embodied Cognition . . . . . . . . . . . . . . . . . . . . . . .                   9\n\n\n                                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    2025-09-26T17:42:28-03\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       285451 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    D:20250926174228-03'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       285451 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

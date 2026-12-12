@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "71da2550716f64d44cc6bb1045f00ea1c00a6abcd9724f8ed91c5caa368dbd60",
+  "size_bytes": 334889,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-19T20:32:35-03",
+  "modification_date": "2026-08-19T20:32:35-03",
+  "raw_creation_date": "D:20260819203235-03'00'",
+  "raw_modification_date": "D:20260819203235-03'00'",
+  "pages": "33",
+  "first_page_text": "               Distinction Holonomy:\n      A Gauge Theory of Persistence, Repair, and\n                    Continuation\n    with a Worked Multiscale Instantiation in Spherepop and TARTAN\n\n                                          Flyxion\n                                  Independent Researcher\n\n                                       August 2026\n\n\n                                          Abstract\nA persistent object is usually treated as something that remains identical while time passes.\nThis paper proposes the opposite starting point: persistence is not the preservation of an\nobject but the preservation of a family of admissible distinctions under transformation.\nAn entity persists when successive states remain mutually continuable, even when their\nmaterial realization, internal configuration, or descriptive representation changes. From\nthis perspective, memory is not a storage mechanism, repair is not merely restoration, and\nidentity is not primitive. All three are manifestations of a single mathematical structure:\nthe transport of distinctions through a changing state space.\n     Part I formulates this structure as a gauge theory over a bundle of admissible continua-\ntions, developed with attention to where the gauge-theoretic language is rigorously earned\nand where it is only a schematic borrowing to be discharged later. A base manifold rep-\nresents physical or computational histories, while each fiber contains the distinctions that\nremain available at that point in history. Continuation is represented by a connection, fail-\nure of perfect continuation by curvature, and repair by an optimization over admissible\nlifts through the distorted bundle. Persistent identity becomes a class of transport repre-\nsentations rather than an invariant label. Technical appendices supply a categorical formu-\nlation, a stochastic formulation, a gauge-invariant variational theory of repair, an explicit\ntoy model of holonomy, the coupling to RSVP field dynamics, an account of type theory as\nan internal language for distinction-preserving computation, and a stack-theoretic treat-\nment of global coherence.\n     Part II is a worked instantiation, optional on a first reading, in which the abstract ap-\nparatus is specialized to two existing formal systems: Spherepop, an event-sourced calcu-\nlus of four primitive operations (Pop, Refuse, Bind, Collapse), and TARTAN, a recursive\nmultiscale tiling of a continuous field substrate. Spherepop is shown to be a conserva-\ntive, history-enriched extension of the typed lambda calculus, and separately to generate\na categorical, generally noninvertible, connection whose curvature is literal operator non-\ncommutativity. TARTAN supplies the missing multiscale geometry between Spherepop\u2019s\ndiscrete events and Part I\u2019s continuous transport, yielding a notion of persistence as a com-\npatible family across scales. A reader interested only in the core theory can stop at the end\nof Part I; a reader who wants to see the apparatus applied to a concrete computational\nsystem should continue into Part II.\n\n\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-19T20:32:35-03\nModDate:         2026-08-19T20:32:35-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       334889 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260819203235-03'00'\nModDate:         D:20260819203235-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       334889 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b7d2f0b6d5df7d3504311399de6d8c0a98615b47a054d6bc2bb8956283431762",
+  "size_bytes": 183258,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-02-28T13:02:18Z",
+  "modification_date": "2026-02-28T13:02:18Z",
+  "raw_creation_date": "D:20260228130218Z",
+  "raw_modification_date": "D:20260228130218Z",
+  "pages": "50",
+  "first_page_text": "           The Expiatory Gap:\nCivilizational Incompressibility and the\nLimits of Superintelligent Optimization\n\n                                    Flyxion\n\n                             February 28, 2026\n\n                                    Abstract\n\n    This essay argues that the long-term safety and legitimacy of advanced\n artificial systems depend less on perfect agent alignment and more on the\n compressibility of the civilizational substrate over which such systems oper-\n ate. Extending the historical logic of technocracy from the management of\n thermodynamic energy to the management of cognitive bandwidth, the paper\n introduces the Expiatory Gap as the structural mismatch between machine\n representational density and bounded human channel capacity. This mismatch\n produces temporal dilation, latency rituals, and governance opacity as necessary\n interface phenomena.\n    Drawing on control theory and information theory, the paper models in-\n strumental convergence as disturbance suppression, corrigibility as feedback\n modification, and semantic bandwidth as a constrained communication channel.\n It argues that large-scale optimization requires dimensional reduction: civiliza-\n tion becomes governable insofar as it can be represented in low-dimensional\n control variables.\n    The second half of the essay introduces civilizational incompressibility as\n a limiting condition on superintelligent optimization. Rather than proposing\n a policy strategy, it describes structural propertiessymbolic heterogeneity, dis-\n tributed actuation, material legibility, and bounded coordination channelsthat\n increase substrate entropy while preserving collective action.\n    The central claim is that optimization has limits not only in capability\n\n                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-02-28T13:02:18Z\nModDate:         2026-02-28T13:02:18Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           50\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       183258 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260228130218Z\nModDate:         D:20260228130218Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           50\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       183258 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

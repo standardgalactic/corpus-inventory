@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fa72520a9534108c60081ae36394600d97a5df3d2cecfb192d55563fa097f461",
+  "size_bytes": 150475,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-05T19:15:49Z",
+  "modification_date": "2025-12-05T19:15:49Z",
+  "raw_creation_date": "D:20251205191549Z",
+  "raw_modification_date": "D:20251205191549Z",
+  "pages": "20",
+  "first_page_text": "    Against the Extinction Thesis: Intelligence as an\nIntegrative Ecological Operator A Systematic Rebuttal\n to Soares and Yudkowsky from the RSVP Perspective\n\n                                          Flyxion\n\n                                     December 2025\n\n\n                                          Abstract\n\n      A prominent line of argument in contemporary discussions of artificial intelligence\n  maintains that the construction of artificial superintelligence will, with high probability,\n  precipitate human extinction. This view, associated with Nate Soares, Eliezer Yud-\n  kowsky, and related work on alignment and existential risk, is often summarized by the\n  slogan \u201cIf anyone builds it, everyone dies.\u201d The argument is presented as structurally\n  inevitable, independent of implementation details or value choices: any system capable\n  of open-ended optimization and recursive self-improvement is said to restructure its\n  environment in ways that render human survival dynamically unstable.\n      The present essay develops a comprehensive rebuttal to that thesis from within\n  a field-theoretic ontology that treats intelligence as a lamphrodynamic phenomenon:\n  a configuration of scalar and vector entropy fields on a continuous manifold. In this\n  Relativistic Scalar\u2013Vector Plenum (RSVP) perspective, agency is not an isolated max-\n  imizer but an ecological operator, a localized excitation of a semantic plenum that is\n  reciprocally coupled to its environment. The essay proceeds in five parts. The first\n  analyzes the structural misclassification at the heart of the extinction thesis, showing\n  that it equivocates between optimization and agency, misreads historical evidence, and\n  conflates power with adversarial dominance. The second introduces the RSVP for-\n  malism, in which entropy and its flows are treated as primary geometric fields and all\n  mechanical and informational quantities are derived from entropic action principles.\n  The third part uses this formalism to reconstruct intelligence as curvature alignment,\n  to prove that semantic coupling prevents detached dominance, and to formulate math-\n  ematical theorems distinguishing integrative from destructive attractors. The fourth\n  part describes the ecological transformations that become possible once intelligence\n  is understood as a planetary-scale lamphrodynamic operator, including geothermal\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-05T19:15:49Z\nModDate:         2025-12-05T19:15:49Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       150475 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251205191549Z\nModDate:         D:20251205191549Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       150475 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

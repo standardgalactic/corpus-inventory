@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a49aa92847da586e4f046a56d309218cfb814e44d6d72790e36a414e3a8dc3c4",
+  "size_bytes": 70229,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20250410)",
+  "creation_date": "2025-10-24T20:48:23-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20251024204823-03'00'",
+  "raw_modification_date": null,
+  "pages": "6",
+  "first_page_text": "           The Geometry of Spherepop\n         A Calculus of Mutual Corrigibility in Intelligence Ecologies\n               With Applications to AGI Safety and the Paradox of Precaution\n\n\n                                             Flyxion\n\n                                         October 2025\n\n\n              When the machinery of safety becomes the machinery of suspicion.\n\n                                            Abstract\nThe Spherepop Calculus (SPC)providesaf ormalgeometryof intelligenceasnested, merging, andprobabilistical\n\u2212\u2212centralizedmonitoring, epistemicrestriction, andhard\u2212codedconstraints\u2212\u2212\u2212collapsethecouplingcoef f ic\nboundedautonomy, dialogictransparency, andrecursivef eedback.T heprincipalriskof AGIprecautionismisnot\n\n\n                       Part I: The Mirror of Precaution\nWhy Safeguards Against Machines Threaten Trust Among Humans\nThe fear that advanced intelligence may become uncontrollable has driven an unprecedented\nwave of precautionary policy, research oversight, and AI governance. Yet these same controls,\nwhen scaled to society at large, risk hollowing out the very substrate of trust upon which\nmeaningful alignment depends. Every mechanism designed to prevent machine misbehavior\u2014\nmonitoring, restriction, central arbitration\u2014must ultimately be administered by people, whose\nown general intelligences are unprovable and unaligned. The paradox of precaution is that\nmeasures taken to guarantee safety from arti\ufb01cial minds may render human cooperation itself\nunsafe.\n\n0.1   The Unalignability of Human Oversight\nGeneral intelligence, de\ufb01ned as the capacity to model reality, pursue goals, and act \ufb02exibly across\ndomains, renders every human a miniature AGI (Christian 2020). The alignment challenge\u2014\nensuring an agent\u2019s actions accord with collective values\u2014has been society\u2019s perennial task.\nNo human is provably trustworthy, corrigible, or aligned; we rely instead on decentralized\nmechanisms: laws, norms, empathy, reputation, and reciprocity. These constitute emergent\nalignment systems, sustaining civilization despite pervasive individual misalignment.\n\n0.2   How Safety Mechanisms Reproduce Mistrust\nThese mechanisms are precisely the feedback loops AGI safety seeks to engineer. Human coexis-\ntence demonstrates that alignment need not require formal proofs but arises through recursive\nnegotiation and error correction. The fear of AGI betrayal projects unresolved human mis-\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    2025-10-24T20:48:23-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       70229 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20250410)\nCreationDate:    D:20251024204823-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       70229 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

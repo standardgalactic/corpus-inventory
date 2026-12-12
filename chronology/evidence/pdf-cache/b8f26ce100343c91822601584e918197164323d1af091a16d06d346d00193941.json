@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b8f26ce100343c91822601584e918197164323d1af091a16d06d346d00193941",
+  "size_bytes": 191829,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.15",
+  "creation_date": "2016-03-25T10:46:08+01",
+  "modification_date": "2016-03-25T10:46:08+01",
+  "raw_creation_date": "D:20160325104608+01'00'",
+  "raw_modification_date": "D:20160325104608+01'00'",
+  "pages": "13",
+  "first_page_text": "The Cosmic Linear Anisotropy Solving System\n                 (CLASS)\n\n                         Julien Lesgourgues\n                           March 25, 2016\n\n\nWhere to find information and documentation on CLASS ?\n\u2022 for what the code can actually compute: all possible input param-\n  eters, all coded cosmological models, all functionalities, all observables,\n  etc.: read the file explanatory.ini in the main CLASS directory: it is a\n  reference file where we keep track of all possible input.\n\u2022 for the physics and equations used in the code: mainly, the following\n  papers:\n    \u2013 \u201cCosmological perturbation theory in the synchronous and\n      conformal Newtonian gauges\u201d\n      C. P. Ma and E. Bertschinger.\n      astro-ph/9506072\n      10.1086/176550\n      Astrophys. J. 455, 7 (1995)\n    \u2013 \u201cThe Cosmic Linear Anisotropy Solving System (CLASS)\n      II: Approximation schemes\u201d\n      D. Blas, J. Lesgourgues and T. Tram.\n      arXiv:1104.2933 [astro-ph.CO]\n      10.1088/1475-7516/2011/07/034\n      JCAP 1107, 034 (2011)\n    \u2013 \u201cThe Cosmic Linear Anisotropy Solving System (CLASS)\n      IV: efficient implementation of non-cold relics\u201d\n      J. Lesgourgues and T. Tram.\n      arXiv:1104.2935 [astro-ph.CO]\n      10.1088/1475-7516/2011/09/032\n      JCAP 1109, 032 (2011)\n    \u2013 \u201cOptimal polarisation equations in FLRW universes\u201d\n      T. Tram and J. Lesgourgues.\n      arXiv:1305.3261 [astro-ph.CO]\n      10.1088/1475-7516/2013/10/002\n      JCAP 1310, 002 (2013)\n\n                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.15\nCreationDate:    2016-03-25T10:46:08+01\nModDate:         2016-03-25T10:46:08+01\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       191829 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.15\nCreationDate:    D:20160325104608+01'00'\nModDate:         D:20160325104608+01'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       191829 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

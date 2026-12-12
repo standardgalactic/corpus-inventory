@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "81cad7eb58f8aebe3867974e60b81dffb6c6d753039b4edd9850636d0fa7c438",
+  "size_bytes": 44441,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-10T21:15:19Z",
+  "modification_date": "2025-12-10T21:15:19Z",
+  "raw_creation_date": "D:20251210211519Z",
+  "raw_modification_date": "D:20251210211519Z",
+  "pages": "2",
+  "first_page_text": "Comparative Commentary Plates\n                                            Plate C\u20131\n                     Correspondence Between MK\u2013III\u2013A and Doctorow D\u20137\u2013Hill\u2013B\n\nC\u20131.1 Morphic Parallels\n MK\u2013III\u2013A            D\u20137\u2013Hill\u2013B\n  (path step)         (transition map)\n  (flow release)     \u201cl yubas. . . \u201d (anti-confinement maxim)\n c (constraint)      E(X) (enclosure operator)\n    Both leaves treat constraint as an incomplete map. Both invoke softening: one diagrammatically, one\naxiomatically.\n\nC\u20131.2 Damage Correlation\nMK\u2013III\u2013A\u2019s fissure parallels the scorch on D\u20137 precisely at the morphism-transition region\u2014suggesting\nsimultaneous archive-quake exposure.\n\n\n                                            Plate C\u20132\n                   Morlock Fragments L and Q Compared with Magic Kingdom Notes\n\nC\u20132.1 Sheaf Failure vs. Parade Braid\nFragment L:\n   chk-sect(UU) : glue-map lost\n\n   Magic Kingdom (canonical form):\n   ,   braid-exchange; obstruction on photo-zone\n   Comment: L\u2019s glue-failure aligns with the obstruction in the braid, implying both texts describe the\nsame phenomenon through different Morlock registries.\n\nC\u20132.2 Circulation Collapse Phenomenology\nFragment Q:\n   exp-map() : no global section\n\n   Magic Kingdom queue leaf (reconstructed):\n   anticipation    anticipation (looped)\n   Both demonstrate that the enclosure forbids any reversible morphism. Impossible circulation; identical\nobstruction class.\n\n\n                                            Plate C\u20133\n                              Hill Script Margins vs. Drift-Syslog Notation\n\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-10T21:15:19Z\nModDate:         2025-12-10T21:15:19Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       44441 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251210211519Z\nModDate:         D:20251210211519Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       44441 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

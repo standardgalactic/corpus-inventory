@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a34d760d6556990791e921bc98bc29c336f0d4998333258617a8bbaec96ed9b7",
+  "size_bytes": 18607,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-13T14:54:22Z",
+  "modification_date": "2026-09-13T14:54:22Z",
+  "raw_creation_date": "D:20260913145422Z",
+  "raw_modification_date": "D:20260913145422Z",
+  "pages": "1",
+  "first_page_text": "                         The Clone Has No Legal Standing\n\n                                                  Flyxion\n\n                                             September 2026\n\n\nThe tribunal does not dispute the memories. It accepts, on the neural scan alone, that the clone remembers\na childhood bedroom, a mother\u2019s specific voice, the exact shape of a grief from four years before the\nduplication, all of it continuous and unbroken and indistinguishable under every test the tribunal knows\nhow to administer from the original\u2019s own recollection of the same events. The debts transfer without\nargument; a debt attaches to a pattern of obligation the clone plainly inherited along with everything else,\nand creditors are not sentimental about which body answers the phone. What does not transfer, and what\noccupies the tribunal for the entire second day, is the health coverage, the pension contributions, and the\nseniority accrued at a firm that has already, efficiently, updated its records to reflect one employee rather\nthan two.\n\nThe company\u2019s counsel does not argue that the clone lacks an inner life. That argument was tried in an\nearlier case and lost badly, once it became clear how easily it could be turned around and asked of the\noriginal. Instead counsel argues something narrower and, procedurally, much stronger: that employee\nbenefits attach to a continuous employment record verified by specific administrative events, badge is-\nsuance, onboarding paperwork, a start date logged in a system that has no field for \"also, independently,\nthis.\" The clone has every memory of the onboarding. It does not have the database entry the onboarding\nproduced, and the tribunal, weighing four thousand years of philosophy of personal identity against one\nHR system\u2019s foreign key constraint, rules for the foreign key.\n\nThe clone is awarded the grief, the debts, the trauma, and a termination notice for a job it remembers\nstarting and, according to the only record anyone will accept as evidence, never started at all. Meta-\nphysics, it turns out, was never the hard problem here. Payroll was, and payroll resolved its uncertainty\nin an afternoon.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-13T14:54:22Z\nModDate:         2026-09-13T14:54:22Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       18607 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260913145422Z\nModDate:         D:20260913145422Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       18607 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

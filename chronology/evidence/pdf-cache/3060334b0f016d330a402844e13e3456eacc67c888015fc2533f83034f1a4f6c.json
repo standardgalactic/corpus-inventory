@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3060334b0f016d330a402844e13e3456eacc67c888015fc2533f83034f1a4f6c",
+  "size_bytes": 24359,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T10:07:05-03",
+  "modification_date": "2026-08-29T10:07:05-03",
+  "raw_creation_date": "D:20260829100705-03'00'",
+  "raw_modification_date": "D:20260829100705-03'00'",
+  "pages": "2",
+  "first_page_text": "    A Garage Full of Transmitters: The Hutchison Effect and the\n               Problem of Uncontrolled Apparatus\n                                                 Flyxion\n                                         Independent Researcher\n\n\n\n                                                 Abstract\n         The Hutchison Effect refers to a collection of anomalous phenomena, including levitation\n     of small objects, metal fracturing, and localized heating, reportedly produced by John Hutchi-\n     son using an eclectic assembly of Tesla coils, van de Graaff generators, and radio frequency\n     transmitters operating simultaneously in an uninstrumented room. This paper argues that the\n     reported effect\u2019s central evidentiary weakness is not any specific physical claim but the com-\n     plete absence of the isolation and instrumentation that would allow any single causal factor\n     to be identified, and that an apparatus deliberately combining several independently known\n     sources of strong, uncontrolled electromagnetic fields is close to a textbook design for producing\n     ambiguous, non-reproducible results regardless of what underlying physics is or is not at work.\n\n\n1   Introduction\nBeginning in the 1980s, John Hutchison reported that operating several high-voltage devices to-\ngether in the same room, including Tesla coils, a Van de Graaff generator, and various radio fre-\nquency sources, produced a range of striking phenomena documented mostly on videotape: small\nobjects appearing to levitate or fly across the room, metal samples found fractured or fused in\nunusual patterns, and localized warming of objects. No independent laboratory has reproduced\nthe reported phenomena under controlled conditions, and Hutchison\u2019s own demonstrations have,\nby his own repeated account, proven difficult to reproduce even in his own workshop, attributed to\nunspecified atmospheric or environmental sensitivity.\n\n\n2   The Design Problem, Independent of the Claimed Phenomena\nSetting aside whether any of the reported effects are real, the experimental design described is\nclose to the opposite of what would be required to establish a novel physical effect. Multiple\nindependent, strong electromagnetic sources operating simultaneously and uninstrumented in an\nunshielded room produce complex, difficult-to-characterize field configurations, standing waves,\nresonances, and induced currents in nearby conductive objects, any of which can produce visually\ndramatic but entirely conventional effects: small metallic or ferromagnetic objects can be moved by\ninduced eddy currents and their interaction with strong, spatially inhomogeneous magnetic fields,\narcing and localized dielectric breakdown can fracture materials, and RF heating can warm objects\nwithout contact. None of this requires a novel physical mechanism, and none of it can be distin-\nguished from a hypothetical novel mechanism without exactly the kind of instrumentation, field\nmapping, isolated single-variable testing, and repeatable protocol that the reported demonstrations\nlack.\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T10:07:05-03\nModDate:         2026-08-29T10:07:05-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       24359 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829100705-03'00'\nModDate:         D:20260829100705-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       24359 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

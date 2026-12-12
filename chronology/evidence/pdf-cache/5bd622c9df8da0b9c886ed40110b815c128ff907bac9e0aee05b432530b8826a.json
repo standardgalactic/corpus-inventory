@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5bd622c9df8da0b9c886ed40110b815c128ff907bac9e0aee05b432530b8826a",
+  "size_bytes": 101916,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2026-02-03T20:32:58-04",
+  "modification_date": "2026-02-03T20:32:58-04",
+  "raw_creation_date": "D:20260203203258-04'00'",
+  "raw_modification_date": "D:20260203203258-04'00'",
+  "pages": "10",
+  "first_page_text": "                       Projection and Legitimacy\n                Obfuscation as Epistemic Practice\n                                            Flyxion\n\n                                      February 3, 2026\n\n\n                                            Abstract\n\n         This essay articulates the conceptual goals of a research and writing project that\n     spans theoretical physics, machine learning, sociotechnical critique, and experimen-\n     tal publication practices. Rather than presenting a unified formal theory, the project\n     assembles a series of deliberately constrained artifacts\u2014toy models, scrambled texts,\n     rate-limited interfaces, and partial simulations\u2014designed to make visible the struc-\n     tural consequences of abstraction, projection, and erasure. In particular, it argues that\n     many contemporary failures of meritocracy, aesthetics, and algorithmic governance\n     arise not from malicious intent or faulty implementation, but from the systematic mis-\n     interpretation of compressed representations as intrinsic truth. A simple encoder\u2013\n     decoder model trained only on equivalence tests is used as a running example of how\n     legitimacy, meaning, and normativity can emerge from projection alone, without un-\n     derstanding. The essay situates this example within a broader framework\u2014the Rela-\n     tivistic Scalar\u2013Vector Plenum (RSVP)\u2014that treats abstraction as an entropic operation\n     on generative histories. The aim is not to optimize models or platforms, but to clarify\n     what they already demonstrate when taken seriously.\n\n\n\n1    Introduction\nThe artifacts collected under this project\u2014essays, simulations, fragments of code, and ex-\nperimental publication systems\u2014are not intended to function as finished products. They\nare not optimized, robust, or even especially correct in the narrow engineering sense. Their\npurpose is instead diagnostic. Each artifact is designed to instantiate, in a minimal and of-\nten strained form, a structural move that recurs across mathematics, science, computation,\nand social organization: the collapse of rich generative histories into coarse equivalence\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2026-02-03T20:32:58-04\nModDate:         2026-02-03T20:32:58-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       101916 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20260203203258-04'00'\nModDate:         D:20260203203258-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       101916 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

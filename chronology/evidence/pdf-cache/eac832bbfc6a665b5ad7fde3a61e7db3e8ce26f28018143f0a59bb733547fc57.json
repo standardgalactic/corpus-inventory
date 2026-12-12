@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "eac832bbfc6a665b5ad7fde3a61e7db3e8ce26f28018143f0a59bb733547fc57",
+  "size_bytes": 224850,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "C Programming Tutorials",
+  "author": "Server Operator",
+  "subject": null,
+  "creator": "Writer",
+  "producer": "OpenOffice.org 2.2",
+  "creation_date": "2009-07-17T06:30:05-05",
+  "modification_date": null,
+  "raw_creation_date": "D:20090717063005-05'00'",
+  "raw_modification_date": null,
+  "pages": "48",
+  "first_page_text": "C Programming Tutorials\nBasic Introduction\nC is a general-purpose high level language that was originally developed by Dennis\nRitchie for the Unix operating system. It was first implemented on the Digital\nEquipment Corporation PDP-11 computer in 1972.\n\nThe Unix operating system and virtually all Unix applications are written in the C\nlanguage. C has now become a widely used professional language for various reasons.\n\n   \u2022   Easy to learn\n   \u2022   Structured language\n   \u2022   It produces efficient programs.\n   \u2022   It can handle low-level activities.\n   \u2022   It can be compiled on a variety of computers.\n\nFacts about C\n\n   \u2022   C was invented to write an operating system called UNIX.\n   \u2022   C is a successor of B language which was introduced around 1970\n   \u2022   The language was formalized in 1988 by the American National Standard\n       Institute (ANSI).\n   \u2022   By 1973 UNIX OS almost totally written in C.\n   \u2022   Today C is the most widely used System Programming Language.\n   \u2022   Most of the state of the art software have been implemented using C\n\nWhy to use C ?\nC was initially used for system development work, in particular the programs that\nmake-up the operating system. C was adopted as a system development language\nbecause it produces code that runs nearly as fast as code written in assembly language.\nSome examples of the use of C might be:\n\n   \u2022   Operating Systems\n   \u2022   Language Compilers\n   \u2022   Assemblers\n   \u2022   Text Editors\n   \u2022   Print Spoolers\n   \u2022   Network Drivers\n   \u2022   Modern Programs\n   \u2022   Data Bases\n   \u2022   Language Interpreters\n   \u2022   Utilities\n\nC Program File\nAll the C programs are written into text files with extension \".c\" for example hello.c. You\ncan use \"vi\" editor to write your C program into a file.\n\nThis tutorial assumes that you know how to edit a text file and how to write\nprogramming instructions inside a program file.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           C Programming Tutorials \nAuthor:          Server Operator\nCreator:         Writer\nProducer:        OpenOffice.org 2.2\nCreationDate:    2009-07-17T06:30:05-05\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           48\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       224850 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           C Programming Tutorials \nAuthor:          Server Operator\nCreator:         Writer\nProducer:        OpenOffice.org 2.2\nCreationDate:    D:20090717063005-05'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           48\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       224850 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

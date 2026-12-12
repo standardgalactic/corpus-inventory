@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "cc96a01c85b35c893abf8305d5c434dd880a422e178bb61be6f531afdf1d08ee",
+  "size_bytes": 598044,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Constraint as Ground",
+  "author": "Flyxion",
+  "subject": "Process Ontology, Cognition, Computation, Cosmology",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-23T23:30:03-03",
+  "modification_date": "2026-05-23T23:30:03-03",
+  "raw_creation_date": "D:20260523233003-03'00'",
+  "raw_modification_date": "D:20260523233003-03'00'",
+  "pages": "202",
+  "first_page_text": "          Constraint as Ground\n\nA Process Ontology of Cognition, Computation, and\n                     Cosmos\n\n\n\n\n                     Flyxion\n\n               Independent Researcher\n\n      https://github.com/standardgalactic\n\n\n\n\n                       2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Constraint as Ground\nSubject:         Process Ontology, Cognition, Computation, Cosmology\nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-23T23:30:03-03\nModDate:         2026-05-23T23:30:03-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           202\nEncrypted:       no\nPage size:       432 x 648 pts\nPage rot:        0\nFile size:       598044 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Constraint as Ground\nSubject:         Process Ontology, Cognition, Computation, Cosmology\nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260523233003-03'00'\nModDate:         D:20260523233003-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           202\nEncrypted:       no\nPage size:       432 x 648 pts\nPage rot:        0\nFile size:       598044 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

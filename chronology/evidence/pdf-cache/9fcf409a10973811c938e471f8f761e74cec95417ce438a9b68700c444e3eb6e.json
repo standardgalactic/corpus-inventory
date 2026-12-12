@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9fcf409a10973811c938e471f8f761e74cec95417ce438a9b68700c444e3eb6e",
+  "size_bytes": 238696,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2026.10.17:1626",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-10-17T16:26:19-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20261017162619-02'00'",
+  "raw_modification_date": null,
+  "pages": "39",
+  "first_page_text": "                  BOOK 7\n\n\n\nThe Choice Before\n the Calculation\n  Choosing your tools before you start\n\n\n\n\n  MULTIX // HELLO\n  I am Multix. I ride along in every chapter. Watch my\n  readout: it shows what is owed, what is paid, and what\n  is only a guess.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2026.10.17:1626\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-10-17T16:26:19-02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       504 x 720 pts\nPage rot:        0\nFile size:       238696 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2026.10.17:1626\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20261017162619-02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       504 x 720 pts\nPage rot:        0\nFile size:       238696 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

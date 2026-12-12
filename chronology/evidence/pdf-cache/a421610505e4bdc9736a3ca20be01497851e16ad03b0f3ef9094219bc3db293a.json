@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a421610505e4bdc9736a3ca20be01497851e16ad03b0f3ef9094219bc3db293a",
+  "size_bytes": 189319,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-09T00:44:47-03",
+  "modification_date": "2026-10-09T00:44:47-03",
+  "raw_creation_date": "D:20261009004447-03'00'",
+  "raw_modification_date": "D:20261009004447-03'00'",
+  "pages": "20",
+  "first_page_text": "                              The Objective as Domain:\n    Responsibility for What a Decision Procedure Optimizes\n\n                                             Flyxion\n                                      Independent Researcher\n\n                                             October 2026\n\n\n                                                 Abstract\n\n      A decision procedure can be correct relative to the information it used and the objective it\n      optimized while the objective itself is defective, and the account of responsibility developed\n      in earlier papers in this series has treated the objective as given. This paper treats it as a\n      domain. An objective ranges over some features of outcomes and not others, a procedure\n      that optimizes it responds to variation in the former and to nothing in the latter, and an\n      evaluation conducted inside the objective cannot see what lies outside it. The paper shows,\n      in a model in which an optimizer pushes a rewarded quantity that has an unrewarded\n      cost, that correctness relative to the objective places no bound on the regret measured\n      against the standard of care, that the regret is zero below a capability threshold and grows\n      quadratically above it while the objective\u2019s own score rises, so that a defect can be latent and\n      then manifest as the system becomes more capable. It proves that an objective cannot audit\n      itself: an investigation into a feature the objective omits has no value under the objective,\n      so that a standard of diligence which indicates inquiry by the agent\u2019s own objective will\n      never indicate an audit of it. It shows that the indication to audit is triggered by capability,\n      characterizes the capability above which an audit is worth its cost, and distinguishes four\n      kinds of objective defect, factual, normative, unavoidable, and delegated, of which only the\n      first is an information failure of the kind the earlier papers treat. It applies the account of\n      shared omissions to the case in which one party sets the objective and another operates it,\n      shows that an objective can be harmless in one agent\u2019s hands and defective as a universal\n      policy, and distinguishes three tests of justification that are logically independent. The\n      paper identifies what the mathematics settles and which parameters a standard of care\n      must supply.\n\n\n\n1    Introduction\n\nThe parent essay in this series, The Domain and Its Establishment [1], argues that the informational\nboundary within which a decision is made is itself an object of responsibility. A procedure is a\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-09T00:44:47-03\nModDate:         2026-10-09T00:44:47-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       189319 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261009004447-03'00'\nModDate:         D:20261009004447-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       189319 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

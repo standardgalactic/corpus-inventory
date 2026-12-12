@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f3ad1d7eb497d3e606d697ab5b1a6fdb5f6c0d8da5bfe8173bc6e14b70d9bfed",
+  "size_bytes": 452072,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-11T12:51:56Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251211125156-00'00'",
+  "raw_modification_date": null,
+  "pages": "180",
+  "first_page_text": "           Abstraction as Reduction:\nA Unified Account of Evaluation, Structure, and Proof\n                                         Flyxion\n                                  December 11, 2025\n\n\n                                        Abstract\n\n      This monograph develops a unified account of abstraction, reduction, computa-\n  tion, and physical law by demonstrating that these notions are mathematically identi-\n  cal across logic, semantics, category theory, neural architectures, and field dynamics.\n  We begin with the elementary observation that abstraction eliminates degrees of free-\n  dom, and show that this is formally equivalent to \u03b2-reduction in the lambda calculus,\n  state-transition in Turing machines, function composition in neural networks, and the\n  merge\u2013collapse dynamics of the Spherepop Calculus. Spherepop is introduced as a\n  geometric process language whose primitives naturally encode Boolean logic, composi-\n  tional pipelines, lambda substitution, categorical liftings, and semantic flow; we prove\n  it computationally universal and identify it with the internal structure of monoidal\n  and fibred categories.\n      We then lift Spherepop into a semantic manifold whose points represent macro-\n  scopic states of meaning, treating Spherepop regions as fibers in a cartesian fibration.\n  Reduction at the computational level becomes a geometric motion on this manifold; se-\n  mantic abstraction is realized as a fiberwise collapse; and predictive coding appears as\n  the natural geodesic flow of belief. Extending this construction, we embed Spherepop\n  computations into a five-dimensional RSVP\u2013Ising Hamiltonian, in which the scalar,\n  vector, and entropy fields of the RSVP plenum couple to spin configurations across\n  spatial, semantic, and temporal dimensions. We show that reduction\u2014whether syn-\n  tactic, computational, neural, or semantic\u2014 corresponds precisely to a decrease in the\n  Hamiltonian, and that the innermost evaluation rule of elementary arithmetic (BED-\n  MAS/PEMDAS) is structurally identical to Spherepop\u2019s collapse rule for evaluating\n  nested regions.\n      The resulting picture is a single computational-physical principle: to abstract is\n  to reduce; to reduce is to compute; to compute is to follow an energy-minimizing\n  trajectory in the plenum of meaning. Computation becomes a special case of geometric\n  relaxation; neural processing, lambda reduction, semantic updating, and field dynamics\n  become different coordinatizations of the same underlying descent. This work therefore\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-11T12:51:56Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           180\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       452072 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251211125156-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           180\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       452072 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

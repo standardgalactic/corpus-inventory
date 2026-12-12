@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1fc2746e5f07dd45d6e24d693e0b9397c2394760771210adb0c80e76103540b9",
+  "size_bytes": 174240,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-10T21:46:08Z",
+  "modification_date": "2025-12-10T21:46:08Z",
+  "raw_creation_date": "D:20251210214608Z",
+  "raw_modification_date": "D:20251210214608Z",
+  "pages": "8",
+  "first_page_text": "                       Appendices: Morlock Sheaf Theory\n\n\n\nAppendix A: Table of Local Fibers and Fault-Types\nEach domain U \u2282 X carries fiber-classes marked by long-standing Morlock notation.\n   We record here the canonical forms.\n\nA.1 Fiber-Classes (unf al-lf )\n_x    (flow-fiber):\n     {araka-min, araka-max, spiral-soft, spiral-slow}\n\n_x    (bind-fiber):\n     {khalsa, amrq, darb, jamd}\n\n_x    (crowd-fiber):\n     {slow-shift, halt-press, drift-silent}\n\n_x     (oscillation-fiber):\n     {hum, echo, partial-return}\n\nNarr_x (narrative-fiber):\n   {trace, split, freeze, resume}\n\n     Syslog summary:\n\n     /fiber/flow: ok\n     /fiber/bind: watch\n     /fiber/crowd: pressure\n     /fiber/osc: lost-return\n     /fiber/narr: shear:risk\n\n\nAppendix B: Overlap Codes (Ramz al-Tajwur)\nFor Ui \u2229 Uj 6= \u2205 transition maps carry the following codes. These codes are not symbolic; they\ncorrespond to long-standing Morlock idioms for describing overlap-failure.\n    B.1 rij faults:\n\n     qf   \u2014 queue-fault (_stationary)\n     hf   \u2014 half-live mismatch\n     sf   \u2014 silence-fold\n     mf   \u2014 misalignment-flow\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-10T21:46:08Z\nModDate:         2025-12-10T21:46:08Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       174240 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251210214608Z\nModDate:         D:20251210214608Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       174240 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

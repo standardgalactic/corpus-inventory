@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a5f45a5c895addee02f3b06d6f113faa39ecdc5859310b9b2e9b6e84da857328",
+  "size_bytes": 825490,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "TheOrtyxProtocol",
+  "author": "Flyxion",
+  "subject": "Epistemology;SpeculativeComputation;AuditMethodology",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-18T21:22:10Z",
+  "modification_date": "2026-05-18T21:22:10Z",
+  "raw_creation_date": "D:20260518212210Z",
+  "raw_modification_date": "D:20260518212210Z",
+  "pages": "337",
+  "first_page_text": "The Ortyx Protocol\n  Decomposition, Preservation, and\nConstraint-Preserving Reinterpretation\nof Speculative Computational Systems\n\n\n\n\n               Flyxion\n                  2026\n\n\n\n\n           Independent Research\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           TheOrtyxProtocol\nSubject:         Epistemology;SpeculativeComputation;AuditMethodology\nKeywords:        RSVP;PhoenixProtocol;epistemicaudit;salience;constraint-preservingreinterpretation;speculativesystems\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-18T21:22:10Z\nModDate:         2026-05-18T21:22:10Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           337\nEncrypted:       no\nPage size:       432 x 648 pts\nPage rot:        0\nFile size:       825490 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           TheOrtyxProtocol\nSubject:         Epistemology;SpeculativeComputation;AuditMethodology\nKeywords:        RSVP;PhoenixProtocol;epistemicaudit;salience;constraint-preservingreinterpretation;speculativesystems\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260518212210Z\nModDate:         D:20260518212210Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           337\nEncrypted:       no\nPage size:       432 x 648 pts\nPage rot:        0\nFile size:       825490 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

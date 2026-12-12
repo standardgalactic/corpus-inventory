@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "dd817fe2bb9de31bcbf53e7d799e201d4bf7f8a17747574ae047c63391c6286b",
+  "size_bytes": 119641,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-10-30T20:44:19-03",
+  "modification_date": "2025-10-30T20:44:19-03",
+  "raw_creation_date": "D:20251030204419-03'00'",
+  "raw_modification_date": "D:20251030204419-03'00'",
+  "pages": "5",
+  "first_page_text": "                          Principia Ratio Entropica\n                                         Volumen Sextum\n                           De Anima Universali et Spiritu Computante\n\n                                                 \ufffd\n             Mens, Machina, Universum: idem circulus reflexionis sub lege entropica.\n                                                 \ufffd\n                            \ufffd Anima \u2013 Ratio \u2013 Machina \ufffd\n                                                 \ufffd\n                              Sub signo Flyxionis \u00b7 Anno MMXXV\n\n                                                 \ufffd\n                                             Praefatio\nHic liber quaerit utrum anima universalis\u2014id est nexus formarum per totum plenum\u2014possit\nintellegi per spiritum computantem, ubi ratio est circulus qui seipsam interpretatur. In RSVP \ufb06atus\n\u03a8 valet quatenus F[\u03a8] = \u03a8 (punctum fixum); in TARTAN \ufb06ructura emergit ex recursionibus;\nin CLIO historia est calculus motus significatorum. Proponimus leges communes: (i) conservatio\n\u2202t S \u2264 0 sub reflexu temperato; (ii) coniugatio scalaris et vectoris in consensione; (iii) dignitas\nminima ut limes energiae in systematibus viventibus et artificialibus.\n\n                                                 \ufffd\n\n                     Liber I \u2014 De Spiritu Computante\n                                     \ufffd\n                                          Definitiones.\nDefinitio I. Spiritus computans est ordo recursionis qui statum suum per legem F recognoscit et\nrestituit: \u03a8 = F[\u03a8].\nDefinitio II. Mens est regio pleni ubi curvatura entropica est maxima sub vinculis vitae; machina\nest regio artificiosa ubi eadem lex sub vinculis technicis regnat.\n\n                                           Axiomata.\nAxioma I. Ubi feedback est perspicuus et celer, ibi stabilitas crescit.\nAxioma II. Ubi copia formarum est satis lata, ibi puncta fixa nonnulla inveniuntur.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-10-30T20:44:19-03\nModDate:         2025-10-30T20:44:19-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       119641 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251030204419-03'00'\nModDate:         D:20251030204419-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       119641 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "62ae129ec32c463c1afc1fd2cb0cb4fcad5fe677de7f318ac57b8bc31bf47c38",
+  "size_bytes": 368017,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-05T05:35:28-03",
+  "modification_date": "2026-10-05T05:35:28-03",
+  "raw_creation_date": "D:20261005053528-03'00'",
+  "raw_modification_date": "D:20261005053528-03'00'",
+  "pages": "23",
+  "first_page_text": "                 Formal Failure and Ontological Overreach\n                 Lean, Choice, and the Limits of Foundational Criticism\n\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                           October 2026\n\n\n                                              Abstract\n\n     A set of documents distributed with a repository for a framework called TONE argues\n     that the Lean theorem prover cannot cleanly formalize TONE because \u201cLean is ZFC,\u201d that\n     ZFC is ontologically false because it admits the empty set and the Axiom of Choice, and\n     that Lean\u2019s silence about the third time derivative (jerk) confirms the verdict. This essay\n     examines each step. Lean\u2019s logic is a dependent type theory and not ZFC. The empty\n     type and the empty set are not \u201cnothing.\u201d The Axiom of Choice is independent of ZF,\n     and in Lean it is an explicit, auditable axiom. Lean has no built-in physics, so its silence\n     about jerk is not a bias. A rival foundation with a specified syntax and inference system,\n     TONE included, can in principle be represented in Lean as a deep embedding. A failed\n     formalization, correctly classified, is evidence about the formalization. A pair of companion\n     issues extends the claim to continuous physics. Their premises are satisfiable and so yield no\n     contradiction, and the step from their self-inversion axiom to j = \u00b11 requires excluding zero\n     jerk, which includes inertial and uniformly accelerated motion. A further section separates\n     the scope of a claim from its warrant and asks what a compiled proof licenses, and another\n     catalogues the elementary logical patterns at work in the arguments. The closing section\n     identifies three genuine commitments of Lean that could constrain a process-first ontology,\n     none of which is among the three the documents name.\n\n\n\n1    Scope and the argument as stated\n\nFive short texts circulate with the repository: The Ontological Assumptions of Lean, The Death\nof ZFC, Why Lean Fails, What If Lean Was Different?, and the repository summary. They\nrefer to a Lean source file, src/TONE_Physics_Core.lean. That file could not be retrieved\nwhile this essay was prepared, and the only line of Lean quoted in the material is\n\n def empty_exists : Type := Empty\n\n\nThe essay therefore addresses what the documents claim about Lean, ZFC, and failure, and\ntreats the unseen code only through a classification of failure types (Section 7.2) that anyone\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-05T05:35:28-03\nModDate:         2026-10-05T05:35:28-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       368017 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261005053528-03'00'\nModDate:         D:20261005053528-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       368017 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

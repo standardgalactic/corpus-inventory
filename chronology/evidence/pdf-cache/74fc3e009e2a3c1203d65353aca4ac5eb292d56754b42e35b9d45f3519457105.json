@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "74fc3e009e2a3c1203d65353aca4ac5eb292d56754b42e35b9d45f3519457105",
+  "size_bytes": 243014,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-23T08:51:30-03",
+  "modification_date": "2026-10-23T08:51:30-03",
+  "raw_creation_date": "D:20261023085130-03'00'",
+  "raw_modification_date": "D:20261023085130-03'00'",
+  "pages": "11",
+  "first_page_text": "                             Inscription and Authority\n\n                                             Flyxion\n                                     Independent Researcher\n\n\n                                      30 September 2026\n\n\n                                             Abstract\n\n     Every shared knowledge surface faces a question that is usually asked in one breath:\n     who may contribute. The question hides two. The first is who may put a record into\n     the store. The second is who may change what readers are shown as standing. This\n     essay argues that the first should be answered \u201canyone,\u201d that the second is where au-\n     thority properly lives, and that the two can be separated exactly. The monograph\n     Adversaria: A Specification for a Public Claim Graph does this with two planes. An\n     authorization plane holds capabilities, revocations, invalidations and restrictions. An\n     argument plane holds evidence, claims and arguments. The authorization plane is com-\n     puted without reading any label from the argument plane, and a capability never enters\n     the defeat graph, so authority supplies no argumentative force of its own. It can still\n     affect what stands by controlling admission, which is why that control is made visible\n     and contestable.. Capabilities are prospective unless explicitly invalidated. Restrictions\n     are finite, are justified by ordinary arguments, and are evaluated on a meta surface that\n     contains no restrictions, so a restriction cannot gate the objections that would defeat it.\n     Every refusal carries a reason that any replica computes identically. The essay states\n     these results, works an invented timeline and a meta-surface example whose labels were\n     checked by computation, and lists the ten invariants against gate capture with the sta-\n     tus of each. It does not claim that good governance follows from the design. The design\n     makes authority visible and contestable. It does not make authority disappear, and it\n     does not make it wise.\n\n\n\n1    Two questions in one\n\nA contributor arrives with a record: a piece of evidence, a claim, an objection to someone\nelse\u2019s argument. Whether the system should accept it is usually treated as a single decision,\nand the decision is usually made by a person or a rule that holds authority over the whole\nsurface. Acceptance means storage, visibility, weight and the ability to change what other\nreaders see, all at once.\nBundling these produces a familiar dilemma. Make acceptance easy, and the surface is\nopen to spam and volume posing as consensus. Make it hard, and the surface becomes\nthe property of whoever controls the gate, which then becomes the most valuable thing to\ncapture.\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-23T08:51:30-03\nModDate:         2026-10-23T08:51:30-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       243014 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261023085130-03'00'\nModDate:         D:20261023085130-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       243014 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

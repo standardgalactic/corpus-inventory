@@ -1,0 +1,28 @@
+{
+  "version": "pdf-manuscript-reconciliation-v1",
+  "manuscript_inventory_sha256": "5187960b89694ba911d6a94dfcf55c9caf558864a20b41695d4e556e36ddbda8",
+  "pdf_inventory_sha256": "2791dace65a4f04df9f401afe8d06094cd8a92d229d2d7c23cae8fb77a157e4f",
+  "manuscript_population": 1508,
+  "pdf_population": 2313,
+  "manuscripts_with_pdf_candidates": 1354,
+  "manuscripts_with_title_supported_candidates": 1282,
+  "manuscripts_without_pdf_candidates": 154,
+  "counts": {
+    "pdfs_examined": 2313,
+    "authorial_name_candidates": 1588,
+    "pdfs_without_candidates": 882,
+    "unmatched_authorial_candidates": 238,
+    "pdfs_with_candidates": 1431,
+    "matched_authorial_candidates": 1350,
+    "pdfs_with_title_candidates": 1348,
+    "pdfs_with_multiple_candidates": 529,
+    "candidate_relationships": 3921,
+    "evidence:matching_source_filename": 2878,
+    "evidence:manuscript_title_on_first_page": 2432,
+    "evidence:adjacent_source": 506,
+    "pdfs_with_unique_candidate": 902,
+    "newly_matched_authorial_pdfs": 852,
+    "evidence:filename_matches_manuscript_title": 52,
+    "evidence:exact_normalized_metadata_title": 31
+  }
+}

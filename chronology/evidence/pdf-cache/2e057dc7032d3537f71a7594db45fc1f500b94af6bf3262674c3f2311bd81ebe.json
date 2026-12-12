@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2e057dc7032d3537f71a7594db45fc1f500b94af6bf3262674c3f2311bd81ebe",
+  "size_bytes": 500367,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-10T16:13:29-04",
+  "modification_date": "2026-11-10T16:13:29-04",
+  "raw_creation_date": "D:20261110161329-04'00'",
+  "raw_modification_date": "D:20261110161329-04'00'",
+  "pages": "28",
+  "first_page_text": "Expyrotic Cosmology: Memory-Mediated Relaxation and\n                           Spectral Reintegration\n\n                                      Flyxion\n                               Independent Researcher\n\n                                  November 10, 2026\n\n\n                                        Abstract\n\nExpyrotic cosmology proposes that observable structure is maintained through the repeated\nreintegration of information recorded in the cosmic microwave background (CMB) into\nthe scalar, vector, and entropy fields of the Relativistic Scalar Vector Plenum (RSVP)\nframework. The paper formulates a specified evolution system with prescribed external\nforcing, on a prescribed background. In its reciprocal reference dynamics the scalar field\nfollows an L2 gradient flow and an auxiliary nonnegative density follows a Wasserstein\ngradient flow of a single free energy, with the transport velocity given by the gradient\nof a nonlocal potential; the full system adds non-variational terms. For this system the\npaper proves positivity of the auxiliary density, derives the exact dissipation balance of\nthe full system including its non-variational terms, and shows monotone decay of the free\nenergy in the reciprocal source-free case. The linear response to a prescribed record is\nsolved exactly, with a stability analysis that separates the finite-box, positive-wavenumber\nand infrared results. The response is a transfer function, so the spectrum of the record\nis inherited rather than generated, and the origin of near scale invariance is moved to a\nrecursion in which each epoch\u2019s output seeds the next. The fixed point of that recursion\nrequires the long-wavelength gain to approach unity with an exponent equal to the spatial\ndimension plus the departure of the tilt from unity. Kernels whose Fourier transforms are\nanalytic near the origin cannot supply this exponent under the stated assumptions, and an\nexplicit signed kernel with a nonanalytic long-wavelength term is constructed that does,\nfor which the finite-cycle infrared suppression is exact. The paper states as open questions\nthe embedding of the output into a gravitating, multi-species cosmology, the consequent\nadiabaticity, acoustic-peak, tensor and isocurvature properties, the horizon problem, the\nnaturalness of the kernel, and the physical meaning of the auxiliary density. All numerical\nstatements are reproduced by an accompanying script.\n\n\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-10T16:13:29-04\nModDate:         2026-11-10T16:13:29-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       500367 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261110161329-04'00'\nModDate:         D:20261110161329-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       500367 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8361be0b0fef386288b3bf7c5e4c49e4f062953401907af8881509dbed3f3661",
+  "size_bytes": 862751,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Basser Lout Version 3.25 (December 2001)",
+  "producer": "AFPL Ghostscript 8.54",
+  "creation_date": "2008-09-26T10:15:20Z",
+  "modification_date": "2008-09-26T10:15:20Z",
+  "raw_creation_date": "D:20080926101520",
+  "raw_modification_date": "D:20080926101520",
+  "pages": "336",
+  "first_page_text": "      nils m holm\n\n    zen style\npprrooggrraammmmiinngg\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Basser Lout Version 3.25 (December 2001)\nProducer:        AFPL Ghostscript 8.54\nCreationDate:    2008-09-26T10:15:20Z\nModDate:         2008-09-26T10:15:20Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           336\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       862751 bytes\nOptimized:       no\nPDF version:     1.3\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Basser Lout Version 3.25 (December 2001)\nProducer:        AFPL Ghostscript 8.54\nCreationDate:    D:20080926101520\nModDate:         D:20080926101520\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           336\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       862751 bytes\nOptimized:       no\nPDF version:     1.3\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

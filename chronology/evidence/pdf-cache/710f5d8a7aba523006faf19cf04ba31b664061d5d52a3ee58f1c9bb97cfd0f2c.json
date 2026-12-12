@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "710f5d8a7aba523006faf19cf04ba31b664061d5d52a3ee58f1c9bb97cfd0f2c",
+  "size_bytes": 109127,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-11T19:31:15-03",
+  "modification_date": "2026-07-11T19:31:15-03",
+  "raw_creation_date": "D:20260711193115-03'00'",
+  "raw_modification_date": "D:20260711193115-03'00'",
+  "pages": "13",
+  "first_page_text": "Repair Categories and the Local Geometry of Continuation\n\n                                                 Flyxion\n\n                                         July 2026 \u00b7 Draft 0.1\n\n\n                                                 Abstract\n          A continuation system carries two independent notions of proximity: a directed repair\n      contrast R(\ud835\udc36, \ud835\udc36\u2032 ), measuring the cost of recognizing \ud835\udc36\u2032 as a repaired form of \ud835\udc36, and an exe-\n      cutable cost E(\ud835\udc36, \ud835\udc36\u2032 ), the least total cost of an operational path from \ud835\udc36 to \ud835\udc36\u2032 . We study the\n      geometry these jointly induce, beginning from a fully explicit twelve-state system in which\n      every quantity is computable by hand. The computation isolates a fork that was not visible\n      at the level of analogy: if R satisfies the triangle inequality \u2014 that is, if repair space is a\n      Lawvere-enriched category \u2014 then the Pythagorean projection defect onto any admissi-\n      ble subset is necessarily nonpositive, and coherence between comparison and execution\n      is certifiable by a local check on generators. Positive projection interference, the signature\n      phenomenon of dually flat information geometry, requires a divergence-type contrast and\n      admits no local coherence certificate. We then pose and solve the finite characterization\n      problem in the style of Chentsov. Monotonicity alone is maximally underdetermined: natural\n      monotone invariants of the category separate every ordered pair of the model, detecting\n      operational data \u2014 promotion versus phase, proximity to the singular stratum \u2014 that the\n      enrichment forgets. Adding invariance under repair-sufficient morphisms collapses them\n      exactly: sufficiency, provably scarce inside irreversible systems, can be manufactured between\n      systems by amalgamation, and the invariants so characterized are precisely the monotone\n      functions of the bidirected executable cost, the ordered pair of forward and reverse repair cost.\n      Directedness survives characterization; operational-bracket data survives only monotone\n      naturality. The smooth dual-geometric theory is presented as the tangent approximation to\n      the enriched substrate, not its foundation.\n\n\nIntroduction\nMost theories of continuation assume a fixed structure of comparison. An object changes;\nthe framework for measuring change stands still. The work collected under the Admissibility\nProgram has repeatedly encountered the opposite situation: admissibility conditions vary\nacross a space of contexts, repair criteria drift, projection systems reorganize, and retained\nhistories differ from point to point. In such a setting the naive difference between a continuation\nhere and a continuation there conflates two things \u2014 change in the object and change in the\nframe \u2014 and the problem of separating them is, structurally, the problem that led differential\ngeometry to the connection and the covariant derivative. The tempting conclusion is that a\ntheory of admissibility should import that machinery. This paper argues, and in the finite case\nproves, that the inheritance runs the other way. The differential-geometric apparatus is a tangent\napproximation to something more primitive, procedural and enriched-categorical in kind; and\nwhen one asks \u2014 in the manner of Chentsov \u2014 which quantities are actually characterized by the\ninvariances a continuation system supports, the answer is not a connection at all.\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-11T19:31:15-03\nModDate:         2026-07-11T19:31:15-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       109127 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260711193115-03'00'\nModDate:         D:20260711193115-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       109127 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

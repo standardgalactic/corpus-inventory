@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8f7139dd80dc1bf4f415412e19e7c26744b2c643535e1f07b183527a33f5c174",
+  "size_bytes": 211988,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-01-31T23:19:18Z",
+  "modification_date": "2026-01-31T23:19:18Z",
+  "raw_creation_date": "D:20260131231918Z",
+  "raw_modification_date": "D:20260131231918Z",
+  "pages": "18",
+  "first_page_text": "                             The Stack Capture Race\n                                             Flyxion\n\n                                       January 31, 2026\n\n\n                                             Abstract\n\n    Contemporary discourse surrounding artificial general intelligence is dominated by specu-\nlative narratives that frame technological development as a race toward autonomous machine\nminds. This essay argues that such narratives obscure a more consequential and already ongoing\ntransformation: the competition to control the layered infrastructure through which cognition,\ncoordination, and decision-making are mediated. Rather than pursuing general intelligence\nin the abstract, major technology firms are engaged in a race to capture the cognitive stack,\nspanning physical computation, energy and resource extraction, data persistence, interface me-\ndiation, and narrative interpretation.\n    By situating recent developments in artificial intelligence alongside cloud infrastructure, data\ncenters, semiconductor supply chains, and military integration, this paper reframes AI not as a\nprimarily epistemic breakthrough but as a phase shift in industrial and geopolitical organization.\nThe analysis shows how platform differentiation masks systemic convergence, producing inter-\nlocking forms of enclosure that reshape labor, memory, and institutional judgment. Particular\nattention is paid to the role of gaming platforms, efficiency-oriented research under constraint,\nand the material dependencies of large-scale computation.\n    The essay concludes by arguing that the defining political question raised by contemporary\nAI is not whether machines will become intelligent, but who controls the energy, memory,\nand decision infrastructures upon which social life increasingly depends. The elimination of\nephemerality, rather than the emergence of artificial cognition, is identified as the central rupture\nintroduced by the stack capture race.\n\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-01-31T23:19:18Z\nModDate:         2026-01-31T23:19:18Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       211988 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260131231918Z\nModDate:         D:20260131231918Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       211988 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

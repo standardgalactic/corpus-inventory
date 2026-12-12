@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "09f3d2a9fb2e6ee00e8cd59a24729967e7f736fc0020f2c8fe759d08e2848a62",
+  "size_bytes": 425798,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-26T18:09:28-04",
+  "modification_date": "2026-11-26T18:09:28-04",
+  "raw_creation_date": "D:20261126180928-04'00'",
+  "raw_modification_date": "D:20261126180928-04'00'",
+  "pages": "28",
+  "first_page_text": "     Commercial Light Cones and the Endogenous\n        Geometry of Industrial Boundaries\n          The Grabby Corporation and the Limits of Industrial Forecasting\n\n                                           Flyxion\n                                    Independent Researcher\n\n                                         November 2026\n\n\n                                             Abstract\n     The division of an economy into industries partly reflects what it has historically cost\n     to acquire, transmit, and apply organizational knowledge. This essay asks what follows\n     if artificial intelligence, industrial simulation, and automated administration lower some\n     of those costs while leaving physical and legal costs in place. Productive activities are\n     represented as the vertices of a weighted directed graph and, where several competencies\n     are jointly required, of a hypergraph, and the set of activities a firm could feasibly enter\n     within a given horizon is called its commercial light cone, by loose analogy with the\n     expanding civilizations of the grabby-alien model. Within this construction one can\n     show how far cheaper knowledge and coordination enlarge a light cone, why material\n     and regulatory barriers limit the enlargement, and under what feedback and overhead a\n     stylized growth law diverges or remains bounded. Further results concern the combination\n     of firms, the coarsening of industries, the dependence of expansion on place, demand,\n     and climate, the separation of ownership from administration, the incentive to withhold\n     expansive tools, the conditions under which a service can no longer readily be refused, and\n     the limits of inferring a customer\u2019s later use from observed exchanges. A broad prohibition\n     on prospective competition is shown to become incompatible with any guaranteed zone of\n     permitted development as the provider\u2019s light cone expands. These results are consequences\n     of stated assumptions. They are not evidence that the assumptions describe any economy,\n     and the scenarios for 2036 and 2046 are neither derived from data nor supported by the\n     propositions. The essay does not prove that a refrigerator manufacturer will come to\n     administer agriculture. It explains, with some care, what would have to be true for the\n     sentence to stop sounding ridiculous.\n\n\n\nKeywords: economies of scope; theory of the firm; artificial intelligence; economic complexity;\ndigital twins; algorithmic management; grabby civilizations; satire\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-26T18:09:28-04\nModDate:         2026-11-26T18:09:28-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       425798 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261126180928-04'00'\nModDate:         D:20261126180928-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       425798 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

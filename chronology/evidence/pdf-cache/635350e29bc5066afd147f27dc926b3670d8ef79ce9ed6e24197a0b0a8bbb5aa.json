@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "635350e29bc5066afd147f27dc926b3670d8ef79ce9ed6e24197a0b0a8bbb5aa",
+  "size_bytes": 48105,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-14T16:49:07-04",
+  "modification_date": "2025-12-14T16:49:07-04",
+  "raw_creation_date": "D:20251214164907-04'00'",
+  "raw_modification_date": "D:20251214164907-04'00'",
+  "pages": "4",
+  "first_page_text": "                      Instrumented Illegibility:\n      Epistemic Tooling, Semantic Impedance, and the Design of\n                       Non-Didactic Interfaces\n                                                Flyxion\n\n                                         December 14, 2025\n\n\n                                               Abstract\n         This essay analyzes a suite of experimental terminal-based tools\u2014including sp-hollywood,\n     synthetic log generators, constraint-monitoring widgets, and presentation-layer \u201cboss key\u201d systems\u2014\n     as a unified epistemic instrumentation framework. These tools are not intended to deceive,\n     automate, or operationalize action. Rather, they instantiate a set of structural claims about\n     abstraction, agency, refusal, and semantic compression developed in recent work on didactic\n     interfaces and dual-use cognition. We argue that these tools function as non-didactic inter-\n     faces: systems designed to preserve semantic depth, resist procedural extraction, and expose\n     the fragility of metric-driven intelligence under optimization pressure. The result is a form of\n     instrumented illegibility: an environment that remains reconstructible for experts while deliber-\n     ately resisting collapse into executable artifacts.\n\n\n1   Introduction\nModern computational tools increasingly blur the line between demonstration, instrumentation,\nand execution. Terminal multiplexers, dashboards, and live monitors are routinely used to signal\ncompetence, progress, and control. However, when such tools are optimized for legibility and\nefficiency, they often collapse complex reasoning into procedural surfaces that can be executed\nwithout understanding. This essay situates a deliberately unusual class of tools\u2014retro-styled, pane-\nheavy, self-spawning, and semantically dense terminal systems\u2014as a response to that collapse.\n     The tools discussed here were built to test and embody a theoretical position: that intelli-\ngence, agency, and responsibility degrade when semantic compression outpaces constraint coupling.\nRather than offering operational capability, the tools foreground structural properties: redundancy,\noverload, refusal, drift, and non-convergence. They are best understood not as utilities, but as epis-\ntemic probes.\n\n\n2   From Utilities to Epistemic Instruments\nA conventional utility minimizes friction between intention and execution. By contrast, the tools\nanalyzed here intentionally introduce friction. They spawn panes that monitor other panes, generate\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-14T16:49:07-04\nModDate:         2025-12-14T16:49:07-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       48105 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251214164907-04'00'\nModDate:         D:20251214164907-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       48105 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

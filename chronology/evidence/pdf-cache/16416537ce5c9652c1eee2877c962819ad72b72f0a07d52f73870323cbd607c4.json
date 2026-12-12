@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "16416537ce5c9652c1eee2877c962819ad72b72f0a07d52f73870323cbd607c4",
+  "size_bytes": 331504,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-22T19:42:26-03",
+  "modification_date": "2026-06-22T19:42:26-03",
+  "raw_creation_date": "D:20260622194226-03'00'",
+  "raw_modification_date": "D:20260622194226-03'00'",
+  "pages": "38",
+  "first_page_text": "  Computation on Evolving Substrates:\n     Dynamic Admissibility and the\nPath-Dependence of Constraint Geometry\n\n                                Flyxion\n                          Independent Research\n                 https://github.com/standardgalactic\n\n                                 June 2026\n\n                                   Abstract\n     Recent work on electrofluidic computation in neuroscience has revived\n an old question: to what extent is computation determined not merely by\n the trajectories executed within a system but by the substrates through\n which those trajectories propagate? We argue that the electrofluidic brain is\n one instance of a broader architectural pattern. Across biological, cognitive,\n linguistic, institutional, and computational systems, fast distinction-events\n occur on slowly evolving substrates that both constrain and are reshaped by\n those events. We formalize this structure as dynamic-substrate computation\n and prove that admissibility becomes path-dependent whenever substrate\n remodeling is non-negligible. Three frameworks contribute to this formal-\n ization: the Relativistic Scalar-Vector Plenum (RSVP) models the substrate\n as a coupled field of capacity, transport, and dissipation; the Constraint-\n Layered Inference Ontology (CLIO) shows that standard projections discard\n substrate degrees of freedom, inducing admissibility distortion; and Sphere-\n pop establishes that stable discrete objects are collapsed residues of process\n histories rather than primitive entities. These frameworks are developed\n jointly under the heading Projection, Distortion, and Collapse: CLIO explains\n what projections lose, Spherepop explains what the losses leave behind.\n Together they yield a unified description in which computation, memory,\n repair, and adaptation are different rates of evolution of the same coupled\n substrate. The central result is that any theory which treats constraint ge-\n ometry as fixed is, at best, a first-order approximation that fails whenever\n substrate remodeling is non-negligible\u2014and that this failure is not a de-\n ficiency of particular theories but a structural feature of computation on\n dynamic substrates.\n Keywords: dynamic substrates, admissibility geometry, path-dependence,\n projection distortion, process ontology, semantic compression, electrofluidic\n computation.\n\n\n                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-22T19:42:26-03\nModDate:         2026-06-22T19:42:26-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       331504 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260622194226-03'00'\nModDate:         D:20260622194226-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       331504 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

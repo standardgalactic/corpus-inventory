@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6114749a492b7a8f2d3d3d4d4865239a9a227206e29821f2e16bf09d4b5c014f",
+  "size_bytes": 275858,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-24T22:20:04-03",
+  "modification_date": "2026-09-24T22:20:04-03",
+  "raw_creation_date": "D:20260924222004-03'00'",
+  "raw_modification_date": "D:20260924222004-03'00'",
+  "pages": "10",
+  "first_page_text": "                                    The Order of Arrival:\n     Density, Balance, and Transient Structure in the Evolution of Random Graphs\n\n                                                 Flyxion\n                                         Independent Researcher\n\n                                           September 2026\n\n\n                                                Abstract\n         Erd\u0151s and R\u00e9nyi\u2019s 1960 paper on the evolution of random graphs shows that as edges are\n     added uniformly at random to n vertices, small structures arrive in a fixed order, each at a\n     definite scale of the edge count relative to n. This essay reads those results as a study of\n     what an edge budget permits. Three points organize the reading. The timing of a structure\u2019s\n     arrival is set by its density, and specifically by the densest part of it. The exponent of arrival\n     and the abundance on arrival are governed by different features: density fixes the first,\n     combinatorial multiplicity fixes the second. And the properties the process exhibits divide\n     into those that can only be gained and those that can be gained and then lost. Containing\n     a tree is of the first kind; having a tree stand alone as a component is of the second. The\n     second kind has no threshold, only a window, and the window marks the difference between\n     a structure existing and a structure being individuated.\n\n\n1    Introduction\nBegin with n labeled vertices and no edges. Choose a pair not yet joined, uniformly at random,\njoin it, and repeat. After N steps the result is the random graph Gn,N . Nothing in the rule\nrefers to trees, cycles, or cliques, and no step aims at any structure. Yet as N grows, structures\narrive in a fixed order, each at a scale of N that can be computed in advance, and each with a\nlimiting distribution that can be written in closed form.\n    The order is not chosen by anything. It falls out of counting: how many ways a structure can\nbe placed among n vertices, set against how many edges it consumes. That trade is the entire\nmechanism, and the 1960 results are its consequences worked out with care. What makes the\npaper worth rereading is not only the answers but the shape of the reasoning. It is an account\nof structure in which nothing is built, only permitted, and in which permission is a function of\na single ratio.\n\n\n2    The Process and Its Clock\nFor a fixed graph H with k vertices and l edges, the natural question is when copies of H begin\nto appear. A threshold function A(n) answers it in the asymptotic sense: if N (n)/A(n) \u2192 0 then\nGn,N almost surely contains no copy of H, and if N (n)/A(n) \u2192 \u221e it almost surely contains\none.\n    The heuristic behind every threshold in the paper is a first-moment count. Write p \u2248 2N/n2\nfor the chance that a given pair is joined. The number of placements of H on labeled vertices is\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-24T22:20:04-03\nModDate:         2026-09-24T22:20:04-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       275858 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260924222004-03'00'\nModDate:         D:20260924222004-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       275858 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

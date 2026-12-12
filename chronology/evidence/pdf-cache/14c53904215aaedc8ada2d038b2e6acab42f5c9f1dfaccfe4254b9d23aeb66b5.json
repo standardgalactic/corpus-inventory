@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "14c53904215aaedc8ada2d038b2e6acab42f5c9f1dfaccfe4254b9d23aeb66b5",
+  "size_bytes": 143299,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-18T19:54:08-03",
+  "modification_date": "2026-08-18T19:54:08-03",
+  "raw_creation_date": "D:20260818195408-03'00'",
+  "raw_modification_date": "D:20260818195408-03'00'",
+  "pages": "8",
+  "first_page_text": "            A Manifest Protocol for Verification Inheritance\n Locators, Claim Graphs, and Policy-Qualified Trust for Transformed Scholarly Artifacts\n\n                                                 Flyxion\n                                         Independent Researcher\n\n                                              August 2026\n\n\n                                                  Abstract\n          A companion theory paper establishes that whether an earlier verification result may be\n      inherited by a transformed successor of a claim is undecidable in general and decidable only\n      within an explicitly bounded fragment, and that any automatic procedure deciding it must\n      therefore be capable of reporting, honestly, that a transformation falls outside what it can cer-\n      tify. This paper takes that boundary as a design constraint rather than a problem to solve,\n      and specifies a protocol for representing verification inheritance across document transforma-\n      tion: a robust in-band locator pointing to a signed, append-only claim manifest; verification\n      records that distinguish assertion, verification, and transformation attestation as three non-\n      interchangeable signature roles; and a claim-type-indexed policy layer that determines which\n      adjudicators are entitled to certify which classes of correspondence judgment. The protocol\n      invents no new cryptographic primitive, watermarking channel, or provenance ontology; it is\n      compatible with existing statistical watermarking, nanopublications, PROV-O, Verifiable Cre-\n      dentials, and C2PA, and its contribution is the semantics that binds these into a structure obey-\n      ing the theory paper\u2019s boundary. In particular, the protocol never converts the theory paper\u2019s\n      OUTSIDE_CERTIFIED_FRAGMENT output into an implicit negative or unsupported positive\n      judgment.\n\n\n1   Introduction\nThe companion theory paper shows that no total procedure can decide, for an arbitrary pair\nof claims, whether a transformation from one to the other preserves the semantic content an\nearlier verification established, and that this failure is not merely practical but a consequence\nof undecidability for a sufficiently expressive claim language. It also shows that within a\nrestricted, non-trivial class of transformations, correspondence is decidable by normalization,\nand gives a three-valued operational output, PRESERVED, NOT_PRESERVED_UNDER_R, and\nOUTSIDE_CERTIFIED_FRAGMENT, that reports exactly what a bounded certification procedure\ncan and cannot establish.\n    That result fixes an obligation for any system built on top of it. Such a system must never treat\nOUTSIDE_CERTIFIED_FRAGMENT as though it were a negative semantic verdict, and it must\nnever allow a robust pointer\u2019s mere survival across a transformation to stand in for a positive one.\nThis paper specifies a protocol that satisfies that obligation. It is deliberately narrow in what it\nclaims to contribute. It does not solve the correspondence problem; that problem is either decided\nby a certified rewrite fragment or it is not decided at all, and the protocol\u2019s job is only to represent,\nfaithfully and with appropriate authorization, whichever of those outcomes actually obtains for a\ngiven claim and transformation. It borrows its cryptographic and provenance substrate wholesale\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-18T19:54:08-03\nModDate:         2026-08-18T19:54:08-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       143299 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260818195408-03'00'\nModDate:         D:20260818195408-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       143299 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

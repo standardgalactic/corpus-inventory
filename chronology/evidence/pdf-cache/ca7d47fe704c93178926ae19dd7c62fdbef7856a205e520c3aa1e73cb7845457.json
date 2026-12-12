@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ca7d47fe704c93178926ae19dd7c62fdbef7856a205e520c3aa1e73cb7845457",
+  "size_bytes": 216836,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "XeTeX output 2025.10.09:1947",
+  "producer": "xdvipdfmx (20250410)",
+  "creation_date": "2025-10-09T19:47:08-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20251009194708-03'00'",
+  "raw_modification_date": null,
+  "pages": "40",
+  "first_page_text": "      The Noise Tax: Entropy, Responsibility, and the\n                 Economics of Coherence\n                                              Flyxion\n                                        October 9, 2025\n\n                                              Abstract\n          The concept of entropy, traditionally confined to thermodynamics and information\n      theory, is herein elevated to a moral and fiscal category essential for sustainable gover-\n      nance. This paper proposes a triadic framework of taxation\u2014the robot tax, noise tax,\n      and merit dividend\u2014to internalize entropy across economic, informational, and epis-\n      temic domains. Drawing on Senator Bernie Sanders\u2019s critique of AI-driven automation\n      as presented in his October 7, 2025, address \u201cAI Could Wipe Out the Working Class,\u201d\n      we integrate his call for a robot tax with the Relativistic Scalar-Vector Plenum (RSVP)\n      model, where persistence requires the reabsorption of disorder. The robot tax addresses\n      labor displacement by taxing corporate automation, redirecting funds to worker sup-\n      port. The noise tax penalizes low-compressibility content in digital ecosystems, funding\n      semantic infrastructure. The merit dividend redistributes epistemic credit from indi-\n      vidual achievements back to collective infrastructures, countering the tyranny of merit.\n      Through entropy-reduction labor markets and regenerative robotics examples such as\n      endomarionettes, we demonstrate how these operators form orthogonal projections of a\n      single conservation law, ensuring coherence in civilization\u2019s metabolic flows. This uni-\n      fied approach reframes fiscal policy as thermodynamic ethics, aligning technological\n      progress with human flourishing. Entropy is the missing variable of justice in an era of\n      accelerating crises, and this framework provides the fiscal architecture for a civilization\n      capable of metabolizing its own disorder.\n\n\n1    Introduction: Progress Without Feedback\nIn the era of accelerationism, where automation and attention economies drive relentless\ngrowth, society faces a fundamental imbalance. Traditional metrics such as gross domestic\nproduct (GDP), user engagement, and innovation rates prioritize production and extraction\nover maintenance and coherence. This oversight leads to the accumulation of unaddressed\nentropy in economic, informational, and social systems, threatening long-term sustainability.\nThe Relativistic Scalar-Vector Plenum (RSVP) framework introduces an ethical axiom: per-\nsistence requires the reabsorption of entropy. By internalizing the costs of disorder, systems\ncan achieve equilibrium between creation and restoration.\n    Senator Bernie Sanders, in his October 7, 2025, address \u201cAI Could Wipe Out the Working\nClass,\u201d situates AI and robotics amid crises of inequality and authoritarianism, arguing they\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:          XeTeX output 2025.10.09:1947\nProducer:        xdvipdfmx (20250410)\nCreationDate:    2025-10-09T19:47:08-03\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           40\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       216836 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:          XeTeX output 2025.10.09:1947\nProducer:        xdvipdfmx (20250410)\nCreationDate:    D:20251009194708-03'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           40\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       216836 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

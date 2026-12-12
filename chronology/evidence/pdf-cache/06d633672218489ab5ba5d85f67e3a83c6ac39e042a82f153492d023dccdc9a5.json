@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "06d633672218489ab5ba5d85f67e3a83c6ac39e042a82f153492d023dccdc9a5",
+  "size_bytes": 109104,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "Mechachleopteryx",
+  "subject": "",
+  "creator": "WPS Writer",
+  "producer": "",
+  "creation_date": "2023-06-25T10:22:53+13:22",
+  "modification_date": "2023-06-25T10:22:53+13:22",
+  "raw_creation_date": "D:20230625102253+13'22'",
+  "raw_modification_date": "D:20230625102253+13'22'",
+  "pages": "15",
+  "first_page_text": " The Standard Galactic\nAlphabet\n An Exemplification of Fictional Scripts in Video\nGames\n\nIn the realm of video games, world-building often\ntakes various forms to enhance the player's\nimmersion into a virtual environment. These\nelements, such as unique landscapes, mythical\ncreatures, and sometimes even original languages,\nserve as critical factors that distinguish one gaming\nuniverse from another. One such exceptional\nlanguage creation is the Standard Galactic Alphabet\n(SGA), prominently featured in the classic\nCommander Keen series. This essay examines the\nfascinating origins, characteristics, and impact of the\nSGA on both the gaming industry and pop culture.\nThe Standard Galactic Alphabet first came into the\nvirtual world's purview through the Commander\nKeen series, developed by id Software and launched\nin 1990. In the inaugural episode of this series,\n\"Marooned on Mars,\" the protagonist, Billy Blaze\n(known in-game as Commander Keen), receives a\ntelepathic message. However, he finds it\nincomprehensible as it is encoded in the SGA, an alien\nlanguage unknown to him. This scenario sets the\nstage for a compelling plotline and intrigues players\nto decode this mysterious script, adding an extra\nlayer of challenge to the game.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Mechachleopteryx\nCreator:         WPS Writer\nProducer:        \nCreationDate:    2023-06-25T10:22:53+13:22\nModDate:         2023-06-25T10:22:53+13:22\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       595.3 x 841.9 pts (A4)\nPage rot:        0\nFile size:       109104 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Mechachleopteryx\nCreator:         WPS Writer\nProducer:        \nCreationDate:    D:20230625102253+13'22'\nModDate:         D:20230625102253+13'22'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       595.3 x 841.9 pts (A4)\nPage rot:        0\nFile size:       109104 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

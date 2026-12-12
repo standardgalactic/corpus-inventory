@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4c28e39f412f8a7ae873da10361a1ec161b54558b3c52bf6dde0010b9d639083",
+  "size_bytes": 26102,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:08:22-03",
+  "modification_date": "2026-08-29T14:08:22-03",
+  "raw_creation_date": "D:20260829140822-03'00'",
+  "raw_modification_date": "D:20260829140822-03'00'",
+  "pages": "3",
+  "first_page_text": "                       Why We Can\u2019t Walk Through Walls\n                                                Flyxion\n                                        Independent Researcher\n\n\n\n                                                Abstract\n         Claims that human beings might learn to pass through solid matter, whether framed as a\n     meditative \u201dquantum jumping\u201d skill, a ghost story convention, or a loose misreading of quantum\n     tunneling, share a common evidentiary and mechanistic gap with the antigravity claims surveyed\n     elsewhere in this series: an appeal to a real physical phenomenon, quantum tunneling, borrowed\n     from a regime many orders of magnitude removed from the one in which the claim is actually\n     made. This paper reviews why ordinary solid matter resists interpenetration, an outcome of\n     electromagnetic repulsion between electron clouds reinforced by the Pauli exclusion principle\n     rather than of any adjustable or trainable property of the observer, and computes why the\n     tunneling probability for a macroscopic body through a macroscopic barrier is not merely small\n     but is smaller than any number that has ever mattered to any process in the observable universe.\n\n\n1   Introduction\nThe claim that a person might, through training, belief, or a specific meditative technique, learn to\nwalk through a solid wall recurs across a range of otherwise unrelated contexts, from folk ghost lore\nto some contemporary self-improvement programs invoking quantum mechanics, and from science\nfiction convention to informal misreadings of quantum tunneling shared in casual conversation.\nUnlike most of the claims surveyed elsewhere in this series, this one usually does not even propose\na specific mechanism; it more often gestures at \u201dquantum\u201d phenomena in general as license for the\npossibility, without specifying which quantum effect is meant to be doing the work, or at what\nscale.\n\n\n2   Why Solid Matter Resists Interpenetration in the First Place\nOrdinary solid objects, a hand and a wall alike, are composed overwhelmingly of empty space at\nthe atomic scale, a fact frequently and correctly cited by popularizers of this claim as its starting\npoint. What that framing omits is that the resistance two solid objects offer to interpenetration\nhas never depended on how much of that space is filled with nucleus versus vacuum; it depends\non the electromagnetic force between the electron clouds of the atoms at each surface, which repel\none another strongly at short range, and on the Pauli exclusion principle, which forbids the wall\u2019s\nelectrons and the hand\u2019s electrons from occupying the same quantum states, a constraint with no\nclassical analogue and no dependence on the observer\u2019s mental state, training, or belief. This is\nnot a matter of atoms being too crowded to pass through in a loose, spatial sense; it is a matter\nof two independently well confirmed physical principles, electromagnetic repulsion and quantum\nexclusion, jointly producing an effective, extremely stiff contact force at the boundary between any\ntwo ordinary solid objects, a force with the same physical status as the one preventing a table from\nsinking through the floor.\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:08:22-03\nModDate:         2026-08-29T14:08:22-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26102 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140822-03'00'\nModDate:         D:20260829140822-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26102 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

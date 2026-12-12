@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "deb624b645d45eea48288246cef68d810e0f84e0853eb63d9d56742f2d601e2b",
+  "size_bytes": 164563,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-18T13:30:24-03",
+  "modification_date": "2026-10-18T13:30:24-03",
+  "raw_creation_date": "D:20261018133024-03'00'",
+  "raw_modification_date": "D:20261018133024-03'00'",
+  "pages": "7",
+  "first_page_text": "         Concealing Content and Concealing Existence:\n    Encryption, Steganography, and Circuit Models of Hidden\n                           Structure\n                                            Flyxion\n                                     Independent Researcher\n\n                                           October 2026\n\n\n                                              Abstract\n     Encryption conceals what a message says, while steganography conceals that a message\n     exists. The two goals are routinely treated as points on a single scale of secrecy, with\n     steganography as the weaker, more informal cousin. This essay argues that they are different\n     security properties defined against different adversaries, that neither implies the other, and\n     that the difference is most clearly seen when both are expressed as circuit families. An\n     encryption circuit is judged against the uniform distribution, which every observer can\n     construct. A steganographic embedding circuit is judged against a channel distribution that\n     the embedder must be able to sample and that the adversary is assumed to model. The same\n     distinction reappears in physical circuit design, where logic locking behaves like encryption\n     of a function and where watermarks and hardware trojans behave like steganography in the\n     space of functionally equivalent netlists. The essay states the formal definitions, proves two\n     separation results and a composition result, and traces the consequences for hardware. It\n     does not claim to resolve the open problems it identifies, and several of them are stated as\n     such.\n\n\n1   Two Kinds of Secrecy\nA message can be protected in two ways that are easily confused. It can be transformed so\nthat an observer who knows the message exists learns nothing about its content, or it can\nbe embedded in innocuous traffic so that an observer does not learn that anything was sent.\nShannon\u2019s treatment of secrecy systems addressed the first problem and left the second outside\nthe model [10]. Simmons posed the second in the form of the prisoners\u2019 problem, in which two\nprisoners must coordinate an escape through a warden who reads every message and will block\nany communication that looks like coordination [11]. The warden in that story does not need\nto decrypt anything. Suspicion is sufficient, and a perfectly encrypted but visibly encrypted\nmessage fails.\n    The distinction would be of limited interest if one property could be obtained from the other\nby a simple construction. It cannot, and the reason is structural. Content secrecy is a statement\nabout the relationship between the plaintext and the ciphertext, and it can be established\nwith no reference to any environment in which ciphertexts appear. Existence secrecy is a\nstatement about the relationship between the transmitted object and the population of objects\nthat would have been transmitted anyway. It cannot be stated without naming that population.\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-18T13:30:24-03\nModDate:         2026-10-18T13:30:24-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       164563 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261018133024-03'00'\nModDate:         D:20261018133024-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       164563 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

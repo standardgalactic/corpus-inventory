@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "86c40b3f447351b1da497ed332e4cca845fa909cecee9219853a075a993c21aa",
+  "size_bytes": 283554,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-21T16:45:47-04",
+  "modification_date": "2025-12-21T16:45:47-04",
+  "raw_creation_date": "D:20251221164547-04'00'",
+  "raw_modification_date": "D:20251221164547-04'00'",
+  "pages": "10",
+  "first_page_text": "                              The Limits of Interpretability\n                                                  Flyxion\n\n                                           December 21, 2025\n\n\n                                                  Abstract\n         Mechanistic interpretability has increasingly adopted causal language to move beyond corre-\n     lational inspection of neural networks toward claims about the algorithms they implement. This\n     essay presents a unified analysis of this causal paradigm. We examine the role of interventions\n     and counterfactuals, the criteria for mechanistic responsibility, the construction and validation\n     of causal abstractions, and the interpretation of failure modes. We argue that the resulting\n     framework is methodologically powerful yet deliberately limited: it privileges present-state\n     interventions over irreducible history, treats irreversibility as informational rather than ontologi-\n     cal, admits plural and domain-restricted abstractions, and defines understanding as successful\n     reconstruction under intervention rather than exhaustive description. The essay concludes by\n     clarifying what this paradigm can explain, what it necessarily leaves open, and why these limits\n     are not defects but structural features of causal explanation itself.\n\n\n1    Introduction\nThe rapid progress of large neural networks has intensified demands for explanations that go beyond\nperformance metrics and surface-level inspection. In response, a causal paradigm of mechanistic\ninterpretability has emerged, aiming not merely to observe internal activations, but to determine\nwhich internal components are responsible for which aspects of behavior. This paradigm seeks to\nanswer a specific question: under what conditions can a neural system be said to implement a\nparticular algorithm?\n    The distinguishing feature of this approach is its reliance on interventions and counterfactual\nreasoning. Rather than inferring mechanism from correlation, the framework evaluates hypotheses\nby actively modifying internal variables and observing the consequences. The goal is not descriptive\ntransparency, but causal accountability.\n    This essay develops a systematic account of this paradigm. We begin by clarifying its conception\nof mechanisms and explanatory units. We then analyze how causality, abstraction, and failure\ninteract within the framework, and finally assess the scope and limits of the resulting notion of\nunderstanding.\n\n\n2    Mechanisms and the Status of Internal States\nA defining commitment of causal mechanistic interpretability is the treatment of internal model\ncomponents as causal variables. These variables are typically instantiated as instantaneous values\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-21T16:45:47-04\nModDate:         2025-12-21T16:45:47-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       283554 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251221164547-04'00'\nModDate:         D:20251221164547-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       283554 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "49bfa5d80b8765bc48390e2af73869cba2face6a7f3244745555f4825b33f998",
+  "size_bytes": 31360,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2026.01.04:1025",
+  "producer": "xdvipdfmx (20150315)",
+  "creation_date": "2026-01-04T10:25:24Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260104102524-00'00'",
+  "raw_modification_date": null,
+  "pages": "3",
+  "first_page_text": "                     Identity as Namespace:\nEntropy, Reputation, and Metric Collapse in Platform Architectures\n                                                Flyxion\n\n                                           January 4, 2026\n\n\n                                               Abstract\n\n         This essay formalizes identity as a namespace-level infrastructure rather than a cosmetic or\n     social label, arguing that failures of enforced uniqueness induce entropy cascades that render\n     engagement metrics meaningless. Drawing on the principle that namespaces are fundamental to\n     intelligible computation, the analysis contrasts identity-stable systems with identity-ambiguous\n     platforms and shows that the latter are structurally vulnerable to Goodhart collapse. The\n     argument is then mapped onto the Relativistic Scalar\u2013Vector\u2013Plenum (RSVP) framework, where\n     identity non-uniqueness is shown to act as an entropy source that degrades scalar coherence,\n     amplifies vector churn, and destroys the capacity for reputational accumulation. The result is\n     a formal explanation for metric farming, impersonation, and ritualized engagement spam as\n     equilibrium outcomes rather than aberrations.\n\n\n1   Identity as Infrastructure\nIn computational systems, names are not mere labels but binding operators that associate symbols\nwith histories, locations, and constraints. A namespace enforces exclusivity, continuity, and refer-\nential stability, ensuring that a name maps to exactly one evolving object within a system. Without\nthis property, composition becomes ambiguous, provenance collapses, and reasoning degenerates\ninto guesswork. The observation that namespaces are a prerequisite for clarity is not stylistic advice\nbut a statement about the thermodynamics of information processing: ambiguity increases entropy\nand degrades signal.\n     When identity is treated as infrastructure, reputation becomes accumulative. Actions performed\nunder a name modify the future interpretability of that name, creating a conserved informational\nquantity analogous to a ledger. In contrast, when identity is treated as a cosmetic surface, names\ncease to bind to histories. They become interchangeable textures that can be replicated without\ncost. Under such conditions, reputation cannot persist because there is no unique referent to which\nreputation may attach.\n     This distinction is not philosophical but structural. Systems that enforce globally unique iden-\ntifiers treat identity as a scarce resource whose allocation constrains behavior. Systems that allow\narbitrary duplication of names convert identity into a non-rival good, eliminating the cost of im-\npersonation and thereby incentivizing it.\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2026.01.04:1025\nProducer:        xdvipdfmx (20150315)\nCreationDate:    2026-01-04T10:25:24Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       31360 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2026.01.04:1025\nProducer:        xdvipdfmx (20150315)\nCreationDate:    D:20260104102524-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       31360 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8ff18d76fe36c9df250077896514fbc7167e9d7f9e504df2812e8cbe0b001af0",
+  "size_bytes": 195683,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-09-20T13:18:52Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260920131852-00'00'",
+  "raw_modification_date": null,
+  "pages": "25",
+  "first_page_text": "                                    The Roots of Optimism\n                                                      Flyxion\n                                             Independent Researcher\n\n                                                September 2026\n\n\n                                                      Abstract\n\n          Optimism is usually modeled as a favorable distortion of probability. This essay proposes\n          a structural alternative: optimism concerns transformability, the availability of actions that\n          can convert damaged states into viable ones. Agency is represented by the feasible action\n          set, repair capacity by a stochastic reserve, and resilience by the minimum cut of a con-\n          version network. The account distinguishes three questions: whether a worthwhile move\n          exists, whether its failure can be survived, and whether beliefs about both remain corrigi-\n          ble. It shows that coupled hazards raise expected shortfall, that overestimated institutional\n          permeability and underpriced continuation generate explicit regret, that failure to update\n          or to report honestly transmits error to observers, and that clean experience constrains rare\n          ruin only to order 1/k. Hope requires neither certainty nor a high probability of success,\n          but warranted and sustainable hope require actual transformability, adequate reserve, and\n          calibration. The account is theoretical and makes no empirical claim.\n\n\n1       Introduction\nThe standard formalization of optimism places it in the prior.1 An optimist, on this view, assigns\nto favorable events a probability higher than the evidence warrants, or expects a better mean\noutcome than the frequency of outcomes supports. The literature on the planning fallacy and\non unrealistic optimism2 proceeds in these terms, and so do most economic models in which\noptimism enters as a distortion of beliefs.3\n        That formalization captures one thing and misses another. It captures the possibility of mis-\ncalibration. It misses the case in which an agent remains optimistic while assigning modest\nprobabilities to any particular success, because what sustains the optimism is not confidence in\n    1\n     \u201cThe prior\u201d is used loosely. The distortion may equally sit in the likelihood, in the loss function, or in the up-\ndating rule. The point is only that in these models the object being distorted is a probability or an expectation.\n   2\n     The two are related but not identical. The planning fallacy concerns forecasts of completion time for one\u2019s own\nprojects, whereas unrealistic optimism concerns absolute or comparative estimates of risk. Neither is modeled here.\n   3\n     In such models optimism is typically a parameter of a subjective distribution, for instance a shifted mean or a\nreweighted set of states, and the object of study is the decision that results.\n\n\n\n\n                                                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-09-20T13:18:52Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       195683 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20260920131852-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       195683 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

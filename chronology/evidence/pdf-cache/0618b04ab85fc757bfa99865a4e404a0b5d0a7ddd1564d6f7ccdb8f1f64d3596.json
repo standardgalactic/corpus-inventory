@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0618b04ab85fc757bfa99865a4e404a0b5d0a7ddd1564d6f7ccdb8f1f64d3596",
+  "size_bytes": 105974,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-16T11:50:47-03",
+  "modification_date": "2026-08-16T11:50:47-03",
+  "raw_creation_date": "D:20260816115047-03'00'",
+  "raw_modification_date": "D:20260816115047-03'00'",
+  "pages": "7",
+  "first_page_text": "    Recency as Salience: Observable Distance as a Proxy for\n                      Relational Distance\n                                              Flyxion\n                                       Independent Researcher\n\n                                              August 2026\n\n\n                                                 Abstract\n         Recency and salience are routinely treated as the same axis, yet they differ in kind. Recency\n     is observable: a system can determine, at negligible cost, that one event occurred after another.\n     Salience is relational: determining whether one thing matters more than another to the present\n     state requires some model of dependency, similarity, or purpose that connects them. Because\n     the relational quantity is expensive and the observable quantity is nearly free, recency becomes\n     an attractive proxy for salience wherever such a model is unavailable or too costly to compute.\n     This substitution is not a design flaw; across shell histories, autocomplete, caches, and ordinary\n     conversation, temporal locality is often genuine, and the proxy is close to free. The substitution\n     becomes a pathology only under a further, distinct move: not the use of recency as a proxy,\n     but the delegation of visibility itself to that proxy, so that an object\u2019s practical existence to a\n     community of users comes to depend on how recently it or something attached to it occurred.\n     The essay develops a formal skeleton distinguishing temporal distance from relational distance,\n     argues that retrieval failure under such a delegation can masquerade as absence even when\n     nothing has been deleted, and closes by arguing that the deeper error is not the choice of recency\n     in particular but the general willingness to let any cheap proxy harden into salience\u2019s ontology.\n\n\n1 Two Kinds of Distance\nA system can always answer the question of which of two events happened more recently. This\nrequires nothing beyond a clock and a comparison operator, and the answer does not depend on\nany model of what either event means. A system cannot, in general, answer the question of which\nof two things matters more to the present state without some model of how they relate to it \u2013 a\ndependency graph, a similarity metric, a causal history, a notion of purpose. The first question\nconcerns an observable property of events: their position on a timeline. The second concerns a\nrelational property between things: how each one constrains or is constrained by the others.\n    Recency is cheap because it is observable. Salience is expensive because it is relational. Wher-\never a system needs to rank, retain, or surface information and cannot afford to compute the rela-\ntional quantity directly, it has an obvious, nearly free substitute available: rank by the observable\nquantity instead. This essay is about what happens when that substitution is made, used well, and\neventually delegated authority it was never suited to hold.\n\n\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-16T11:50:47-03\nModDate:         2026-08-16T11:50:47-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       105974 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260816115047-03'00'\nModDate:         D:20260816115047-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       105974 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

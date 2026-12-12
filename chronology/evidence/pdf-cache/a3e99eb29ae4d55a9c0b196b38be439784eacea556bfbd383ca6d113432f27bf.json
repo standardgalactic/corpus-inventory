@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a3e99eb29ae4d55a9c0b196b38be439784eacea556bfbd383ca6d113432f27bf",
+  "size_bytes": 27702,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-16T18:30:44-03",
+  "modification_date": "2026-10-16T18:30:44-03",
+  "raw_creation_date": "D:20261016183044-03'00'",
+  "raw_modification_date": "D:20261016183044-03'00'",
+  "pages": "5",
+  "first_page_text": "                        Publishing an Untested Design:\n    A Debate over Two Essays on Corpus Recombination and Obligated Composition\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                            October 2026\n\n\n                                                Abstract\n       Two recent essays describe a system for drawing sources from a large corpus, proposing\n       an argument from them, and developing the argument under recorded obligations. The\n       first counts the combinations the corpus contains and specifies the generator that samples\n       them. The second specifies the surrounding pipeline of classification, retrieval, role-based\n       prompting and obligated composition. Neither reports a measured result, and the code\n       both describe has not been exercised against a real model in the environment where it was\n       written. This essay sets out the case for publishing them now and the case for holding\n       them until some evidence exists, lets each position answer the other, and then identifies\n       the conditions under which each would carry. It concludes that the decision turns less\n       on whether the essays are premature than on whether their status statements are strong\n       enough to prevent a reader from mistaking a design for a result, and it lists what would\n       have to change for publication to be defensible. The essay takes no position on the merits\n       of the underlying system.\n\n\n1     The Documents and the Question\nThe first essay observes that a corpus of several hundred works contains tens of millions of\nunordered pairs and triples, specifies a short program that samples them, works through one\ndrawn pairing, and argues that the large count measures the corpus\u2019s capacity for juxtaposi-\ntion and not its capacity to yield essays. It carries two appendices, one specifying the program\nand one reproducing its source. The second essay specifies the pipeline around that program:\nfour organizations of the corpus, retrieval of evidence, successive role prompts to one local\nmodel, a coordinating decision on readiness, and composition accepted by a ledger of obli-\ngations and not by a score. It also records defects in earlier code from which the design was\nrecovered. A third document, an earlier version of the second essay, has been superseded by\nit, and the question of publication does not concern that document.\n   The question is whether to place the two essays in the public repository now, in the author\u2019s\nusual manner of publishing work as it is produced, or to hold them until the system has been\nrun on a small sample and its first outputs have been read. The debate below is conducted by\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-16T18:30:44-03\nModDate:         2026-10-16T18:30:44-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27702 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261016183044-03'00'\nModDate:         D:20261016183044-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27702 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

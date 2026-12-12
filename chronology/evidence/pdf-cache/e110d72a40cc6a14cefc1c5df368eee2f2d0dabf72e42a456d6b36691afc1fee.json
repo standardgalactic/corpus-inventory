@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e110d72a40cc6a14cefc1c5df368eee2f2d0dabf72e42a456d6b36691afc1fee",
+  "size_bytes": 19633,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.05.08:0020",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-05-08T00:20:50Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250508002050-00'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": " Loss Choke-                                                                                  Genetic\n    points                                                                                  Algorithms\n    Loss as                                                                                Coevolutionary\nSelective Filter                                                                             Dynamics\n\n\n         Environmental Selection                                            Dynamic Landscapes\n\n\n\n\n                                                 EcoML\n                                   Evolutionary Pressures as Regularizers\n\n\n\n\n             Emergent Sparsity                                                Self-Regulation\n\n   Symbolic                                                                                  Recursive\n  Regression                                                                                  Systems\n   Structural                                                                              Self-Regulating\n Compression          EcoML as a Synthesis of Evolutionary Theories: EcoML                    Cognition\n                     integrates prior frameworks\u2014loss functions as chokepoints,\n                       genetic algorithms with coevolution, symbolic regression\n                        for compression, and recursive cognitive systems\u2014into\n                       a bio-inspired machine learning paradigm. Evolutionary\n                       pressures (resource competition, environmental change,\n                    predator-prey dynamics) act as implicit regularizers, fostering\n                      emergent sparsity, robustness, and self-regulation, aligning\n                      with the ethos that intelligence is grown under constraint.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.05.08:0020\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-05-08T00:20:50Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       539.22 x 401.52 pts\nPage rot:        0\nFile size:       19633 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.05.08:0020\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250508002050-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       539.22 x 401.52 pts\nPage rot:        0\nFile size:       19633 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

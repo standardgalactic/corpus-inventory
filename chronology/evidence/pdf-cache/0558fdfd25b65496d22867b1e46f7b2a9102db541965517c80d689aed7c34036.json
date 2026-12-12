@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0558fdfd25b65496d22867b1e46f7b2a9102db541965517c80d689aed7c34036",
+  "size_bytes": 301744,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-10-04T18:47:26-03",
+  "modification_date": "2026-10-04T18:47:26-03",
+  "raw_creation_date": "D:20261004184726-03'00'",
+  "raw_modification_date": "D:20261004184726-03'00'",
+  "pages": "11",
+  "first_page_text": "                             Where the Averaging Goes\n          Endpoint Regression, Local Velocity Fields, and the Last Euler Step\n\n                                           Flyxion\n                                    Independent Researcher\n\n                                          October 2026\n\n\n                                             Abstract\n\n     A common summary of why generative models help with multimodal targets is that\n     regression averages and generation does not. This summary is half right, and the wrong\n     half causes errors. A squared-error regressor outputs a conditional mean, and when the\n     target is bimodal the mean can lie where no data exist. A flow-matching model is also\n     trained by squared-error regression, and its velocity field is also a conditional mean. The\n     difference is the object being averaged and the information the average is conditioned on.\n     This essay works out the difference exactly in a two-component Gaussian mixture, where\n     every quantity has a closed form. It shows that a one-step flow reproduces the regression\n     mean exactly, that the exact field defers and localizes the averaging rather than abolishing\n     it, that the interval over which the two modes become distinguishable has a simple analytic\n     location, and that the numerical integrator reintroduces endpoint averaging at a scale set\n     by the final step size relative to the within-mode spread. A simulation with 2 \u00d7 105 samples\n     agrees with each statement to within Monte Carlo error. The conclusions are stated for the\n     exact field in one dimension. What they imply for learned networks and for any particular\n     system is limited, and the limits are listed.\n\n\n1    Two averages\nConsider a decision problem with two good answers. A scene contains two doorways, and the\nuseful anchor for exploration is the center of either one. A regressor trained with squared\nerror on examples that split evenly between the doorways converges to the average of the two\nanswers, which is the wall between them. The point is familiar, and it is the stated motivation\nfor a large family of generative approaches to decision making: replace the regressor with a\nmodel that samples, and the average is no longer taken.\n    That last clause is where the summary needs care. A flow-matching model is trained by\nminimizing a squared error as well. Its target is the displacement x1 \u2212 x0 between a noise\nsample and a data sample, and the minimizer is a conditional expectation of that displacement\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-10-04T18:47:26-03\nModDate:         2026-10-04T18:47:26-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       301744 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261004184726-03'00'\nModDate:         D:20261004184726-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       301744 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

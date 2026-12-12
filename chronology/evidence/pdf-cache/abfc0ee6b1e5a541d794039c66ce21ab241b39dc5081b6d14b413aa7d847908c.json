@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "abfc0ee6b1e5a541d794039c66ce21ab241b39dc5081b6d14b413aa7d847908c",
+  "size_bytes": 7738714,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The Infinite Alphabet: And the Laws of Knowledge",
+  "author": "C\u00e9sar A. Hidalgo",
+  "subject": null,
+  "creator": "calibre 7.4.0",
+  "producer": "calibre 7.4.0",
+  "creation_date": "2025-12-10T22:16:05Z",
+  "modification_date": "2025-12-10T22:16:05Z",
+  "raw_creation_date": "D:20251210221605+00'00'",
+  "raw_modification_date": "D:20251210221605+00'00'",
+  "pages": "248",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Infinite Alphabet: And the Laws of Knowledge\nKeywords:        Philosophy, Language, Science, Philosophy & Social Aspects, General, Business & Economics, Knowledge Capital, Language Arts & Disciplines, Library & Information Science, Economics, Theory\nAuthor:          C\u00e9sar A. Hidalgo\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    2025-12-10T22:16:05Z\nModDate:         2025-12-10T22:16:05Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           248\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       7738714 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Infinite Alphabet: And the Laws of Knowledge\nKeywords:        Philosophy, Language, Science, Philosophy & Social Aspects, General, Business & Economics, Knowledge Capital, Language Arts & Disciplines, Library & Information Science, Economics, Theory\nAuthor:          C\u00e9sar A. Hidalgo\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    D:20251210221605+00'00'\nModDate:         D:20251210221605+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           248\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       7738714 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6e90cc85f4ee79f9887f3dce2f61eecd4792015a8061dcf5681035203787cf79",
+  "size_bytes": 121335,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-05-11T17:01:08Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260511170108-00'00'",
+  "raw_modification_date": null,
+  "pages": "35",
+  "first_page_text": "            The Persistence of Structure\n             From Shape Space to Recursive Persistence:\n         Julian Barbour, Entaxy, and the RSVP Framework\n\n\n\n                               Flyxion\n                       Independent Researcher\n                             May 11, 2026\n\n\n                               Abstract\n\nJulian Barbour\u2019s relational cosmology, developed most fully in The\nJanus Point, represents a profound ontological inversion: time, scale,\nand reference frames dissolve into evolving relational configurations,\nleaving complexity growth as the universe\u2019s dominant arrow. Yet Bar-\nbour\u2019s framework remains transitional. Its dynamical grammar is still\ninherited from Newtonian mechanics, complexity is tracked but not\nexplained operationally, and the Janus Point functions as a hidden\nglobal anchor despite the theory\u2019s Machian intentions. This essay ar-\ngues that the Relativistic Scalar-Vector Plenum (RSVP) extends Bar-\nbour\u2019s relational reduction into a fully recursive consistency frame-\nwork. In the RSVP picture, the physically meaningful quantity is not\nentropy, complexity, or entaxy, but recursively maintainable coherence:\nonly configurations that preserve admissibility across scales persist\nlong enough to constitute stable structure. Barbour\u2019s Janus Point be-\ncomes a local admissibility extremum rather than a universal origin;\nhis shape space becomes a special case of a constraint-selective pro-\njection manifold; and his records are reinterpreted as active opera-\ntional constraints required for future inferential continuity. The essay\nconcludes by extending the framework toward cognition, where the\nsame recursive admissibility operators that govern cosmological per-\nsistence reappear as the structural conditions for memory, measure-\nment, and predictive continuity.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-05-11T17:01:08Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           35\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       121335 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260511170108-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           35\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       121335 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

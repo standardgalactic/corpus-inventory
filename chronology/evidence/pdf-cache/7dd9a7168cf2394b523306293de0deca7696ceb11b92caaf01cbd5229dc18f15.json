@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7dd9a7168cf2394b523306293de0deca7696ceb11b92caaf01cbd5229dc18f15",
+  "size_bytes": 142075,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-24T22:27:05-03",
+  "modification_date": "2026-08-24T22:27:05-03",
+  "raw_creation_date": "D:20260824222705-03'00'",
+  "raw_modification_date": "D:20260824222705-03'00'",
+  "pages": "16",
+  "first_page_text": "                      The Verification Boundary\nFluency, Expertise, and the Endogenous Construction of Epistemic Reliability\n\n\n                                         Flyxion\n                                  Independent Researcher\n\n                                             2026\n\n\n                                           Abstract\n\n       A synchronic theory of epistemic risk asks whether a user\u2019s present knowledge\n   is sufficient to evaluate a claim. A diachronic theory asks whether the knowledge\n   performing that evaluation was itself acquired through processes sufficiently inde-\n   pendent of the claims now being evaluated. This essay argues that language models\n   make the second question unavoidable. Language models weaken the coupling be-\n   tween the appearance of epistemic competence and the possession of epistemically\n   warranted belief, not because fluency and truth are independent, but because the\n   coupling between them is insufficiently reliable for a user to treat surface signals as ev-\n   idence in the way such signals function when produced by a competent, accountable\n   human interlocutor. This produces a verification boundary: a region immediately\n   beyond a user\u2019s competence in which an answer remains plausible while indepen-\n   dent verification becomes difficult, so that vulnerability to unwarranted acceptance\n   is non-monotonic in knowledge, greatest not at the extremes of ignorance or exper-\n   tise but somewhere between them. The boundary is not only dangerous but opaque,\n   since a user\u2019s estimate of their own competence is produced by the same constraint\n   system whose reliability is in question. Worse, the boundary is not fixed: because a\n   user\u2019s future constraint system can itself be constructed through AI-assisted learning,\n   an early plausible error can cease to function as a claim awaiting verification and be-\n   come part of the machinery by which later claims are verified, a diachronic failure\n   mode in which verification failure compounds rather than remaining a single, cor-\n   rectable mistake. Part II develops a formal sketch of these claims, separating actual\n   from estimated competence, and constraint quantity from constraint fidelity, to show\n   how a user can simultaneously know more, track their domain less faithfully, and\n   grow more confident in their own judgment.\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-24T22:27:05-03\nModDate:         2026-08-24T22:27:05-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       142075 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260824222705-03'00'\nModDate:         D:20260824222705-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       142075 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

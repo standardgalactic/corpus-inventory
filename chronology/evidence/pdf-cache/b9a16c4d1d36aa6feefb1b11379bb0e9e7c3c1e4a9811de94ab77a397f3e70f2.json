@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b9a16c4d1d36aa6feefb1b11379bb0e9e7c3c1e4a9811de94ab77a397f3e70f2",
+  "size_bytes": 393127,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-29T00:18:20-03",
+  "modification_date": "2026-10-29T00:18:20-03",
+  "raw_creation_date": "D:20261029001820-03'00'",
+  "raw_modification_date": "D:20261029001820-03'00'",
+  "pages": "32",
+  "first_page_text": "                             Beyond the Token Budget:\n    Formal Reasoning, Representation, and the Economics of Computational Scale\n\n\n                                              Flyxion\n                                       Independent Researcher\n\n\n                                           October 2026\n\n\n                                              Abstract\n\n     Capability does not close the resource problem in computational research, because each\n     working method suggests a larger application and the supply of worthwhile applications\n     grows faster than the means of executing them. This essay treats the token budget as a\n     design constraint rather than a temporary inconvenience and asks what kind of research\n     system remains useful under it. Four claims are developed. First, formal writing is a form of\n     computation performed in advance, valuable to the extent that it proves, prunes, or rules\n     out, and not merely because it names. Second, a compressed representation should be\n     judged by the distinctions it keeps available to a particular consumer, a point supported by\n     recent evidence that numerical reconstruction error and downstream usefulness can diverge\n     sharply. Third, correction should be delivered in a form the learner can absorb, a point\n     supported by a cross-paradigm distillation study in which a stronger teacher degraded the\n     student when its predictions were imposed directly, and improved it when the student\u2019s\n     own predictions mediated the transfer. Fourth, retained experience has to be usable as well\n     as stored, a point supported by a study of agents that pair an external memory of strategy\n     cards with a continually trained adapter, and which suggests a progression from interpreted\n     guidance to checked, executable procedures. A supporting technical observation is that the\n     treatment of absent information differs systematically between programming languages,\n     data libraries, and symbolic systems, and that these conventions supply a precise vocabu-\n     lary for the way a model fills a state for which no attested form exists. The essay closes\n     with an accounting of reuse and a set of measurable quantities for resource-constrained\n     research systems, together with worked symbolic examples and an explicit statement of\n     what the cited evidence does and does not establish.\n\n\n\n1   Demand That Grows With Capability\n\nThe difficulty with computational research is usually described as a shortage of capability.\nA model cannot reason well enough, a machine cannot run a sufficiently large network, or\na software environment lacks the tools a task requires. Yet a second difficulty appears as\nsoon as these capabilities become useful: the supply of worthwhile applications grows faster\nthan the resources available to execute them. A working method immediately suggests a\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-29T00:18:20-03\nModDate:         2026-10-29T00:18:20-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           32\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       393127 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261029001820-03'00'\nModDate:         D:20261029001820-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           32\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       393127 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

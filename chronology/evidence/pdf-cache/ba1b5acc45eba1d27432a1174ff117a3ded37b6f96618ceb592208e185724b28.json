@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ba1b5acc45eba1d27432a1174ff117a3ded37b6f96618ceb592208e185724b28",
+  "size_bytes": 135699,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-26T20:52:15-03",
+  "modification_date": "2026-08-26T20:52:15-03",
+  "raw_creation_date": "D:20260826205215-03'00'",
+  "raw_modification_date": "D:20260826205215-03'00'",
+  "pages": "19",
+  "first_page_text": "                      Silence and Reorientation:\nNon-Destructive Control in the Custodian Architecture\n\n                                         Flyxion\n\n\n                                         Abstract\n\n     Intelligent systems require more than the capacity to process information and prop-\n\n  agate conclusions. They require lawful states in which information is retrieved, pre-\n\n  served, and processed without being converted into reinforcement, output, or commit-\n\n  ment. This paper argues that two complementary operations are necessary and suf-\n\n  ficient to achieve context-preserving information control in systems designed to avoid\n\n  both unbounded propagation and destructive erasure.\n\n     The first operation, SILENCE, allows a system to preserve evidence of histori-\n\n  cal events without advancing those events into momentum. The second operation,\n\n  REORIENT, allows a system to preserve the internal structure of retrieved information\n\n  while transforming its contextual consequences and downstream relevance. Together,\n\n  these operations implement what we call non-destructive propagation control: the abil-\n\n  ity to maintain a complete, legible history while preventing that history from having\n\n  compulsory force over decisions and actions in the present.\n\n     We motivate this framework through a biological complement discovered in re-\n\n  cent neuroscience, in which cerebellar populations reorient low-dimensional premotor\n\n  primitives between behavioral contexts without destroying their internal geometry.\n\n  We then argue that an analogous reorientation operation is necessary for systems that\n\n  must learn from diverse contexts without collapsing all learning into a unified, context-\n\n  independent representation.\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-26T20:52:15-03\nModDate:         2026-08-26T20:52:15-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       135699 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260826205215-03'00'\nModDate:         D:20260826205215-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       135699 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

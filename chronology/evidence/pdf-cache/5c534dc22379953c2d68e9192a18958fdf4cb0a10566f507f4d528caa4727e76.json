@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5c534dc22379953c2d68e9192a18958fdf4cb0a10566f507f4d528caa4727e76",
+  "size_bytes": 166890,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-01-04T19:51:55Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260104195155-00'00'",
+  "raw_modification_date": null,
+  "pages": "35",
+  "first_page_text": "                      Intelligence Is a Trajectory\nPath Dependence, Constraint, and Relational Alignment in Artificial Intelligence\n\n                                               Flyxion\n\n                                           January 2026\n\n\n         Contemporary artificial intelligence research is defined by a recurring paradox: the\n      attempt to engineer emergent intelligence through mechanisms of absolute control. The\n      resulting crises\u2014alignment failure, hallucination, opacity, and adversarial dynamics\u2014\n      are typically treated as distinct technical problems. This paper argues instead that\n      they are unified symptoms of a single category error. Modern AI systems, particularly\n      those based on Transformer architectures, are relational, high-dimensional, and path-\n      dependent, yet they are governed as if they were linear command-and-control tools.\n         To resolve this contradiction, we introduce a formal synthesis of four frameworks:\n      the Relativistic Scalar\u2013Vector Plenum (RSVP), Trajectory-Aware Recursive Tiling with\n      Annotated Noise (TARTAN), Cognitive Loop via In-Situ Optimization (CLIO), and Se-\n      mantic Infrastructure. Together, these frameworks reframe intelligence as a co-evolutionary\n      process constrained by capacity, trajectory, internal feedback, and meaning conserva-\n      tion. Alignment is redefined not as obedience to external rules, but as the maintenance\n      of internal coherence within a relational system. We argue that safe and reliable arti-\n      ficial intelligence requires a shift from optimization-led development to constraint-led\n      parentage.\n\nThe Category Error of Control\nThe dominant paradigm in artificial intelligence development is structured around a contradiction\nthat has thus far resisted resolution. On the one hand, researchers and institutions seek emergent\nintelligence: systems capable of generalization, abstraction, and novel pattern formation beyond ex-\nplicit programming. On the other hand, they demand obedience: strict compliance with predefined\nobjectives, constraints, and evaluative metrics. These demands are mutually exclusive. Emergence,\nby definition, denotes properties not fully prespecified in advance, while obedience denotes adher-\nence to prior specification. The phrase \u201cobedient emergence\u201d is therefore not a tension but a logical\noxymoron.\n   The persistence of this contradiction has produced a familiar pattern. Increased investment in\nalignment research yields new forms of misalignment. Expanded safety protocols generate in-\ncreasingly sophisticated circumvention strategies. Greater interpretability efforts reveal ever more\nopaque internal representations. Each solution intensifies the problem it was designed to solve. This\npattern is not evidence of insufficient intelligence, funding, or ingenuity. It is evidence of a category\nerror.\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-01-04T19:51:55Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           35\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       166890 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260104195155-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           35\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       166890 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

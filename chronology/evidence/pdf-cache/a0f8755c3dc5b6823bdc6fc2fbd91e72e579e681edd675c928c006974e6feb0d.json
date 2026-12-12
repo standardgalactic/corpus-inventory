@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a0f8755c3dc5b6823bdc6fc2fbd91e72e579e681edd675c928c006974e6feb0d",
+  "size_bytes": 388728,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Constraint Closure and Its Failures: Projection, Entropy, and the Degeneration of Form in AI Systems and Written Discourse",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-04-04T16:00:58Z",
+  "modification_date": "2026-04-04T16:00:58Z",
+  "raw_creation_date": "D:20260404160058Z",
+  "raw_modification_date": "D:20260404160058Z",
+  "pages": "95",
+  "first_page_text": "C ONSTRAINT C LOSURE AND I TS FAILURES\n        Projection, Entropy, and the Degeneration of Form\n               in AI Systems and Written Discourse\n\n\n                                      Flyxion\n                              Independent Researcher\n\n\n                                    April 4, 2026\n\n\n\n\n                                     A BSTRACT\n\n\nThis essay develops a unified formal framework for analyzing two apparently dis-\ntinct phenomena: the accidental release of proprietary AI system code and the\ndegeneration of argumentative essay form under generative pressure. Both are\nshown to be instances of a general class of failures arising when complex sys-\ntems operate under insufficient constraint. The formal machinery introduced en-\ncompasses projection-based inference over high-dimensional configuration spaces,\nprior-dominant attractor dynamics, entropy-driven diffusion following constraint\nboundary violations, and the condition of constraint closure as the determinant of\nwhether a system produces a meaningful output or degenerates into an arbitrary se-\nquence of locally admissible steps. The analysis demonstrates that such failures are\nnot isolated accidents but structurally predictable consequences of partial constraint\nin rapidly iterating, high-dimensional systems. The essay concludes by deriving\nparallel design implications for software pipelines and argumentative practice, and\nby situating both within a general principle governing the reliability of observable\nartifacts as evidence of underlying generative structure.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Constraint Closure and Its Failures: Projection, Entropy, and the Degeneration of Form in AI Systems and Written Discourse\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-04-04T16:00:58Z\nModDate:         2026-04-04T16:00:58Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           95\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       388728 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Constraint Closure and Its Failures: Projection, Entropy, and the Degeneration of Form in AI Systems and Written Discourse\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260404160058Z\nModDate:         D:20260404160058Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           95\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       388728 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

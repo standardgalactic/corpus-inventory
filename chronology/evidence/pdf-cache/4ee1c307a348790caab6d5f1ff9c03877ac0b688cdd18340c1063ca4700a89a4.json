@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4ee1c307a348790caab6d5f1ff9c03877ac0b688cdd18340c1063ca4700a89a4",
+  "size_bytes": 6464480,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "QUANTUM COMPUTING: From Linear Algebra to Physical Realizations",
+  "author": "Mikio Nakahara and Tetsuo Ohmi",
+  "subject": null,
+  "creator": "Adobe InDesign CS3 (5.0.2)",
+  "producer": "Adobe PDF Library 8.0",
+  "creation_date": "2008-02-05T12:24:47-05",
+  "modification_date": "2008-04-28T03:11:12-04",
+  "raw_creation_date": "D:20080205122447-05'00'",
+  "raw_modification_date": "D:20080428031112-04'00'",
+  "pages": "438",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           QUANTUM COMPUTING: From Linear Algebra to Physical Realizations\nAuthor:          Mikio Nakahara and Tetsuo Ohmi\nCreator:         Adobe InDesign CS3 (5.0.2)\nProducer:        Adobe PDF Library 8.0\nCreationDate:    2008-02-05T12:24:47-05\nModDate:         2008-04-28T03:11:12-04\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            AcroForm\nJavaScript:      no\nPages:           438\nEncrypted:       no\nPage size:       396 x 640.8 pts\nPage rot:        0\nFile size:       6464480 bytes\nOptimized:       yes\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           QUANTUM COMPUTING: From Linear Algebra to Physical Realizations\nAuthor:          Mikio Nakahara and Tetsuo Ohmi\nCreator:         Adobe InDesign CS3 (5.0.2)\nProducer:        Adobe PDF Library 8.0\nCreationDate:    D:20080205122447-05'00'\nModDate:         D:20080428031112-04'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            AcroForm\nJavaScript:      no\nPages:           438\nEncrypted:       no\nPage size:       396 x 640.8 pts\nPage rot:        0\nFile size:       6464480 bytes\nOptimized:       yes\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

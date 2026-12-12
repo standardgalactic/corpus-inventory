@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "078fecaae240062627e9d85a9124081c218662b4b82c437252250bc3ec221606",
+  "size_bytes": 222225,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-19T17:03:31-03",
+  "modification_date": "2026-09-19T17:03:31-03",
+  "raw_creation_date": "D:20260919170331-03'00'",
+  "raw_modification_date": "D:20260919170331-03'00'",
+  "pages": "18",
+  "first_page_text": "                                 The Unchosen Adjacency\n                                               Flyxion\n                                        Independent Researcher\n\n                                             September 2026\n\n\n                                                 Abstract\n         Social platforms can package user actions into bundles whose meaning the user does not\n     control. An advertisement is placed beside, over, or immediately after content the user did not\n     sponsor, and a block removes perception along with participation. This essay states the structure\n     exactly: an action has an intended set of signed relational changes and an effect set, and the\n     mismatch has two parts, surplus (what the action does beyond the intention) and deficit (what\n     the intention required and the action does not do). Mismatch matters when observers attribute\n     it to the user or link it with the user\u2019s content, or the user loses something they value, is made\n     to bear a relation they reject, or fails to obtain a change they rate highly. An action is defective\n     when a cleaner action is technically feasible and not offered. Applied to blocking, advertising\n     adjacency, continued participation, and recommendation on one large platform, with another as\n     comparator, the test returns provisional verdicts and excludes one case. A constructive section\n     separates participation from perception, and a hypothesis about withdrawal is stated with the\n     evidence that would test it.\n\n\n1   Introduction\nTwo ordinary events on a large social platform look unrelated. In the first, a user publishes a post\nor Reel, and advertisements the user did not select can be placed among the user\u2019s posts, over the\nReel, or immediately after it, where, on the controls reviewed, an ordinary user cannot prevent\nthem. In the second, a user blocks another person to stop a stream of hostile comments. The block\nsucceeds, and it also does something the user did not ask for: it removes the other person\u2019s ability\nto see anything the user does, including the conduct the user meant to keep visible. Intermediate\ncontrols exist, and Section 3 examines what they do and do not separate.\n    The first event adds a relation the user did not choose. The second removes a relation the user\nmeant to keep. Both are cases of overreach: a single action, offered through a coarse interface,\nchanges several relations at once, and the user is left with the combination. A third failure runs\nthe other way, underrealization: an action may fail to make a change the user did intend, as when\na restriction is imposed without the explanation or end date that correction requires. The essay\nstates this structure exactly, examines it on one large platform with another as comparator, and\nargues that a good deal of what users experience as platform overreach follows from it.\n    The thesis is that platforms govern partly by deciding which relations can be changed separately.\nTheir power lies not only in permitting or forbidding actions but in packaging actions into bundles\nwhose meaning the user does not control. A user may want to speak without advertising, exclude\nsomeone from a conversation without excluding them from view, or take part in a network without\nlending it approval. Where the interface offers no action that does exactly this, the interface decides\nwhat the user\u2019s act means.\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-19T17:03:31-03\nModDate:         2026-09-19T17:03:31-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       222225 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260919170331-03'00'\nModDate:         D:20260919170331-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       222225 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "15693ac42c091a4839230e52c0d2d8198c9b9d4660990b76f5171565addec69c",
+  "size_bytes": 196500,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "A Self-Directed Curriculum as Two Networks",
+  "author": null,
+  "subject": null,
+  "creator": "Chromium",
+  "producer": "Skia/PDF m153",
+  "creation_date": "2026-10-28T09:22:14Z",
+  "modification_date": "2026-10-28T09:22:14Z",
+  "raw_creation_date": "D:20261028092214+00'00'",
+  "raw_modification_date": "D:20261028092214+00'00'",
+  "pages": "10",
+  "first_page_text": "A Self-Directed Curriculum as Two Networks\n\n\n\n\n  A Self-Directed Curriculum as Two Networks\n  Discipline and Theme in a 565-Entry Learning Inventory\n\n    Oct 28, 2026          \u00b7 \u200b@Nate Guimond\n\n\n  Abstract\n  This report describes the reconstruction and analysis of a 565-entry record of formal and\n  self-directed learning spanning a university transcript (2000 to 2005), an edX course\n  dashboard, and a handwritten lecture notebook kept from January 2016 to mid 2017. The\n  record was classified twice: once by discipline, with every assignment kept traceable to\n  the original label and to a stated reason for any change, and once by theme, using an\n  explicitly interpretive keyword scheme that is kept separate from the evidence-based\n  discipline labels. The revised taxonomy has sixteen disciplines, including Psychology and\n  Cognitive Science as a discipline in its own right rather than a sub-case of biology.\n  Secondary disciplines were assigned only where a title itself names a second domain,\n  which reduced them from 108 to 86 among the original 481 entries. The resulting discipline\n  network has 38 links and the thematic network has 54 links over 14 themes. The principal\n  finding is structural: the formal degree and the notebook occupy largely different regions\n  of the discipline map, and the strongest conceptual connections run through\n  computation, information and the sciences of mind rather than through any single field.\n  The main limits are that classification rests on titles rather than syllabi, that the notebook\n  records sittings rather than assessed learning, and that thematic links are partly a\n  function of the vocabulary used to detect them.\n\n\n  Introduction\n  A record of self-directed learning poses a problem that a conventional transcript does\n  not. A transcript arrives already sorted into departments, course codes and credit hours,\n  so its disciplinary structure is a property of the institution. A notebook of lecture series,\n  language courses and audiobooks, or a dashboard of online courses, has no such\n  structure, and any map drawn from it is the product of choices made by whoever\n  classifies it. The purpose of this project was to make those choices explicit, reversible and\n  open to inspection, so that a map of the record can be argued with rather than merely\n  accepted.\n\n\n\n\n                                                                                          Page 1 of 10\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           A Self-Directed Curriculum as Two Networks\nCreator:         Chromium\nProducer:        Skia/PDF m153\nCreationDate:    2026-10-28T09:22:14Z\nModDate:         2026-10-28T09:22:14Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       196500 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           A Self-Directed Curriculum as Two Networks\nCreator:         Chromium\nProducer:        Skia/PDF m153\nCreationDate:    D:20261028092214+00'00'\nModDate:         D:20261028092214+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       196500 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a0d78591c9d7cd83d618ccba6c15245ca883bd67d0725aebb99d0c7501d5a62c",
+  "size_bytes": 21222,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-11-10T19:58:13-04",
+  "modification_date": "2025-11-10T19:58:13-04",
+  "raw_creation_date": "D:20251110195813-04'00'",
+  "raw_modification_date": "D:20251110195813-04'00'",
+  "pages": "1",
+  "first_page_text": "    A Multi-Modal RAG Memory System: Personas, Routing, and\n                      Curatorial Control\n                                           Auto-generated\n\n                                         November 10, 2025\n\n\n                                               Abstract\n        We present a practical architecture for a Retrieval-Augmented-Generation (RAG) memory\n     system composed of five personas: Archivist, Formalist, Synthesist, Strategist, and Curator.\n     Each persona optimizes a distinct objective and is coordinated by a curator that routes memories\n     and enforces lifecycle policies.\n\n\n1   Introduction\n\n2   Personas and Objectives\n\n3   Schema and Implementation\n\n4   Benchmarks and Failure Modes\n\n5   Discussion and Future Work\n\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-11-10T19:58:13-04\nModDate:         2025-11-10T19:58:13-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       21222 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251110195813-04'00'\nModDate:         D:20251110195813-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       21222 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

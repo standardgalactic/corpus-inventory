@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b9c3ddcc40db131c10a65c0b9a11d864cfb8feb8c918f2e0d92ebb01e6a59568",
+  "size_bytes": 83648,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-03T09:06:20-03",
+  "modification_date": "2026-09-03T09:06:20-03",
+  "raw_creation_date": "D:20260903090620-03'00'",
+  "raw_modification_date": "D:20260903090620-03'00'",
+  "pages": "4",
+  "first_page_text": "Binding Before Revision: Symbolic Structure and the Admissibility\n               Boundary in Neural Representations\n                                             Flyxion\n                                      Independent Researcher\n\n                                           September 2026\n\n\n                                                Abstract\n        Neural networks frequently develop approximately symbolic internal representations, accord-\n     ing to a recent paper by McCoy, Soulos, Linzen, and Smolensky, which supports the claim not\n     by decoding structure from a network but by replacing a network\u2019s representations with explicit\n     symbolic approximations while preserving most of its behavior. Their method, DISCOVER,\n     models a representation as a linearly transformed tensor product representation and tests the\n     approximation causally, through substitution, intervention, and generalization to unseen bind-\n     ings. This essay summarizes the method and its evidentiary structure, assesses the strength\n     and limits of the argument, and then situates the result within a framework distinguishing op-\n     erations within an admissibility space from operations on that space. The central claim is that\n     DISCOVER\u2019s compositional bindings, however systematic, remain transformations of commit-\n     ments inside a fixed domain of admissibility; they do not by themselves constitute the distinct\n     operation of revising that domain.\n\n\n1   The DISCOVER Method and Its Evidence\nMcCoy et al. propose that a neural representation can often be modeled as a linearly transformed\ntensor product representation (TPR), in which a filler is bound to a role and these bindings are\nsummed and passed through an affine map:\n                                                       !\n                                      ETPR = W     \u2211 fi \u2297 ri + b.\n                                                    i\n\nIn a sentence, for instance, a particular word might serve as filler and its grammatical function\nas role. Their method, DISCOVER (\u201cDISsecting COmpositionality in VEctor Representations\u201d),\nlearns the filler vectors, role vectors, and affine transformation that best approximate a target\nnetwork\u2019s internal activations, and then substitutes the reconstructed vectors back into the net-\nwork in place of the originals. If the untouched decoder continues to produce correct output, the\napproximation is functionally adequate rather than merely correlated with recoverable information.\n    The experiments proceed from synthetic list-manipulation networks, where bidirectional posi-\ntional roles approximate representations well across architectures including multilayer perceptrons,\nrecurrent networks, bottleneck Transformers, and ordinary Transformers, to seven large language\nmodels: Gemma-3-27B, GPT-2-XL, GPT-OSS-20B, Pythia-12B, Qwen3-14B, OLMo-2-13B, and\nLlama-3.1-8B. The most extensive case study examines GPT-OSS across arithmetic, syllogistic\nlogic, Python execution, passivization, tense reinflection, and question formation. Replacing inter-\nnal representations with DISCOVER approximations produces an average performance gap of only\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-03T09:06:20-03\nModDate:         2026-09-03T09:06:20-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       83648 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260903090620-03'00'\nModDate:         D:20260903090620-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           4\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       83648 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

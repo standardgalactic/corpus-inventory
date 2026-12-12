@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b314a5bc09c031e6fca995580d3649c155a2512d2e61c51d0c874064b1bc25df",
+  "size_bytes": 163769,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-10T15:54:35-03",
+  "modification_date": "2026-10-10T15:54:35-03",
+  "raw_creation_date": "D:20261010155435-03'00'",
+  "raw_modification_date": "D:20261010155435-03'00'",
+  "pages": "14",
+  "first_page_text": "       Bounded Exposure and the Carrying of Open Claims:\n      Trust, Suspicion, and the Allocation of Attention Under\n                            Uncertainty\n\n                                                Flyxion\n                                        Independent Researcher\n\n                                            October 2026\n\n\n                                               Abstract\n      Trust, suspicion, and a large part of ordinary mental life share a structure: an agent with\n      finite attention must carry many claims whose truth or outcome is not yet settled, and\n      must decide how much weight to place on each. This essay develops a stylized model of\n      that structure. Trust is formalized as a policy of acting on unverified claims within a\n      bound on exposure. Under that policy, independence among claims yields a concentration\n      guarantee on total loss, while correlation among claims caps the benefit of diversification at\n      the reciprocal of the correlation. Suspicion is rational when appearances underdetermine\n      causes, and becomes a failure mode in three distinguishable ways: updates scaled to the\n      vividness of evidence instead of its tested reach, an inflated belief in a single shared cause\n      among claims, and the lock-in of attention on one intractable item. A dynamical model\n      of attention share shows a threshold in the amount of concurrent tractable demand below\n      which lock-in is unavoidable and above which it is a recoverable state with a finite basin.\n      Three policies toward others are compared: unconditional trust, as in the Adlerian dialogue\n      literature; bounded exposure; and the strategic cynicism of the Chinese treatise on thick\n      faces and black hearts. A case from a credential market with verification asymmetry\n      illustrates how warrant for claims can be moved from unverifiable lineage to checkable\n      outcomes. The essay then states, as hypotheses with explicit falsifiers, what the model\n      implies for mental health, and sets out what it does not claim. It is a model and not a\n      clinical account, and it offers no guidance for treatment.\n\n\n1    Introduction\n\nThree subjects that are usually treated separately turn out to share a mathematical skeleton.\nThe first is trust, which in the organizational and sociological literatures is defined as a willing-\nness to be vulnerable to another party on the basis of expectations about that party\u2019s conduct\n[?] or as a way of reducing the complexity of a world that cannot be fully verified [?]. The\nsecond is suspicion, including its pathological forms, which is concerned with the question of\nwhen a claim about hidden intent or hidden cause should be believed. The third is the ordinary\nmanagement of attention across a life containing more unresolved matters than any one mind\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-10T15:54:35-03\nModDate:         2026-10-10T15:54:35-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       163769 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261010155435-03'00'\nModDate:         D:20261010155435-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       163769 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

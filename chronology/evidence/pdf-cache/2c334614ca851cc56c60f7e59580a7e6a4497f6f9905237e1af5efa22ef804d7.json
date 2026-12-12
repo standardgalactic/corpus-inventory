@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2c334614ca851cc56c60f7e59580a7e6a4497f6f9905237e1af5efa22ef804d7",
+  "size_bytes": 345618,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-04T09:15:36-03",
+  "modification_date": "2026-10-04T09:15:36-03",
+  "raw_creation_date": "D:20261004091536-03'00'",
+  "raw_modification_date": "D:20261004091536-03'00'",
+  "pages": "16",
+  "first_page_text": "                   Syntactitude and Semantic Trajectories\n\n                                              Flyxion\n                                       Independent Researcher\n\n\n                                           October 2026\n\n\n                                              Abstract\n\n     The word syntactitude appears once in the text of Daniel Dennett\u2019s Elbow Room, on page\n     31 of the 1984 edition, and once in its index. Dennett introduces it as a synonym for a-\n     rationality and reports that Douglas Hofstadter suggested it to him. This essay does three\n     things. It fixes what the passage says and what it does not say, separating the term from\n     the neighbouring notion of a syntactic engine and from the popular gloss that grammar is\n     indifferent to morality. It examines a generated search overview that, given the exact term\n     and the author\u2019s name, substituted the neighbouring notion and denied that Hofstadter\n     coined the word without mentioning that Dennett reports Hofstadter suggested it. And it\n     develops the term\u2019s relevance to a geometric account of meaning in which interpretation\n     is a trajectory through a structured space, conceptual blending reshapes that space, and\n     syntactitude is modelled as the possibility that a mechanical process comes to rest at\n     an interpretation that reasons would not accept. The model is proposed and not tested\n     empirically. Its formal results are modest: tangential capture is possible, a weak corrective\n     intervention can move an unacceptable attractor without removing its inadequacy, and\n     uniform guarantees fail when an observation does not distinguish contexts that require\n     incompatible outcomes.\n\n\n\n1    A word on a page\n\nSome terms survive only in a single sentence of a single book. They are easy to remember\nin outline and easy to lose in detail: the topic, the author, the general atmosphere of the\nargument persist, while the exact word dissolves into a nearby one. Syntactitude is such\na term. A reader who remembers a discussion of grammar\u2019s indifference to meaning, and of\nHofstadter\u2019s connection to it, is remembering something real. The word itself, however, is more\nspecific than that memory suggests, and its specificity is the reason it is worth recovering.\nThe passage is on page 31 of Elbow Room [?], in the chapter titled \u201cMaking Reason Practical.\u201d\nThe relevant sentence reads \u201cour a-rationality, or syntactitude\u201d, followed by an aside that this\nis a term suggested to Dennett by Hofstadter. The index corroborates the occurrence and the\npage reference, though it is not testimony about provenance. In the 1984 pagination the entry\nreads \u201csyntactitude, 31\u201d, adjacent to entries for syntactic engines (28) and syntax (28 to 29).\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-04T09:15:36-03\nModDate:         2026-10-04T09:15:36-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       345618 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261004091536-03'00'\nModDate:         D:20261004091536-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       345618 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

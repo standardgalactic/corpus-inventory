@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2704615837da9ca9300f919a426e7dba2fcaefae5e716c90263c8a2056f1eb75",
+  "size_bytes": 10106,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "(anonymous)",
+  "author": "(anonymous)",
+  "subject": "(unspecified)",
+  "creator": "(unspecified)",
+  "producer": "ReportLab PDF Library - www.reportlab.com",
+  "creation_date": "2025-12-03T15:31:21Z",
+  "modification_date": "2025-12-03T15:31:21Z",
+  "raw_creation_date": "D:20251203153121+00'00'",
+  "raw_modification_date": "D:20251203153121+00'00'",
+  "pages": "5",
+  "first_page_text": "VISIONS OF A SPIRIT SEER\n\nCharacters, Beats, and Plot Devices\n\n\nCHARACTERS\n\n\nImmanuel Kant \u2013\n\nA disciplined philosopher whose life is governed by structure and ritual. His rigid schedule is not mere\nhabit but a coping mechanism against overwhelming internal anxieties. A subtle tremor in his hands\nbetrays decades of intellectual repression. Kant experiences the world as if it is barely held\ntogether\u2014an intuition that becomes literal as anomalies intrude. He is a man terrified of chaos, yet\nuniquely capable of articulating the conceptual boundaries that define reality. His arc is a descent into\nthe raw infrastructure of cognition, and a reluctant ascent back into the world as its primary architect.\n\n\nEmanuel Swedenborg \u2013\n\nA scholar-mystic whose mind has been split across perceptual layers. He sees the boundary between\nordinary experience and the Category Plane as thin as glass. Swedenborg\u2019s physical body wears the\ncost of prolonged exposure: nosebleeds, trembling vision, sudden blackouts. He speaks in metaphors\nnot because he is poetic but because literal truth would destabilize listeners. His presence feels like\nstanding near a place where gravity bends. Swedenborg believes Kant is the only mind capable of\nrestoring coherence, and he sacrifices his remaining stability to guide him.\n\n\nMagdalena \u2013\n\nSensitive, intuitive, and quietly brilliant. She notices changes before Kant does: the silence thickening,\nwalls resonating with unheard tones, her own handwriting altering incrementally. She represents\nhuman vulnerability to conceptual collapse. As the breaches widen, she experiences temporal skips,\nforgotten hours, and memory drift. Her emotional warmth becomes Kant\u2019s anchor, yet her erasure\nbecomes his greatest wound. She is the embodiment of what is at stake: the ordinary human world that\nphilosophy is meant to protect.\n\n\nCaptain Weiss \u2013\n\nHis profession\u2014mapping terrain\u2014makes him an early victim of geometric instability. He begins by\ncorrecting small distortions in his surveying tools, then becomes obsessed with charting invisible axes.\nHis notebooks fill with spirals, angle-conflicts, and diagrams that seem to rotate when unobserved.\nWeiss eventually speaks of \u201csomething drawing the world toward a center.\u201d His disappearance into a\nspatial fold becomes one of the film\u2019s most disquieting moments: he simply steps into a corner of a\nroom that should not exist.\n\n\nHerr Albrecht \u2013\n\nClockmaker, craftsman, and gentle skeptic. His workshop becomes an early laboratory of temporal\nfailure. Pendulums halt mid-swing. Gears click without contact. One of his clocks begins chiming in\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           (anonymous)\nSubject:         (unspecified)\nKeywords:        \nAuthor:          (anonymous)\nCreator:         (unspecified)\nProducer:        ReportLab PDF Library - www.reportlab.com\nCreationDate:    2025-12-03T15:31:21Z\nModDate:         2025-12-03T15:31:21Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       10106 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           (anonymous)\nSubject:         (unspecified)\nKeywords:        \nAuthor:          (anonymous)\nCreator:         (unspecified)\nProducer:        ReportLab PDF Library - www.reportlab.com\nCreationDate:    D:20251203153121+00'00'\nModDate:         D:20251203153121+00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       10106 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

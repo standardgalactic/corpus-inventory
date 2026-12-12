@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d99f6f32d45ba791d3fcbdf24f5590be04c8d97ddee7b5c4e0097225d24c0d99",
+  "size_bytes": 70278,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Relevance Activation Theory \u2014 A Cue-Indexed Model of Gradient-Based Cognition",
+  "author": "Flyxion",
+  "subject": "Physics",
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-06-20T12:51:22Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250620125122-00'00'",
+  "raw_modification_date": null,
+  "pages": "5",
+  "first_page_text": "    Relevance Activation Theory (RAT): A Cue-Indexed\n           Model of Gradient-Based Cognition\n                                           Flyxion\n\n                                       June 20, 2025\n\n\n                                           Abstract\n        We propose Relevance Activation Theory (RAT), a computational and neurocogni-\n     tive framework modeling cognition through cue-activated relevance gradients rather\n     than static representations. RAT formalizes cognition across neurocognitive systems,\n     AI agents, and abstract cognitive structures, describing behavior, memory, creativity,\n     and trauma as flows along or reshaping of scalar relevance fields indexed by environ-\n     mental or internal cues. We demonstrate how RAT unifies hippocampal navigation,\n     AI policy optimization, and abstract cognitive dynamics, offering testable predictions\n     for neuroscience and scalable architectures for artificial intelligence.\n\n\n1   Introduction\nThis section introduces Relevance Activation Theory (RAT), a novel framework that rede-\nfines cognition as dynamic navigation through cue-triggered relevance fields, challeng-\ning traditional representational models. We outline the limitations of static cognitive\nmaps, introduce the rat metaphor for cue-based navigation, and describe the paper\u2019s\nstructure across neurocognitive, AI, and abstract cognitive domains.\n    Traditional cognitive models rely on static, map-like representations [1], assuming\nthe brain stores explicit knowledge structures. However, such models struggle to cap-\nture the dynamic, context-sensitive nature of cognition [2]. We propose Relevance Ac-\ntivation Theory (RAT), inspired by the metaphor of a rat navigating affordance spaces\nvia cues, not rigid maps. RAT posits that cognition emerges from gradient flows over\nrelevance fields triggered by cues, eschewing symbolic representations for continuous,\nadaptive dynamics.\n    Representational theories overemphasize fixed structures, neglecting how context\nreshapes cognitive priorities [3]. RAT reframes cognition as navigation through a high-\ndimensional affordance space, where cues activate scalar relevance fields guiding be-\nhavior, memory, and creativity. This paper formalizes RAT across three domains: neu-\nrocognitive systems, AI agents, and abstract cognitive geometries, with implications for\nneuroscience, AI, and clinical psychology.\n    Section 2 defines RAT\u2019s neurocognitive formulation, Section 3 outlines its AI imple-\nmentation, Section 4 explores its abstract geometry, and Section 5 discusses implications\nand future work.\n\n\n2   Neurocognitive Formulation\nThis section formalizes RAT\u2019s neurocognitive model, drawing on hippocampal place cell\ndynamics and Hebbian learning. We define relevance fields as scalar functions over per-\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Relevance Activation Theory \u2014 A Cue-Indexed Model of Gradient-Based Cognition\nSubject:         Physics\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-06-20T12:51:22Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       70278 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Relevance Activation Theory \u2014 A Cue-Indexed Model of Gradient-Based Cognition\nSubject:         Physics\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250620125122-00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       70278 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

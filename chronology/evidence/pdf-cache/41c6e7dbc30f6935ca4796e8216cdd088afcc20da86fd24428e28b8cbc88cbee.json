@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "41c6e7dbc30f6935ca4796e8216cdd088afcc20da86fd24428e28b8cbc88cbee",
+  "size_bytes": 4283148,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "cubic-rhombus-comic",
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "ocrmypdf 15.2.0+dfsg1 / Tesseract OCR-PDF 5.3.4",
+  "producer": "pikepdf 8.7.1",
+  "creation_date": "2026-10-09T02:26:03Z",
+  "modification_date": "2026-10-09T02:26:51Z",
+  "raw_creation_date": "D:20261009022603",
+  "raw_modification_date": "D:20261009022651+00'00'",
+  "pages": "11",
+  "first_page_text": "WHEN PUBLICATION BECOMES AUTOMATIC,\n          REVIEW DOES NOT.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           cubic-rhombus-comic\nAuthor:          Flyxion\nCreator:         ocrmypdf 15.2.0+dfsg1 / Tesseract OCR-PDF 5.3.4\nProducer:        pikepdf 8.7.1\nCreationDate:    2026-10-09T02:26:03Z\nModDate:         2026-10-09T02:26:51Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       1024 x 1536 pts\nPage rot:        0\nFile size:       4283148 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           cubic-rhombus-comic\nAuthor:          Flyxion\nCreator:         ocrmypdf 15.2.0+dfsg1 / Tesseract OCR-PDF 5.3.4\nProducer:        pikepdf 8.7.1\nCreationDate:    D:20261009022603\nModDate:         D:20261009022651+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       1024 x 1536 pts\nPage rot:        0\nFile size:       4283148 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

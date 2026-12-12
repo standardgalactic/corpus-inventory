@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d2838635f3518e648717ebd96827a297f46194cdbbfc75bf5ab71f6214c47ed3",
+  "size_bytes": 188258,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-02-08T15:40:37Z",
+  "modification_date": "2026-02-08T15:40:37Z",
+  "raw_creation_date": "D:20260208154037Z",
+  "raw_modification_date": "D:20260208154037Z",
+  "pages": "11",
+  "first_page_text": "              The Myth of Dual Cognition\nAutomaticity, Attention, and the Misreading of System 1\n                                         Flyxion\n\n                                   February 8, 2026\n\n\n                                        Abstract\n\n     Contemporary discussions of human and artificial cognition frequently rely on a\n simplified dual-process framework, distinguishing between \u201cSystem 1\u201d cognition\u2014fast,\n automatic, and intuitive\u2014and \u201cSystem 2\u201d cognition\u2014slow, deliberative, and reflective.\n This paper argues that the ontological weight commonly assigned to this distinction\n is unwarranted. Drawing on what is here termed Aspect Relegation Theory, I propose\n that System 1 cognition is best understood not as a distinct cognitive faculty, but as the\n residual form of System 2 processes that have become automated through repetition,\n stabilization, and attentional compression. On this view, automaticity is not primitive\n but derivative, and intuition is not a separate mode of reasoning but the successful\n concealment of previously explicit inferential structure.\n     This reframing has direct consequences for current critiques of large language mod-\n els that invoke the absence of \u201cSystem 2 reasoning\u201d as a decisive limitation. Such\n critiques, exemplified by recent arguments in the philosophy of artificial intelligence,\n implicitly treat System 1 and System 2 as categorically different computational regimes.\n By contrast, Aspect Relegation Theory replaces this dichotomy with a hierarchical,\n resolution-sensitive model of cognition in which the central problem is not the presence\n of two systems, but the adaptive control of representational granularity and attentional\n scope. The paper develops this model, addresses potential objections concerning innate\n automaticity and metacognitive control, and argues that the real explanatory challenge\n lies in understanding how cognitive systems\u2014biological or artificial\u2014dynamically regu-\n late when relegated aspects must be re-promoted to conscious scrutiny. The result is\n a deflationary but clarifying account of intuition, one that dissolves the dual-process\n mystique while sharpening the genuine open problems in both cognitive science and\n artificial intelligence.\n\n\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-02-08T15:40:37Z\nModDate:         2026-02-08T15:40:37Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       188258 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260208154037Z\nModDate:         D:20260208154037Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       188258 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

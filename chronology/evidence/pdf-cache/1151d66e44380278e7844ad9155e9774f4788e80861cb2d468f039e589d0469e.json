@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1151d66e44380278e7844ad9155e9774f4788e80861cb2d468f039e589d0469e",
+  "size_bytes": 409966,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The Ecology of Neoteny",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-02-24T18:29:22-04",
+  "modification_date": "2026-02-24T18:29:22-04",
+  "raw_creation_date": "D:20260224182922-04'00'",
+  "raw_modification_date": "D:20260224182922-04'00'",
+  "pages": "28",
+  "first_page_text": "           The Ecology of Neoteny\n   Institutions, Entropy, and the Steady-State Civilisation\n\n\n\n                                  Flyxion\n\n                               November 2025\n\n\n\n\n                                  Abstract\n\nThis essay argues that civilisation\u2019s creative longevity depends on the man-\naged preservation of neotenous cognition\u2014curiosity, play, and exploration\u2014\nwithin protective institutional niches. Drawing on Alison Gopnik\u2019s tripartite\nmodel of human intelligences (Exploit, Explore, Empower) (Gopnik, 2016,\n2025), it extends these ideas into an entropic framework, treating curiosity\nas a thermodynamic variable that must be subsidised and regulated. The\nresult is a vision of the steady-state civilisation\u2014a society that sustains per-\npetual exploration through equilibrium, not expansion. Empirical evidence\nfrom cognitive economics, cooperative game theory, and ageing research is\nincorporated to show that social systems can maintain innovation and well-\nbeing without continuous material growth.\n    Three substantial extensions are developed beyond the original essay.\nFirst, a topological reward theory (the Geozotic Framework) is formalised: al-\nternative kernel geometries are analysed, density corrections are introduced,\nand critical inequality thresholds are derived. Second, an embodied thermo-\ndynamics of skill acquisition is presented, showing that cooking, play, and\nabstraction are micro-scale instances of the same entropy-management logic\nthat governs civilisational institutions. Third, the autocatalytic and anneal-\ning arguments are tightened with formal stability criteria and empirical cor-\nrelates.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Ecology of Neoteny\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-02-24T18:29:22-04\nModDate:         2026-02-24T18:29:22-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       409966 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Ecology of Neoteny\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260224182922-04'00'\nModDate:         D:20260224182922-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       409966 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "75d350207dac6c88a5f46aa11b21668cf1f58a49b3e4659aa626c743addc5c6c",
+  "size_bytes": 28086,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:06:45-03",
+  "modification_date": "2026-08-29T14:06:45-03",
+  "raw_creation_date": "D:20260829140645-03'00'",
+  "raw_modification_date": "D:20260829140645-03'00'",
+  "pages": "3",
+  "first_page_text": "     The Landing Gear Was a Chicken Brooder Warmer: George\n             Adamski\u2019s Contactee Propulsion Claims\n                                                Flyxion\n                                         Independent Researcher\n\n\n\n                                                 Abstract\n         George Adamski, beginning with his 1952 claimed encounter and subsequent 1953 book,\n     described meeting a Venusian visitor and photographing the visitor\u2019s scout craft, which he\n     said was propelled by a gravity-neutralizing field generated through a specific magnetic and\n     electrostatic principle he was shown in flight, becoming the most publicly prominent of the\n     1950s contactee movement figures. This paper argues that Adamski\u2019s presented photographic\n     evidence of the craft has been persuasively matched, in later independent analysis, to a design\n     closely resembling a conventional 1950s chicken brooder heat lamp component combined with\n     ordinary photographic double-exposure and forced-perspective techniques, that no physical trace\n     evidence, landing site markings, or independent instrumented observation ever corroborated\n     any of Adamski\u2019s claimed encounters despite his public prominence and the resulting scrutiny\n     it attracted, and that Adamski\u2019s own inconsistent later claims, including increasingly elaborate\n     accounts of further contacts and travel that conflicted with independently verifiable facts about\n     his actual whereabouts during the relevant periods, substantially undermined his credibility\n     even within the contactee community during his own lifetime.\n\n\n1   Introduction\nGeorge Adamski claimed a series of contacts with extraterrestrial visitors beginning in 1952, most\nfamously an initial desert encounter with a Venusian he called Orthon, and published, with co-\nauthor Desmond Leslie, the influential 1953 book Flying Saucers Have Landed, describing the\nvisitor\u2019s scout craft and its propulsion via a gravity-neutralizing field, and including photographs\nAdamski presented as images of the craft itself, becoming the most publicly recognized figure of the\n1950s flying saucer contactee movement and giving numerous public lectures describing his claimed\nexperiences and the propulsion principles he said had been explained to him.\n\n\n2   What Independent Photographic Analysis Found\nAdamski\u2019s most widely circulated photographs of the claimed scout craft have been analyzed by\nindependent researchers, including comparisons noting the craft\u2019s landing gear assembly closely\nresembles, in specific structural detail, a General Electric chicken brooder heat lamp component\ncommercially available during the period, alongside photographic technique analysis identifying\nevidence consistent with forced perspective and double exposure, methods that would allow a small,\ntabletop model to be photographed in a manner suggesting a large craft at a distance, a specific\nand detailed correspondence between the claimed spacecraft\u2019s design and a mundane, commercially\navailable object that has not been persuasively rebutted by Adamski\u2019s supporters beyond general\nassertions that the resemblance is coincidental.\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:06:45-03\nModDate:         2026-08-29T14:06:45-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28086 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140645-03'00'\nModDate:         D:20260829140645-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28086 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

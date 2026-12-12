@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7f6e32a62a89e0d53e31f924eb1af39f3ec995a12ddd9513d0c090e216de5158",
+  "size_bytes": 90606,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Attentional Cladistics: A Theory of Recursive Perceptual Selection in Biological and Cultural Evolution",
+  "author": "Flyxion",
+  "subject": "Evolutionary Biology",
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-07-22T23:52:17Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250722235217-00'00'",
+  "raw_modification_date": null,
+  "pages": "11",
+  "first_page_text": "       Attentional Cladistics: A Theory of Recursive Perceptual\n            Selection in Biological and Cultural Evolution\n                                                  Flyxion\n\n                                                 July 2025\n\n\n     Toward a Relativistic Scalar-Vector Field Theory of Meaning and Self-Domestication\n\nAbstract\nThis paper introduces attentional cladistics, a novel framework positing that evolutionary lineages\u2014\nbiological, cultural, or technological\u2014are shaped not only by descent with modification but also by\nrecursive patterns of attention, care, and perceptual selection. In contrast to traditional cladistics, which\ntracks material inheritance such as genes or artifacts, attentional cladistics emphasizes the salience of\ntraits within intersubjective perception fields that guide selection pressures. We integrate this concept into\nthe Relativistic Scalar Vector Plenum (RSVP) theory, which models attention and care as vector fields,\nmeaning as scalar salience fields, and entropy as a modulator of uncertainty. This framework provides a\ndynamic account of evolution, where traits persist or fade based on their recursive coupling to attentional\nflows. The RSVP model unifies phenomena such as self-domestication, cultural evolution, infant-care\ndynamics, and the stabilization of meaning across generations, offering a field-theoretic perspective on\nevolutionary processes (Tinbergen, 1951; Tomasello, 2019; Doctor et al., 2022).\n\nContents\n1   Introduction                                                                                            2\n\n2   Attention as an Evolutionary Vector                                                                     2\n\n3   The RSVP Framework                                                                                      3\n\n4   Attentional Lineages                                                                                    4\n\n5   Self-Domestication and Neoteny                                                                          4\n\n6   Herms, Stones, and Stigmergy                                                                            5\n\n7   Mathematical Formulation                                                                                5\n\n8   Attentional Cladistics and Conscious Evolution                                                          6\n\n9   Conclusion and Future Directions                                                                        6\n\n10 Mathematical Appendix: RSVP Field Dynamics for Attentional Cladistics                                    7\n   10.1 Overview . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        7\n   10.2 Field Dynamics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        7\n        10.2.1 Scalar Salience Field: \u03a6 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         7\n                                  \u00ae . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n        10.2.2 Vector Care Field: v                                                                         7\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Attentional Cladistics: A Theory of Recursive Perceptual Selection in Biological and Cultural Evolution\nSubject:         Evolutionary Biology\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-07-22T23:52:17Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       90606 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Attentional Cladistics: A Theory of Recursive Perceptual Selection in Biological and Cultural Evolution\nSubject:         Evolutionary Biology\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250722235217-00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       90606 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

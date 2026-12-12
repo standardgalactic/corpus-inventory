@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "55c9b546196cf80401bd41bba1ef144aca3f19e95d314657d303dbda0b207001",
+  "size_bytes": 69556,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-14T17:03:12-04",
+  "modification_date": "2025-12-14T17:03:12-04",
+  "raw_creation_date": "D:20251214170312-04'00'",
+  "raw_modification_date": "D:20251214170312-04'00'",
+  "pages": "12",
+  "first_page_text": "        Compression, Abstraction, and Semantic Construction:\n      A Structural Response to the Mathematical Foundations of\n                             Intelligence\n                                                   Flyxion\n\n                                            December 14, 2025\n\n\n                                                  Abstract\n          Recent work by Yi Ma has clarified the mathematical foundations of intelligence by isolating\n      two governing principles: parsimony, understood as compression, and self-consistency, understood\n      as the maintenance of a world model capable of faithful simulation and prediction. While this\n      framework successfully characterizes learning at the level of animals and common human\n      cognition, it leaves open a critical conceptual distinction: the difference between compression\n      and abstraction, and by extension, the difference between memorization and understanding.\n          This paper proposes that the distinction can be resolved structurally by shifting attention from\n      representations to construction histories. We argue that compression corresponds to reductions in\n      descriptive length over an already-formed signal, whereas abstraction corresponds to quotienting\n      operations over semantic construction processes themselves. This distinction becomes visible\n      only in systems that preserve explicit, replayable generative histories.\n          We develop this claim using the formal semantics of a deterministic, event-sourced substrate\n      for semantic construction. Without appealing to statistical learning, language modeling, or\n      symbolic rule systems, we show how abstraction emerges as a reduction in semantic degrees\n      of freedom while preserving generative capacity. The resulting framework situates intelligence\n      below language and above raw sensory input, aligning with the pre-linguistic, animal-level\n      intelligence emphasized by Ma, while also clarifying the structural conditions required for\n      scientific abstraction.\n\n\n1   Introduction\nThe mathematical study of intelligence has long been divided between two traditions. One tradition\nemphasizes statistical learning and information theory, framing intelligence as the extraction of\nregularities from data via compression. The other emphasizes symbolic reasoning, abstraction, and\nformal structure, framing intelligence as the manipulation of concepts that transcend empirical\nobservation.\n    In his recent work on the mathematical foundations of intelligence, Yi Ma has articulated a frame-\nwork that unifies large portions of the first tradition while sharply delimiting its scope. Intelligence,\non this view, is governed by two core principles: parsimony and self-consistency. Parsimony demands\nthat an intelligent system compress the world into low-dimensional representations capturing what\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-14T17:03:12-04\nModDate:         2025-12-14T17:03:12-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       69556 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251214170312-04'00'\nModDate:         D:20251214170312-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       69556 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

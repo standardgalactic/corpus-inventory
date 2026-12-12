@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9ffadea3c842f6f45e0e8c377209e2ef1f827fe7bb9b2628325a4c379b0b8963",
+  "size_bytes": 84859,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-07-13T13:59:14Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250713135914-00'00'",
+  "raw_modification_date": null,
+  "pages": "9",
+  "first_page_text": "Expyrotic Cosmology: Reintegration of CMB Structure\n                Over Poincar\u00e9 Time\n                                            Flyxion\n\n                                        July 13, 2025\n\n\n                                           Abstract\n          Expyrotic Cosmology, developed within the Relativistic Scalar Vector Plenum\n      (RSVP) framework, proposes a non-inflationary, non-singular paradigm for the ori-\n      gin and evolution of cosmic structure. Unlike inflationary models, which rely on rapid\n      exponential expansion and fine-tuned initial conditions, or ekpyrotic models, which\n      invoke a contracting bounce, Expyrosis posits that cosmic structure emerges through\n      the long-timescale reintegration of decohered information encoded in the cosmic mi-\n      crowave background (CMB). Driven by scalar (\u03a6), vector (\u20d7v ), and entropy (S) fields,\n      this process leverages entropic smoothing and nonlocal field coupling over Poincar\u00e9\n      recurrence timescales to reproduce observed homogeneity, flatness, and perturbation\n      spectra. This paper presents the theoretical foundations, mathematical formalism, and\n      observational implications of Expyrosis, positioning it as a thermodynamically consis-\n      tent alternative to traditional cosmologies. The accompanying Mathematical Appendix\n      formalizes the field dynamics, reintegration mechanisms, and computational methods,\n      supporting applications in cosmological simulations, cognitive science, and narrative\n      analysis.\n\n\n1    Introduction\nThe inflationary paradigm has been a cornerstone of modern cosmology, addressing the flat-\nness, horizon, and monopole problems while generating a nearly scale-invariant spectrum of\nprimordial perturbations. However, its reliance on finely tuned initial conditions, specula-\ntive high-energy physics, and a singular origin raises unresolved questions about its physical\nplausibility. Alternative models, such as the ekpyrotic and cyclic scenarios proposed by\nTurok and Steinhardt, replace rapid expansion with a slow contracting phase followed by a\nbounce, mitigating some issues but introducing challenges related to singularity smoothing\nand entropy accumulation.\n    Expyrotic Cosmology, introduced within the Relativistic Scalar Vector Plenum (RSVP)\nframework, offers a novel approach that eschews both inflation and bounces. It conceptual-\nizes cosmic structure as emerging from the reintegration of decohered information encoded\nin the cosmic microwave background (CMB) over Poincar\u00e9 recurrence timescales. Driven by\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-07-13T13:59:14Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       84859 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250713135914-00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       84859 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

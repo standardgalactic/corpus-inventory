@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d6df6e2ddeba2e826f1417b799f3e3fee14c31e6e41f73fd9c0ec3b4da6e66a6",
+  "size_bytes": 175959,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-10-17T11:27:19Z",
+  "modification_date": "2025-10-17T11:27:19Z",
+  "raw_creation_date": "D:20251017112719Z",
+  "raw_modification_date": "D:20251017112719Z",
+  "pages": "17",
+  "first_page_text": "       From Tropism to Inference:\nMimetic Proxies in Entropic Field Dynamics\n\n                                           Flyxion\n                                       @galactromeda\n\n                                       October 2025\n\n\n                                          Abstract\n\n        This paper develops a formal synthesis linking phenomenological tropism\u2014\n     movement-toward-as-sense\u2014with the dynamics of central pattern generators (CPGs)\n     and entropic field theory. Across philosophy, neuroscience, and physics, cognition\n     emerges not as representation but as directed flow within an informational man-\n     ifold. We argue that inference, embodiment, and intentional movement share a\n     common vector structure: a phase-aligned descent along gradients of entropy that\n     simultaneously realizes perception and action.\n        To operationalize this claim, we introduce mimetic proxies: rhythmic oscilla-\n     tory agents that perform probabilistic inference through field-coupled synchroniza-\n     tion. Each proxy integrates local sensory gradients and propagates phase correc-\n     tions through a network of coupled oscillators, implementing inference as embod-\n     ied tropism rather than symbolic computation. Within this network, Bayesian\n     updating, motor entrainment, and phenomenological \u201cmovement-toward\u201d become\n     equivalent expressions of entropic relaxation.\n        The resulting framework\u2014Entropic Field Dynamics\u2014unifies phenomenological\n     motricity, neural oscillations, and variational\n        inference under a single operator of alignment T = \u2212\u03ba\u2207S, where S denotes\n     the entropy field and \u03ba the coupling constant governing responsiveness to gradi-\n     ents. Consciousness is interpreted as a stable standing wave of such alignment: the\n     rhythmic self-consistency of a field that moves toward its own coherence. In this\n     view, to know is to follow a gradient, and to perceive is to enact the worlds own\n     descent toward intelligibility.\n\n\nKeywords: Tropism; Entropic Dynamics; Mimetic Proxies; Central Pattern Generators;\nPhenomenological Inference; Embodied Cognition; Variational Field Theory.\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-10-17T11:27:19Z\nModDate:         2025-10-17T11:27:19Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       175959 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251017112719Z\nModDate:         D:20251017112719Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       175959 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

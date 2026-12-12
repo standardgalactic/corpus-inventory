@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "56eeca437985eeaefd656469b3d1c0166ebd520dd257992370b7086b33122e8d",
+  "size_bytes": 2092311,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Technology and the Virtues",
+  "author": "Shannon Vallor",
+  "subject": null,
+  "creator": "calibre 7.4.0",
+  "producer": "calibre 7.4.0",
+  "creation_date": "2025-01-14T18:29:16Z",
+  "modification_date": "2025-01-14T18:29:16Z",
+  "raw_creation_date": "D:20250114182916+00'00'",
+  "raw_modification_date": "D:20250114182916+00'00'",
+  "pages": "492",
+  "first_page_text": "i\n\nTechnology and the Virtues\n\nii\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Technology and the Virtues\nAuthor:          Shannon Vallor\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    2025-01-14T18:29:16Z\nModDate:         2025-01-14T18:29:16Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           492\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       2092311 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Technology and the Virtues\nAuthor:          Shannon Vallor\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    D:20250114182916+00'00'\nModDate:         D:20250114182916+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           492\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       2092311 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

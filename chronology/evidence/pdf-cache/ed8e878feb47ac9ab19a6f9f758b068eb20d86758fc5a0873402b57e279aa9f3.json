@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ed8e878feb47ac9ab19a6f9f758b068eb20d86758fc5a0873402b57e279aa9f3",
+  "size_bytes": 19105528,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": null,
+  "producer": "Mac OS X 10.4.4 Quartz PDFContext",
+  "creation_date": "2006-02-12T15:11:07+01",
+  "modification_date": "2006-02-12T15:11:07+01",
+  "raw_creation_date": "D:20060212151107+01'00'",
+  "raw_modification_date": "D:20060212151107+01'00'",
+  "pages": "16",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Producer:        Mac OS X 10.4.4 Quartz PDFContext\nCreationDate:    2006-02-12T15:11:07+01\nModDate:         2006-02-12T15:11:07+01\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       476.16 x 679.68 pts\nPage rot:        0\nFile size:       19105528 bytes\nOptimized:       no\nPDF version:     1.3\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Producer:        Mac OS X 10.4.4 Quartz PDFContext\nCreationDate:    D:20060212151107+01'00'\nModDate:         D:20060212151107+01'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       476.16 x 679.68 pts\nPage rot:        0\nFile size:       19105528 bytes\nOptimized:       no\nPDF version:     1.3\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

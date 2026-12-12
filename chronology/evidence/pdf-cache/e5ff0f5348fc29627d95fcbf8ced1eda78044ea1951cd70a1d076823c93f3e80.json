@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e5ff0f5348fc29627d95fcbf8ced1eda78044ea1951cd70a1d076823c93f3e80",
+  "size_bytes": 1284905,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)",
+  "creation_date": "2024-03-12T11:59:59-03",
+  "modification_date": "2024-03-13T03:48:36-07",
+  "raw_creation_date": "D:20240312115959-03'00'",
+  "raw_modification_date": "D:20240313034836-07'00'",
+  "pages": "432",
+  "first_page_text": "AUTOMATION IS A MYTH\nLuke Munn\nStanford University Press\n Stanford, California\n \u00a92022 by Luke Munn. All rights\nreserved.\n No part of this book may be reproduced\nor transmitted in any form or by any\nmeans, electronic or mechanical,\nincluding photocopying and recording, or\nin any information storage or retrieval\nsystem without the prior written\npermission of Stanford University\nPress. Subjects: Labor supply\u2014Effect\nof automation on. | Employees\u2014 Effect\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    2024-03-12T11:59:59-03\nModDate:         2024-03-13T03:48:36-07\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           432\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1284905 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    D:20240312115959-03'00'\nModDate:         D:20240313034836-07'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           432\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1284905 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8eb1a1ed09b780243fe45396cd19db650c8a51298518c32b12975c109d484cfe",
+  "size_bytes": 243735,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": null,
+  "producer": "cairo 1.18.0 (https://cairographics.org)",
+  "creation_date": "2026-11-26T02:58:30-04",
+  "modification_date": null,
+  "raw_creation_date": "D:20261126025830-04'00",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "shoots: 10000\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Producer:        cairo 1.18.0 (https://cairographics.org)\nCreationDate:    2026-11-26T02:58:30-04\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       288 x 247.5 pts\nPage rot:        0\nFile size:       243735 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Producer:        cairo 1.18.0 (https://cairographics.org)\nCreationDate:    D:20261126025830-04'00\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       288 x 247.5 pts\nPage rot:        0\nFile size:       243735 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

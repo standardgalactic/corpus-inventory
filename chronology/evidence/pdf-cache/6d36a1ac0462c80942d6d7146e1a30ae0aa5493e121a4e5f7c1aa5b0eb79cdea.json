@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6d36a1ac0462c80942d6d7146e1a30ae0aa5493e121a4e5f7c1aa5b0eb79cdea",
+  "size_bytes": 414982,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-22T06:27:36Z",
+  "modification_date": "2025-12-22T06:27:36Z",
+  "raw_creation_date": "D:20251222062736Z",
+  "raw_modification_date": "D:20251222062736Z",
+  "pages": "42",
+  "first_page_text": "              Cognition as Constraint-Historical Computation:\n                    A Formalization of the Info\u2013Computational Framework\n\n                                                  Flyxion\n                                          Independent Researcher\n\n                                             December 2025\n\n\n                                                 Abstract\n\n         The Info\u2013Computational (ICON) framework proposes that information, computation, and\n     cognition form a continuous natural process grounded in the physical world. Information is\n     understood as physically instantiated structure, computation as the lawful transformation of\n     that structure, and cognition as the adaptive regulation of interaction characteristic of living\n     systems. While ICON offers a powerful unifying perspective, its core commitments are often\n     presented at a philosophical level, leaving their formal implications underdeveloped.\n         This paper provides a rigorous formalization of ICON by integrating field-theoretic dynam-\n     ics with an event-historical ontology of irreversible constraint acquisition. Information is recast\n     as constrained optionality over admissible futures, computation as the irreversible application\n     of events that reshape possibility spaces, and morphology as sedimented constraint perform-\n     ing computational work through physical form. Cognition is defined as the history-dependent\n     preservation of nonempty viable futures under energetic and organizational limits.\n         Using category-theoretic presheaves, natural transformations, and hybrid dynamical systems,\n     the framework captures learning, development, and commitment as regime-changing events\n     that rewrite the space of admissible histories. A worked reconstruction of bacterial chemotaxis\n     demonstrates that minimal biological cognition can be expressed as event-historical constraint\n     management without appeal to representation or optimization. The paper further contrasts\n     this approach with state-based variational models, highlighting the necessity of explicit regime\n     change for modeling life and cognition.\n         By integrating ICON with the Spherepop calculus, the paper shows how informational and\n     computational naturalism can be made formally operational. The result is a unified account of\n     cognition as constraint-historical computation, applicable across biological, artificial, and social\n     systems, and grounded in the irreversible construction of worlds.\n\n\n1    Introduction\nThe scientific study of cognition remains fragmented across multiple, often incompatible explana-\ntory frameworks. Classical computationalism models cognition as symbolic manipulation; dynami-\ncal systems approaches emphasize continuous state evolution; variational and Bayesian frameworks\nrecast cognition as inference or optimization; and enactive and embodied theories stress the role of\nphysical interaction and lived experience. While each of these perspectives has yielded important\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-22T06:27:36Z\nModDate:         2025-12-22T06:27:36Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           42\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       414982 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251222062736Z\nModDate:         D:20251222062736Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           42\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       414982 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

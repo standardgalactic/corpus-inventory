@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "adab220c79fc1e935c381a97c66301112e84bb9d0be7fd215bc329536ab9c579",
+  "size_bytes": 248952,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-30T17:58:55-03",
+  "modification_date": "2026-09-30T17:58:55-03",
+  "raw_creation_date": "D:20260930175855-03'00'",
+  "raw_modification_date": "D:20260930175855-03'00'",
+  "pages": "7",
+  "first_page_text": "                                  A Contested Effect\n\n                                            Flyxion\n                                     Independent Researcher\n\n\n                                      30 September 2026\n\n\n                                            Abstract\n\n     This is a case study in how a dispute about an effect can be taken apart. It follows\n     one claim, that a training program raises reading scores, through an import, an objec-\n     tion, a reply, two evaluation policies, an equivalence result, a failed replication and a\n     withdrawal, and it gives the status of the claim at every unit after every step. The case\n     separates three things that ordinary argument runs together: scope (where the claim\n     is asserted), equivalence of measurement (whether two results bear on the same thing),\n     and policy preference (which kind of argument a community is willing to favor). Each\n     is resolved by a different kind of act, and the labels change in a computable way as each\n     is resolved. The case is schematic: the names are placeholders, the numbers exercise\n     definitions, and no finding about any real program is reported. The formal statements\n     it uses are proved in the monograph Adversaria: A Specification for a Public Claim\n     Graph, where Chapter 20 gives the original case. The failed-replication step is added\n     here.\n\n\n\n1    Why work a case\n\nA set of definitions is easy to state and hard to trust until it has been run. The rules\nfor scope, pooling, objection, defeat, status and withdrawal each look reasonable alone.\nThe real test is whether they compose: whether a realistic sequence of acts, each of them\nordinary, produces results that a careful reader would accept as a fair account of where a\ndispute stands.\nThe case below is built to exercise the rules in the order a reader meets them. It is small on\npurpose, with four units and a handful of arguments, so that every label can be checked by\nhand. Labels were computed by the grounded labeling of the specification and cross-checked\nby an independent implementation on the frameworks shown. Nothing in the case is taken\nfrom a real study.\nThe point of the exercise is not to show which side of any dispute is right. It is to show\nwhat the record says at each step, and which act produces each change.\n\n\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-30T17:58:55-03\nModDate:         2026-09-30T17:58:55-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       248952 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260930175855-03'00'\nModDate:         D:20260930175855-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       248952 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

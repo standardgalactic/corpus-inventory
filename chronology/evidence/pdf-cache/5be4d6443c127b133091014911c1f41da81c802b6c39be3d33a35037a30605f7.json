@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5be4d6443c127b133091014911c1f41da81c802b6c39be3d33a35037a30605f7",
+  "size_bytes": 319356,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-22T16:51:51-03",
+  "modification_date": "2026-09-22T16:51:51-03",
+  "raw_creation_date": "D:20260922165151-03'00'",
+  "raw_modification_date": "D:20260922165151-03'00'",
+  "pages": "15",
+  "first_page_text": "                              The Forgotten Specification\n    Human Imitation, Continuation Gain, and the Geometry of Technological Progress\n\n                                              Flyxion\n                                       Independent Researcher\n\n                                            September 2026\n\n\n                                                Abstract\n          Daron Acemoglu\u2019s argument against the artificial general intelligence program, developed\n      in What Happened to Liberal Democracy? (2026) and in a September 2026 conversation\n      with Aaron Bastani on Novara Media\u2019s Downstream, is usually summarized as a plea for\n      augmentation over replacement. This essay argues that the argument is more radical than\n      that summary suggests. Its target is the choice of the human being as the specification\n      against which machine progress is measured. Once that choice is made visible, a chain\n      that appears to run from progress to imitation to equivalence to supersession loses its first\n      link. The essay formalizes the alternative as a difference between two optimization objectives:\n      overlap with human task space, and enlargement of the continuation set available to a human\n      operating with a machine. It then states a compact separation, that aggregate capability gain\n      does not imply continuation gain for participants, and connects it to Acemoglu\u2019s account of\n      industrial organization as a social topology whose fragmentation removed adjacency as well\n      as employment. Timothy Shenk\u2019s Left Adrift (2024) supplies a third instance in party politics,\n      where the loss of unions and local organization was answered by polling and modeling: a\n      party that could no longer reach its voters through edges began estimating them instead.\n      A final section traces how a fictional object becomes a research target, a benchmark, a\n      capital allocation, and finally an apparent inevitability, and defines a forgotten specification\n      as a contingent objective that institutional commitment has reclassified from the design\n      space into the constraint set. Shenk\u2019s history of the argument between two strategists over\n      whether cultural polarization was fixed shows the same reclassification in electoral strategy,\n      and suggests that the classification depends on the time horizon over which a choice is judged.\n      A generalization, specification by organization, treats a specification as a map that enters the\n      dynamics of what it maps, so that its later accuracy cannot establish its original necessity.\n      Acemoglu\u2019s account of liberal democracy\u2019s promises is then read as a case of persistence of\n      form combined with failure of continuation. The essay closes with the limits of the framework.\n\n\n1    A Design Decision Presented as Destiny\nThe familiar version of the concern about artificial intelligence and labor is distributive. Ma-\nchines will do tasks formerly done by people; the gains will accrue to owners; policy should\ncushion the transition or redirect investment toward tools that help workers. Acemoglu has ar-\ngued all of this, with David Autor and Simon Johnson, under the banner of pro-worker AI. But\nthe more interesting move in his conversation with Bastani, which accompanied his new book\non liberal democracy and shared prosperity, lies underneath the distributive claim. Asked how\npro-worker AI would be built, he pointed to nurses, electricians, teachers, and scientists, and\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-22T16:51:51-03\nModDate:         2026-09-22T16:51:51-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       319356 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260922165151-03'00'\nModDate:         D:20260922165151-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       319356 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

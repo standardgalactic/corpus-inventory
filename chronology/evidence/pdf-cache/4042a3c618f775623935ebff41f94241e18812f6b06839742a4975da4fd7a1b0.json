@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4042a3c618f775623935ebff41f94241e18812f6b06839742a4975da4fd7a1b0",
+  "size_bytes": 5811144,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Acrobat 5.0 Paper Capture Plug-in for Windows",
+  "producer": "Mac OS X 10.10.2 Quartz PDFContext",
+  "creation_date": "2015-02-14T22:09:51Z",
+  "modification_date": "2015-02-14T22:09:51Z",
+  "raw_creation_date": "D:20150214220951Z00'00'",
+  "raw_modification_date": "D:20150214220951Z00'00'",
+  "pages": "34",
+  "first_page_text": "      W. D. Ross\n\nTHE RIGHT AND\n  THE GOOD\n\n           Edited by\n     Philip Stratton-Lake\n\n\n\n\n CLARENDON PRESS \u2022 OXFORD\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Acrobat 5.0 Paper Capture Plug-in for Windows\nProducer:        Mac OS X 10.10.2 Quartz PDFContext\nCreationDate:    2015-02-14T22:09:51Z\nModDate:         2015-02-14T22:09:51Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       348.48 x 542.16 pts\nPage rot:        0\nFile size:       5811144 bytes\nOptimized:       no\nPDF version:     1.3\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Acrobat 5.0 Paper Capture Plug-in for Windows\nProducer:        Mac OS X 10.10.2 Quartz PDFContext\nCreationDate:    D:20150214220951Z00'00'\nModDate:         D:20150214220951Z00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       348.48 x 542.16 pts\nPage rot:        0\nFile size:       5811144 bytes\nOptimized:       no\nPDF version:     1.3\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

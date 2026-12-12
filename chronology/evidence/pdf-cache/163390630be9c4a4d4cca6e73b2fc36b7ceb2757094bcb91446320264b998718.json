@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "163390630be9c4a4d4cca6e73b2fc36b7ceb2757094bcb91446320264b998718",
+  "size_bytes": 191537,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-12-07T08:21:26-04",
+  "modification_date": "2026-12-07T08:21:26-04",
+  "raw_creation_date": "D:20261207082126-04'00'",
+  "raw_modification_date": "D:20261207082126-04'00'",
+  "pages": "12",
+  "first_page_text": "          The Substitution of Judgement:\nCredentials, Provenance, and Categorical Contempt\n                                   Flyxion\n                            Independent Researcher\n                                  December 2026\n\n\n                                       Abstract\n     A recurring structure is examined here in which an instrument, institution,\n     or procedure placed between a person and an end continues to operate while\n     no longer delivering that end. A dream of abandoned piers, a car left at the\n     top of a hill, a delayed crossing, and a telephone whose applications are held\n     behind an advertising timer serves as the opening case. Three further cases\n     are then analyzed: the capture of a function that a person already possesses,\n     the credential systems that condition access to inquiry, and the judgements of\n     provenance and characterization that stand in for engagement with an argument.\n     Three questions that are routinely collapsed in disputes over machine-assisted\n     work are separated, namely how something was produced, whether it contains\n     worthwhile thought, and whether it exhibits taste. The argument is that visible\n     scale and visible style underdetermine the first and do not settle the others,\n     and a proportion condition on judgements drawn from signals is proposed.\n     The condition is applied to a case of ordinary curation, the refusal of further\n     engagement with an account on the basis of its avatar, in order to show where\n     such a refusal is warranted and where it overreaches. The concluding section\n     returns to the dream and argues that the obstructions differ in cause while\n     sharing a common injury, the loss of usable passage between people and what\n     they seek.\n\n\n\nKeywords: mediating systems, access, credentials, provenance, authorship, taste,\nproportionate judgement\n\n\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-12-07T08:21:26-04\nModDate:         2026-12-07T08:21:26-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       191537 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261207082126-04'00'\nModDate:         D:20261207082126-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       191537 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

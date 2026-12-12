@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "afa98671e34439edb67e896b19408799dcaad8b25222ce9389c12de1efe23d0a",
+  "size_bytes": 737452,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The Uses of the Unfinished: Continuation, Foreclosure, and the Architecture of Commitment",
+  "author": "Flyxion",
+  "subject": "Completion as scoped withdrawal of recognized continuations; option value, irreversibility, and asymmetric closure",
+  "creator": "LaTeX with hyperref",
+  "producer": "xetex-0.999995",
+  "creation_date": "2026-09-27T20:54:52-03",
+  "modification_date": "2026-09-27T20:54:52-03",
+  "raw_creation_date": "D:20260927205452-03'00'",
+  "raw_modification_date": "D:20260927205452-03'00'",
+  "pages": "48",
+  "first_page_text": "                         The Uses of the Unfinished:\n        Continuation, Foreclosure, and the Architecture of Commitment\n\n                                           Flyxion\n                                   Independent Researcher\n\n                                   September 27, 2026\n\n\n                                          Abstract\nCompletion is ordinarily treated as the successful terminal condition of production, and\nincompletion as a privation measured by distance from the object it has failed to become.\nThis essay develops a contrary account built on one definition: completion is an authority\u2019s\nwithdrawal of recognition from the continuations of an artifact within a declared scope.\nCompletion is then not a property of a state but a relation among a state, an authority, a time,\nand a scope, and it is frequently a transfer of unresolved costs from an authorized producer\nto less powerful successors. The argument distinguishes inert incompletion, in which work\nhas stopped without an intelligible means of resumption, from latent incompletion, in which\nthe present state remains legible, accessible, and continuable along more than one admissible\npath, and it distinguishes three ways in which continuations are withdrawn: epistemically,\noperationally, and jurisdictionally.\n     A core model represents an artifact by its state space, recognized continuations, interpre-\ntive information, costs, allocation of authority, and identity relation. Descriptive continua-\ntional breadth is kept separate from signed, control-indexed option value, so that the value of\na retained option depends on who exercises it and for whom. The principal results show that\ncompletion can raise present fitness while contracting breadth; that an option can be valu-\nable to its controller and harmful to those it affects; that optimal closure over a dependency\nstructure, condensed where commitments are mutually dependent, is a maximum-weight\nideal that in general leaves purpose-like components open; that suggestion systems with suf-\nficient refusal cost make arbitrary predictions self-confirming; that revision capacity can grow\nwhile the alignment of authority with affectedness declines; and that symmetric reopening\nrules erode settlements under repeated challenge. Standard results from the theory of irre-\nversible investment and the value of information are identified as such. Domain models for\ndevelopment, interfaces, machine assistance, administration, political authority, and ruins\ninstantiate the core model. The normative conclusion is a principle of asymmetric comple-\ntion: close the transformations whose openness would destroy the conditions of participation,\nand preserve those through which future participants may revise purposes that no present\nauthority can legitimately settle in advance.\n\nKeywords: completion; option value; irreversibility; continuation; modularity; choice archi-\ntecture; classification; institutional design.\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Uses of the Unfinished: Continuation, Foreclosure, and the Architecture of Commitment\nSubject:         Completion as scoped withdrawal of recognized continuations; option value, irreversibility, and asymmetric closure\nKeywords:        completion, option value, irreversibility, continuation, modularity, choice architecture, classification, institutional design\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xetex-0.999995\nCreationDate:    2026-09-27T20:54:52-03\nModDate:         2026-09-27T20:54:52-03\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           48\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       737452 bytes\nOptimized:       no\nPDF version:     2.0\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Uses of the Unfinished: Continuation, Foreclosure, and the Architecture of Commitment\nSubject:         Completion as scoped withdrawal of recognized continuations; option value, irreversibility, and asymmetric closure\nKeywords:        completion, option value, irreversibility, continuation, modularity, choice architecture, classification, institutional design\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xetex-0.999995\nCreationDate:    D:20260927205452-03'00'\nModDate:         D:20260927205452-03'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           48\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       737452 bytes\nOptimized:       no\nPDF version:     2.0\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "69807894a1f7a4c7fe140f07cba1b9c09199fde689bd08e1a312cf624a8a044c",
+  "size_bytes": 11156,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.1, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.1",
+  "creation_date": "2026-11-26T03:46:42-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261126034642-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "                         Monthly\n2023-11\n2023-12\n2024-04\n2024-05\n2024-08\n2024-09\n2024-10\n2024-11\n2025-02\n2025-05\n2025-06\n2025-07\n2025-08\n2025-10\n2025-11\n2026-01\n2026-02\n2026-03\n2026-04\n2026-05\n2026-06\n2026-08\n2026-09\n2026-11\n\n          0   50   100             150   200\n                         Commits\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.1, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.1\nCreationDate:    2026-11-26T03:46:42-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       720 x 432 pts\nPage rot:        0\nFile size:       11156 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.1, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.1\nCreationDate:    D:20261126034642-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       720 x 432 pts\nPage rot:        0\nFile size:       11156 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

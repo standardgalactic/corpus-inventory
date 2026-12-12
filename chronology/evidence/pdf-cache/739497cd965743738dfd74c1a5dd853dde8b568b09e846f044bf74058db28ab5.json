@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "739497cd965743738dfd74c1a5dd853dde8b568b09e846f044bf74058db28ab5",
+  "size_bytes": 190611,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-14T17:02:09-04",
+  "modification_date": "2025-12-14T17:02:09-04",
+  "raw_creation_date": "D:20251214170209-04'00'",
+  "raw_modification_date": "D:20251214170209-04'00'",
+  "pages": "22",
+  "first_page_text": "                                Spherepop OS:\n                  A Deterministic Semantic Operating System\nFormal Specification, Architectural Rationale, and Foundations of Pre-Linguistic Intelligence\n\n                                                   Flyxion\n\n                                            December 14, 2025\n\n\n                                                  Abstract\n\n          Spherepop OS is a deterministic semantic operating system whose primary abstraction is\n      neither the process, nor the file, nor the thread, but an append-only, causally ordered event\n      substrate from which all semantic state is derived. The system is designed to support collaborative,\n      time-aware, and introspectable computation by enforcing strict replayability, total causal order,\n      and a principled separation between authoritative state transitions and non-authoritative views.\n          This paper presents a comprehensive formal specification of Spherepop OS together with the\n      architectural rationale underlying each design decision. Beyond operating-system concerns, the\n      paper situates Spherepop OS within a broader theoretical context, arguing that its event-sourced\n      semantics instantiate foundational principles of intelligence articulated by Yi Ma and others:\n      parsimony, self-consistency, and abstraction grounded in structure rather than language.\n          By distinguishing compression as reduction in causal construction from abstraction as\n      reduction in semantic representatives, Spherepop OS resolves a longstanding ambiguity in\n      the theory of intelligence. The resulting architecture functions as a pre-linguistic semantic\n      substrate, positioned at the level of animal cognition rather than symbolic reasoning. In this\n      sense, Spherepop OS occupies an intermediate position between an operating system kernel, a\n      distributed database, and a field-theoretic model of intelligence grounded in time, construction,\n      and equivalence.\n\n\n1   Motivation and Design Orientation\nModern operating systems are historically shaped by assumptions that no longer hold in collaborative,\ndistributed, or semantically rich computational environments. The dominant abstractions of\nprocesses, address spaces, and mutable global state emerged in an era where computation was\nprimarily local, sequential, and opaque. While these abstractions have proven effective for managing\nhardware resources, they impose severe limitations on reproducibility, introspection, and principled\nreasoning about time.\n    In particular, traditional systems make it difficult to answer questions such as: What exactly\nhappened to produce the current state? Can that state be reconstructed independently? Can multiple\nobservers reason about the same history without interfering with one another? These difficulties\n\n\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-14T17:02:09-04\nModDate:         2025-12-14T17:02:09-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       190611 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251214170209-04'00'\nModDate:         D:20251214170209-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       190611 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "93b03269999cb37e178cbccd699861ed9122aafb4c23b8cc6534ebc830c9adca",
+  "size_bytes": 117815,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-26T20:51:58-03",
+  "modification_date": "2026-08-26T20:51:58-03",
+  "raw_creation_date": "D:20260826205158-03'00'",
+  "raw_modification_date": "D:20260826205158-03'00'",
+  "pages": "12",
+  "first_page_text": "    The Disposition Boundary: Formalizing ADVANCE,\n                            SILENCE, and REFUSE\n\n                                           Flyxion\n\n\n                                           Abstract\n\n         The standard learning architecture treats information processing as a binary: ei-\n\n      ther propagate the output or reject it. This paper formalizes a third option that has\n\n      profound implications for systems designed to preserve contradictory or ambiguous\n\n      information. We define three fundamental dispositions at propagation boundaries and\n\n      show how they differ not merely in degree but in their relationship to epistemic com-\n\n      mitment. We then derive necessary conditions for a system to maintain coherence\n\n      across all three dispositions.\n\n\n\n1    Background: The Binary Problem\n\nMost learning systems operate with an implicit two-valued logic at propagation boundaries:\n\n\n                             outcome \u2208 {PROPAGATE, REJECT}                                    (1)\n\n    This binary forces an equivalence that destroys important distinctions. Not advancing\nan output looks identical to condemning it. Failing to reinforce a pattern looks identical\nto declaring the pattern invalid. Withholding a conclusion looks identical to asserting its\nnegation.\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-26T20:51:58-03\nModDate:         2026-08-26T20:51:58-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       117815 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260826205158-03'00'\nModDate:         D:20260826205158-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       117815 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

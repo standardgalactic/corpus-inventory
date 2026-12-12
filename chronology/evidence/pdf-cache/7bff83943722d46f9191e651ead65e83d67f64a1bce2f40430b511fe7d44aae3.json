@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7bff83943722d46f9191e651ead65e83d67f64a1bce2f40430b511fe7d44aae3",
+  "size_bytes": 369959,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-09T18:04:30-04",
+  "modification_date": "2026-11-09T18:04:30-04",
+  "raw_creation_date": "D:20261109180430-04'00'",
+  "raw_modification_date": "D:20261109180430-04'00'",
+  "pages": "26",
+  "first_page_text": "                                Continuity Spaces\n     History, Interface, and Authority in a Shared Semantic Environment\n\n                                        Flyxion\n                                 Independent Researcher\n\n                                      November 2026\n\n\n                                          Abstract\nThis essay develops the design of a collaboration environment in which people participate\nthrough ordinary applications, such as editors, instruments, media players, and games,\nwhile their actions contribute to persistent artifacts and histories held in common. The\norganizing object is a semantic space whose points are histories considered up to the\nquestions the system has promised to answer about them, and whose geometry is generated\nby admissible transformations and their costs. Interfaces appear as partial presentations of\nthat space, repositories as bounded regions of it, and a navigable tunnel environment as one\ninterpretation of it among several. The essay supplies a proof spine: a sequence of definitions\nand propositions establishing when heterogeneous interfaces can share one history-sensitive\nstructure while preserving the distinctions needed for continuation, verification, and authority.\nIdentity is treated separately and afterward, as a statistical hypothesis about whether a\nnew trajectory continues an earlier one, and the essay proves both a limit on what such\nrecognition can achieve and a containment result showing how a mistaken recognition can be\nkept from executing any request in a declared class of protected operations. The architecture\nis separable from the recognition research: the shared history and interface system can\nbe built and tested before behavioral identity is reliable, and the essay states which of its\nclaims are proved, which are design commitments, and which remain experimental.\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-09T18:04:30-04\nModDate:         2026-11-09T18:04:30-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       369959 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261109180430-04'00'\nModDate:         D:20261109180430-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       369959 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

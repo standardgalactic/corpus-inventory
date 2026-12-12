@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0805201beeafd4ed7f301f17b76513cc163b317317790e163e2ad3ef0619cb18",
+  "size_bytes": 58653,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-07-02T22:44:29Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250702224429-00'00'",
+  "raw_modification_date": null,
+  "pages": "5",
+  "first_page_text": "Amplitwist Cascades: Recursive Epistemic Geometry\n          in Cultural-Semantic Evolution\n                                                  Flyxion\n\n\n                                                   Abstract\n            The RSVP Amplitwist is formalized as an operator in epistemic geometry, extending\n        Needham\u2019s amplitwist to model knowledge propagation across layered cognitive and cul-\n        tural scaffolds. The framework introduces:\n           \u2022 A recursive amplitwist operator A (\ud835\udc58 ) acting on semantic deformation layers \u211c \ud835\udc58 ,\n           \u2022 A vorticity metric \ud835\udf09 ( \ud835\udc41 ) for epistemic attractor stability,\n           \u2022 An efficiency ratio \ud835\udf02 ( \ud835\udc41 ) quantifying alignment costs across scales.\n        Applications to linguistic evolution, scientific paradigm shifts, and AI alignment are demon-\n        strated through geometric analysis and computational experiments.\n\n\n1      Introduction\n1.1     Historical Context\nThe geometrization of epistemic processes builds on Thurston\u2019s work on foliations [? ] and\nNeedham\u2019s visual complex analysis [? ]. This framework extends these ideas by introducing:\n\n      \u2022 Cultural Curvature: Torsion in \u0398 (\ud835\udc41) as a measure of semantic divergence,\n\n      \u2022 Attractor Thermodynamics: Entropy weights \ud835\udc64 \ud835\udc58 as cognitive temperature controls.\n\n\n2      Mathematical Framework\n2.1     RSVP Local Chart\nDefinition 2.1. Let \ud835\udc40 be a smooth \ud835\udc5b-dimensional manifold representing epistemic space. De-\nfine:\n\n      \u2022 A scalar field \u03a6 : \ud835\udc40 \u2192 R, representing semantic salience,\n\n      \u2022 A vector field \ud835\udc63\u00ae : \ud835\udc40 \u2192 \ud835\udc47 \ud835\udc40, representing conceptual velocity,\n\n      \u2022 An optional entropy field S : \ud835\udc40 \u2192 R+ , representing cognitive uncertainty.\n\n\n\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-07-02T22:44:29Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       58653 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250702224429-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       58653 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

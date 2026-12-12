@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fcd05a550407727c2a86f48c2d639dfb4dc2c370293e43b008f902b8171fd1e2",
+  "size_bytes": 153806,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-10-26T19:31:30-03",
+  "modification_date": "2026-10-26T19:31:30-03",
+  "raw_creation_date": "D:20261026193130-03'00'",
+  "raw_modification_date": "D:20261026193130-03'00'",
+  "pages": "5",
+  "first_page_text": "     Stable Side Conditions and the Con\u001duence of the Scope\n                          Constructor\n                                            Flyxion\n                                     Independent Researcher\n\n                                           October 2026\n\n\n                                              Abstract\n      The scope constructor Sc of the circle calculus moves a term into a bracket, and with it\n      the term acquires a smaller set of permitted contractions. Taken unconditionally the rule\n      destroys con\u001duence whenever a label restricts the root permission. This note shows that\n      if both boundary rules apply only to arguments that are settled, meaning that no step of\n      any kind is available inside them, then the whole system is con\u001duent for every permission\n      structure, by a parallel-reduction argument in which the side conditions are stable under\n      every step. The restriction used so far in the executable reducer, which admits an argument\n      that is merely normal and insensitive, does not admit that argument: the same parallel step\n      has no diamond for it, because a pending boundary step inside an insensitive argument can\n      create a contraction redex that blocks the outer rule. Local con\u001duence of the full relation\n      still holds for that rule on every case searched, so its status is open and not refuted. The\n      mathematical content is a single lemma, a stability property of settled terms, and the\n      computational evidence is organised around the one pattern at which the alternative fails.\n\n\n1    Setting\nTerms are atoms, constants I, B, C, K, W, S , scope constructors scl , applications, and brackets\n\u27e8t\u27e9l . Every label l carries a permission \u03c0(l), a subset of the gated constants, and the chain of a\nposition is the list of brackets entered on the way down from the root. The e\u001bective permission\nm of a position is the root permission intersected with \u03c0(l) for every label on its chain. A\ncontraction headed by a gated constant is permitted at a position exactly when the constant\nlies in m, and a contraction headed by an ungated constant is permitted everywhere. The two\nboundary rules are\n                          Abs : \u27e8u\u27e9l v \u2192 \u27e8u v\u27e9l ,       Sc : scl u \u2192 \u27e8u\u27e9l ,\neach with a side condition on the argument. Write R for the contractions and B for the two\nboundary rules; \u2192 is their union. A position has exactly one candidate rule, since a contraction\nneeds a constant at the head of the spine while Abs and Sc need a bracket or a scope constructor\nas the function child.\nDe\u001cnition 1. A term v is settled at m if it contains no permitted contraction at its own\ne\u001bective permission, which is m at the top and the intersection with \u03c0(l) inside a bracket\nlabelled l, and no application whose function child is a bracket or a scope constructor.\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-10-26T19:31:30-03\nModDate:         2026-10-26T19:31:30-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       153806 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261026193130-03'00'\nModDate:         D:20261026193130-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       153806 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "73eb5660d8d357c1bb9d4f8ab7f484d98d6c8ef488471d041df7f4275503e2be",
+  "size_bytes": 3905445,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": null,
+  "producer": null,
+  "creation_date": "2010-01-14T18:31:19-05",
+  "modification_date": "2010-01-14T18:31:22-05",
+  "raw_creation_date": "D:20100114183119-05'00'",
+  "raw_modification_date": "D:20100114183122-05'00'",
+  "pages": "401",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "CreationDate:    2010-01-14T18:31:19-05\nModDate:         2010-01-14T18:31:22-05\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            AcroForm\nJavaScript:      no\nPages:           401\nEncrypted:       no\nPage size:       252 x 383.04 pts\nPage rot:        0\nFile size:       3905445 bytes\nOptimized:       yes\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "CreationDate:    D:20100114183119-05'00'\nModDate:         D:20100114183122-05'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            AcroForm\nJavaScript:      no\nPages:           401\nEncrypted:       no\nPage size:       252 x 383.04 pts\nPage rot:        0\nFile size:       3905445 bytes\nOptimized:       yes\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

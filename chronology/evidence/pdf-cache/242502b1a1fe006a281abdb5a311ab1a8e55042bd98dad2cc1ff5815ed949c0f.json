@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "242502b1a1fe006a281abdb5a311ab1a8e55042bd98dad2cc1ff5815ed949c0f",
+  "size_bytes": 162148,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2026.01.04:1026",
+  "producer": "xdvipdfmx (20150315)",
+  "creation_date": "2026-01-04T10:26:26Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260104102626-00'00'",
+  "raw_modification_date": null,
+  "pages": "36",
+  "first_page_text": "                     Identity as Namespace:\nEntropy, Reputation, and Metric Collapse in Platform Architectures\n                                                Flyxion\n\n                                           January 4, 2026\n\n\n                                               Abstract\n         This work develops a formal theory of identity as namespace infrastructure and demonstrates\n     that failures of enforced uniqueness induce entropy production that destabilizes reputation,\n     invalidates engagement metrics, and produces Goodhart collapse as a structural inevitability.\n     Identity is treated not as a social label but as a binding operator that constrains information\n     flow, attribution, and historical accumulation. A mathematical framework is introduced to\n     quantify namespace fragmentation and its effect on entropy, followed by a dynamical mapping\n     into the Relativistic Scalar\u2013Vector\u2013Plenum (RSVP) framework. The resulting theory explains\n     impersonation, metric farming, and engagement ritualization as equilibrium phenomena arising\n     from weakened identity constraints rather than from cultural or algorithmic accidents.\n\n\n1   Introduction\nDigital platforms increasingly rely on quantitative engagement metrics to allocate visibility, trust,\nand economic reward. Followers, reactions, stars, citations, and similar measures are treated as\nproxies for quality, legitimacy, or social value. Yet across many platforms these metrics have\nundergone a progressive degradation, becoming increasingly decoupled from the qualities they were\nintended to measure. This degradation is often attributed to algorithmic incentives, network effects,\nor cultural adaptation. While these factors play contributory roles, they are insufficient to explain\nthe systematic regularity with which metric systems collapse across domains.\n    This paper advances the claim that the dominant failure mode originates at a deeper archi-\ntectural level: the treatment of identity as a non-unique, weakly bound label rather than as a\nnamespace-level constraint. When identity fails to uniquely bind actions to histories, the informa-\ntional substrate required for reputation, signaling, and measurement becomes thermodynamically\nunstable. Under such conditions, Goodhart collapse is not merely likely but unavoidable.\n    The argument proceeds by formalizing identity as a namespace object whose uniqueness prop-\nerties constrain entropy production. A quantitative measure of namespace fragmentation is intro-\nduced, and its relationship to entropy growth and metric unreliability is derived. This structure\nis then embedded within the RSVP framework, where identity coherence appears as a scalar field\nwhose degradation drives vector churn and entropy production. The resulting formalism yields\nfalsifiable predictions about platform behavior and clarifies why moderation, verification badges,\nor algorithmic tuning cannot restore metric meaning in the absence of namespace integrity.\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2026.01.04:1026\nProducer:        xdvipdfmx (20150315)\nCreationDate:    2026-01-04T10:26:26Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           36\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       162148 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2026.01.04:1026\nProducer:        xdvipdfmx (20150315)\nCreationDate:    D:20260104102626-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           36\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       162148 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

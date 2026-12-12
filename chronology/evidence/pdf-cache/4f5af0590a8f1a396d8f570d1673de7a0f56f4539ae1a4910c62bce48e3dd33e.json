@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4f5af0590a8f1a396d8f570d1673de7a0f56f4539ae1a4910c62bce48e3dd33e",
+  "size_bytes": 279387,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-06T07:33:25-04",
+  "modification_date": "2026-11-06T07:33:25-04",
+  "raw_creation_date": "D:20261106073325-04'00'",
+  "raw_modification_date": "D:20261106073325-04'00'",
+  "pages": "9",
+  "first_page_text": "            Local Transitions and Global Admissibility:\n         Composing Learned Atmospheric Update Operators\n                                             Flyxion\n                                      Independent Researcher\n\n                                           November 2026\n\n\n                                                 Abstract\n      Hu et al. recently reported STRATA, a transformer emulator of a kilometer-scale global\n      atmospheric model that is trained on small local tiles and deployed over the whole planet by\n      repeated, overlapping application. The result is a convincing demonstration that a learned\n      local transition rule can be composed into globally extended behavior at substantially lower\n      reported energy cost per simulated day than the reference model. It is a much weaker\n      demonstration that the composed rule preserves the constraints required of a physically\n      admissible atmospheric history. This essay separates three properties that are easily\n      conflated in evaluations of learned simulators, namely boundedness, constraint satisfaction,\n      and physical fidelity, and argues that the validity of a global continuation cannot be inferred\n      from the accuracy of its local operators alone. A short calculation shows that partition-\n      of-unity blending of locally conservative flux-form updates introduces an explicit residual\n      associated with spatial variations in the blending weights and disagreements among the\n      predicted fluxes. The essay then states a trajectory-level admissibility criterion, relates\n      it to constraint-first accounts of dynamics, and proposes a small conservative-advection\n      experiment in which the claim can be tested directly.\n\n\n1    What the Result Establishes\nThe central architectural move in STRATA [1] is to train locally and deploy globally. Rather\nthan learning a transformation over all of the roughly twenty-five million horizontal cells of the\nreference simulation at once, the model learns a map from the state of a tile and its supplied\nforcing to the state of that tile one step later, with a step of ten minutes. The reference data\ncome from a storm-resolving model with an effective dynamical grid spacing near 3.3 km,\narchived on a 4.9 km grid with 24 vertical levels, and the training set consists of seventeen days\ndrawn from simulations representing different seasons. In schematic form the learned operator\nis\n                                      b (i) = F\u03b8 X (i) , B (i) ,\n                                                              \u0001\n                                     X t+\u2206t          t    t                                     (1)\n         (i)                               (i)\nwhere Xt is the state of tile i and Bt its forcing and context. A global step is assembled\nfrom overlapping tile predictions by a blending operator B, and a trajectory is the iterate\n\n                  Xt+n\u2206t = Fb n (Xt ),\n                                                                                      \u0001\n                                             Fb (X) = B F\u03b8 (X|U1 ), . . . , F\u03b8 (X|Um ) .                (2)\n\nTiles of about 576 km are defended by the observation that acoustic signals travel only about\n200 km in ten minutes, which makes the locality of a single update a reasonable heuristic. The\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-06T07:33:25-04\nModDate:         2026-11-06T07:33:25-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       279387 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261106073325-04'00'\nModDate:         D:20261106073325-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       279387 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "45aadf0b0f6000f2ff997eb7cefe910933052902732dc0845aa36541e3089fca",
+  "size_bytes": 238830,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-30T18:12:33-03",
+  "modification_date": "2026-10-30T18:12:33-03",
+  "raw_creation_date": "D:20261030181233-03'00'",
+  "raw_modification_date": "D:20261030181233-03'00'",
+  "pages": "18",
+  "first_page_text": "                Revenue Without Returns:\n    Platform Income Under Negative Financial Returns\n                                       Flyxion\n                                Independent Researcher\n\n                                       October 2026\n\n\n                                          Abstract\n    A platform that sells access to experimentation can be profitable while the average\nexperiment loses money, because the platform is paid for attempts while participants receive\nfinancial returns according to their outcomes. This essay establishes that compatibility as\nan accounting result and distinguishes the mean participant outcome, the typical participant\noutcome, platform operating profit, and social surplus. Negative expected financial returns\nneed not imply irrational participation, since experiments may also yield consumption value,\nlearning, and information.\n    A participation model with heterogeneous nonfinancial value characterizes voluntary\nentry and relates its price elasticity to the hazard rate of the value distribution. Introducing\nheterogeneous success probabilities permits a distinction between average and marginal\nentrants, yielding conditions under which additional participation produces less than\nproportional growth in expected successes. A continuation model then distinguishes services\nin which success encourages further purchases from those in which success terminates\ndemand. Combining entry, selection, and continuation produces a covariance decomposition\nof the price elasticity of lifetime transaction volume. Under increasing-hazard selection\nand independence, the covariance correction changes sign according to whether success or\nfailure produces greater continuation. The composition of active customers can consequently\nchange over successive attempts even when individual success probabilities remain fixed.\n    The analysis extends to computation sold by usage, including language-model inference.\nNear a user\u2019s optimal computation budget, additional computation reduces user net benefit\nat second order while increasing the provider\u2019s immediate contribution at first order under\npositive per-unit margins. A conditional quantity-control result identifies the largest\nallocation compatible with participation, while subscription pricing and retention effects\ndemonstrate that the direction of the provider\u2019s incentive is not universal.\n    The propositions are accompanied by explicit assumptions, potentially refuting obser-\nvations, and numerical checks that illustrate both the predicted regimes and their failure\nwhen the relevant conditions are relaxed. The resulting account does not presume deception,\nirrationality, or socially wasteful experimentation. It identifies circumstances in which the\nprofitability of experimental infrastructure can diverge from the financial returns of the\nactivities it enables.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-30T18:12:33-03\nModDate:         2026-10-30T18:12:33-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       238830 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261030181233-03'00'\nModDate:         D:20261030181233-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       238830 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

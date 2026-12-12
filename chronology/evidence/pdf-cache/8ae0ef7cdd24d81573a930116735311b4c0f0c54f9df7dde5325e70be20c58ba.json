@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8ae0ef7cdd24d81573a930116735311b4c0f0c54f9df7dde5325e70be20c58ba",
+  "size_bytes": 45405,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.06.24:1104",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-06-24T11:04:13Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250624110413-00'00'",
+  "raw_modification_date": null,
+  "pages": "2",
+  "first_page_text": "1     Monoidal Pop Functor\nDefinition 1 (Monoidal Pop Functor). The functor Pop : Sphere \u2192 [Field, Field] is defined as:\n\n    \u2022 On objects: Pop(\u2126) = [F\u2126 , F\u2126 ].\n\n    \u2022 On morphisms: Pop(\u03c3) = C\u03c3 : F\u21261 \u2192 F\u21262 .\n\n    \u2022 Tensor product: For supp(\u03c31 ) \u2229 supp(\u03c32 ) = \u2205,\n\n                                     Pop(\u03c31 \u2297 \u03c32 ) = Pop(\u03c31 ) \u2297Field Pop(\u03c32 ),\n\n       where (C\u03c31 \u2297Field C\u03c32 )(F\u21261 \u2294\u21262 ) = (C\u03c31 (F\u21261 ), C\u03c32 (F\u21262 )).\n\n    \u2022 Unit: Pop(I) = idF\u2205 .\n\nWith coherence maps:\n                                                   \u223c\n    \u2022 Associator: \u03b1Pop : Pop((\u03c31 \u2297 \u03c32 ) \u2297 \u03c33 ) \u2212\n                                               \u2192 Pop(\u03c31 \u2297 (\u03c32 \u2297 \u03c33 )).\n                                           \u223c\n    \u2022 Left unitor: \u03bbPop : Pop(I \u2297 \u03c3) \u2212\n                                     \u2192 Pop(\u03c3).\n                                           \u223c\n    \u2022 Right unitor: \u03c1Pop : Pop(\u03c3 \u2297 I) \u2212\n                                      \u2192 Pop(\u03c3).\n\nTheorem 1. Pop is a monoidal functor, satisfying:\n\n                        Pop(\u03c31 \u2297 \u03c32 ) \u223c\n                                      = Pop(\u03c31 ) \u2297Field Pop(\u03c32 ),            Pop(I) \u223c\n                                                                                    = idF\u2205 .\n\n\n2     2-Category Sphere2\nDefinition 2 (2-Category Sphere2 ). The 2-category Sphere2 consists of:\n\n    \u2022 0-cells: Regions \u2126 \u2286 Rn .\n\n    \u2022 1-cells: Spheres \u03c3 : \u21261 \u2192 \u21262 , where \u03c3 = (supp(\u03c3), C\u03c3 ).\n\n    \u2022 2-cells: Natural transformations \u03c4 : \u03c31 \u21d2 \u03c32 , a family of morphisms \u03c4F : C\u03c31 (F) \u2192 C\u03c32 (F),\n      natural in F \u2208 Field(\u21261 ), satisfying:\n\n                                                          C \u03c31\n                                                 F                 C\u03c31 (F)\n                                                   C \u03c32                \u03c4F\n                                                              id\n                                               C\u03c32 (F)             C\u03c32 (F)\n\nComposition:\n\n    \u2022 Horizontal: (\u03c5 \u25e6 \u03c4 )F = \u03c5C\u03c32 (F ) \u25e6 \u03c4F .\n\n    \u2022 Vertical: (\u03c4 \u2032 \u00b7 \u03c4 )F = \u03c4F\u2032 \u25e6 \u03c4F .\n\nIdentities: 1-cell id\u2126 = (\u2205, idF\u2126 ), 2-cell id\u03c3 with components idC\u03c3 (F ) .\n\nTheorem 2. Sphere2 satisfies the 2-category axioms, including associativity, identity laws, and\nthe interchange law.\n\n                                                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.06.24:1104\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-06-24T11:04:13Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       45405 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.06.24:1104\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250624110413-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       45405 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5d58733f42bc24d74a418df80527eb1b3e346daa154acaeb7e3e57eb049b60d7",
+  "size_bytes": 4204785,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "If Anyone Builds It, Everyone Dies",
+  "author": "Eliezer Yudkowsky & Nate Soares",
+  "subject": null,
+  "creator": "calibre 7.4.0",
+  "producer": "calibre 7.4.0",
+  "creation_date": "2025-09-17T20:30:21Z",
+  "modification_date": "2025-09-17T20:30:21Z",
+  "raw_creation_date": "D:20250917203021+00'00'",
+  "raw_modification_date": "D:20250917203021+00'00'",
+  "pages": "228",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           If Anyone Builds It, Everyone Dies\nAuthor:          Eliezer Yudkowsky & Nate Soares\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    2025-09-17T20:30:21Z\nModDate:         2025-09-17T20:30:21Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           228\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       4204785 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           If Anyone Builds It, Everyone Dies\nAuthor:          Eliezer Yudkowsky & Nate Soares\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    D:20250917203021+00'00'\nModDate:         D:20250917203021+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           228\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       4204785 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

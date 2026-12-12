@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8aa0223f020b8f749fac1cad892505f813e30ad3e3b940758fd12f139b0b9c3d",
+  "size_bytes": 406682,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3",
+  "creation_date": "2023-10-29T07:42:10-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20231029074210-03'00'",
+  "raw_modification_date": null,
+  "pages": "62",
+  "first_page_text": "Neurodynamic Intelligence\n\nSummarize: Yoshua Bengio\nAI Scientists: Safe and Useful AI?\nPublished 7 May 2023 by yoshuabengio\nhttps://yoshuabengio.org/2023/05/07/ai-scientists-safe-\nand-useful-ai\nThere have recently been lots of discussions about the risks\nof AI, whether in the short term with existing methods or in\nthe longer term with advances we can anticipate. I have been\nvery vocal about the importance of accelerating regulation,\nboth nationally and internationally, which I think could help\nus mitigate issues of discrimination, bias, fake news,\ndisinformation, etc. Other anticipated negative outcomes like\nshocks to job markets require changes in the social safety net\nand education system. The use of AI in the military, especially\nwith lethal autonomous weapons has been a big concern for\nmany years and clearly requires international coordination.\nIn this post however, I would like to share my thoughts\nregarding the more hotly debated question of long-term risks\nassociated with AI systems which do not yet exist, where one\nimagines the possibility of AI systems behaving in a way that is\ndangerously misaligned with human rights or even loss of\ncontrol of AI systems that could become threats to humanity.\nA key argument is that as soon as AI systems are given goals \u2013\nto satisfy our needs \u2013 they may create subgoals that are not\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    2023-10-29T07:42:10-03\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           62\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       406682 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    D:20231029074210-03'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           62\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       406682 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

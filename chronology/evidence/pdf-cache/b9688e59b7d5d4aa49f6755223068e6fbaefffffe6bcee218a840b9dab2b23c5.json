@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b9688e59b7d5d4aa49f6755223068e6fbaefffffe6bcee218a840b9dab2b23c5",
+  "size_bytes": 131669,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-10-14T09:40:49-03",
+  "modification_date": "2026-10-14T09:40:49-03",
+  "raw_creation_date": "D:20261014094049-03'00'",
+  "raw_modification_date": "D:20261014094049-03'00'",
+  "pages": "7",
+  "first_page_text": "           Experimental Program for Corrective Navigation:\n                  Conditions, Tasks, and Measures\n                                           Flyxion\n                                    Independent Researcher\n\n                                          October 2026\n\n\n                                             Abstract\n     This document defines an experimental program for the system specified in Semantic\n     Geometry and Corrective Navigation: Event Semantics, Spatial Projection, and Admissible\n     Continuation. The specification fixes what the system is meant to preserve. The program\n     asks whether preserving it changes what users can do. Five navigation conditions are\n     compared on a corpus whose ground truth is planted and known to the experimenter, across\n     five tasks that test explanation, dependency discovery, recovery from incorrect assertions,\n     identification of repair consequences, and discrimination between relevance and support.\n     Each hypothesis is stated as a directional prediction that may fail, each measure is defined\n     before data are collected, and each invariant that bears on user performance is mapped to\n     the measure that would reveal its violation. The remaining invariants are checked by an\n     automated audit alone.\n\n\n1    Purpose and dependence on the specification\nThe specification states eleven invariants, each with a machine-checkable test. Those tests\nestablish that the system is built as described. They do not establish that the description\nis worth building, because a system can satisfy every invariant and still be no more useful\nthan a directory listing. The experiments in this document address that second question.\nThey are deliberately organized so that a poor result can be traced to a specific cause: either\nthe corresponding invariant was violated in the implementation, or it was satisfied and the\nunderlying idea did not help. Keeping those two outcomes distinguishable is the reason the\nspecification was written first.\n    The program has two parts. The first is an automated audit that runs the invariant tests\nfrom the specification against each implementation and requires no participants. The second\nis a human-subject comparison of navigation conditions. Results from the second part are\ninterpreted only for implementations that pass the first.\n\n\n2    Hypotheses\nEach hypothesis is a prediction about a contrast between conditions, defined in Section 3. A\nhypothesis is supported only if the stated contrast is observed in the stated direction on the\nstated measure. Failure to observe it is reported as a failure and is not reinterpreted afterward.\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-10-14T09:40:49-03\nModDate:         2026-10-14T09:40:49-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       131669 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261014094049-03'00'\nModDate:         D:20261014094049-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       131669 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

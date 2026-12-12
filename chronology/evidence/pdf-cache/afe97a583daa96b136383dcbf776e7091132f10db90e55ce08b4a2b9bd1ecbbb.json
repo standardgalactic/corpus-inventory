@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "afe97a583daa96b136383dcbf776e7091132f10db90e55ce08b4a2b9bd1ecbbb",
+  "size_bytes": 212368,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-14T07:07:52-03",
+  "modification_date": "2026-10-14T07:07:52-03",
+  "raw_creation_date": "D:20261014070752-03'00'",
+  "raw_modification_date": "D:20261014070752-03'00'",
+  "pages": "16",
+  "first_page_text": "        Inheritance of Possibility and Demonstrated Function\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                           October 2026\n\n                                              Abstract\n\n          Ecological and resilience research often establishes that a system has an enabling con-\n      dition, such as an inherited substrate or a constructed capacity, and then describes the\n      system as performing the function that condition would permit. The two statements differ\n      in evidential content. This essay defines the difference: enabling conditions relative to a\n      background, realized function stated so that it could have failed, legacy-mediated function\n      as distinct from functional inheritance, and a scheme of claim types with a categorical\n      claim gap. Seven short propositions show where common designs leave the stronger claims\n      unidentified. Mineral evolution serves as a reference standard for stating an enabling-\n      condition framework without asserting more than it shows. A study of submerged peat\n      substrates and a study of an urban resilience index serve as worked cases. The conclusion\n      is deliberately narrow: the observed substrates and constructed capacities do not by them-\n      selves identify the proposed functions, and whether either study demonstrates enabling\n      effects, realized performance, or causal inheritance must be settled claim by claim.\n\n\n1    Introduction\n\nA large class of empirical papers has the following shape. A condition is measured. The\ncondition is one that would make some process possible, or more probable, or more intense.\nThe paper then speaks in the vocabulary of the process: the substrate supports a community,\nthe habitat serves as a nursery, the capacity confers resilience. The measurement is real\nand often careful. The vocabulary, however, belongs to a different class of claim, one that\nrequires evidence about rates, interactions, counterfactuals, or independent outcomes that the\nmeasurement of the condition does not supply.\nThis essay does not argue that such claims are false. It argues that they occupy a different\nevidential position from the observations offered for them, and that the difference can be\nstated precisely enough to be checked. The vocabulary of \u201cpossibility\u201d and \u201cfunction\u201d is used\nloosely in the literature, so the first task is definitional. The second is to show, by short formal\narguments, which inferences a given design can and cannot support. The third is to apply both\nto a reference standard and to two cases. Mineral evolution is used as the reference standard\nbecause it states its terms and the relation between an enabling history and an observed set\nexplicitly enough that its revisions can be compared, which is what the two cases lack. The\ntreatment is general: the cases are examples of a structure, and nothing is claimed about the\nfield as a whole beyond what the two examples and the cited literature support.\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-14T07:07:52-03\nModDate:         2026-10-14T07:07:52-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       212368 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261014070752-03'00'\nModDate:         D:20261014070752-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       212368 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

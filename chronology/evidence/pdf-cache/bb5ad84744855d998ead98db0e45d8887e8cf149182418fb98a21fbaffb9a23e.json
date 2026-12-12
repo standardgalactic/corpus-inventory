@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "bb5ad84744855d998ead98db0e45d8887e8cf149182418fb98a21fbaffb9a23e",
+  "size_bytes": 463754,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-09-25T16:30:08-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20260925163008-02'00'",
+  "raw_modification_date": null,
+  "pages": "83",
+  "first_page_text": "Verification Boundaries Local Tests, Global Properties, and the Failure of\n                                          Composition\n\n                              Flyxion Independent Researcher\n\n                                        September 2026\n\n\n                                             Abstract\n    A large class of verification procedures evaluates computational systems at discrete bound-\naries: an output is inspected, a tool invocation is authorized, a transition is checked, a proof\nobligation is discharged, or an anomaly score is assigned. Such procedures are indispensable,\nbut the properties they establish are frequently allowed to travel farther than the verification\nitself. This essay argues that the resulting problem is not simply that contemporary artificial-\nintelligence systems require longer-horizon monitoring. The deeper problem is a mismatch\nbetween the scope of a verification procedure and the informational support of the property\ninferred from it. Four recent studies expose distinct forms of this mismatch. Shi, Zhang, and\nYang show that repeated interaction can alter the effective policy of language-model agents even\nwhen individual actions remain locally intelligible. Zhang et al. show that anomalies can become\nvisible in workflow geometry while remaining obscure at the level of isolated events. Lahiri shows\nthat a formally sound terminal verifier cannot compensate for an unreliable transformation into\nthe representation it verifies. Ma et al. argue that predictive fidelity does not by itself establish\nthe evidential conditions required for safe intervention.\n    These results can be unified by a simple non-implication: successful verification of every\nlocally inspected component does not in general establish a property of the composed his-\ntory. The paper develops this observation into a more precise criterion. If a verifier observes\na projection \u03c0(H) of a history H, then a property \u03a6(H) is universally decidable from that\nobservational unit only if \u03a6 factors through \u03c0, so that there exists a function \u03a6     b satisfying [\n      b\n\u03a6 = \u03a6 \u25e6 \u03c0.]Equivalently, whenevertwohistoriesareobservationallyidenticalunder\u03c0, they must\nagree on \u03a6. Failure of this condition yields a projection-insu\ufb00iciency result: no increase in the in-\ntelligence, computational power, or statistical sophistication of a verifier restricted to \u03c0(H) can\nuniversally recover \u03a6(H). Composition therefore requires its own justification. The appropriate\nunit of verification is determined not by the location of the checkpoint but by the informational\nsupport of the property being claimed, and any extension of a verified result across temporal\ncomposition, workflow structure, representational transformation, or intervention requires an\nexplicit preservation argument.\n\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-09-25T16:30:08-02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           83\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       463754 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20260925163008-02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           83\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       463754 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

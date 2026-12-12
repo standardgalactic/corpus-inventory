@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e45dd9f3c4945fc8447599a93878c621cce023ca6f853188082fa131e4fc94a0",
+  "size_bytes": 561036,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-28T15:34:19-04",
+  "modification_date": "2026-11-28T15:34:19-04",
+  "raw_creation_date": "D:20261128153419-04'00'",
+  "raw_modification_date": "D:20261128153419-04'00'",
+  "pages": "62",
+  "first_page_text": "                               Revision-Native Media\n  Persistent Identity, Continuous Mastering, and the Architecture of Audiovisual\n                                   Publication\n\n                                             Flyxion\n                                     Independent Researcher\n\n                                        November 2026\n                                 Draft Specification, Version 0.8\n\n\n\n                                            Abstract\n     Conventional video publishing treats a recording as finished at the moment of upload.\n     Corrections require new uploads, references expressed as timestamps decay when the\n     material changes, alternative edits duplicate their sources, separately published streams\n     cannot be played together, and the company that hosts a work controls what is placed\n     before, inside, and around it. This monograph specifies a publishing architecture in\n     which a work has a durable identity, its states are immutable and signed compositions of\n     independently addressed source materials, and every playable file is a derived realization\n     of one such state. Four properties are kept distinct: who committed to material,\n     whether it has changed, whether a rendition realizes its composition, and whether the\n     viewer permitted the particular use being made of it. The specification defines passage\n     lineage and a procedure for resolving old references that reports alteration, ambiguity,\n     and withdrawal explicitly. It defines temporal correspondences that permit separately\n     hosted recordings, soundtracks, transcripts, and camera views to be synchronized, and\n     a proposal mechanism through which other people can contribute repairs, translations,\n     and alternative cuts. Resistance to inserted advertising is treated as a structural\n     requirement: a conforming player emits only sequences of presentation events that the\n     viewer\u2019s selections and actions authorize, the document formats contain no means of\n     compelling attention or reporting behaviour, and discovery services may not sell position.\n     The limits of these guarantees are stated and, where possible, proved. Arrangements are\n     described for meeting the costs of storage, transmission, processing, moderation, and\n     preservation without charging for capabilities already present on the viewer\u2019s device.\n     No technical rule can determine whether an author was paid to say something, and\n     no slogan can bind an institution. The architecture therefore combines verification,\n     disclosure, exit, independent implementation, and governance constraints that outsiders\n     can check.\n\n\n\nKeywords: version control; digital publishing; video; provenance; content addressing;\nsynchronization; collaborative editing; advertising; protocol governance\n\n\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-28T15:34:19-04\nModDate:         2026-11-28T15:34:19-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           62\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       561036 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261128153419-04'00'\nModDate:         D:20261128153419-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           62\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       561036 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

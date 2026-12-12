@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d6c9aa48b5dccb4bdc103fafde42761321b5c569ee03b70baacb44dd80710728",
+  "size_bytes": 248154,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-25T00:32:03-03",
+  "modification_date": "2026-06-25T00:32:03-03",
+  "raw_creation_date": "D:20260625003203-03'00'",
+  "raw_modification_date": "D:20260625003203-03'00'",
+  "pages": "51",
+  "first_page_text": "             The Geometry of Witnesses\nSecond-Order Repair and the Maintenance of Admissibility\n\n                                  Flyxion\n\n                          Independent Researcher\n\n\n                                 June 2026\n\n\n\n                                  Abstract\n\n    Repair-theoretic semantics establishes that truth is defined only over\nthe repair-stable domain Rest(R): propositions are evaluable only insofar\nas the distinctions on which they depend remain recoverable. This im-\nmediately raises a second question. Repair operators themselves are finite\nstructures that may disappear through forgetting, institutional collapse, loss\nof expertise, or historical discontinuity. The present paper develops a the-\nory of second-order repair by introducing witness operators, mappings from\nhistories to repair operators that reconstruct the capacity to repair rather\nthan repairing distinctions directly. This yields a hierarchical maintenance\nstructure in which histories preserve reconstruction, reconstruction preserves\nrepair, repair preserves admissible distinctions, and admissible distinctions\nsupport truth. We develop the geometry of redundancy, monopoly, archives,\nreconstruction graphs, and maintenance ecologies, showing that failures at\nhigher levels propagate downward through the entire admissibility hierar-\nchy. Applications include archives, legal systems, scientific communities,\neducational institutions, and machine learning, where backpropagation is\nreinterpreted as the propagation of second-order repair through a hierarchy\nof repair operators. The resulting framework extends repair theory beyond\nrestoration into a general theory of how repair capacities themselves persist\nacross time.\n\n\n\n\n                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-25T00:32:03-03\nModDate:         2026-06-25T00:32:03-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           51\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       248154 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260625003203-03'00'\nModDate:         D:20260625003203-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           51\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       248154 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

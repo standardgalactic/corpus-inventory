@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f282e5fdec62bebf9154ae07a50d439d8ff72eafe50e0b3e641ce3bc0b4974a8",
+  "size_bytes": 353107,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)",
+  "creation_date": "2024-01-01T10:05:01-04",
+  "modification_date": "2024-01-01T06:05:52-08",
+  "raw_creation_date": "D:20240101100501-04'00'",
+  "raw_modification_date": "D:20240101060552-08'00'",
+  "pages": "128",
+  "first_page_text": "Comprender la\nintersubjetividad\nPor Flicksy-on\nGPT, 1 de enero de 2024\n\nParece que has compartido un\nextracto detallado de un\nart\u00edculo que analiza el concepto\nde \"colapso intersubjetivo\" (CI)\nde Pawel Pachniewski. Esta\nteor\u00eda profundiza en las\nimplicaciones de diversas\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    2024-01-01T10:05:01-04\nModDate:         2024-01-01T06:05:52-08\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           128\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       353107 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    D:20240101100501-04'00'\nModDate:         D:20240101060552-08'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           128\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       353107 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

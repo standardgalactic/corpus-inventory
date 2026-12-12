@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "024fbdc776b3400eddab5d2d4dd9086bd55af977b5c73ac500b588f854e25782",
+  "size_bytes": 43754,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-14T16:50:38-04",
+  "modification_date": "2025-12-14T16:50:38-04",
+  "raw_creation_date": "D:20251214165038-04'00'",
+  "raw_modification_date": "D:20251214165038-04'00'",
+  "pages": "5",
+  "first_page_text": "                Information, Entropy, and Semantic Stability:\n                      Abstraction Beyond Compression\n                                                  Flyxion\n\n                                           December 14, 2025\n\n\n                                                 Abstract\n         Information-theoretic accounts of intelligence and cognition have historically centered on\n     compression, prediction, and entropy minimization. While these notions successfully explain\n     statistical efficiency and generalization, they do not by themselves account for semantic stability:\n     the persistence of meaning under perturbation, recombination, and historical variation. This\n     paper develops a structural account of abstraction as a constraint-sensitive process operating\n     under entropy, rather than as an entropy-reducing operation itself. By distinguishing compression\n     from semantic equivalence, and entropy from invariance, we show that abstraction corresponds\n     to a phase transition in the organization of replayable histories. Entropy constrains abstraction,\n     but does not define it. The resulting framework clarifies why compression-heavy systems may\n     remain semantically brittle, and why abstraction exhibits threshold behavior in complex adaptive\n     systems.\n\n\n1   Introduction\nInformation theory has provided some of the most powerful tools for understanding learning,\ninference, and adaptation. From Shannon entropy to rate\u2013distortion theory, compression has been\ntreated as both an explanatory and normative principle: intelligent systems, it is often argued, are\nthose that discover compact representations of the regularities in their environment [?, ?].\n    Yet compression alone does not explain why certain structures remain meaningful across trans-\nformations, interventions, and recombinations, while others collapse under minimal perturbation.\nSystems may achieve extraordinary compression while remaining semantically fragile, unable to\npreserve invariant structure when faced with novel contexts. This observation motivates a distinc-\ntion that has remained underdeveloped in information-theoretic accounts: the distinction between\nreducing description length and stabilizing semantic equivalence.\n    This paper advances a structural account of abstraction that treats entropy as a constraint rather\nthan as a defining principle. Abstraction is understood as the stabilization of equivalence classes\nover replayable construction histories, subject to entropic limits. Compression may facilitate this\nprocess, but abstraction itself corresponds to a different organizational regime\u2014one characterized\nby robustness, invariance, and historical reconstructibility.\n    The central claim is not that entropy is irrelevant to abstraction, but that entropy operates\northogonally: it limits what can be stabilized, how deeply, and at what cost. Semantic stability\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-14T16:50:38-04\nModDate:         2025-12-14T16:50:38-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       43754 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251214165038-04'00'\nModDate:         D:20251214165038-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       43754 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

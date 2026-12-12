@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "36995a68be08eb39a319cd836d2007de62c0bdb772395134c98a1d0d081e23d4",
+  "size_bytes": 13059060,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Online2PDF.com",
+  "producer": "Online2PDF.com",
+  "creation_date": "2026-05-31T22:35:28+02",
+  "modification_date": null,
+  "raw_creation_date": "D:20260531223528+02'00'",
+  "raw_modification_date": null,
+  "pages": "15",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Online2PDF.com\nProducer:        Online2PDF.com\nCreationDate:    2026-05-31T22:35:28+02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       1376.14 x 767.89 pts\nPage rot:        0\nFile size:       13059060 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Online2PDF.com\nProducer:        Online2PDF.com\nCreationDate:    D:20260531223528+02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       1376.14 x 767.89 pts\nPage rot:        0\nFile size:       13059060 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

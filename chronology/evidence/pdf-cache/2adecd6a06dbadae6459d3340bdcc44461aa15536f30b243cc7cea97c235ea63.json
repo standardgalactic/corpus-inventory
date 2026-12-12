@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2adecd6a06dbadae6459d3340bdcc44461aa15536f30b243cc7cea97c235ea63",
+  "size_bytes": 17558,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-13T14:54:22Z",
+  "modification_date": "2026-09-13T14:54:22Z",
+  "raw_creation_date": "D:20260913145422Z",
+  "raw_modification_date": "D:20260913145422Z",
+  "pages": "1",
+  "first_page_text": "                            Earth Is a Protected Historical Site\n\n                                                   Flyxion\n\n                                             September 2026\n\n\nThe campaign to save the planet succeeded, in the narrow technical sense the campaign had actually\nbeen measuring. Emissions fell. The designation went through. Earth is now listed, in the appropriate\nregistries, as a protected heritage site of the first order, and the listing did exactly what listings do: it\nraised the cost of everything within the boundary, the land, the water rights, the permits required to keep\na house standing on soil now classified as irreplaceable, until the protection accomplished what several\ndecades of unprotected neglect had not, which was making the planet too expensive for most of the\nspecies it was protected for to go on living on.\n\nNobody planned this as the mechanism, which is what makes it worth noting rather than merely re-\ngrettable. The instruments were all individually reasonable: a carbon levy, a conservation easement, a\nheritage tax funding restoration work, each one justified on its own terms and each one, in combination,\npricing the original inhabitants out of the thing being conserved on their behalf, the way a neighbor-\nhood\u2019s most passionate preservationists are so often the first to be unable to afford the neighborhood\nonce the preservation succeeds. The remaining population, the ones who couldn\u2019t relocate or wouldn\u2019t,\nare absorbed into the heritage economy the designation created, employed to greet visitors, narrate the\nold way of living, demonstrate a traditional dinner or a traditional commute for tour groups arriving from\nstations in orbit, where the actual cost of living turned out to be lower than it is on the surface of the\nplanet the tour is about.\n\nThe visitors leave moved. The planet is, by every metric the campaign originally cared about, saved. The\npeople who used to simply live there now perform living there, for a wage, on a schedule, under lighting\nchosen for the tour, and if anyone still calls this home, it is mentioned in the brochure as one of the more\naffecting details of the authentic experience on offer.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-13T14:54:22Z\nModDate:         2026-09-13T14:54:22Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       17558 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260913145422Z\nModDate:         D:20260913145422Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       17558 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

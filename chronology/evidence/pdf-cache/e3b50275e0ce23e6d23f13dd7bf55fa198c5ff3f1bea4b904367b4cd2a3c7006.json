@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e3b50275e0ce23e6d23f13dd7bf55fa198c5ff3f1bea4b904367b4cd2a3c7006",
+  "size_bytes": 30041,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.05.15:2159",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-05-15T21:59:18Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250515215918-00'00'",
+  "raw_modification_date": null,
+  "pages": "2",
+  "first_page_text": "                    The Great Debate: Swedenborg vs. Price\n                                            By Flyxion\n\n\n\n\n   Setting\n   A foggy, candlelit tavern in 1770 London. The air smells of ale and existential dread. Emanuel\n   Swedenborg, wild-eyed mystic, sits across from Richard Price, a bespectacled mathematician\n   clutching a worn copy of Bayes\u2019 Essay. A crowd of drunk philosophers and curious barmaids\n   leans in, sensing a brawl of cosmic proportions.\n\n\n   Dialogue\nSwedenborg    (slamming his tankard): The Second Coming has dawned, Price! In this very year,\n              1770, the Lord has unveiled the spiritual sense of Scripture through my pen. The\n              heavens are open, man! The New Jerusalem descends, and I have seen it with my\n              own eyes\u2014angels, archetypes, the whole bloody celestial circus!\n\n      Price (adjusting his glasses, unimpressed): Spare me the visions, Emanuel. Your head\u2019s\n            so far in the clouds, you\u2019ve forgotten how to think on earth. The real apocalypse hit\n            seven years ago, in 1763, when Bayes\u2019 Rule saw the light of day. That little formula\u2014\n            P (H|E) = P (E|H)P\n                             P (E)\n                                   (H)\n                                       \u2014is the true Second Coming. It\u2019s not angels singing; it\u2019s\n            reason reckoning.\n\nSwedenborg    (sco\ufb03ng): A formula? You think the divine plan boils down to scribbles on a page?\n              The Lord\u2019s return is a spiritual earthquake, a new dispensation! I\u2019ve walked the\n              halls of heaven, Price, while you\u2019re playing with numbers like a glori\ufb01ed accountant.\n\n      Price (smirking): And I\u2019d rather count truths than chase hallucinations. Bayes\u2019 Rule\n            is redemption in action\u2014epistemic salvation. Humanity\u2019s been drowning in dogma,\n            guessing at God\u2019s will. Now we\u2019ve got a method to update our beliefs with evidence.\n            That\u2019s the real New Jerusalem: a mind that learns, not one that dreams.\n\nSwedenborg    (leaning forward, eyes blazing): You profane the divine with your cold logic! The\n              Second Coming is the Word made spirit, not some arithmetic trick. My Heavenly\n              Doctrines reveal the inner meaning of Scripture\u2014Christ\u2019s kingdom within the soul!\n\n      Price (sipping his ale, deadpan): Inner meaning? Sounds like you\u2019re just making it up as\n            you go. Bayes\u2019 Rule is the Word made algorithm. John 1:1 says the Logos was with\n            God\u2014well, here it is, in black and white: probability as the logic of belief. Your\n            \u201cdoctrines\u201d are a fever dream; my equation is a resurrection machine. Every new\n            datum raises a hypothesis from the dead.\n\nSwedenborg    (gesturing wildly): Blasphemy! The Last Judgment is a cosmic reckoning, not a\n              schoolboy\u2019s sum. In 1770, the spiritual world was reordered\u2014evil cast out, truth\n              enthroned. What does your precious Bayes do? Tally bets?\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.05.15:2159\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-05-15T21:59:18Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       30041 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.05.15:2159\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250515215918-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       30041 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

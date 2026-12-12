@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4cf2ad6601f2c4631cc09a32cff6a431f3dc62409d5eddd9227894a2870b9d9c",
+  "size_bytes": 306231,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-26T20:52:05-03",
+  "modification_date": "2026-08-26T20:52:05-03",
+  "raw_creation_date": "D:20260826205205-03'00'",
+  "raw_modification_date": "D:20260826205205-03'00'",
+  "pages": "39",
+  "first_page_text": "The Maintenance Convergence Hypothesis:\n       Long-Run Dynamics of Occupational Structure\n                Under Technological Automation\n\n                                 Flyxion\n\n                            August 26, 2026\n\n                                 Abstract\n   We present a formal model of occupational evolution under sustained\ntechnological automation. Each profession is decomposed into generative,\nsupervisory, and maintenance task components governed by a continuous\ndynamical system. An automation operator acts on the generative compo-\nnent, inducing exponential decay and asymptotic convergence of the full\ntask distribution to the maintenance state. We characterize this convergence\nthrough a phase-transition analysis, a renormalization-group argument, and\na categorical formulation in which all professions map to a common terminal\nobject in the category of janitorial systems. A biological analogy between\ncustodial labor and Markov-blanket boundary processes in complex systems\nis developed and formalized. Historical transitions in food service and cleri-\ncal work are examined as empirical lemmas. A stylized regression framework\nand scaling-law analysis illustrate the predicted behavior. The equilibrium\noccupational structure of the fully automated economy is characterized by\nthe Fivefold Janitorial Model, distributing global employment across five\ncustodial domains: oceanic, ecological, microbial, agricultural, and informa-\ntional. A cultural analysis of Wim Wenders\u2019s film Perfect Days (2023) is\noffered as an ethnographic case study of the janitorial equilibrium, arguing\nthat the custodial fixed point may constitute not a dystopia but a stable\nand experientially coherent human equilibrium. A homeostatic grounding\nof the custodial role is developed, showing that maintenance behavior is a\nstructural feature of living systems at every scale. A formal Markov-blanket\nappendix establishes that the custodial workforce occupies the boundary\nlayer of the automated economy in the precise sense of probabilistic graphical\nmodels.\n\n\n                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-26T20:52:05-03\nModDate:         2026-08-26T20:52:05-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       306231 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260826205205-03'00'\nModDate:         D:20260826205205-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       306231 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

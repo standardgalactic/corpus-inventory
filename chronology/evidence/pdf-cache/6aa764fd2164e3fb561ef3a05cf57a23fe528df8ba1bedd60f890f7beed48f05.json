@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6aa764fd2164e3fb561ef3a05cf57a23fe528df8ba1bedd60f890f7beed48f05",
+  "size_bytes": 2409533,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/101.0.4951.54 Safari/537.36",
+  "producer": "Skia/PDF m101",
+  "creation_date": "2022-05-08T16:10:39Z",
+  "modification_date": "2022-05-08T16:10:39Z",
+  "raw_creation_date": "D:20220508161039+00'00'",
+  "raw_modification_date": "D:20220508161039+00'00'",
+  "pages": "225",
+  "first_page_text": "08/05/2022, 13:10                                      Main\n\n\n\nThe Project Gutenberg EBook of Public Opinion, by Walter Lippmann\nThis eBook is for the use of anyone anywhere in the United States and most\nother parts of the world at no cost and with almost no restrictions\nwhatsoever. You may copy it, give it away or re-use it under the terms of\nthe Project Gutenberg License included with this eBook or online at\nwww.gutenberg.org. If you are not located in the United States, you'll have\nto check the laws of the country where you are located before using this ebook.\n\nTitle: Public Opinion\nAuthor: Walter Lippmann\nPosting Date: October 3, 2014 [EBook #6456]\nRelease Date: September, 2004\n[This file was first posted on December 15, 2002]\nLanguage: English\n\n*** START OF THIS PROJECT GUTENBERG EBOOK PUBLIC OPINION ***\n\n\n\nProduced by David Phillips, Charles Franks and the Online\nDistributed Proofreading Team.\n\n\n\n\nPUBLIC OPINION\nBY\nWALTER LIPPMANN\n\nTO\nFAYE LIPPMANN\nWading River,\nLong Island.\n1921.\n\nhttps://standardgalactic.github.io                                                1/225\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/101.0.4951.54 Safari/537.36\nProducer:        Skia/PDF m101\nCreationDate:    2022-05-08T16:10:39Z\nModDate:         2022-05-08T16:10:39Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           225\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       2409533 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/101.0.4951.54 Safari/537.36\nProducer:        Skia/PDF m101\nCreationDate:    D:20220508161039+00'00'\nModDate:         D:20220508161039+00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           225\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       2409533 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

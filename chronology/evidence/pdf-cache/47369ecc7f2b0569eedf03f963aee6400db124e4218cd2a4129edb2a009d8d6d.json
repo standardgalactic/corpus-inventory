@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "47369ecc7f2b0569eedf03f963aee6400db124e4218cd2a4129edb2a009d8d6d",
+  "size_bytes": 271713,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-11T14:10:34-03",
+  "modification_date": "2026-10-11T14:10:34-03",
+  "raw_creation_date": "D:20261011141034-03'00'",
+  "raw_modification_date": "D:20261011141034-03'00'",
+  "pages": "26",
+  "first_page_text": "                      The Surveillance State After Scarcity\n    Information Integration, Institutional Limits, and the Mathematics of Ubiquitous\n                                       Observation\n\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                            October 2026\n\n\n                                               Abstract\n\n      Debates about the surveillance state usually treat the problem as a trade between security\n      and privacy, and so they assume that the capacities involved (sensing, inference, retention,\n      and the authority to act) travel together. Historically they did, because each was expen-\n      sive and the expense held them in the same hands. This essay argues that falling costs\n      of observation, storage, and analysis are separating them, and that the resulting problem\n      is better described as the reallocation of scarcity than as the growth of a single quantity\n      called surveillance. Three questions organize the argument. Why do modern institutions\n      require organizations that integrate heterogeneous information at scale, of which Palantir\n      Technologies is the most prominent commercial example? Where do the claims and capa-\n      bilities of such organizations exceed what integration can justify, and where do they fall\n      short of what accountability requires? And what changes when optical computation, dis-\n      tributed sensing, and chemical spectroscopy, carried by photonic metasurfaces and similar\n      technologies, make observation a property of ordinary surfaces rather than a specialized\n      activity? The central thesis is conditional: as the marginal costs of sensing, computation,\n      and retention decline, the binding constraints on surveillance shift from the availability\n      of observations to the legitimacy of inference, the allocation of authority, the integrity of\n      evidence, and the reversibility of institutional decisions. The final part develops a formal\n      framework that separates institutional action from the world state by an observation chan-\n      nel, an inference procedure, and an authorization policy, and it culminates in a conditional\n      result on when exact correction of erroneous records is compatible with irreversible erasure.\n      Throughout, the essay distinguishes documented facts, established mathematical results,\n      labeled extrapolation over a horizon of roughly 2076 to 2126, and propositions proved here,\n      and it declines to treat any one of these as evidence for another.\n\n\n\n1    Introduction: Scarcity as an Unwritten Regulator\n\nIn much of the history of organized states, legal and political restraints on surveillance operated\nalongside a practical one that is easy to overlook, and that practical restraint was arithmetical.\nIts weight varied across jurisdictions and periods, and what follows treats it as an interpretive\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-11T14:10:34-03\nModDate:         2026-10-11T14:10:34-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       271713 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261011141034-03'00'\nModDate:         D:20261011141034-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       271713 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

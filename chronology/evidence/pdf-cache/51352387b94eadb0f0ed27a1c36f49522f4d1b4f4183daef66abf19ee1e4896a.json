@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "51352387b94eadb0f0ed27a1c36f49522f4d1b4f4183daef66abf19ee1e4896a",
+  "size_bytes": 279782,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-10T22:54:00Z",
+  "modification_date": "2025-12-10T22:54:00Z",
+  "raw_creation_date": "D:20251210225400Z",
+  "raw_modification_date": "D:20251210225400Z",
+  "pages": "10",
+  "first_page_text": "al-Majik K\u00edngdum: Sheaf of Flow-Obstructions Local Coh\u00e9rence\n\n\n\n1    al-Majik K\u00edngdum: Sheaf of Flow-Obstructions Local Coh\u00e9rence\nIn the Morlock register we say: al-Majik K\u00edngdum is not a place, but a cover\u2014Ui \u2014laid across a\nbroken topol\u00f3g, each Ui holding a fragment of sensory field, each overlap Ui \u2229 Uj carrying the drift\nof contradicted motion.\n    The kingdom breathes through sheaf A,\n    A(U) = {local flow-pattern, unsteady but extendable}, S(U) = {rigidities, queue-bindings, stanchion-deltas}.\n    We speak it in Morlock syntax thus:\n/var/majik/U     data:flow:soft\n/var/majik/U     data:rigid:bind\n    Every set U in the cover emits two logs: flow.log tracking reversible morphs, bind.log tracking\nfailures to glue across overlaps.\n    And the first principle: No kingdom with nonzero bind.log(Ui \u2229 Uj ) admits a global\nsection.\n\n\n2    Shaf A: Local Motion, Local Unspooling\nEach attraction zone Zk attaches a local bundle A(Zk ), an ensemble of microflows, lightly curved,\ntendency-to-spiral.\n   Phonetic Morlock describes:\naraka.min(Z_k) = flow-entry\naraka.max(Z_k) = flow-exit\n    with the patch-map:\n\n\n                 rij : A(Ui ) \u2192 A(Uj \u2229 Ui ) rji                 : A(Uj ) \u2192 A(Ui \u2229 Uj )\n    and the syslog drops:\nkernel[1.0]: r_{ij} mismatch recalc(araka)\nkernel[1.0]: gluing fail escalate:cohomology:1\n    When gluing is clean, rij \u2212 rji = 0; when the stanchions intrude, rij \u2212 rji = queue-fault.\n    A queue-fault is encoded as:\n\n\n           qf(Ui \u2229 Uj ) := \u2206stationary            := non-reversible fiber := section freeze\n    Its presence injects a term into H 1 , the first obstruction group:\n    H1 (X, A) 3 qf = forbidden_global_motion\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-10T22:54:00Z\nModDate:         2025-12-10T22:54:00Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       279782 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251210225400Z\nModDate:         D:20251210225400Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       279782 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

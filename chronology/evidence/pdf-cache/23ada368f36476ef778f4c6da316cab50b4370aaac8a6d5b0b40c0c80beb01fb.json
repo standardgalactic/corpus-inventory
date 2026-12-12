@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "23ada368f36476ef778f4c6da316cab50b4370aaac8a6d5b0b40c0c80beb01fb",
+  "size_bytes": 73060,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-12T22:58:56-03",
+  "modification_date": "2026-06-12T22:58:56-03",
+  "raw_creation_date": "D:20260612225856-03'00'",
+  "raw_modification_date": "D:20260612225856-03'00'",
+  "pages": "2",
+  "first_page_text": "    00[Path=../experiments/sequences/Sga-Regularj itters eq/, Ligatures = T eX]Sga \u2212 Regularj itter0 0\n../experiments/sequences/Sga \u2212 Regularj itters eq/, Ligatures = T eX]Sga \u2212 Regularj itter0 01.ttf 02[P\n../experiments/sequences/Sga \u2212 Regularj itters eq/, Ligatures = T eX]Sga \u2212 Regularj itter0 02.ttf 03[P\n../experiments/sequences/Sga \u2212 Regularj itters eq/, Ligatures = T eX]Sga \u2212 Regularj itter0 03.ttf 04[P\n../experiments/sequences/Sga \u2212 Regularj itters eq/, Ligatures = T eX]Sga \u2212 Regularj itter0 04.ttf 05[P\n../experiments/sequences/Sga \u2212 Regularj itters eq/, Ligatures = T eX]Sga \u2212 Regularj itter0 05.ttf 06[P\n../experiments/sequences/Sga \u2212 Regularj itters eq/, Ligatures = T eX]Sga \u2212 Regularj itter0 06.ttf 07[P\n../experiments/sequences/Sga \u2212 Regularj itters eq/, Ligatures = T eX]Sga \u2212 Regularj itter0 07.ttf\n    Reality is not a collection of things.\n     At least, that is how the world first appears. We point to a chair, a tree, a building, a planet, and we\nimagine that reality is fundamentally composed of objects. The boundaries seem obvious. The categories\nseem natural. The nouns appear primary.\n    Yet every object is caught in a process. The chair is slowly becoming dust. The tree is transforming\nsunlight into structure. The building expands and contracts with temperature. The planet exchanges\nmatter and energy with its surroundings. The object is never still. It is a temporary stabilization within a\nlarger field of change.\n    Suppose we begin not with things but with transformations.\n     A river remains identifiable despite the continual replacement of its water. A language remains\nrecognizable despite centuries of drift. A city persists despite the destruction and reconstruction of\nits buildings. Identity appears less like a static substance and more like a trajectory through a space of\npossible states.\n    This shift changes how we think about memory.\n     When people speak of preserving information, they often imagine preserving a specific object: a book,\na file, a database, a recording. Yet preservation of the object does not guarantee preservation of access.\nA perfectly preserved document written in an unknown language is inaccessible. A perfectly preserved\nfile stored on unreadable hardware is inaccessible. A perfectly preserved archive buried where nobody\ncan reach it is inaccessible.\n    Reachability matters.\n    A memory that cannot be recovered may exist physically while being functionally absent. A path\nthat cannot be traversed may exist geometrically while being operationally irrelevant. Preservation and\naccessibility are related but distinct concepts.\n    Consider a simple example.\n     A person struggles to recall a name. The memory has not necessarily vanished. The information may\nstill exist somewhere within the nervous system. What is missing is not the content itself but a path\nleading to that content. A clue, a photograph, a familiar voice, or a fragment of conversation may suddenly\nrestore access. The memory returns not because it was recreated but because a route became available.\n    The same principle appears in libraries, archives, ecosystems, and computation.\n    Large systems survive by maintaining routes between states. A repair manual is useful because it\nprovides a path from failure to function. A road network is useful because it provides a path from one\nlocation to another. A language is useful because it provides a path from one mind to another.\n    Every successful system is, in some sense, a machine for preserving reachable futures.\n    Numbers: 0123456789\n    Punctuation: ! @ # $ % ^ & * ( ) [ ] { } < > ? / \\ | + = - \ufffd : ; , .\n    Uppercase: ABCDEFGHIJKLMNOPQRSTUVWXYZ\n    Lowercase: abcdefghijklmnopqrstuvwxyz\n    The quick brown fox jumps over the lazy dog.      1\n    Pack my box with five dozen liquor jugs.\n    Sphinx of black quartz, judge my vow.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-12T22:58:56-03\nModDate:         2026-06-12T22:58:56-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       73060 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260612225856-03'00'\nModDate:         D:20260612225856-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       73060 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

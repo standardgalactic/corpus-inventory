@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c95616adc5fa16edce14fcb3ce34415d38723720b389f652bf5e88dce8d97348",
+  "size_bytes": 834984,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The Physics of Persistent AI Worlds",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-04T09:21:50-03",
+  "modification_date": "2026-08-04T09:21:50-03",
+  "raw_creation_date": "D:20260804092150-03'00'",
+  "raw_modification_date": "D:20260804092150-03'00'",
+  "pages": "372",
+  "first_page_text": "          The Physics of\n   Persistent AI Worlds\n\nFrom Token Prediction to World Evolution\n\n Persistent Generative Worlds: A Field Theory of Semantic\n                       Simulation\n\n\n\n\n                       Flyxion\n                Independent Researcher\n\n\n\n\n                          2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Physics of Persistent AI Worlds\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-04T09:21:50-03\nModDate:         2026-08-04T09:21:50-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           372\nEncrypted:       no\nPage size:       419.528 x 595.276 pts\nPage rot:        0\nFile size:       834984 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Physics of Persistent AI Worlds\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260804092150-03'00'\nModDate:         D:20260804092150-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           372\nEncrypted:       no\nPage size:       419.528 x 595.276 pts\nPage rot:        0\nFile size:       834984 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

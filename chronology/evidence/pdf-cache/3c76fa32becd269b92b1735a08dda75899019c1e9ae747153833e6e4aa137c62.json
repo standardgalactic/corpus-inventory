@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3c76fa32becd269b92b1735a08dda75899019c1e9ae747153833e6e4aa137c62",
+  "size_bytes": 92570,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-03T15:19:29Z",
+  "modification_date": "2025-12-03T15:19:29Z",
+  "raw_creation_date": "D:20251203151929Z",
+  "raw_modification_date": "D:20251203151929Z",
+  "pages": "7",
+  "first_page_text": "                            Visions of a Spirit Seer\n\n                                      Pitch Document\n                               for the Feature Screenplay\n\n\n\nLogline\n\nWhen eighteenth-century philosopher Immanuel Kant begins witnessing impossible geomet-\nric distortions in space and time, he is drawn into a confrontation with a vast, inhuman\nintelligence that threatens to rewrite reality. To prevent the collapse of the world into meta-\nphysical chaos, he must complete a work of philosophy that becomes something more than\na book: a boundary condition that defines the limits of human reason and holds the fabric\nof experience together.\n\n\n\nConcept Overview\n\nVisions of a Spirit Seer is a metaphysical horror film that treats the history of philosophy as a\nsecret front in a cosmic struggle over the structure of reality. The story begins in K\u00f6nigsberg\nin the mid-eighteenth century, where Immanuel Kant lives a life of rigid routines, quiet\nscholarship and obsessive concern for order. When strange sigils begin appearing in his\nastronomical tables, his shadows lag behind him, and time itself stutters, he is forced to\nconsider the possibility that his deepest questions about space, time and causality are not\nabstract but perilously real.\n\n    Into this growing instability walks Emanuel Swedenborg, a mystic scientist whose repu-\ntation is half scandal, half legend. Swedenborg claims that he has seen the \u201cskeleton of the\nreal,\u201d a lattice of relations and structures that underlies phenomena. He hints that Kant\nhas been noticed by the same forces. As the breaches widen, Kant\u2019s philosophy becomes\nentangled with geometric entities that resemble tall, slender figures of pure relation rather\nthan flesh. The film slowly reveals that Kant\u2019s emerging ideas about the forms of intuition\nand the categories of the understanding are not mere theories; they are the only available\ntools for repairing a manifold that has begun to misalign.\n\n  The film weaves together the intimate story of a man terrified of losing his mental and\nmoral footing with the cosmic horror of a universe whose underlying cognitive architecture\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-03T15:19:29Z\nModDate:         2025-12-03T15:19:29Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       92570 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251203151929Z\nModDate:         D:20251203151929Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       92570 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

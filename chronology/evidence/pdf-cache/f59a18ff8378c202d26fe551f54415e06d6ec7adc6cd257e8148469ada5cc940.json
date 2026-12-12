@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f59a18ff8378c202d26fe551f54415e06d6ec7adc6cd257e8148469ada5cc940",
+  "size_bytes": 166101,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-20T20:50:17-03",
+  "modification_date": "2026-09-20T20:50:17-03",
+  "raw_creation_date": "D:20260920205017-03'00'",
+  "raw_modification_date": "D:20260920205017-03'00'",
+  "pages": "9",
+  "first_page_text": "                        The Unequal Error:\n    Precision, Propagation, and the Architecture of Consequence\n                                              Flyxion\n                                      Independent Researcher\n\n                                         September 2026\n\n\n                                             Abstract\n     Ding et al. (Nature Communications, 2026) run singular value decomposition on analog\n     memristor hardware whose stored numbers are imprecise and whose readouts fluctuate. Their\n     selective representation enhanced architecture (SREA) does not raise precision everywhere.\n     It assigns precision to the places where an error would do the most damage: the high-order\n     parts of the data matrix, and the inputs to previously computed singular vectors whose\n     errors are amplified during deflation. The engineering result is a large gain in accuracy\n     and a near halving of energy at a few percent of extra area. The conceptual result is that\n     the paper treats error according to its consequence and not according to its size. This\n     essay states that principle in terms of error propagation, derives a first-order sketch of\n     why the two failure modes of power iteration with deflation differ, formulates precision\n     allocation as a budget problem that the paper does not itself pose, and reads the paper\u2019s\n     incremental-learning results as a case in which a persisting decomposition is kept available\n     for revision. The paper\u2019s claims are separated throughout from the abstractions built on\n     them, and the limits of the evidence are listed at the end.\n\n\n1    Two accountings of error\nOrdinary practice measures an error by its size. A perturbation of one part in a thousand is a\nsmall error and a perturbation of one part in ten is a large one, and a precision requirement\nis a bound on that size, applied to every stored number alike. Hardware whose stored values\nare physically noisy makes the uniform requirement expensive, because the cost of holding a\nnumber to a given tolerance rises steeply as the tolerance tightens.\n    The memristive singular value decomposition (MSVD) of Ding et al. is built on a different\naccounting. The decomposition is computed iteratively, one singular vector at a time, and an\nerror made early is not merely present in the result. It is carried into later operations that\ntransform it. The paper\u2019s architecture assigns different precisions to different parts of the\ncomputation, and it does so because the parts differ in what their errors can later damage.\n    This essay follows that difference. The claim to be defended is modest to state and broad in\napplication: an error is characterized not only by how wrong it is, but by where it can go. Error\nmagnitude is a property of a perturbation. Error consequence is a property of a perturbation\ntogether with the computation that will subsequently act on it.\n\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-20T20:50:17-03\nModDate:         2026-09-20T20:50:17-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       166101 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260920205017-03'00'\nModDate:         D:20260920205017-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       166101 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

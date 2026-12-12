@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "2053fcb08d74963e4fef7c7a47ed38704aff161c924ffe66a6158a3ce0ac1590",
+  "size_bytes": 392244,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "easyPDF SDK 7.0",
+  "producer": "BCL easyPDF 7.00 (0353)",
+  "creation_date": "2013-07-23T03:58:20-07",
+  "modification_date": "2013-07-23T03:58:20-07",
+  "raw_creation_date": "D:20130723035820-07'00'",
+  "raw_modification_date": "D:20130723035820-07'00'",
+  "pages": "103",
+  "first_page_text": "                                   AVC COLLEGE OF ENGINEERING\n\n\n\n                            MANNAMPANDAL, MAYILADUTHURAI- 609 305\n\n\n\n\n                         DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING\n\n\n\n\n                                            COURSE MATERIAL\n\n\n\n\n                                    GE6151 COMPUTER PROGRAMMING\n\n\n\n\n                                     BE \u2013 FIRST YEAR / FIRST SEMESTER\n\n\n\n\n                             Name of the Faculty     : Mr. K. Tamilselvan, Asst Proff\n\n\n\n\nAVC Engg college , Dept of cse                                                      Page 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         easyPDF SDK 7.0\nProducer:        BCL easyPDF 7.00 (0353)\nCreationDate:    2013-07-23T03:58:20-07\nModDate:         2013-07-23T03:58:20-07\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           103\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       392244 bytes\nOptimized:       no\nPDF version:     1.3\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         easyPDF SDK 7.0\nProducer:        BCL easyPDF 7.00 (0353)\nCreationDate:    D:20130723035820-07'00'\nModDate:         D:20130723035820-07'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           103\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       392244 bytes\nOptimized:       no\nPDF version:     1.3\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

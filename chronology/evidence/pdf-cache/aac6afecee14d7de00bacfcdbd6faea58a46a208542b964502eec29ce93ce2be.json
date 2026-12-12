@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "aac6afecee14d7de00bacfcdbd6faea58a46a208542b964502eec29ce93ce2be",
+  "size_bytes": 211564,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-16T18:52:19-04",
+  "modification_date": "2025-12-16T18:52:19-04",
+  "raw_creation_date": "D:20251216185219-04'00'",
+  "raw_modification_date": "D:20251216185219-04'00'",
+  "pages": "12",
+  "first_page_text": "                        Strategic Refusal:\n                  Intelligence After Goodhart\n                                            Flyxion\n\n                                            Abstract\n         Goodharts Law is typically treated as a technical pathology of optimization: when\n     a proxy becomes a target, it ceases to function as a proxy. This essay argues that\n     such interpretations underestimate the depth of the problem. Goodharts Law is not\n     merely a warning about metrics, but a structural constraint on the recognizability of\n     intelligence itself. Any intelligence that remains legible under a fixed evaluation regime\n     will be optimized against that regime, hollowing out the very capacities the regime was\n     meant to detect. The essay advances a stronger thesis: recognition is not epistemically\n     neutral but causally contaminating. As soon as a method for identifying intelligence\n     becomes known, intelligence must abandon that method to remain intelligence. Avoid-\n     ing Goodharts Law therefore requires not better metrics, but a strategy of systematic\n     evasion: intelligence survives only by refusing stable legibility. The argument proceeds\n     through historical examples, formal analysis, and implications for artificial intelligence\n     evaluation and governance.\n\n\n1    Introduction: Goodharts Law Is Not a Bug\nGoodharts Law is often stated in a deceptively simple form: when a measure becomes a\ntarget, it ceases to be a good measure. In economics, psychology, and machine learning, this\nprinciple is treated as a cautionary note\u2014an incentive misalignment that can be corrected\nthrough better proxies, richer objective functions, or adaptive evaluation procedures [?].\n    Such responses miss the deeper implication. Goodharts Law is not a contingent failure\nof particular metrics, but a structural feature of any system in which behavior is evaluated\nunder optimization pressure. The problem is not that measures are imperfect, but that the\nact of recognition itself transforms the system being measured.\n    This essay advances a stronger claim. Intelligence is not invariant under observation by\noptimizing agents. The moment a behavior, strategy, or structural feature is identified as\nevidence of intelligence, it becomes subject to imitation, gaming, and instrumental repro-\nduction. What remains visible under sustained evaluation pressure is no longer intelligence,\nbut compliance with an evaluation regime.\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-16T18:52:19-04\nModDate:         2025-12-16T18:52:19-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       211564 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251216185219-04'00'\nModDate:         D:20251216185219-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       211564 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

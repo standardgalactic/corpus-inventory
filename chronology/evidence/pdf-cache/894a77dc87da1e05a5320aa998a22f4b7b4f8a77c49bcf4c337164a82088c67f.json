@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "894a77dc87da1e05a5320aa998a22f4b7b4f8a77c49bcf4c337164a82088c67f",
+  "size_bytes": 27468,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:40-03",
+  "modification_date": "2026-08-29T14:07:40-03",
+  "raw_creation_date": "D:20260829140740-03'00'",
+  "raw_modification_date": "D:20260829140740-03'00'",
+  "pages": "3",
+  "first_page_text": "      The Device That Was Smashed With a Hammer: T. Henry\n                  Moray\u2019s Radiant Energy Device\n                                                Flyxion\n                                         Independent Researcher\n\n\n\n                                                Abstract\n          T. Henry Moray demonstrated, from the 1920s through the 1930s, a \u201dRadiant Energy De-\n      vice\u201d claimed to draw substantial usable electrical power from ambient cosmic and atmospheric\n      radiation using a specially prepared germanium-based semiconductor detector, a claim that\n      ended without independent resolution when Moray\u2019s prototype was destroyed, by Moray\u2019s own\n      account through sabotage, in an incident for which no independent corroborating evidence\n      beyond Moray\u2019s own testimony has ever surfaced. This paper argues that the specific ger-\n      manium detector technology Moray worked with, while a genuine and historically important\n      precursor to later semiconductor development, has no established physical basis for extracting\n      the claimed power levels from ambient radiation, that Moray\u2019s own inconsistent and shifting\n      technical descriptions across different demonstrations undermine rather than support a single,\n      well-specified underlying mechanism, and that the destroyed-prototype narrative, whatever its\n      truth, has functioned since to place the central evidentiary artifact permanently outside the\n      reach of independent examination in a manner directly comparable to other undemonstrated\n      devices surveyed elsewhere in this series.\n\n\n1   Introduction\nT. Henry Moray, a Utah engineer, demonstrated a device from the 1920s onward claimed to detect\nand convert ambient cosmic ray and radio frequency background radiation into usable electrical\npower at levels sufficient to run substantial electrical loads, using an arrangement centered on a ger-\nmanium crystal detector, radium-treated components, and a resonant antenna and tuning circuit,\npresented to investors and occasional independent witnesses over roughly two decades, culminating\nin a well documented 1939 incident in which Moray\u2019s prototype was destroyed, reportedly smashed\nwith a hammer by an unidentified intruder, an event Moray attributed to sabotage by unnamed\ncompeting commercial interests threatened by the technology, after which no comparably capable\ndevice was ever again demonstrated before Moray\u2019s death in 1974.\n\n\n2   Why the Claimed Power Levels Do Not Follow From the Detector Tech-\n    nology Described\nGermanium crystal detectors, a genuine and historically significant early semiconductor technol-\nogy that Moray\u2019s work anticipated in some respects, function by rectifying weak radio frequency\nsignals, converting an oscillating input into a small direct current output, a real and useful prop-\nerty exploited in early crystal radio receivers, but one that converts and rectifies energy already\npresent in an incoming signal rather than generating new usable power from ambient background\nradiation at the sustained kilowatt-range output levels some of Moray\u2019s demonstrations claimed;\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:40-03\nModDate:         2026-08-29T14:07:40-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27468 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140740-03'00'\nModDate:         D:20260829140740-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27468 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

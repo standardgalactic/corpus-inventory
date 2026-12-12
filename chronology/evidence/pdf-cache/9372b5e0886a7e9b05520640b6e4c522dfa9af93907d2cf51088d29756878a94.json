@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9372b5e0886a7e9b05520640b6e4c522dfa9af93907d2cf51088d29756878a94",
+  "size_bytes": 3566,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "(anonymous)",
+  "author": "(anonymous)",
+  "subject": "(unspecified)",
+  "creator": "(unspecified)",
+  "producer": "ReportLab PDF Library - www.reportlab.com",
+  "creation_date": "2025-08-07T15:30:38Z",
+  "modification_date": "2025-08-07T15:30:38Z",
+  "raw_creation_date": "D:20250807153038+00'00'",
+  "raw_modification_date": "D:20250807153038+00'00'",
+  "pages": "1",
+  "first_page_text": "     RSVP Semantic Framework: Formal Proofs and\n              Structural Foundations\n\nA. Well-Posedness of RSVP Field Equations\nTheorem A.1 (Well-Posedness of RSVP SPDE System) Let \u03a6_t, v\u25a0_t, S_t evolve on a Minkowski\nmanifold M = \u25a0 \u00d7 \u25a0\u00b3 via the SPDE system: d\u03a6_t = [\u2207\u00b7(D\u2207\u03a6_t) - v\u25a0_t\u00b7\u2207\u03a6_t + \u03bbS_t]dt + \u03c3_\u03a6 dW_t,\ndv\u25a0_t = [\u2212\u2207S_t + \u03b3\u03a6_t v\u25a0_t]dt + \u03c3_v dW\u2032_t, dS_t = [\u03b4\u2207\u00b7v\u25a0_t \u2212 \u03b7S_t\u00b2]dt + \u03c3_S dW\u2033_t, with compact\nsupport and smooth initial conditions. Then under standard Lipschitz and linear growth assumptions,\nthe system admits a unique global strong solution in L\u00b2([0,T]; H\u25a0(M)), and the energy functional E(t) =\n\u222b_M (\u00bd|\u2207\u03a6_t|\u00b2 + \u00bd|v\u25a0_t|\u00b2 + \u00bdS_t\u00b2) dx is conserved in expectation.\n\n\n\nB. Sheaf Gluing and Semantic Coherence\nTheorem B.1 (Semantic Coherence via Sheaf Gluing) Let F be the RSVP sheaf assigning field triples\n(\u03a6, v\u25a0, S) to open sets U \u2282 X. Suppose for an open cover {U_i}, the local fields agree on overlaps:\n\u03a6_i|_{U_i \u2229 U_j} = \u03a6_j|_{U_i \u2229 U_j}, etc. Then there exists a unique global field triple (\u03a6, v\u25a0, S) over X\nsuch that: F(X) \u2245 lim F(U_i).\n\n\n\nC. Merge Obstruction and Homotopy Colimit Coherence\nTheorem C.1 (Merge Validity Criterion) Let M\u25a0, M\u25a0 be modules with overlapping semantic fields. Let\nL_M be the cotangent complex and T_M the tangent complex. Then the merge: \u00b5(M\u25a0, M\u25a0) = M if\nExt\u00b9(L_M, T_M) = 0, \u00b5(M\u25a0, M\u25a0) = Fail(\u03c9) if \u03c9 \u2208 Ext\u00b9(L_M, T_M) \u2260 0.\n\n\n\nD. Associativity via Symmetric Monoidal Structure\nProposition D.1 (Tensorial Merge Associativity) Let \u2297 be the monoidal product on semantic modules,\nand \u00b5 the merge operator. Then: \u00b5(M\u25a0 \u2297 M\u25a0, M\u25a0) \u2245 \u00b5(M\u25a0, M\u25a0 \u2297 M\u25a0) This follows from Mac Lane\u2019s\ncoherence theorem.\n\n\n\nE. Tiling Consistency via RSVP Entropy Gradients\nTheorem E.1 (Topological Tiling) Let modules {M_i} be RSVP tiles over patches U_i. Suppose \u2207S_i\ndefines adjacency relations, and \u03a6_i|_{U_i \u2229 U_j} \u223c \u03a6_j|_{U_i \u2229 U_j}. Then the entire space X = \u25a0_i\nU_i admits a globally coherent entropy map S: X \u2192 \u25a0\u25a0 minimizing \u2211_{i,j} ||\u2207(S_i - S_j)||\u00b2.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           (anonymous)\nSubject:         (unspecified)\nKeywords:        \nAuthor:          (anonymous)\nCreator:         (unspecified)\nProducer:        ReportLab PDF Library - www.reportlab.com\nCreationDate:    2025-08-07T15:30:38Z\nModDate:         2025-08-07T15:30:38Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       3566 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           (anonymous)\nSubject:         (unspecified)\nKeywords:        \nAuthor:          (anonymous)\nCreator:         (unspecified)\nProducer:        ReportLab PDF Library - www.reportlab.com\nCreationDate:    D:20250807153038+00'00'\nModDate:         D:20250807153038+00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       3566 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

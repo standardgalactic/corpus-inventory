@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1ec25353d628c3183beff818af288b9bb13b436bfc6c12ca4407017b3fbbb34f",
+  "size_bytes": 172617,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-09T00:28:01-03",
+  "modification_date": "2026-10-09T00:28:01-03",
+  "raw_creation_date": "D:20261009002801-03'00'",
+  "raw_modification_date": "D:20261009002801-03'00'",
+  "pages": "17",
+  "first_page_text": "                          Correct Relative to Its Inputs:\n    Responsibility for the Domain of Automated Decisions\n\n                                           Flyxion\n                                    Independent Researcher\n\n                                           October 2026\n\n\n                                               Abstract\n\n      Procedural correctness relative to an input schema does not establish the adequacy of\n      that schema, and it does not establish that the decisions the system produces are justified.\n      A consequential omission of a variable may be negligent, deliberate, unavoidable, or\n      justified by a competing constraint, and the task is to determine which, without presuming\n      that every such omission is a design failure. The paper develops three formal objects:\n      the input domain of a model and its value, the provenance of that domain through the\n      stages of a development and deployment pipeline, and the admissible investigations\n      available to each responsible actor and to the organization. It gives ordered tests that\n      classify an omission, shows that every stage of a pipeline can be locally justified while\n      the system as a whole loses information that was jointly indicated, and states a closure\n      condition under which an organization is answerable for the discoverability of deficiencies\n      without any individual being omniscient. It distinguishes individual willful blindness\n      from organizational arrangements that suppress unwelcome information, and it carries one\n      decision through collection, deployment, and retrospective investigation in three versions\n      that come out differently. The result is an account of when a system that decides correctly\n      from what it was given leaves someone answerable for what it was never given.\n\n\n\n1   Introduction\n\nA model can be correct in a narrow and precise sense: no other policy conditioned on the\nsame inputs would have done better. The sentence that a model is correct relative to its inputs\nnames a property of a function, and it is a property that can be audited. It does not follow from\nit that the decision produced is a good one, or that anyone who deployed the system acted\nresponsibly in doing so. The inputs may have excluded a variable that mattered, and then the\nfunction was answering well a question that its builders had posed badly. The observation is\neasily stated and it is easily lost, because correctness relative to inputs is the one property of an\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-09T00:28:01-03\nModDate:         2026-10-09T00:28:01-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       172617 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261009002801-03'00'\nModDate:         D:20261009002801-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       172617 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

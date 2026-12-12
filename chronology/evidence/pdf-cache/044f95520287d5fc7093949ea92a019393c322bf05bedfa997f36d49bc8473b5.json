@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "044f95520287d5fc7093949ea92a019393c322bf05bedfa997f36d49bc8473b5",
+  "size_bytes": 8650732,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Learning Deep Learning",
+  "author": "Ekman, Magnus;",
+  "subject": null,
+  "creator": null,
+  "producer": "iText\u00ae 5.5.6 \u00a92000-2015 iText Group NV (AGPL-version); modified using iText\u00ae 5.5.6 \u00a92000-2015 iText Group NV (AGPL-version)",
+  "creation_date": "2021-06-25T13:00:14+05:30",
+  "modification_date": "2021-06-30T14:14:27+05:30",
+  "raw_creation_date": "D:20210625130014+05'30'",
+  "raw_modification_date": "D:20210630141427+05'30'",
+  "pages": "747",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Learning Deep Learning\nAuthor:          Ekman, Magnus; \nProducer:        iText\u00ae 5.5.6 \u00a92000-2015 iText Group NV (AGPL-version); modified using iText\u00ae 5.5.6 \u00a92000-2015 iText Group NV (AGPL-version)\nCreationDate:    2021-06-25T13:00:14+05:30\nModDate:         2021-06-30T14:14:27+05:30\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            AcroForm\nJavaScript:      no\nPages:           747\nEncrypted:       no\nPage size:       531.36 x 657.36 pts\nPage rot:        0\nFile size:       8650732 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Learning Deep Learning\nAuthor:          Ekman, Magnus; \nProducer:        iText\u00ae 5.5.6 \u00a92000-2015 iText Group NV (AGPL-version); modified using iText\u00ae 5.5.6 \u00a92000-2015 iText Group NV (AGPL-version)\nCreationDate:    D:20210625130014+05'30'\nModDate:         D:20210630141427+05'30'\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            AcroForm\nJavaScript:      no\nPages:           747\nEncrypted:       no\nPage size:       531.36 x 657.36 pts\nPage rot:        0\nFile size:       8650732 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

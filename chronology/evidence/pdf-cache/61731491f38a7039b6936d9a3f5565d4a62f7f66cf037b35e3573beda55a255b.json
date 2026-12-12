@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "61731491f38a7039b6936d9a3f5565d4a62f7f66cf037b35e3573beda55a255b",
+  "size_bytes": 150720,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-01T09:44:40-03",
+  "modification_date": "2026-07-01T09:44:40-03",
+  "raw_creation_date": "D:20260701094440-03'00'",
+  "raw_modification_date": "D:20260701094440-03'00'",
+  "pages": "15",
+  "first_page_text": "                        Copies Before Originals\nConvergence, Admissibility, and the Explanatory Status of the First Instance\n\n                                          Flyxion\n\n                                         July 2026\n\n\n                                          Abstract\n  Most accounts of similarity begin with descent: two things resemble each other because\n  one was copied from the other, or both descend from a common source. This paper\n  argues that shared ancestry, even where fully present and well documented, frequently\n  does no explanatory work in accounting for convergent structure. The clearest demon-\n  stration is not a case of absent lineage but of screened-off lineage: twelve genetically\n  identical populations of Escherichia coli, descended from a single ancestor, converge\n  on similar adaptive outcomes for reasons unrelated to that shared ancestry, while one\n  population\u2019s divergence is explained not by any difference in lineage but by its own\n  accumulated history within an otherwise identical field of constraint. Extending this\n  distinction \u2014 between historical origin, the first appearance of a structure in time, and\n  explanatory origin, the constraint structure that makes its appearance and recurrence\n  possible \u2014 across deeper evolutionary distance (independent carcinization in decapod\n  crustaceans), intellectual history (the near-simultaneous, uncorrelated arrival of Dar-\n  win and Wallace at natural selection), and technological history (multiple independent\n  origins of agriculture), the paper develops an Admissibility-Origin Theorem: conver-\n  gence without shared lineage is a predictable consequence of a sufficiently narrow\n  admissibility field, jointly with a trajectory\u2019s own position within it, not an anomaly\n  requiring special explanation.\n      Mathematical convergence is deliberately excluded from this evidence and shown\n  to belong to a different modal category entirely \u2014 necessity rather than likelihood \u2014 a\n  distinction the paper states formally in order to avoid an equivocation its argument\n  would otherwise invite. The paper closes by tracing the consequences of separating his-\n  torical from explanatory origin for originality, independent invention, and authorship,\n  using the calculus priority dispute between Newton and Leibniz to show how much\n  institutional energy can be spent adjudicating historical origin in cases where it explains\n  almost nothing, and supplies an explicit criterion for when the ordinary genealogical\n  explanation remains the correct one. The original, on the resulting account, retains its\n  historical status without retaining explanatory priority over the very recurrence it is so\n  often credited with causing.\n\n\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-01T09:44:40-03\nModDate:         2026-07-01T09:44:40-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       150720 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260701094440-03'00'\nModDate:         D:20260701094440-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       150720 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

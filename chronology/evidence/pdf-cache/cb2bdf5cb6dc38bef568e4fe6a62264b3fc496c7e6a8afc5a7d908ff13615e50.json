@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "cb2bdf5cb6dc38bef568e4fe6a62264b3fc496c7e6a8afc5a7d908ff13615e50",
+  "size_bytes": 123464,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-10-21T07:49:10-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20261021074910-02'00'",
+  "raw_modification_date": null,
+  "pages": "29",
+  "first_page_text": "The Author as Customer                                                            Flyxion\n\n\n\n                   The Author as Customer\n Vanity Publishing, Advertising Platforms, and the Sale of Entry\n                  into Imagined Opportunity\n\n                                        Flyxion\n                               Independent Researcher\n                                    October 21, 2026\n\n\n\n\n                                       Abstract\n\n      This essay argues that vanity publishing is not best understood as a\n      quality problem but as an economic inversion, and that the same inversion\n      appears wherever a platform is paid for access to an attempt and not\n      for its outcome. In conventional publishing, revenue flows from readers\n      to publishers, which aligns the publisher\u2019s financial interest with the\n      public circulation of work.    In vanity publishing, the author replaces\n      the reader as the primary revenue source, decoupling editorial selection\n      from audience demand and transferring risk from the institution to\n      the creator. The essay develops a structural account of this inversion,\n      distinguishes it from legitimate self-publishing and service provision, and\n      situates it within a broader platform pattern in which participation itself\n      becomes the billable surface. It then applies the account to advertising\n      platforms. These can earn revenue by distributing promises of economic\n      advancement, including artificial-intelligence-based income opportunities,\n      under payment terms that are not contingent on whether purchasers ever\n      benefit, which sets the business of selling advertising against the function\n      of discovery. Indirect constraints such as refunds, litigation and reputation\n      may weaken the conflict, and how far they do is an empirical question.\n      The claim concerns incentive structure. What a platform knew about a\n      particular advertisement is a separate question of fact, and the essay sets\n      out the evidence that bears on it and what that evidence cannot show. It\n      proposes that clearly separated advertising can coexist with discovery\n      only if ranking, verification and enforcement are insulated from the\n      payer, and it examines the disposable aspirational identities that such an\n      economy leaves behind. It also considers whether generative AI services\n      add a further possibility, that feedback from paying users becomes useful\n      training material, and states what documentation would be needed to say\n      so.\n\n\n                                           1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-10-21T07:49:10-02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       123464 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20261021074910-02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       123464 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

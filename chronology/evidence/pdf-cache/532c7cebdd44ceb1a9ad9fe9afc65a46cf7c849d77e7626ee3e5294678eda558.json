@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "532c7cebdd44ceb1a9ad9fe9afc65a46cf7c849d77e7626ee3e5294678eda558",
+  "size_bytes": 28367,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:08:17-03",
+  "modification_date": "2026-08-29T14:08:17-03",
+  "raw_creation_date": "D:20260829140817-03'00'",
+  "raw_modification_date": "D:20260829140817-03'00'",
+  "pages": "3",
+  "first_page_text": "      Rotating a Magnet Faster Does Not Rotate the Rule Book:\n           Paramahamsa Tewari\u2019s Space Power Generator\n                                                 Flyxion\n                                         Independent Researcher\n\n\n\n                                                 Abstract\n         Paramahamsa Tewari, a former Indian nuclear engineer, has since the 1980s promoted a\n     \u201dSpace Power Generator\u201d claimed to produce electrical output exceeding its mechanical input\n     by exploiting a specific rotor and coil geometry said to draw energy directly from the surrounding\n     vacuum or \u201dspace\u201d medium, tying the claim to his broader theoretical framework proposing that\n     mass and charge arise from a substratum of absolute space rather than from standard particle\n     physics. This paper argues that the reported anomalous efficiency figures trace to conventional\n     generator measurement errors, particularly comparing shaft mechanical input power to electrical\n     output power without properly accounting for reduced magnetic drag torque in the specific rotor\n     configuration used, that no version of the device has undergone a full mechanical-to-electrical\n     energy balance test under independent instrumentation published in a peer-reviewed engineering\n     venue, and that Tewari\u2019s broader theoretical framework, while internally elaborate, has not been\n     shown to reduce to or extend standard electromagnetic theory in the domains where that theory\n     is already extremely well confirmed, a minimum bar any replacement framework must clear\n     before its novel predictions can be taken as more than speculative.\n\n\n1   Introduction\nParamahamsa Tewari, who held a senior engineering position at India\u2019s Kaiga Atomic Power Sta-\ntion, has since the 1980s promoted a generator design using a specific arrangement of a rotating\nmagnet and stationary coil geometry, claiming that certain configurations reduce the generator\u2019s\nback-reaction torque, the drag a conventional generator\u2019s own magnetic field exerts against the\nrotor as current is drawn, below the level standard electromagnetic theory predicts, allowing more\nelectrical energy to be extracted per unit of mechanical input than conventional generators achieve,\nand framing this within a broader personal theoretical system describing mass and charge as vor-\ntex structures in an underlying medium called \u201dspace\u201d or \u201dabsolute space,\u201d distinct from and, in\nTewari\u2019s account, more fundamental than the electromagnetic field of standard physics.\n\n\n2   The Measurement Error This Class of Claim Commonly Involves\nClaims of generator efficiency exceeding conventional expectations most commonly trace to under-\nestimating actual mechanical input power, particularly when a motor\u2019s electrical input, rather than\nits actual mechanical shaft output accounting for the motor\u2019s own conversion losses, is used as a\nproxy for mechanical power delivered to the generator under test, a substitution that systemat-\nically understates true mechanical input by the motor\u2019s own inefficiency, typically ten to twenty\npercent or more for small motors, in a way that can produce an apparent generator efficiency\nexceeding one hundred percent even when the generator itself performs entirely conventionally.\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:08:17-03\nModDate:         2026-08-29T14:08:17-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28367 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140817-03'00'\nModDate:         D:20260829140817-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28367 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

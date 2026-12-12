@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "038d73b4ebcf78823b97b442a2c8d53b466a138fce52da75fc7a556154ed819a",
+  "size_bytes": 128593,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-10-14T09:43:24-03",
+  "modification_date": "2026-10-14T09:43:24-03",
+  "raw_creation_date": "D:20261014094324-03'00'",
+  "raw_modification_date": "D:20261014094324-03'00'",
+  "pages": "5",
+  "first_page_text": "             Implementation Plan for Corrective Navigation:\n                Ledger, Projection Key, and Audit First\n                                             Flyxion\n                                      Independent Researcher\n\n                                            October 2026\n\n\n                                               Abstract\n      This plan orders the construction of the system specified in Semantic Geometry and\n      Corrective Navigation so that every invariant becomes testable as early as possible and no\n      rendering work precedes the layers it depends on. The ledger, the derived graph, and the\n      audit suite come first. A text projection comes next, because it exercises the same graph\n      and the same explanation machinery at a fraction of the cost of a spatial interface. The\n      spatial interface and the experimental testbed come last. Technology choices are stated as\n      proposals with the reasons for them, and the decisions that remain open are listed explicitly.\n      No schedule is given, because capacity is not known; the plan fixes order and dependency\n      only.\n\n\n1     Governing principles\nThree principles determine the order of work. First, the invariants live below the interface,\nso the layers that carry them are built before any layer that displays them. Second, every\ninvariant is implemented together with its test from the specification, so that a milestone is\ncomplete only when its tests pass. Third, ablation switches for the experimental program are\ndesigned in from the start, because retrofitting a clean way to violate exactly one invariant is\nharder than building it alongside the invariant.\n\n\n2     Proposed architecture\n2.1    Components\nThe system is a pipeline of four components with one-way dependencies.\n\n \u0088 Ledger. An append-only file of events in a canonical serialization, with each event identified\n   by a hash of its canonical form. This is the only authoritative store.\n\n \u0088 Graph. A derived index built from the effective events. It is disposable and is rebuilt from\n   the ledger on demand.\n\n \u0088 Projection. A reproducible layout over the graph, keyed by the projection key from the\n   specification, emitted as a plain data file of positions and encodings.\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-10-14T09:43:24-03\nModDate:         2026-10-14T09:43:24-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       128593 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261014094324-03'00'\nModDate:         D:20261014094324-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       128593 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

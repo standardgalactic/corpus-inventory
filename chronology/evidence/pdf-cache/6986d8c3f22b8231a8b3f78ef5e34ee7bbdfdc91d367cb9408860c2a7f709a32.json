@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6986d8c3f22b8231a8b3f78ef5e34ee7bbdfdc91d367cb9408860c2a7f709a32",
+  "size_bytes": 249929,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-03T06:57:20-04",
+  "modification_date": "2026-11-03T06:57:20-04",
+  "raw_creation_date": "D:20261103065720-04'00'",
+  "raw_modification_date": "D:20261103065720-04'00'",
+  "pages": "16",
+  "first_page_text": "                  Selection Without Specification:\n          Deadly by Default and the Limits of Its Inference\n                                               Flyxion\n                                       Independent Researcher\n\n                                          November 2026\n\n\n                                               Abstract\n     This essay examines Duncan Sabien\u2019s primer Deadly by Default and its extended defense\n     in a 2026 interview with Danylo Zubaryev. The argument has a strong precautionary core:\n     competitive incentives push development forward without an internal stopping point, train-\n     ing on behavior underdetermines what is trained, and competitive rewards for delegation\n     can erode human oversight. The materials also advance, or lean toward, a stronger claim,\n     that a sufficiently capable and misaligned system would defeat humanity by default. The\n     essay argues that the stronger claim is carried by analogy, by a definitional move about\n     persuasion, and by the unmeasured word enough, and that the precautionary claim does\n     not depend on it. In each case the force of well-supported observations about incentives\n     and opacity is transferred to a conclusion that they do not address. A stronger version\n     of the argument would have to supply an operational account of sufficient capability, a\n     justified distribution or empirical account of learned objectives, a specification of actuation\n     channels, and an estimate whose assumptions can be assessed. Until it does, the case sup-\n     ports scrutiny of deployment and limits on delegated action more firmly than it supports\n     the expectation of catastrophe as the default outcome. It also argues that a reason for\n     precaution does not by itself select any particular enforcement regime.\n\n\n1    Two Documents and a Standard of Reading\nThe primer Deadly by Default was published in July 2024 as a short, non-technical statement\nof why the author, who directs communications at the Machine Intelligence Research Institute,\nregards the development of superintelligent systems as dangerous (Sabien, 2024). It consists\nof ten numbered claims, each paired with an answer to a common objection, and an eleventh\nsection that assembles them into what the author calls a trap. In 2026 the author discussed\nthe essay claim by claim with Danylo Zubaryev on the Open Inquiry podcast (Zubaryev and\nSabien, 2026). The interview adds concrete scenarios, including a delayed retroviral trigger\nthat he attributes to Yudkowsky and Soares\u2019s book (2025), the boiling of oceans for cooling,\nand self-replicating nanotechnology, and it adds a probability range of five to fifty percent for\nuniversal death within a few years, originally stated in a social media post and defended in the\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-03T06:57:20-04\nModDate:         2026-11-03T06:57:20-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       249929 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261103065720-04'00'\nModDate:         D:20261103065720-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       249929 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

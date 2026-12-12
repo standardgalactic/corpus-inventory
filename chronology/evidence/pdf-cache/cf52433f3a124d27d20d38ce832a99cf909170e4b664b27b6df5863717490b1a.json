@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "cf52433f3a124d27d20d38ce832a99cf909170e4b664b27b6df5863717490b1a",
+  "size_bytes": 3563324,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)",
+  "creation_date": "2024-03-24T14:59:57-03",
+  "modification_date": "2024-03-24T11:00:34-07",
+  "raw_creation_date": "D:20240324145957-03'00'",
+  "raw_modification_date": "D:20240324110034-07'00'",
+  "pages": "300",
+  "first_page_text": "Prisoners\nof Power\nby Arkady and Boris Strugatsky\n\n\n\n\n\u00a9 Copyright Introduction by Theodore Sturgeon.\n\u00a9 Copyright Translated from the Russian by Helen Saltz Jacobson, 1977\n\u00a9 Copyright Collier Books: A Division of Macmillan Publishing Co., Inc,\nNew York; Collier Macmillan Publishing, London\nOCR: Vladislav Zarya\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    2024-03-24T14:59:57-03\nModDate:         2024-03-24T11:00:34-07\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           300\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       3563324 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    D:20240324145957-03'00'\nModDate:         D:20240324110034-07'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           300\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       3563324 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ea4f0dfacf1fae2be38d74da6503e1ac6ade729f819cdfd5d4260a0d34670d55",
+  "size_bytes": 730081,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-25T03:24:33-03",
+  "modification_date": "2026-10-25T03:24:33-03",
+  "raw_creation_date": "D:20261025032433-03'00'",
+  "raw_modification_date": "D:20261025032433-03'00'",
+  "pages": "201",
+  "first_page_text": "                          Swype Hero\nGesture Recognition, Motor Learning, and the Development\n            of a Multimodal Typing Interface\n A Game Design, Technical Architecture, and Research Specification\n\n\n                                Flyxion\n                        Independent Researcher\n\n\n                             October 2026\n                 Specification version 0.2 (working draft)\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-25T03:24:33-03\nModDate:         2026-10-25T03:24:33-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           201\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       730081 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261025032433-03'00'\nModDate:         D:20261025032433-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           201\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       730081 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

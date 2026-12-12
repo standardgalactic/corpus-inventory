@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b25d43fff413e1d93d48adb60c5f7cc361eb4efa3585c4d98468a90d3d9432cb",
+  "size_bytes": 204411,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-23T08:51:58-03",
+  "modification_date": "2026-10-23T08:51:58-03",
+  "raw_creation_date": "D:20261023085158-03'00'",
+  "raw_modification_date": "D:20261023085158-03'00'",
+  "pages": "7",
+  "first_page_text": "                          Routing Is Not Adjudication\n\n                                             Flyxion\n                                     Independent Researcher\n\n\n                                      30 September 2026\n\n\n                                            Abstract\n\n     Any shared knowledge system decides two different things: what a given reader should\n     see, and what currently stands. The first is routing and the second is adjudication.\n     They answer different questions and fail in different ways, yet systems routinely let the\n     output of one stand in for the output of the other, so that what is prominent is taken\n     to be what is supported and what is hidden is taken to have been refuted. This essay\n     separates the functions, constructs a small failure in which a display computed from\n     a routed subset reports the wrong standing in both directions, and states a sufficient\n     condition under which a view is faithful. The result is a design rule with a cheap marker:\n     status is computed on the full active set, routing may use anything and may not write\n     to the labeling, and any display whose view omits part of what bears on it says so.\n     The formal statements are proved in the monograph Adversaria: A Specification for a\n     Public Claim Graph; this essay gives them in words with one worked example.\n\n\n\n1    Two questions\n\nA reader arrives at a shared record with a finite amount of attention. Something must\ndecide which of the many items will be put in front of them and in what order. That\nis a real and unavoidable task, and doing it well is valuable. Separately, something must\ndecide which contributions stand: which claims are supported at present, which have been\ndefeated, and which are unresolved. That is also a real task, and it has its own standards.\nThe first question is what should reach this person? The second is what stands? A good\nanswer to the first is judged by whether material reaches those to whom it is useful. A\ngood answer to the second is judged by whether standing follows the arguments. One can\nbe excellent while the other is poor. A system can route exactly the right material to\nexactly the right readers and have no defensible account of what is supported. A system\ncan compute standing impeccably and have no way to get any of it in front of anyone.\nThe error this essay is about is not bad routing and not bad adjudication. It is letting one\nfunction\u2019s output serve as the other\u2019s. When routing output is read as adjudication output,\nprominence becomes a proxy for standing and absence becomes a proxy for rejection. Both\nreadings are natural, both are usually unintended by whoever built the system, and both\nare wrong in ways that can be shown exactly.\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-23T08:51:58-03\nModDate:         2026-10-23T08:51:58-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       204411 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261023085158-03'00'\nModDate:         D:20261023085158-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       204411 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

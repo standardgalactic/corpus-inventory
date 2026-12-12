@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fcc1fb19cd21f252054a5e21eaeb6340a7e9ddd7330f0615ad204d3bd2d84ab1",
+  "size_bytes": 202588,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-21T16:44:47-04",
+  "modification_date": "2025-12-21T16:44:47-04",
+  "raw_creation_date": "D:20251221164447-04'00'",
+  "raw_modification_date": "D:20251221164447-04'00'",
+  "pages": "5",
+  "first_page_text": "                Event-Nodes and Texture-Nodes:\nExtending Causal Mechanistic Interpretability with Event-Historical\n                           Structure\n                                                Flyxion\n\n                                           December 2025\n\n\n                                               Abstract\n\n        Recent work in mechanistic interpretability has advanced a rigorously causal framework\n    for understanding neural networks by treating internal components as variables within an\n    interventional causal model. While this paradigm succeeds in distinguishing correlation from\n    mechanism and enables algorithmic abstraction via counterfactual testing, it remains implicitly\n    state-centric and only weakly sensitive to irreversibility and history.\n        This essay introduces a minimal extension to the causal\u2013mechanistic framework by distin-\n    guishing two types of causal nodes: texture-nodes, which carry instantaneous values and are\n    exhaustively characterized by value substitution, and event-nodes, which record irreversible\n    structural commitments that constrain the space of future admissible states. Using a proce-\n    dural generation analogy, texture-nodes correspond to parameter values of a generator, while\n    event-nodes correspond to the selection of the generator itself.\n        We show that this distinction preserves the full rigor of causal abstraction while explaining\n    substitution failure, semantic incompatibility, algorithmic mixtures, and structural irreversibil-\n    ity without invoking metaphysical assumptions. Mechanistic understanding is reframed as\n    the reconstruction of both value-level mediation and event-level constraint structure under\n    intervention.\n\n\nContents\n1 Introduction                                                                                           1\n\n2 Causal Mechanistic Interpretability                                                                    2\n\n3 Texture-Nodes: Value-Carrying Variables                                                                2\n\n4 Event-Nodes: Constraint-Carrying Commitments                                                           2\n\n5 Generator Functions and Procedural Structure                                                           3\n\n6 Irreversibility and History                                                                            3\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-21T16:44:47-04\nModDate:         2025-12-21T16:44:47-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       202588 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251221164447-04'00'\nModDate:         D:20251221164447-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       202588 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

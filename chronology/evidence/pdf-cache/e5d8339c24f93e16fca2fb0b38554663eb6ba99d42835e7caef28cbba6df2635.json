@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e5d8339c24f93e16fca2fb0b38554663eb6ba99d42835e7caef28cbba6df2635",
+  "size_bytes": 258292,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-06T07:33:12-04",
+  "modification_date": "2026-11-06T07:33:12-04",
+  "raw_creation_date": "D:20261106073312-04'00'",
+  "raw_modification_date": "D:20261106073312-04'00'",
+  "pages": "11",
+  "first_page_text": "    Coordination After Storage: Git, Agent Concurrency, and the\n                              Boundary of Admissibility\n                                           Flyxion\n                                    Independent Researcher\n\n                                        November 6, 2026\n\n\n                                             Abstract\n          GitHub\u2019s Rubicon architecture lets very large numbers of agents write to a single Git\n      repository by dividing its state into immutable objects that need no agreement, a small\n      replicated region of references that does, and disposable compute that needs neither. This\n      design secures the persistence and atomic acceptance of candidate changes. It does not,\n      and was not built to, establish that independently produced changes are compatible and\n      worth accepting, a problem that grows as the cost of producing changes falls. The argument\n      separates five predicates that are easily conflated (durability, connectivity, commitment,\n      validation, and admissibility), shows that the architecture is designed to secure only the\n      first three, and examines where contention migrates once independent writes become cheap,\n      including a proof that independently admissible changes need not compose. It also consid-\n      ers what physical compaction does and does not preserve, in contrast with the semantic\n      approximations common in language model context compaction.\n\n\n1    Introduction\nThe headline figures in the announcement of GitHub\u2019s new storage architecture, which the\ncompany calls Rubicon, are easy to repeat and easy to misread. A repository that accepts\n7,200 pushes per second while 5,000 agents work on it has solved a storage problem. It has\nnot, by that fact alone, solved the problem of producing a coherent piece of software from\nthe work of 5,000 agents. The distance between those two statements is the subject of what\nfollows.\n    The discussion is organized around five predicates that coverage of infrastructure announce-\nments tends to blur, namely durability, connectivity, commitment, validation, and admissibil-\nity, which are defined in Section 5. The mechanical sections that precede it should be read\nas an account of what secures the first three. The architecture itself rests on an observation\nthat Git has always made available and that earlier hosting designs did not fully exploit as\na boundary of distribution. Git objects are immutable and named by their contents, so two\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-06T07:33:12-04\nModDate:         2026-11-06T07:33:12-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       258292 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261106073312-04'00'\nModDate:         D:20261106073312-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       258292 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f3a30f2577c3ccf7ab3d1c2925f5f5107a54eae31fa04c430bd0cab76b5256ea",
+  "size_bytes": 326421,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-30T17:59:15-03",
+  "modification_date": "2026-09-30T17:59:15-03",
+  "raw_creation_date": "D:20260930175915-03'00'",
+  "raw_modification_date": "D:20260930175915-03'00'",
+  "pages": "8",
+  "first_page_text": "             A Categorical Reading of Scope and Warrant\n\n                                             Flyxion\n                                     Independent Researcher\n\n\n                                      30 September 2026\n\n                                            Abstract\n     Extension note. This note is an extension of the monograph Adversaria: A Specifi-\n     cation for a Public Claim Graph, not part of it. It gives a dictionary from notions of\n     Chapters 4, 6, 8 and 10 to categorical ones. The region algebra is a poset and, with\n     finite unions as covers, a site. For a fixed kernel, claims form a presheaf of sets whose\n     restriction maps are the restrictions of Chapter 4; it is separated and not a sheaf. Truth\n     in one model is a subobject of the terminal presheaf, and the additivity theorem of\n     Chapter 4 of the monograph is exactly its sheaf condition. Restrict, Pool and Lift\n     are read as structure maps. The signed gluing criterion is a vanishing condition in\n     H 1 (Gx ; Z/2) at each unit, and the obstruction region is the support of that class. One\n     new result is stated and fully proved: the obstruction region commutes with restriction\n     of a family of identifications to a region, so that obstruction-freeness can be checked\n     on any finite cover of the units. The note claims no universality for any cohomological\n     criterion and no predictive content beyond the dictionary.\n\n\n1    Status and scope\n\nThe monograph is the single source of definitions and proofs for the specification. This note\nadds vocabulary. Everything said here about the monograph is either cited by chapter and\nresult, or is a definition made in this note, or is proved in this note. The single new result\nis Theorem 4 in Section 5. The only other statements with proofs given here are one-line\nverifications, marked as such.\nThe vocabulary is offered for readers who think in terms of posets, presheaves and sheaves,\nand who may find the structure of scopes, restriction and pooling easier to hold in those\nterms. It is not offered because the specification needs it. Nothing in the protocol or in the\nlabeling of the monograph depends on anything here. Where the dictionary does not fit,\nthe text says so, because the places where it fails to fit are informative.\n\n\n2    The scope site\n\nChapter 4 defines a unit space \u2126 and the set B(\u2126) of regions, the finite unions of boxes. It is\na Boolean algebra under inclusion, with meet \u2229, join \u222a, top \u2126, bottom \u2205 and complement\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-30T17:59:15-03\nModDate:         2026-09-30T17:59:15-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       326421 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260930175915-03'00'\nModDate:         D:20260930175915-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       326421 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

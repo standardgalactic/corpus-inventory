@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "713e98761aea00374655dd1ca52a0ee70ffdbeca13c175f5a60738ffcc5a688b",
+  "size_bytes": 50904,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-25T20:50:09-03",
+  "modification_date": "2026-08-25T20:50:09-03",
+  "raw_creation_date": "D:20260825205009-03'00'",
+  "raw_modification_date": "D:20260825205009-03'00'",
+  "pages": "5",
+  "first_page_text": "Interlude: Modules as\nLegibility Boundaries\n\n   Opening Question\n\n   If code exists inside a program but cannot be named or called from\n   another region, in what sense is it available there?\n\n\n\n1. A program needs internal boundaries\nPicture a single file whose functions and types have accumulated, over time,\ninto one undifferentiated namespace. Anything can call anything; any type\u2019s\nfields are as visible from the bottom of the file as from directly beside them.\nThis is not primarily a tidiness problem, though it is often described as one.\nThe deeper problem is that every internal detail has become equally legible\nto every reader and every caller, whether or not that detail was ever meant to\nbe depended upon. Nothing in the file distinguishes \u201cthis exists to support\nsomething else\u201d from \u201cthis is the thing you are meant to use.\u201d\n\n\n2. Declaring a module\nRust lets a program declare an internal boundary directly, without moving\nanything to a separate file first.\nmod ledger {\n   fn verify_total() {\n       // internal mechanism\n   }\n\n   pub fn submit() {\n\n                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-25T20:50:09-03\nModDate:         2026-08-25T20:50:09-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       50904 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260825205009-03'00'\nModDate:         D:20260825205009-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       50904 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

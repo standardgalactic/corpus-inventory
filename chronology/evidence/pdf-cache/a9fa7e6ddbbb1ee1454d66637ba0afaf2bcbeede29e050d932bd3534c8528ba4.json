@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a9fa7e6ddbbb1ee1454d66637ba0afaf2bcbeede29e050d932bd3534c8528ba4",
+  "size_bytes": 116826,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-11-05T14:21:49Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251105142149-00'00'",
+  "raw_modification_date": null,
+  "pages": "11",
+  "first_page_text": "  Takeoff Trajectories in the Stars! RSVP Tech Tree Simulator:\n   Implications for AI Alignment, Civilizational Scaling, and\n                   Morphogenetic Governance\n                                          Flyxion\n       1\n           Center for Morphogenetic Computation, Virtual Institute of Artificial Life\n                      2\n                        Department of Thermodynamic AI, xAI Research\n\n                                          November 5, 2025\n\n\n                                                Abstract\n          The Stars! RSVP Evolutionary Tech Tree Simulator v2.0 models the self-\n      accelerating technological ascent of civilizations through the lens of the Relativistic Scalar\u2013\n      Vector Plenum (RSVP) field framework. By evolving 12-dimensional genomes that con-\n      trol research priorities, factory deployment rates, and entropy-aware resource allocation,\n      the system generates diverse takeoff trajectories: from stable, entropy-minimizing growth\n      to catastrophic over-specialization and collapse. We analyze the thermodynamic and evo-\n      lutionary underpinnings of these trajectories and derive implications for AI alignment,\n      civilizational risk assessment, morphogenetic governance, and long-term techno-\n      logical forecasting. RSVP-constrained takeoff is not a discrete event but a field-theoretic\n      relaxation process, with alignment emerging as a stability condition in the entropy\u2013capability\n      phase space. Monte Carlo simulations across 105 parameter configurations identify critical\n      phase transitions at \u03bbc = 0.42 \u00b1 0.03 and establish quantitative bounds on safe scaling\n      trajectories. Aligned AI development requires maintaining entropy production rates below\n      \u03a3\u0307crit = 2.1 \u00b1 0.4 nats/generation, informing future governance frameworks.\n\n\nContents\n1 Introduction                                                                                          3\n  1.1 Motivation and Context . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            3\n  1.2 Contributions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         3\n\n2 Background: RSVP Field Theory                                                                         3\n  2.1 Field Variables . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         3\n  2.2 Core Relation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         3\n  2.3 Dynamics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          3\n\n3 Mathematical Foundations                                                                              4\n\n4 Model Description and Empirical Results                                                               4\n  4.1 Simulator Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          4\n  4.2 Evolutionary Algorithm . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            4\n  4.3 Parameter Sweep and Results . . . . . . . . . . . . . . . . . . . . . . . . . . . . .             4\n\n5 Implications for AI Alignment and Governance                                                          5\n  5.1 Alignment Criterion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           5\n  5.2 Mapping to Existing Frameworks . . . . . . . . . . . . . . . . . . . . . . . . . . .              5\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-11-05T14:21:49Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       116826 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20251105142149-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       116826 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

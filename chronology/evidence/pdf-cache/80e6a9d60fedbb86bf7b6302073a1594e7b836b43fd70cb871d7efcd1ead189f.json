@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "80e6a9d60fedbb86bf7b6302073a1594e7b836b43fd70cb871d7efcd1ead189f",
+  "size_bytes": 302559,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Unix/C Notes",
+  "author": "Preferred Customer",
+  "subject": null,
+  "creator": "Writer",
+  "producer": "OpenOffice.org 2.2",
+  "creation_date": "2008-02-09T11:54:19-06",
+  "modification_date": null,
+  "raw_creation_date": "D:20080209115419-06'00'",
+  "raw_modification_date": null,
+  "pages": "38",
+  "first_page_text": "                                Unix/C Notes\n                                    Compiled by:\n                                  Watsh Rajneesh\n                       Software Engineer @ Quark (R&D Labs)\n                               wrajneesh@bigfoot.com\nDisclaimer\nThere is no warranty, either expressed or implied, with respect to the code contained on\nthis page, it's quality, performance, or fitness for any particular purpose. All code is\noffered \"as is\". I am not responsible for what you do with the code (or what the code does\nto you). In other words, you're on your own ...\nReferences\n1. http://www.yendor.com/programming/unix/apue/app-c.html -- Solutions to Richard\nStevens' masterpiece on Advanced Programming in Unix Environment.\n2. http://www.cs.cf.ac.uk/Dave/C/CE.html -- Good C programming (for UNIX OS)\nreference.\n3. http://www.erlenstar.demon.co.uk/unix/faq_toc.html -- Unix FAQ.\nContents\n1. C Programming in Unix environment\n2. Advanced C topics\n   2.1 Dynamic memory allocation\n   2.2 Low level bitwise operators and bit fields\n   2.3 Preprocessors\n   2.4 C, Unix and Standard libraries\n      2.4.1 stdlib.h\n      2.4.2 math.h\n      2.4.3 stdio.h\n      2.4.4 string.h\n      2.4.5 File access and Directory system calls\n      2.4.6 Time functions\n3. Process control\n4. General File Handling and IPC\n   4.1 Interrupts and Signals <signal.h>\n   4.2 Message queues <sys/msg.h>\n   4.3 Semaphores\n   4.4 Shared Memory\n   4.5 Sockets\n5. Miscellaneous Programming\n   5.1 Terminal I/O\n   5.2 System Information\n   5.3 Use of tools\n6. Writing Larger Programs (Using Makefiles)\n7. Examples\n8. Glossary Of Some Important Unix Commands & Concepts\n9. Notes From C FAQ (Steve Summit)\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Unix/C Notes \nAuthor:          Preferred Customer\nCreator:         Writer\nProducer:        OpenOffice.org 2.2\nCreationDate:    2008-02-09T11:54:19-06\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       302559 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Unix/C Notes \nAuthor:          Preferred Customer\nCreator:         Writer\nProducer:        OpenOffice.org 2.2\nCreationDate:    D:20080209115419-06'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       302559 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

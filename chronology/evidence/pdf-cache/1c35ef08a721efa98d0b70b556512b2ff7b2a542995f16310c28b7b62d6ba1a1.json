@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1c35ef08a721efa98d0b70b556512b2ff7b2a542995f16310c28b7b62d6ba1a1",
+  "size_bytes": 154899,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-09-27T04:27:32-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20260927042732-02'00'",
+  "raw_modification_date": null,
+  "pages": "39",
+  "first_page_text": "              Modal Editing:\nCompositional Constraint in Text Interaction\n\n                                  Flyxion\n\n                          September 27, 2026\n\n\n                                  Abstract\n\n    This essay examines the text editor Vim as a constrained interaction system\nwhose modal structure provides a compact laboratory for studying composi-\ntional action, admissible histories, and entropy reduction in human\u2013computer\ninterfaces. The first half of the paper proceeds in a tutorial register, intro-\nducing Vim\u2019s modal architecture, operator grammar, and mechanisms for re-\npeatable transformation in a manner accessible to readers unfamiliar with the\ntool. The second half transitions to a structural interpretation, arguing that\nVim\u2019s design can be understood as a regime-separating constraint system that\nreduces degeneracy in possible editing futures and thereby stabilizes meaning\nacross action sequences. By embedding modal editing within a broader scalar\u2013\nvector\u2013entropy framework, the essay shows how apparently pragmatic interface\ndecisions instantiate deeper principles of bounded ambiguity, directional con-\nstraint propagation, and persistence of invariants under transformation. Vim\nthus serves not merely as a software artifact but as a concrete case study in\nthe ontology of constrained flow.\n\n\n\n\n                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-09-27T04:27:32-02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       154899 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20260927042732-02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           39\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       154899 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

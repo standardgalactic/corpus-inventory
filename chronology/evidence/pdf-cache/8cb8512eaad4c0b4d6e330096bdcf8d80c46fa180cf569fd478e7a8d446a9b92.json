@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8cb8512eaad4c0b4d6e330096bdcf8d80c46fa180cf569fd478e7a8d446a9b92",
+  "size_bytes": 14705584,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Goliath\u2019s Curse",
+  "author": "Luke Kemp",
+  "subject": null,
+  "creator": "calibre 7.4.0",
+  "producer": "calibre 7.4.0",
+  "creation_date": "2025-08-06T15:02:57Z",
+  "modification_date": "2025-08-06T15:02:57Z",
+  "raw_creation_date": "D:20250806150257+00'00'",
+  "raw_modification_date": "D:20250806150257+00'00'",
+  "pages": "685",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Goliath\u2019s Curse\nAuthor:          Luke Kemp\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    2025-08-06T15:02:57Z\nModDate:         2025-08-06T15:02:57Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           685\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       14705584 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Goliath\u2019s Curse\nAuthor:          Luke Kemp\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    D:20250806150257+00'00'\nModDate:         D:20250806150257+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           685\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       14705584 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

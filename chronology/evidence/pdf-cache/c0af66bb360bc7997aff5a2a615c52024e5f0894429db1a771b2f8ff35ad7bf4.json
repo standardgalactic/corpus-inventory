@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c0af66bb360bc7997aff5a2a615c52024e5f0894429db1a771b2f8ff35ad7bf4",
+  "size_bytes": 284386,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-30T17:59:29-03",
+  "modification_date": "2026-09-30T17:59:29-03",
+  "raw_creation_date": "D:20260930175929-03'00'",
+  "raw_modification_date": "D:20260930175929-03'00'",
+  "pages": "8",
+  "first_page_text": "                    Ledger and Recoverable Distinction\n\n                                             Flyxion\n                                     Independent Researcher\n\n\n                                      30 September 2026\n\n\n                                            Abstract\n\n     A record of a dispute can keep two kinds of thing: the state it has reached, and the\n     history by which it got there. The claim graph specified in the monograph Adversaria:\n     A Specification for a Public Claim Graph keeps both, by making the ledger append-only\n     and deriving everything displayed from it. This essay argues that the point of keeping\n     the history is that later repair and dispute depend on distinctions that the current state\n     forgets. It states what the monograph proves about the ledger (validity is preserved\n     by appending and merging, lineage is acyclic and nothing is overwritten, withdrawal\n     is deletion up to labeling, and a projection depends only on the set of records and\n     the policy) and adds three small propositions of its own: every prefix of a ledger is a\n     ledger whose projection can be replayed; the label of an argument cannot distinguish an\n     argument that was withdrawn from one that was defeated; and a withdrawn argument\n     stays out in every extension, while a defeated one can be reinstated. A computed case\n     of nine records shows the label of a claim leaving and returning while the ledger keeps\n     every step. The essay then says plainly what preservation does not give. A preserved\n     record can be false, an IN label is not truth, and a distinction nobody inscribed is not\n     recoverable.\n\n\n\n1    State and history\n\nA shared record can be read as a state, the set of things currently held to stand, or as\na history, the sequence of acts that produced it. A system in which an edit overwrites a\nsentence keeps the second only as far as its authors thought to: the earlier sentence survives\nonly if someone copied it, and what it said, who replaced it and why are lost or recoverable\nonly by effort.\nThe specification of the monograph makes a different choice. The ledger is append-only,\nand the argument graph and the displayed dossier are derived from it in turn (Chapter 9):\n\n                 ledger \u2212\u2192 argument graph \u2212\u2192 epistemic presentation.\n\nThis essay asks what that choice buys, and answers: it keeps distinctions that later work\ndepends on. Two arguments that are now equally out of play may be so for different reasons,\nand the reasons call for different repairs. A claim that was narrowed has an earlier version\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-30T17:59:29-03\nModDate:         2026-09-30T17:59:29-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       284386 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260930175929-03'00'\nModDate:         D:20260930175929-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       284386 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

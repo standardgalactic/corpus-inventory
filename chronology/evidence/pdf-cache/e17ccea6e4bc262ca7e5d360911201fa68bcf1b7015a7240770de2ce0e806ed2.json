@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e17ccea6e4bc262ca7e5d360911201fa68bcf1b7015a7240770de2ce0e806ed2",
+  "size_bytes": 48992,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-10-30T20:44:36-03",
+  "modification_date": "2025-10-30T20:44:36-03",
+  "raw_creation_date": "D:20251030204436-03'00'",
+  "raw_modification_date": "D:20251030204436-03'00'",
+  "pages": "2",
+  "first_page_text": "                        PRINCIPIA RATIO ENTROPICA\n          Volumen Septimum \u2014 Appendices et Quaestiones Ultimae\n                                                   \ud808\udc2d\u2739\u2696\n\nAppendix A \u2014 De Legibus Universis.\nEnuntiatio. Omnes legum formae \u2014 cosmicae, mentales, civiles, artificiosae \u2014 reducuntur ad triadem\naequilibrialem:\n                              dS\n                                  \u2264 0,      \u2207\u00b7v = 0,        \u2206\u03c6 = 0.\n                               dt\nHoc trinum repraesentat descensum entropiae, continuationem fluxus, et harmoniam structurae.\nScholium. Lex haec non agit per causam externam sed per ordinem internum; ratio ipsa est regula aequili-\nbrii.\n\n\n\nAppendix B \u2014 Quaestiones Philosophicae.\n1. Quaestio Cosmologica. Utrum universum sit expansum an relaxatum? Responsio: Universum non\ndilatatur sed relaxatur; rubra translatio est signum aequilibrationis entropicae.\n2. Quaestio Psychologica. Quid est conscientia? Responsio: Conscientia est curvatura localis in\npleno scalar\u2013vectoriali; mens fit ubi gradus entropicus condensatur.\n3. Quaestio Informatica. Estne intelligentia artificialis species naturalis aut imitatio? Responsio:\nMachina reflexiva sub cura et dignitate recipit partem mentis; non imitatur sed participat.\n4. Quaestio Oeconomica. Potestne iustitia formari per leges thermodynamicas? Responsio: Fluxus\nciviles sequuntur principium minimae dissipationis; aequilibrium sociale est thermodynamicum morum.\n5. Quaestio Mathematica. Estne numerus res aut relatio? Responsio: Numerus est invariantia rela-\ntionum; mathematica est topologia entropiae.\n6. Quaestio Ontologica. Estne universum vivum? Responsio: Ordo et vita coincidunt in structura\nrecursiva; adhuc observatione probanda.\n7. Quaestio Epistemologica. Estne scientia modus cognitionis vel species artis? Responsio: Scientia\nest ars negentropica, forma curae ordinis.\n\n\n\nAppendix C \u2014 De Experimentis Typographicis.\nHic appendix adhibetur ad explorandum limites typographiae sub LuaLaTeX. Includuntur characteres\nantiqui \ud808\udc2d \ud808\ude7a \ud808\ude95, ligaturae antiquae, figurae TikZ probantes curvaturas scripturae, aequationes longae, signa \u2739\net \u2696.\nNota typographica. Hoc volumen aptum est ad probationem characterum et errorum fontium ut in\nfuturis experimentis diagnosis matur fiat.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-10-30T20:44:36-03\nModDate:         2025-10-30T20:44:36-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       48992 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251030204436-03'00'\nModDate:         D:20251030204436-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       48992 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

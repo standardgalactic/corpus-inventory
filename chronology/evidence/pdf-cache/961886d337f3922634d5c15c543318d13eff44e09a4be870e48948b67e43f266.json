@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "961886d337f3922634d5c15c543318d13eff44e09a4be870e48948b67e43f266",
+  "size_bytes": 375199,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-19T03:20:10-04",
+  "modification_date": "2026-11-19T03:20:10-04",
+  "raw_creation_date": "D:20261119032010-04'00'",
+  "raw_modification_date": "D:20261119032010-04'00'",
+  "pages": "38",
+  "first_page_text": "                        The Manufacture of Participation:\n  Revenue-Sharing Publishing, Search Governance, and the Substitution of Generated\n                         Answers for Published Documents\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                           November 2026\n\n\n                                               Abstract\n\n     This essay reconstructs the transformation of the participatory web from a set of heterogeneous\n     experiments in collective documentation into an infrastructure in which voluntary intellectual\n     contribution is converted into speculative labor, governed by search and recommendation\n     intermediaries, and increasingly displaced by generated answers. It begins with the publishing\n     environments of the late 1990s and the first decade of the 2000s, including Everything2,\n     h2g2, Squidoo, and HubPages, and distinguishes document-oriented participation, in which\n     a contribution retains its usefulness independently of the author\u2019s continued activity, from\n     engagement-oriented participation, in which reward depends on repeated performance under\n     changing platform rules. It then analyzes the revenue-sharing model, the search-engine\n     optimization checklist as an informal labor-management interface, and the formal structure\n     of speculative earnings under heavy-tailed payoffs and selective publicity of winners. The\n     essay treats Google\u2019s Panda and Penguin updates as a case study in private classification\n     as infrastructural authority, traces the migration of conditional-reward structures to creator\n     dashboards on social platforms and video services, and separates exploitative compensation\n     from deceptive earnings representation and from legally actionable fraud. Finally, it argues\n     that answer engines alter the epistemic role of search by replacing documents with gener-\n     ated summaries, and it formalizes the resulting loss of documentary specificity through a\n     distinction among semantic equivalence, inferential equivalence, and documentary identity. A\n     technical appendix gives a surplus accounting for platform intermediation and shows that\n     questions about exact expression and provenance cannot in general be answered from semantic\n     summaries alone. The essay does not claim a coordinated design. Its claim is that distinct\n     firms with distinct objectives repeatedly produced the same structural asymmetry between\n     those who supply the documentary record and those who govern its visibility, value, and\n     presentation.\n\n\n\nKeywords: user-generated content; speculative labor; search governance; Goodhart\u2019s law;\ncreator economy; answer engines; documentary identity; provenance\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-19T03:20:10-04\nModDate:         2026-11-19T03:20:10-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       375199 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261119032010-04'00'\nModDate:         D:20261119032010-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           38\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       375199 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

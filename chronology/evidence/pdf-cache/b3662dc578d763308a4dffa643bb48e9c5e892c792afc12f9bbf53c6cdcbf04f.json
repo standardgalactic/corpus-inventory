@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b3662dc578d763308a4dffa643bb48e9c5e892c792afc12f9bbf53c6cdcbf04f",
+  "size_bytes": 2170544,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+  "producer": "Skia/PDF m120; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)",
+  "creation_date": "2023-12-25T16:55:43Z",
+  "modification_date": "2023-12-25T08:56:35-08",
+  "raw_creation_date": "D:20231225165543+00'00'",
+  "raw_modification_date": "D:20231225085635-08'00'",
+  "pages": "332",
+  "first_page_text": "The Project Gutenberg eBook of The Social Contract & Discourses\nThis ebook is for the use of anyone anywhere in the United States and\nmost other parts of the world at no cost and with almost no restrictions\nwhatsoever. You may copy it, give it away or re-use it under the terms\nof the Project Gutenberg License included with this ebook or online\nat www.gutenberg.org. If you are not located in the United States,\nyou will have to check the laws of the country where you are located\nbefore using this eBook.\nTitle: The Social Contract & Discourses\n\nAuthor: Jean-Jacques Rousseau\nTranslator: G. D. H. Cole\nRelease date: July 19, 2014 [eBook #46333]\nLanguage: English\n\n\n*** START OF THE PROJECT GUTENBERG EBOOK THE SOCIAL CONTRACT &\nDISCOURSES ***\nE-text prepared by Marc D'Hooghe (http://www.freeliterature.org) from\npage\nimages generously made available by the Google Books Library Project\n(http://books.google.com)\n\n\nNote: Images of the original pages are available through\n    the the Google Books Library Project. See\n    http://www.google.com/books?id=exNPAAAAMAAJ\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\nProducer:        Skia/PDF m120; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    2023-12-25T16:55:43Z\nModDate:         2023-12-25T08:56:35-08\nCustom Metadata: no\nMetadata Stream: no\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           332\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       2170544 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\nProducer:        Skia/PDF m120; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    D:20231225165543+00'00'\nModDate:         D:20231225085635-08'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           332\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       2170544 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

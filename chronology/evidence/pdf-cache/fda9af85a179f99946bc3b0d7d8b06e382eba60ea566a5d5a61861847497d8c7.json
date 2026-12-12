@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fda9af85a179f99946bc3b0d7d8b06e382eba60ea566a5d5a61861847497d8c7",
+  "size_bytes": 93494,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-18T22:04:29-03",
+  "modification_date": "2026-08-18T22:04:29-03",
+  "raw_creation_date": "D:20260818220429-03'00'",
+  "raw_modification_date": "D:20260818220429-03'00'",
+  "pages": "5",
+  "first_page_text": "                      Divided We Stand:\n     Epistemic Over-Coherence in the Case for AI Extinction\n\n                                                 Flyxion\n                                         Independent Researcher\n\n                                              August 2026\n\n\n                                                 Abstract\n         Three independent reviews of Yudkowsky and Soares\u2019s If Anyone Builds It, Everyone Dies\n     converge on a single underlying diagnosis despite arguing from different starting points. One\n     review finds the book\u2019s proposed remedy politically inert. A second finds its central premise\n     essentially unargued and its position frozen since an earlier era of the debate. A third, writing\n     about cultural systems generally rather than about the book at all, describes how excessive\n     alignment around one interpretation erodes a system\u2019s capacity to respond to conditions that\n     interpretation did not anticipate. This essay argues that all three observations are symptoms of\n     one structural property: the explanatory framework behind the extinction argument has become\n     capable of assimilating essentially any observation, including observations that point in opposite\n     directions, without being restructured by any of them. It develops a formal distinction between\n     assimilative updating, in which new evidence is absorbed into an unchanged hypothesis, and\n     accommodative updating, in which evidence is permitted to alter the hypothesis itself, and\n     shows that a framework operating only in the assimilative mode has ceased to be genuinely\n     tested by the evidence offered in its support, regardless of how much evidence accumulates.\n     The essay closes by proposing a general viability criterion for explanatory frameworks under\n     accumulating evidence, one requiring neither so little structure that evidence cannot accumulate\n     into knowledge nor so much structure that evidence cannot in principle change the framework\u2019s\n     conclusions.\n\n\n1   Three Critiques, One Pattern\nIf Anyone Builds It, Everyone Dies [1] restates, in book-length and popular form, the Machine Intelli-\ngence Research Institute\u2019s long-standing position that sufficiently advanced artificial intelligence\nentails human extinction with near certainty, and that only an immediate, global halt to advanced\nAI development can avert it. Three published responses, arriving from quite different directions,\nare worth reading together rather than separately.\n    One review situates the book within a broader divide between incrementalist and radical posi-\ntions on AI safety, arguing that the book\u2019s proposed remedy, an unconditional global development\nban, is rhetorically forceful but politically unworkable, closer to a demonstration of conviction\nthan a policy proposal capable of attracting a governing coalition [2]. A second review presses\nfurther, arguing that the book\u2019s load-bearing premise, that an intelligence explosion of the specific\nkind the argument requires is likely, receives only a few sentences of direct defense despite the AI\nfield having changed enormously since MIRI\u2019s central arguments were first formulated, moving\nfrom hand-designed architectures to empirically characterized, scaling-law-governed deep learning\nsystems; the review characterizes this as a regression, in which the book largely restates earlier\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-18T22:04:29-03\nModDate:         2026-08-18T22:04:29-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       93494 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260818220429-03'00'\nModDate:         D:20260818220429-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       93494 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

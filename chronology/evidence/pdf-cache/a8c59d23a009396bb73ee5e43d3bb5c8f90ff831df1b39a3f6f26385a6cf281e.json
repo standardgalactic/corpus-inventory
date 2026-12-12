@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a8c59d23a009396bb73ee5e43d3bb5c8f90ff831df1b39a3f6f26385a6cf281e",
+  "size_bytes": 246519,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-10-22T19:23:39Z",
+  "modification_date": "2025-10-22T19:23:39Z",
+  "raw_creation_date": "D:20251022192339Z",
+  "raw_modification_date": "D:20251022192339Z",
+  "pages": "19",
+  "first_page_text": "Noname manuscript No.\n(will be inserted by the editor)\n\n\n\n\nUnistochastic Geometry and the Ontology of Rotation:\nShifted Symplectic Structures, Qutrit Interference, and\nthe RSVP Field Framework\n\nFlyxion\n\n\n\n\nOctober 22, 2025\n\n\nAbstract We develop a unified geometric framework in which unistochastic quan-\ntum mechanics, relativistic field theory, and information geometry arise as projec-\ntions of a single shifted-symplectic plenum. Both quantum phases (complex rotations)\nand Lorentz boosts (hyperbolic rotations) appear as sections of a pseudo-quaternion\nbundle equipped with a 0-shifted symplectic form. The coarse-graining endofunctor\nC(U ) = |U |2 maps unitary morphisms to unistochastic matrices, revealing probabili-\nties as squared shadows of an underlying amplitude geometry. Experimental realiza-\ntions are suggested through qutrit interference and optical unistochastic tomography,\nproviding an empirical test of the frameworks necessity of complex numbers for n \u2265 3.\nKeywords Unistochastic geometry, shifted symplectic structures, qutrit interference,\nRSVP field theory, rotational ontology\n\n\n1 Introduction: From Rotations to Reality\n\nThe light-clock thought experiment, dating to Einstein\u2019s original relativity papers,\nprovides the seminal connection between geometry and physics. From the Pythagorean\nrelation\n                       (c\u2206t)2 = d2 + (v\u2206t)2 \u21d2 \u2206t = \u03b3\u2206\u03c4,\n             p\nwith \u03b3 = 1/ 1 \u2212 v 2 /c2 , emerges the profound insight: time dilation is a geometric\nrotation in spacetime. This geometric perspective extends the program initiated by\n[24, ?] to unify physics through fundamental geometric principles.\n     This paper develops the thesis that both special relativity and quantum mechan-\nics arise from rotations in appropriate metric spaces\u2014hyperbolic (split-complex) and\ncircular (complex) respectively\u2014and that Barandes\u2019s unistochastic quantum mechan-\nics [7] provides the stochastic shadow of these rotations. Our approach builds on the\ngeometric quantization program [20, ?] while incorporating insights from information\ngeometry [14, ?] and category theory [5].\n     We will demonstrate that:\n \u2013 The light-clock derivation reveals time dilation as hyperbolic rotation\n\n@galactromeda\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-10-22T19:23:39Z\nModDate:         2025-10-22T19:23:39Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       246519 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251022192339Z\nModDate:         D:20251022192339Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       246519 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

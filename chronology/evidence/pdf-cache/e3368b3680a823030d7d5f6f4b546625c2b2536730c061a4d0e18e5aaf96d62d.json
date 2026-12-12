@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e3368b3680a823030d7d5f6f4b546625c2b2536730c061a4d0e18e5aaf96d62d",
+  "size_bytes": 411284,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-02T01:24:12-04",
+  "modification_date": "2026-11-02T01:24:12-04",
+  "raw_creation_date": "D:20261102012412-04'00'",
+  "raw_modification_date": "D:20261102012412-04'00'",
+  "pages": "23",
+  "first_page_text": " SpherePOP in Action: Scope, Reduction, and Admissible\n        Replacement in Series-Parallel Networks\n                                               Flyxion\n                                       Independent Researcher\n\n                                          November 2026\n\n\n                                              Abstract\n      The reduction of a resistor network by successive series and parallel combination has\n      the form of a rewriting procedure on nested regions: a bounded subnetwork is replaced\n      by a simpler one that behaves equivalently at its boundary, and the procedure continues\n      on the result. This essay asks in what precise sense that procedure is an instance of\n      SpherePOP, a calculus in which nested bubbles are evaluated by local replacement,\n      and it turns the suggestive resemblance into statements that can be tested. It separates\n      three relations between an electrical network and a nested SpherePOP expression:\n      shape resemblance, reduction image, and step bisimilarity, and it shows by explicit\n      examples that none of the three implies another, while the translation of series-parallel\n      networks into bubble terms, relative to a chosen decomposition, satisfies all of them and\n      is a step-for-step correspondence. Series-parallel reduction is developed completely, with\n      its rules, its preconditions, and the observations it preserves, and the preservation result\n      is paired with an explicit account of what the reduced representation no longer exposes,\n      namely internal currents, the distribution of dissipated power, and the construction\n      history of the network. The Wheatstone bridge is given as a counterexample showing\n      that not every circuit transformation is a nested-region replacement, and the star-delta\n      transformation is examined as a proposed extension that requires regions with more\n      than two boundary vertices. The essay then distinguishes canonical from permissible\n      reduction sequences, counts the latter in a simple case, and proposes, as a reading to be\n      checked against the calculus, that the operations of SpherePOP beyond evaluation,\n      namely merging, collapsing, and refusing, are needed to say what a reduction means\n      once its history is taken seriously.\n\n\n1    Introduction: Nested Regions and Local Replacement\nSpatial notations for nested expressions, in which an operator and its arguments are drawn\ninside a bounding region, have a long pedagogical use in teaching function composition. The\nsame bounded-region picture arises in a different field when a resistor network is simplified.\nIn a standard textbook treatment a complex combination circuit is reduced step by step:\ntwo resistors in series are replaced by a single resistor of their sum, two in parallel by a single\nresistor of their reciprocal-sum, and the process continues until one resistor remains, after\nwhich the values of the original components are recovered by working backward [7, 3]. One\nintroductory text names the two phases the reduce and return approach, and it presents\nthe networks as block diagrams in which each block may stand for any combination of\nelements and not only a single resistor [3]. Each step identifies a bounded subnetwork,\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-02T01:24:12-04\nModDate:         2026-11-02T01:24:12-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       411284 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261102012412-04'00'\nModDate:         D:20261102012412-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       411284 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

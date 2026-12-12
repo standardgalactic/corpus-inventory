@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ce946860833a9b6c3dc2f0d0a8a05340697098f318805caa38711f17710c2b79",
+  "size_bytes": 55209,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-07-31T11:48:58Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250731114858-00'00'",
+  "raw_modification_date": null,
+  "pages": "8",
+  "first_page_text": "       The Song That Doesn\u2019t End: On Recursive\n    Propagation in Memes, Waves, and Autocatalytic\n                      Systems\n\n                                              Flyxion\n\n                                             July 2025\n\n                                               Abstract\n\n         This essay explores the structural commonality underlying seemingly disparate sys-\n      tems: viral memes, electromagnetic waves, and collectively autocatalytic chemical sets.\n      Each exhibits self-propagation through internal recursion or mutual generation. We argue\n      that such systems constitute a general class of self-sustaining processes whose continuity\n      is ensured not by external validation or utility but by structural features that favor their\n      own persistence. This analysis situates memetic survival within a broader epistemic and\n      physical ontology, suggesting that language, cognition, and even physical forces participate\n      in a deeper recursive logic. Extensions to biological, economic, social, and political sys-\n      tems, along with empirical and philosophical implications, further illuminate this unifying\n      pattern.\n\n\n\n1    Introduction: The Infinite Song\nThe children\u2019s tune The Song That Doesn\u2019t End encapsulates a recursive loop: each line in-\nstructs the singer to continue, embedding the imperative for perpetuation within its own struc-\nture. Far from a trivial amusement, this song exemplifies a broader class of systems\u2014memes,\nelectromagnetic waves, and autocatalytic chemical sets\u2014that persist through internal recursion\nor mutual generation. Language, often described as a cognitive \u201cinfection\u201d that restructures\nhuman thought to propagate itself (2), serves as a paradigmatic case. This essay argues that\nsuch systems share a structural logic: they encode instructions or dynamics that ensure their\nown continuity, independent of external truth or utility. By examining memetic persistence,\nelectromagnetic wave propagation, autocatalytic chemical networks, and additional domains\nlike biology and economics, we propose a unified framework for self-propagating systems, with\nimplications for understanding language, cognition, and epistemology.\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-07-31T11:48:58Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       55209 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250731114858-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       55209 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

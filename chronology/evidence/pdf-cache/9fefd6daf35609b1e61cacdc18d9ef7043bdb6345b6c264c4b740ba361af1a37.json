@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9fefd6daf35609b1e61cacdc18d9ef7043bdb6345b6c264c4b740ba361af1a37",
+  "size_bytes": 450190,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-22T15:32:31-03",
+  "modification_date": "2026-09-22T15:32:31-03",
+  "raw_creation_date": "D:20260922153231-03'00'",
+  "raw_modification_date": "D:20260922153231-03'00'",
+  "pages": "77",
+  "first_page_text": "          Hyperbionic Reading:\nA Visual Projection of Prosodic Parameter\n                  Space\n                                  Flyxion\n                           Independent Researcher\n\n\n\n                                   Abstract\n\n Written language is a lossy projection of speech that preserves lexical struc-\n ture while discarding prosody, timing, and spatial acoustics. This essay\n proposes Hyperbionic Reading as a formal system that restores these lost\n dimensions by embedding prosodic invariants directly into the visual prop-\n erties of typography. We establish that acoustic analysis, modal resonance\n storage, and Hyperbionic rendering are not merely analogous but equivalent\n as parameterized projections of a shared invariant structure: the prosodic\n parameter vector extracted from a waveform by peak-derived measurement.\n This equivalence extends to higher-dimensional acoustic features\u2014delay and\n reverberation\u2014which admit precise typographic operators. The analysis is\n further extended into the temporal domain, where spoken words are treated\n not as static points in feature space but as trajectories through a modal lat-\n tice, yielding a wave-native architecture for speech recognition as trajectory\n resonance. The culminating claim is that marked-up text is not decorated\n language but a higher-dimensional prosodic encoding, and that Hyperbionic\n Reading is the visual projection of the same invariant structure that acoustic\n analysis measures and resonant memory stores.\n\n\n\n\n                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-22T15:32:31-03\nModDate:         2026-09-22T15:32:31-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           77\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       450190 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260922153231-03'00'\nModDate:         D:20260922153231-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           77\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       450190 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

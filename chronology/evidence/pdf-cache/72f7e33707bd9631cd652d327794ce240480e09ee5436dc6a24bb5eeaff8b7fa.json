@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "72f7e33707bd9631cd652d327794ce240480e09ee5436dc6a24bb5eeaff8b7fa",
+  "size_bytes": 310975,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-03T07:45:21-04",
+  "modification_date": "2026-11-03T07:45:21-04",
+  "raw_creation_date": "D:20261103074521-04'00'",
+  "raw_modification_date": "D:20261103074521-04'00'",
+  "pages": "18",
+  "first_page_text": "       Self-Report and the Underdetermination of Mechanism\n                                           Flyxion\n                                    Independent Researcher\n\n                                          November 2026\n\n\n                                              Abstract\n\n         This essay concerns a functional question about language models and leaves questions\n     of consciousness and welfare to separate arguments. Recent studies report that models can\n     detect and describe perturbations to their own activations, and these reports have been\n     presented as evidence of introspective awareness. A reexamination by Singh, Linzen, and\n     Ravfogel shows that models also report an injected thought when only the prompt has been\n     changed. The essay argues that the dispute is best understood as a problem of identification.\n     A verbal report that depends causally on an internal state is compatible with at least three\n     mechanisms: a direct effect of the intervention on response generation, a generic response\n     to anomaly, and a process that monitors and represents a condition of the model\u2019s own\n     computation. A change in verbal report following an activation intervention establishes\n     causal dependence, but that result alone does not identify the mechanism mediating the\n     dependence. The essay states the conditions under which a report warrants interpretation\n     as evidence of self-monitoring, separates three questions that are often run together (causal\n     dependence, privileged access, and second-order representation), describes the kinds of\n     evidence that would discriminate among the explanations, and marks the limits of what\n     either side of the dispute has shown. Formal appendices state the identification result,\n     separate two senses of privileged access, treat the relabeling and input-probe controls, and\n     give a factorial design for cue-independence.\n\n\n1    Introduction\nA language model asked whether it is having an unusual thought can answer yes or no, and the\nanswer can be scored. When researchers add a vector associated with a concept such as apples\nto the model\u2019s hidden states and the model then reports an injected thought about apples,\nthe report looks like an observation of an internal event. Lindsey (2025) presented a series\nof experiments of this kind under the heading of introspective awareness, with the explicit\nqualifications that the observed ability is highly unreliable and context-dependent and that the\nwork does not address human-like self-awareness or subjective experience. The experiments\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-03T07:45:21-04\nModDate:         2026-11-03T07:45:21-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       310975 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261103074521-04'00'\nModDate:         D:20261103074521-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       310975 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

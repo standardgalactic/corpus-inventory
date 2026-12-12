@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "70f6710bf7a92f372fa9b1f1c92d9f9c54ca8bde720f1437bfd43e3870d1d7bd",
+  "size_bytes": 29932,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.2",
+  "creation_date": "2026-10-14T16:08:12-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261014160812-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "                                         lower branch (MP\u2212)\n                              120        upper branch (MP+)\n                                         uncoupled photon mode\n                                         uncoupled CH2 vibration\nhybrid mode frequency (THz)\n\n\n\n                              110\n                                         reported feature, 71.0 THz\n\n\n                              100\n\n\n                              90\n\n\n                              80\n\n\n                              70                                                 m=2, L=2.2 \u03bcm\n                                                                                 lower 72.8 THz\n                                                                      m=1, L=1.2 \u03bcm\n                              60                                      lower 69.0 THz\n\n\n                                    60         70          80           90         100         110   120\n                                                    uncoupled cavity-photon frequency \u03bdk (THz)\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    2026-10-14T16:08:12-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       403.2 x 266.4 pts\nPage rot:        0\nFile size:       29932 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    D:20261014160812-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       403.2 x 266.4 pts\nPage rot:        0\nFile size:       29932 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

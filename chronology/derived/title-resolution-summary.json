@@ -1,0 +1,18 @@
+{
+  "version": "unified-chronology-v2",
+  "artifact_records": 3220,
+  "counts": {
+    "filename_fallback": 45,
+    "pdf_titles_changed": 1496,
+    "first_page_title_candidate": 1528,
+    "printed_metadata_disagreement": 87,
+    "pdf_metadata": 15,
+    "source_titles_preserved": 1506,
+    "missing_source_titles_recovered": 111,
+    "unresolved_source_titles": 14,
+    "ambiguous_source_titles": 1
+  },
+  "previous_catalogue_sha256": "a7de7b5294ce9af8943d157062386813f1293d30b90d22d75131a28ae0acbe48",
+  "title_evidence_sha256": "23f44246745baeff0e955a30ee59158c414fc141a662ca11e5795e54409e1e51",
+  "output_sha256": "2ad358080e553b8a19cca859ad27d11c87adea3c240c2e419bdd627b1015503b"
+}

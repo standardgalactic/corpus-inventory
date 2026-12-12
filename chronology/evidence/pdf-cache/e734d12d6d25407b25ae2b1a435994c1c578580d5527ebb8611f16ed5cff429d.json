@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e734d12d6d25407b25ae2b1a435994c1c578580d5527ebb8611f16ed5cff429d",
+  "size_bytes": 25144,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.2",
+  "creation_date": "2026-10-04T15:31:38-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261004153138-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "                          Posterior mean of the endpoint                   Where the averaging is unavoidable\n           1.5        s = 0.0                                  1.0                                    posterior entropy (bits)\n                      s = 0.3                                                                         loss floor (rescaled)\n           1.0        s = 0.5\n                                                               0.8\n                      s = 0.7\n           0.5        s = 0.9\n                                                               0.6\nm(x, s)\n\n\n\n\n           0.0\n                                                               0.4\n          \u22120.5\n          \u22121.0                                                 0.2\n          \u22121.5                                                 0.0\n                 \u22122             \u22121      0         1        2         0.0      0.2     0.4       0.6          0.8           1.0\n                                        x                                                   s\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    2026-10-04T15:31:38-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       518.4 x 194.4 pts\nPage rot:        0\nFile size:       25144 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    D:20261004153138-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       518.4 x 194.4 pts\nPage rot:        0\nFile size:       25144 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

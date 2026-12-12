@@ -1,0 +1,25 @@
+{
+  "version": "augmented-chronology-v4",
+  "title_groups": 1473,
+  "counts": {
+    "pdf_metadata_creation": 1255,
+    "candidate_pdf_metadata_creation": 82,
+    "undated": 83,
+    "structurally_flagged_groups": 1,
+    "previously_undated_groups_recovered": 53,
+    "source_date_declaration": 53
+  },
+  "previously_undated_expression_types": {
+    "dynamic": 39,
+    "explicit_calendar": 62,
+    "missing": 18,
+    "suppressed": 60,
+    "unparsed_expression": 5,
+    "unresolved_macro": 1
+  },
+  "input_sha256": {
+    "artifacts": "80740e0c90cdfc08822ef255d4fbdf264eda32fc4b607479e2990038b43db03a",
+    "groups": "ed723254b2f74b2e735d603ac6acd12bae3d4996cd89ecd7a30fba36e114aea3"
+  },
+  "output_sha256": "b189d0c95b1389f36afb1b1636dbcb74f74527d4b41e3bcd7cbb471f6efc39da"
+}

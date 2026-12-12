@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8d70321ce849c07727c4c4f3d06b4dfeed57ba856a24baf8a7cc00c20ad20c68",
+  "size_bytes": 345953,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-13T14:05:40Z",
+  "modification_date": "2025-12-13T14:05:40Z",
+  "raw_creation_date": "D:20251213140540Z",
+  "raw_modification_date": "D:20251213140540Z",
+  "pages": "19",
+  "first_page_text": "                          From Sets to Parts:\n           Operational Mereology via Event\u2013Sourced Semantics\n                                                 Flyxion\n\n                                          December 13, 2025\n\n\n                                                Abstract\n\n          Set theory has long served as the default foundational language of mathematics and com-\n      putation, encoding structure through element\u2013membership relations. This paper argues that\n      the Spherepop calculus and kernel provide a viable alternative foundation grounded in mereol-\n      ogy: a theory of part\u2013whole relations realized through operational, replayable semantics. By\n      replacing extensional membership with event\u2013induced composition, Spherepop avoids several\n      well-known pathologies of set-theoretic foundations while retaining sufficient expressive power\n      for computation, logic, and structural reasoning.\n\n\n1    The Foundational Role of Sets\nSet theory has historically served as the default foundational language of mathematics and, by\nextension, of formal approaches to computation (Zermelo 1908; Fraenkel 1922; Jech 2003). Within\nthis framework, collections are represented by sets, identity is determined extensionally by mem-\nbership, structure is encoded through subsets and relations, and abstraction is achieved through\ncomprehension principles.\n    These roles are not ontologically neutral. The membership relation is global and atemporal:\nwhether an element belongs to a set is treated as a timeless fact, independent of any process\nby which the set may have been constructed. Extensionality collapses identity to total content,\nerasing distinctions grounded in construction history or operational provenance. From a logical\nperspective, this necessitates elaborate axiom systems to control paradoxes arising from unrestricted\ncomprehension. From a computational perspective, it creates a mismatch between formal identity\nand operational behavior, since real systems evolve through time and record change explicitly.\n    In practice, modern computing systems rarely manipulate sets in this foundational sense. They\noperate on state transitions, event logs, transactional records, and replayable histories, all of which\nare inherently temporal (Gray and Reuter 1993; Fowler 2005). The continued use of set theory as a\nfoundational language is therefore better understood as a historical inheritance than as a reflection\nof computational necessity.\n\nLemma 1 Extensional membership is insufficient to characterize the identity of entities whose\nstructure evolves through time.\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-13T14:05:40Z\nModDate:         2025-12-13T14:05:40Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       345953 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251213140540Z\nModDate:         D:20251213140540Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       345953 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

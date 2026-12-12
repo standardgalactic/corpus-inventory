@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "445575275016644b23a88b089d58683a0fa39c6d3bf64df2b097df8e1d75def0",
+  "size_bytes": 231163,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-10T15:54:45-03",
+  "modification_date": "2026-10-10T15:54:45-03",
+  "raw_creation_date": "D:20261010155445-03'00'",
+  "raw_modification_date": "D:20261010155445-03'00'",
+  "pages": "18",
+  "first_page_text": "                   Return Paths and Residual Deposits\n                       in Distributed Exploration\n\n                                           Flyxion\n                                    Independent Researcher\n\n                                           October 2026\n\n\n                                               Abstract\n          Exploration and deposition are usually analysed apart. This essay treats them as cou-\n      pled. An explorer moving through a directed graph of accounts and artifacts retains a\n      return structure, a vine, that lowers the expected cost of committing to a move, and the\n      same explorer leaves residue, a berm, that alters what later explorers can do. Two kinds of\n      residue are distinguished, executable and declarative, together with an independent di-\n      mension of epistemic status attached to individual components. A formal model separates\n      the explorer\u2019s private navigational state from the public environment and establishes two\n      results: an exact characterization of when a single deposit alters a later explorer\u2019s feasi-\n      ble actions, and conditions under which repeated deposition accumulates or saturates. A\n      counterexample shows that the conditions that yield cumulative infrastructure also yield\n      the cumulative spread of unsound components when provisional deposits are unmarked.\n      A section on pedagogical residue places the argument within the longer history of inher-\n      ited teaching materials, and the model\u2019s limits are stated explicitly.\n\n\n1   Introduction\nTwo processes recur in the activity of anyone who works in a shared and persistent medium.\nIn the first, an agent moves through an existing structure without losing its point of departure,\nso that the movement can be undone, repeated, or reinterpreted. In the second, the agent\nmodifies the structure so that subsequent movement becomes possible, easier, or more likely\nfor others who may never meet the agent. The first concerns navigation and attachment,\nand the second concerns inscription and environmental inheritance. The images used here\nfor them are the vine, a continuing attachment to the place one has left, and the berm, an\naccumulation that changes the conditions of later movement without having been designed\nas a road or a wall.\n    Stigmergy, in the sense introduced by Grass\u00e9 (1959) and reviewed by Theraulaz and\nBonabeau (1999), supplies the vocabulary for the second process: coordination through\npersistent modification of a shared environment in place of direct communication among all\nparticipants. The companion essay, The Stigmergic Berm (Flyxion, 2026a), develops the deposit\nside in detail, including a definition of a berm, a cost criterion for its effect on successors, and\na taxonomy of how repeated local deposits become boundaries and inherited organization.\nWhat that account leaves open is the explorer side and the coupling between the two: how\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-10T15:54:45-03\nModDate:         2026-10-10T15:54:45-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       231163 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261010155445-03'00'\nModDate:         D:20261010155445-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       231163 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

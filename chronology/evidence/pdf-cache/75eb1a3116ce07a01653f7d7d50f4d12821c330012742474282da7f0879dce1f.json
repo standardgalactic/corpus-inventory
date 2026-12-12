@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "75eb1a3116ce07a01653f7d7d50f4d12821c330012742474282da7f0879dce1f",
+  "size_bytes": 2424215,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Canon",
+  "producer": "",
+  "creation_date": "2002-12-09T22:26:57Z",
+  "modification_date": "2020-07-15T17:11:27-04",
+  "raw_creation_date": "D:20021209222657Z",
+  "raw_modification_date": "D:20200715171127-04'00'",
+  "pages": "23",
+  "first_page_text": "                                                                        ,S        FiX POiT.TTTHEOREI'TS\nCONSTRTICTiUE VERSiOMS OF                             TARbKi\n\n                                                 or^J\n\nRbyNCH Ro Nous               lreRRTiVe                itgt'do\\S               FoR     SoLVir{6         ft FiX poiNT\n\nSvsTEt't       oF    Eq'rqTioNS                       aM            A     cFtniN - (oI\\PLETE               PoSE\"T\n\n\n                                        Pafrick           @uSoT\n\n                      [,L,.;ir ritq              \"$       Grenob%                 ( Fr-o )\n                                  o               r\n\n\n               I4l    F      be        o.f\\     iroYone        opero.lor         oo the       .o*p\\.1a      \\o.fir'e.    L\n                      -lorski /\nd\\y( .bsetf .                            s \\ottice rrheor.l'lccrl$xp\",hb f[reoremsho']cst],c]\n                                                  F il         q- ^or\\- e^FhU tnrnpleG [..*i\"e f\"r *h.\ntf-'e sir      .t    fixpoints \"f\n                                                                                                                             '\n           O r\n: r-.rtn6 oF L.\n                             I l\\,\n                             We                        L- - .L' .-\n                                                 o- crnsfr.rcl:ue  ^.--P\n                                                                   pr\"\"f \"f\n                                                                         - t'\n                                                                              this\n                                                                              lh.'t theorem\n                                                                                    Hno-arorvt oho'rir6\n                                                                                               th.r. r\n\n                                        3iu\"\ntnac tne. S* .t                       fi xpotnts,t F n the- .- q.g\" .F L oU a' lo'r er\nond     {rr\\    ,.t*t,,f      pf ec(ot.rre opercrlof . I nefe                            pre.\\of.,.fe O pero-Yors11fc-\n\ntlre   ,pm pt..rr,r,\\ \"? [ourer -,J                        *ffff          oPor.rre opra]ors              ,^lhtch {te\n\ne\"t-.A         bX rv\\eqns\"f                      &h,tr \"f sfaltlno.r5 t.onrfiniFe'\"lercl,U;'r\nbeqilgqces .i.          F.       an           $ne .l(une wet                    we- ti.R       o.     ronohr*rcli \"q\n\ndn,rr,rtleri e.r,b.on \"t th.e lel                         .f        (prnrno{\\ 'fl xpornht of o\\ f*i\n                                                                                                                        %\n\"?     tom rn.r-\\,q emkone operrrhols\n                                    .\n                      fr.,       ses.onJ forr                  we       lho*l     thql     'tlne clclies     \"l    algnchroto.r,o\n               !,r\n                                                                                '*s*-Ere                     ddh        t^eJho,^$\n.r<rcrh.re      rne]rhodl               *\".d      al6nihro^or             a                   melhodn\n\n -icn be. .rse& t\"                   ,.'tr.      ftxpo.nt :rlsiernJ rf\n                                                                                           ton!,n\\r,3\\^A equraJi\"is\n                                                       'l                                                                    G\n j r -r d^1;lrn- cornpirtl                     poreh. rrcrc ileralile                      ,i st-lods     ot rup \"nd\n\n                                                                     ns 04 t\\\n                     .,1_gr'.*rr^s ?\"t ut.r.ng 1\\e l3rVern\"f eq,.r^rtrb\n 1*u-tLt\n m,rtll;rrrel!?i             '-* p*!er            *ilo\\        ,ro        rgntLroni tqi\"            r ctl'letn      {\\t-\n\n '[ c 1'ur'rtrn-e,         rr1E-J-,e!\n                       t\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Canon \nProducer:         \nCreationDate:    2002-12-09T22:26:57Z\nModDate:         2020-07-15T17:11:27-04\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            AcroForm\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       595.2 x 841.92 pts (A4)\nPage rot:        0\nFile size:       2424215 bytes\nOptimized:       yes\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Canon \nProducer:         \nCreationDate:    D:20021209222657Z\nModDate:         D:20200715171127-04'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            AcroForm\nJavaScript:      no\nPages:           23\nEncrypted:       no\nPage size:       595.2 x 841.92 pts (A4)\nPage rot:        0\nFile size:       2424215 bytes\nOptimized:       yes\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b305af4f5ef751b9850b249f27b5a651e29229aa96ee61fd98d426b925573157",
+  "size_bytes": 27853,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:17-03",
+  "modification_date": "2026-08-29T14:07:17-03",
+  "raw_creation_date": "D:20260829140717-03'00'",
+  "raw_modification_date": "D:20260829140717-03'00'",
+  "pages": "3",
+  "first_page_text": "    A Motor That Speeds Up Under Load Is a Wiring Fault, Not a\n         Discovery: Thane Heins and the Perepiteia Effect\n                                                  Flyxion\n                                          Independent Researcher\n\n\n\n                                                  Abstract\n         Thane Heins, a Canadian inventor, has since the mid-2000s promoted a phenomenon he calls\n     the Perepiteia effect, in which an electric motor-generator, when its output is connected to a load,\n     appears to accelerate rather than experience the expected retarding back-EMF drag, footage of\n     which drew attention from several university engineering departments and brief media coverage\n     suggesting a challenge to Lenz\u2019s law. This paper argues that Lenz\u2019s law, a direct consequence\n     of energy conservation applied to electromagnetic induction, is not a phenomenological rule of\n     thumb but a theorem following from Faraday\u2019s law and the conservation of energy, that the\n     specific acceleration behavior demonstrated in Heins\u2019s videos is consistent with a well known\n     category of motor control and wiring configuration artifact in which a motor\u2019s own drive circuit\n     responds to load changes in a way that increases rather than decreases input power delivery,\n     producing an apparent but illusory violation, and that no independent university evaluation\n     of the device, despite initial interest, has published a peer-reviewed confirmation of a genuine\n     Lenz\u2019s law violation in the years since the claim began circulating.\n\n\n1   Introduction\nThane Heins demonstrated, beginning around 2006, a permanent-magnet motor-generator setup in\nwhich connecting an electrical load to the generator\u2019s output coil appeared, in video demonstrations,\nto cause the attached drive motor to speed up rather than slow down, the opposite of the retarding\neffect Lenz\u2019s law predicts should occur when a generator delivers current to a load, since the\ninduced magnetic field from that current should oppose the change producing it and thus oppose,\nrather than assist, the driving motor\u2019s rotation. The demonstrations drew attention including\ninterest from engineering researchers at Canadian universities, some of whom conducted preliminary\ninformal examinations, generating media coverage suggesting a possible challenge to a foundational\nelectromagnetic principle.\n\n\n2   Why Lenz\u2019s Law Is Not an Empirical Rule Awaiting a Counterexample\nLenz\u2019s law, that an induced current\u2019s magnetic field opposes the change in flux that produced it,\nis not an independently posited empirical regularity but a direct theorem derivable from Faraday\u2019s\nlaw of induction combined with the conservation of energy: were induced currents to instead rein-\nforce rather than oppose the inducing change, a generator connected to a load would spontaneously\naccelerate its own driving mechanism, extracting unlimited energy from nothing, a runaway process\nwith no energy source, which is precisely why the law\u2019s sign convention is fixed by energy conser-\nvation rather than by an independent empirical observation that could in principle have come out\nthe other way. A genuine violation of Lenz\u2019s law is not merely surprising in the way a new particle\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:17-03\nModDate:         2026-08-29T14:07:17-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27853 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140717-03'00'\nModDate:         D:20260829140717-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27853 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

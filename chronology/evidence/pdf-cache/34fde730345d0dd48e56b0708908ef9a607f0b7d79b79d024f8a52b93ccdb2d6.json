@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "34fde730345d0dd48e56b0708908ef9a607f0b7d79b79d024f8a52b93ccdb2d6",
+  "size_bytes": 248391,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-19T07:11:25-03",
+  "modification_date": "2026-09-19T07:11:25-03",
+  "raw_creation_date": "D:20260919071125-03'00'",
+  "raw_modification_date": "D:20260919071125-03'00'",
+  "pages": "35",
+  "first_page_text": "                                    Modality-Heading\n             Communication, Cognitive Operators, and Dependence on Form\n\n\n                                                 Flyxion\n                                         Independent Researcher\n\n\n                                           September 2026\n\n                                                 Abstract\n     Communication is commonly modeled as the transmission of content through channels that alter\nits presentation without materially altering what is communicated. This model is useful only when the\neffects of mediation can be ignored. Prose, mathematical notation, typography, comics, music, audiovisual\nnarrative, and conversation organize attention, temporality, affect, inference, participation, and memory in\ndifferent ways. A modality is therefore not merely a carrier of communicative material but an operator\nthat helps determine the object ultimately received.\n     This essay introduces modality-heading, the progressive attachment of cognitive reward, perceived\nintelligibility, and epistemic acceptance to a preferred transformation of communicative material. The\nconcept generalizes typefaceheading, in which inscriptional form produces an affect of semantic signifi-\ncance that may exceed the warrant supplied by the inscription\u2019s content. Modality-heading differs from\nconventional accounts of media addiction, algorithmic enclosure, and ideological echo chambers. Its\ncentral problem is not simply what information is selected or how compulsively a medium is used, but\nwhat must happen to information before it can be admitted as meaningful.\n     Drawing upon transitional-object theory, surrogate-attachment research, wireheading, media theory,\nand human\u2013computer interaction, the essay distinguishes five functions of modality: expression, regulation,\nrefuge, constitution, and enclosure. A modality may communicate an experience, regulate its intensity,\nmake otherwise intolerable material approachable, or supply a performative scaffold through which an\nagent becomes capable of action. These functions become enclosing when the preferred form loses\ncorrective permeability and begins excluding whatever cannot be assimilated to its grammar.\n    Adaptive conversational systems intensify this possibility because they operate as personalized modal-\nity converters. They can transform technical arguments, emotional experiences, narratives, and formal\nstructures into a responsive conversational register while attenuating many of the reciprocal demands\nimposed by human interlocutors. The resulting danger is not merely mistaken anthropomorphism or\nexcessive attachment. It is the emergence of format-conditioned admissibility: a communicative environ-\nment in which the world remains available only insofar as it can be reformatted into a preferred mode of\nreception. The essay concludes by proposing cross-modal literacy and corrective permeability as criteria\nfor distinguishing functional mediation from modal enclosure.\n\n\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-19T07:11:25-03\nModDate:         2026-09-19T07:11:25-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           35\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       248391 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260919071125-03'00'\nModDate:         D:20260919071125-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           35\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       248391 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

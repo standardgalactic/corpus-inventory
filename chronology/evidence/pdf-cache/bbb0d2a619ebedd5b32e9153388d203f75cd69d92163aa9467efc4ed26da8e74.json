@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "bbb0d2a619ebedd5b32e9153388d203f75cd69d92163aa9467efc4ed26da8e74",
+  "size_bytes": 269200,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-12-05T05:56:28-04",
+  "modification_date": "2026-12-05T05:56:28-04",
+  "raw_creation_date": "D:20261205055628-04'00'",
+  "raw_modification_date": "D:20261205055628-04'00'",
+  "pages": "25",
+  "first_page_text": "                Optimization of the Wrong World\n            Computational Sophistication and the Misallocation\n                            of Civilizational Intelligence\n\n                                          Flyxion\n                               Independent Researcher\n\n                                     December 2026\n\n                                          Abstract\n     Contemporary technological civilization exhibits a growing divergence between\n     computational sophistication and material rationality. This essay distinguishes\n     transactional optimization, which lowers the cost of operations within a fixed en-\n     vironment, from infrastructural transformation, which alters the environment so\n     that the operations are no longer required, and states the distinction in terms\n     of an admissible set of operational plans. It then extends the distinction to the\n     political economy of occupational aspiration. A large commercial apparatus sells\n     exemption from onerous material work, through courses, trading schemes, and eq-\n     uity compensation whose payoff resembles a lottery, and the success of the seller\n     is separable from the success of the buyer. The abolition of an undesirable form of\n     labor and the acquisition by some individuals of a position from which that labor\n     can be left to others are different achievements, and the second cannot be univer-\n     salized because it presupposes that others fail to attain it. The essay distinguishes\n     productive from distributive leverage and argues that ability directed at securing\n     advantageous position is diverted from transforming collective conditions. It does\n     not claim that any particular alternative is feasible. It proposes criteria of eval-\n     uation, among them universalizable utility and civilizational amortization, and a\n     vocabulary in which the question can be asked.\n\n\n\nKeywords: optimization, infrastructure, occupational aspiration, leverage, universaliz-\nability, externalization, credibility signals, equity compensation, education\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-12-05T05:56:28-04\nModDate:         2026-12-05T05:56:28-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       269200 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261205055628-04'00'\nModDate:         D:20261205055628-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       269200 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

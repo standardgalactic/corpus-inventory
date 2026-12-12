@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "1ec29d9b770e82cdae271d85eb139e0137cd958650fa520a6af806d0d1222550",
+  "size_bytes": 17029,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-13T14:54:19Z",
+  "modification_date": "2026-09-13T14:54:19Z",
+  "raw_creation_date": "D:20260913145419Z",
+  "raw_modification_date": "D:20260913145419Z",
+  "pages": "1",
+  "first_page_text": "                                Safety Reports to Revenue\n\n                                                  Flyxion\n\n                                             September 2026\n\n\nThe safety division is structurally independent. It may investigate any danger, publish any finding cleared\nfor publication, and recommend any intervention compatible with the shipping schedule.\n\nIts mandate is to constrain the organization that sets its budget, its headcount, its access, its promotion\nladder, and its continued existence. This is called internal governance rather than what it more precisely\nresembles, which is a small court convened in the defendant\u2019s kitchen, run by staff the defendant pays\nand can reassign. When safety and the roadmap agree, this is cited as proof that responsible development\nis possible. When they disagree, the disagreement is filed as a resourcing question. When the resourcing\nquestion outlives its usefulness, the people who raised it discover an opportunity to spend more time with\ntheir families.\n\nNone of this requires bad faith from anyone drawing a salary in the safety org. Most of them believe the\nmission and would take more leverage if it were on offer. The defect is upstream of individual sincerity:\nevery real oversight body that has ever worked, aviation regulators, financial auditors, institutional review\nboards, holds its authority from something external to the entity it restrains, a statute or a license that\nsurvives that entity\u2019s disapproval. Strip out the external backing and what remains is a brake pedal wired\nto the accelerator, and no amount of good intention in the pedal changes which one the engine actually\nlistens to.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-13T14:54:19Z\nModDate:         2026-09-13T14:54:19Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       17029 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260913145419Z\nModDate:         D:20260913145419Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       17029 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

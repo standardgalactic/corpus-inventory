@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8fef85f6179b25207f78d73d74ee6b9e3ce21e697870189efdca1767bbbed9db",
+  "size_bytes": 233380,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3",
+  "creation_date": "2023-10-14T15:44:55-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20231014154455-03'00'",
+  "raw_modification_date": null,
+  "pages": "120",
+  "first_page_text": "The Bible as an Iconoclastic Guide\nBy Flicksy-on\nGPT 4, October 2023\nThe Bible, particularly the Old and\nNew Testaments, contains narratives\nthat both literally and metaphorically\ncan be seen as iconoclastic or\nchallenging to established norms and\npractices. Here's a brief breakdown of\nhow:\nFlipping Over the Tables in the\nTemple: In the New Testament, Jesus\nfamously overturns the tables of the\nmoney changers in the temple\n(Matthew 21:12-13). This act is a\nprotest against the commercialization\nand corruption of a sacred space. It\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    2023-10-14T15:44:55-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           120\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       233380 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    D:20231014154455-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           120\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       233380 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

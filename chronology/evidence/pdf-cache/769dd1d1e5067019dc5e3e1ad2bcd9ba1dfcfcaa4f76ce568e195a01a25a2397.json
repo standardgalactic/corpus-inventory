@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "769dd1d1e5067019dc5e3e1ad2bcd9ba1dfcfcaa4f76ce568e195a01a25a2397",
+  "size_bytes": 199259,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-20T16:01:26-03",
+  "modification_date": "2026-09-20T16:01:26-03",
+  "raw_creation_date": "D:20260920160126-03'00'",
+  "raw_modification_date": "D:20260920160126-03'00'",
+  "pages": "22",
+  "first_page_text": "                                        Echo Chamber\n            Branching, Coordination, and the Topology of Collaborative Work\n\n                                                 Flyxion\n\n                                            September 2026\n\n\n                                                 Abstract\n         Distributed version-control systems permit a repository to contain many simultaneous histo-\n     ries. This capacity is normally understood as a software-engineering convenience: developers\n     branch, work independently, and later merge. In sufficiently large projects, however, branch-\n     ing is more than a convenience. It is an organizational mechanism for limiting the number of\n     interactions that must be considered at once.\n         This paper examines that mechanism through Echo Chamber, an experimental Git repository\n     that deliberately abuses branching. A generator writes 256 template pages, each to its own orphan\n     branch, so that reading requires switching repository histories. The repository describes itself\n     as intentionally inconvenient, and the paper does not present the inconvenience as a discovery.\n     It offers an accounting of the construction. The commit graph has 262 vertices and five edges,\n     all on the tooling branch, so the pages share no ancestry and have no revisions. The functions\n     that a document ordinarily obtains from its structure (order, type, successor, boundaries, table\n     of contents) are each rebuilt in a layer that the isolation mechanism does not govern. The one\n     function that requires an object, the identity of the document as a whole, is absent. And because\n     every page is the output of a single generator, the isolation of the histories coexists with total\n     coupling of their origin.\n         The construction exposes a useful distinction. Branching is valuable when it separates\n     work whose intermediate states genuinely require independence before integration. It becomes\n     pathological when it merely classifies information that could coexist without interference. The\n     experiment therefore provides a small model of a much larger problem in collaborative engineer-\n     ing: how a project converts an otherwise combinatorial coordination problem into a hierarchy of\n     locally manageable integration problems. The Linux kernel provides a particularly clear real-\n     world comparison. Its subsystem trees, maintainers, pull requests, and eventual convergence\n     toward mainline show that distributed histories are useful not because separation is intrinsically\n     desirable, but because controlled separation followed by integration can scale where universal\n     simultaneous coordination cannot.\n\n\n1   Introduction\nA Git branch is easy to describe technically. It is a movable reference to a commit. Yet the prac-\ntical meaning of a branch is considerably richer. A branch permits one sequence of changes to\nproceed without requiring every intermediate state of that sequence to become the state observed\nby everybody else.\n    For a small project this may appear to be merely convenient. One developer repairs a parser\nwhile another modifies a user interface. Their work proceeds independently and is combined later.\n    At larger scales the same operation acquires organizational significance. It determines which\npeople must coordinate with which other people, over what objects, and at what time.\n    This paper investigates that transition by beginning with a deliberately bad repository.\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-20T16:01:26-03\nModDate:         2026-09-20T16:01:26-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       199259 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260920160126-03'00'\nModDate:         D:20260920160126-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       199259 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

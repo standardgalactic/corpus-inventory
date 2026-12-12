@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "dde2effdfe09ca608e800140b457795362520b38d43cb351f052ba91f05f6884",
+  "size_bytes": 47225,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.06.07:1943",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-06-07T19:43:41Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250607194341-00'00'",
+  "raw_modification_date": null,
+  "pages": "3",
+  "first_page_text": "  Testing the Relativistic Scalar-Vector Plenum (RSVP)\n Theory: Experimental Validation of Cosmic Geometry\n\n\n                                                  Abstract\n         The Relativistic Scalar-Vector Plenum (RSVP) theory posits that cosmic structure formation\n      arises from the interaction of a scalar entropy field \u03a6, vector baryon flow v, and a Voronoi-\n      Delaunay tessellation, governed by relativistic dynamics. This paper presents a rigorous ex-\n      perimental framework to test RSVP theory, integrating laboratory analogues, astronomical ob-\n      servations, numerical simulations, and quantum turbulence experiments. These tests evaluate\n      RSVP\u2019s predictions against the \u039bCDM model, focusing on void ellipticity, filament shear align-\n      ment, and halo lensing profiles, with an emphasis on quantitative metrics and mathematical\n      formulations.\n\n\n\n1     Introduction\nThe Relativistic Scalar-Vector Plenum (RSVP) theory proposes that the universe\u2019s large-scale struc-\nture emerges from the interplay of a scalar entropy field \u03a6, vector baryon flow v, and a Voronoi-\nDelaunay tessellation, described by relativistic field equations. Unlike the \u039bCDM model, RSVP\neliminates dark matter halos, predicting unique geometric and dynamic signatures. This pa-\nper outlines experiments to test RSVP, employing mathematical formulations to quantify pre-\ndictions.\n\n\n2 Laboratory Analogue: Quantum Dot Systems\nA two-dimensional electron gas (2DEG) in a gallium arsenide heterostructure models cosmic dy-\nnamics. The scalar field \u03a6 is represented by a disorder potential, and the vector field v by directed\nelectron flow. Local entropy \ud835\udc46 is derived from density fluctuations via shot-noise spectroscopy,\nwith power spectrum \ud835\udc43( \ud835\udc53 ) \u221d \ud835\udc46.\n    The experimental procedure comprises:\n                                                                                      \u2211\n   1. Patterning gate electrodes to impose a Voronoi tessellation potential, \ud835\udc49 ( r) = \ud835\udc56 \ud835\udf19\ud835\udc56 exp (\u2212| r \u2212\n      r\ud835\udc56 | 2 /\ud835\udf0e 2 ), where r\ud835\udc56 are Voronoi cell centers.\n\n    2. Applying a thermal gradient \u2207\ud835\udc47 \u2225 v to drive entropy dynamics, modeled as \ud835\udf15\ud835\udc61 \ud835\udc46 = \u2212\u2207 \u00b7 ( v\ud835\udc46).\n    3. Measuring electron density \ud835\udc5b\ud835\udc52 ( r) at Delaunay vertices via scanning tunneling microscopy,\n       testing the RSVP prediction \ud835\udf0c\ud835\udc4f \u221d |\u2207 \u00b7 v |, where \ud835\udf0c\ud835\udc4f is baryon density.\nThe electron density at vertices is expected to satisfy:\n                                                   \u222b\n                                       \ud835\udc5b\ud835\udc52 ( r\ud835\udc63 ) \u221d   |\u2207 \u00b7 v | \ud835\udc51 \ud835\udc34,\n\nwhere r\ud835\udc63 are Delaunay vertices and \ud835\udc51 \ud835\udc34 is the area element.\n\n\n3     Astronomical Observations: Cosmic Shear and Void Geom-\n      etry\nUsing data from the Euclid space telescope and the Large Synoptic Survey Telescope (LSST), we\nmeasure cosmic shear \ud835\udefeobs . RSVP predicts:\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.06.07:1943\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-06-07T19:43:41Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       47225 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.06.07:1943\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250607194341-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       47225 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

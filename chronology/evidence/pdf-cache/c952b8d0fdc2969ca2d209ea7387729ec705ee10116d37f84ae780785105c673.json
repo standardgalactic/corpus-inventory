@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c952b8d0fdc2969ca2d209ea7387729ec705ee10116d37f84ae780785105c673",
+  "size_bytes": 1683359,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3",
+  "creation_date": "2024-02-29T12:13:09-04",
+  "modification_date": null,
+  "raw_creation_date": "D:20240229121309-04'00'",
+  "raw_modification_date": null,
+  "pages": "696",
+  "first_page_text": "The experience machine :\nhow our minds predict and\nshape reality\nBy Andy Clark, 2023\nAndy Clark is Professor of Cognitive\nPhilosophy at the University of\nSussex, U.K. and at Macquarie\nUniversity, NSW, Australia. He is the\nauthor of several books, including\nSurfing Uncertainty: Prediction,\nAction, and the Embodied Mind and\nBeing There: Putting Brain, Body,\nand World Together Again. He is a\nfellow of the Royal Society of\nEdinburgh and of the British\nAcademy, and is an occasional academic\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    2024-02-29T12:13:09-04\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           696\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1683359 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    D:20240229121309-04'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           696\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1683359 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

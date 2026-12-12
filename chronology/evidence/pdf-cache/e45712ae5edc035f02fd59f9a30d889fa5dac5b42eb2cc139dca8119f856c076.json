@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e45712ae5edc035f02fd59f9a30d889fa5dac5b42eb2cc139dca8119f856c076",
+  "size_bytes": 59818,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-07-10T11:45:31Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250710114531-00'00'",
+  "raw_modification_date": null,
+  "pages": "5",
+  "first_page_text": "A Mathematical Framework for Distributed Harmonic\n  Field Sensing and Synchronization Networks: A\n       Topological and Stochastic Perspective\n\n\n                                              Abstract\n          This manuscript presents a comprehensive mathematical framework for a distributed\n      environmental sensing network leveraging harmonic resonance, phase synchronization,\n      and topological dynamics. Each sensor node is modeled as a nonlinear oscillator coupled\n      to a spatial lattice, with dynamics governed by stochastic differential equations incorpo-\n      rating non-Gaussian perturbations. We derive analytical conditions for emergent global\n      coherence, resilience to heavy-tailed noise, and adaptive resonance tuning via spectral\n      optimization. The network employs an edge computing architecture with decentralized\n      consensus protocols, enabling scalable, low-latency spatiotemporal \ufb01eld mapping. In-\n      tegrating tools from applied dynamical systems, graph theory, stochastic processes, and\n      bioelectromagnetic signal analysis, this work reframes Project Harmonic Wellspring as a\n      phase-synchronized lattice for coherent detection of extremely low frequency (ELF) \ufb01elds,\n      with applications in geophysical monitoring and bio\ufb01eld coherence studies. Appendices\n      provide rigorous derivations and extensions, including Lyapunov stability, spectral graph\n      theory, and cross-coherence metrics.\n\n\n1    Introduction\nEnvironmental electromagnetic \ufb01elds, particularly in the extremely low frequency (ELF) range\n(160 Hz), exhibit complex spatiotemporal dynamics driven by geophysical and ionospheric pro-\ncesses. Accurate characterization of these \ufb01elds demands a distributed sensor network capable\nof dynamic frequency tuning, robust phase synchronization, and adaptive signal processing\nunder stochastic perturbations. This work proposes a theoretical framework for such a net-\nwork, modeling each sensor node as a nonlinear oscillator coupled to its spatial neighbors via\na graph-structured topology. The oscillators transduce local \ufb01eld perturbations into voltage\nsignals using piezoelectric elements and achieve synchronization through phase-locked loops\n(PLLs) and decentralized consensus protocols.\n    The networks dynamics are formalized using a stochastic Kuramoto model on a spatially\nembedded graph, perturbed by non-Gaussian noise processes (e.g., \u03b1-stable L\u00e9vy distribu-\ntions). We derive conditions for global phase coherence, quantify resilience to heavy-tailed\n\ufb02uctuations, and develop adaptive resonance tuning algorithms based on gradient ascent in the\npower spectral density (PSD) domain. The edge network architecture leverages low-power\nmesh protocols (e.g., LoRa, ZigBee) to enable scalable, fault-tolerant operation with minimal\ncentralized computation. This approach reframes Project Harmonic Wellspring as a distributed\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-07-10T11:45:31Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       59818 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250710114531-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       59818 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

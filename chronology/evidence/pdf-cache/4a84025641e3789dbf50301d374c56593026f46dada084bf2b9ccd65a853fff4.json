@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4a84025641e3789dbf50301d374c56593026f46dada084bf2b9ccd65a853fff4",
+  "size_bytes": 1109733,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Phoenician \u0013 Test for Unicode support in Web browsers",
+  "author": "Mechachleopteryx",
+  "subject": null,
+  "creator": null,
+  "producer": "Microsoft: Print To PDF",
+  "creation_date": "2023-06-24T22:59:36-03",
+  "modification_date": "2023-06-24T22:59:36-03",
+  "raw_creation_date": "D:20230624225936-03'00'",
+  "raw_modification_date": "D:20230624225936-03'00'",
+  "pages": "3",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Phoenician \u0013 Test for Unicode support in Web browsers\nAuthor:          Mechachleopteryx\nProducer:        Microsoft: Print To PDF\nCreationDate:    2023-06-24T22:59:36-03\nModDate:         2023-06-24T22:59:36-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1109733 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Phoenician \u0013 Test for Unicode support in Web browsers\nAuthor:          Mechachleopteryx\nProducer:        Microsoft: Print To PDF\nCreationDate:    D:20230624225936-03'00'\nModDate:         D:20230624225936-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1109733 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

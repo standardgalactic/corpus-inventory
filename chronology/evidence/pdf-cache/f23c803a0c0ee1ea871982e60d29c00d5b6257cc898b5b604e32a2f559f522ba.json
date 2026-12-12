@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f23c803a0c0ee1ea871982e60d29c00d5b6257cc898b5b604e32a2f559f522ba",
+  "size_bytes": 144602,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-15T19:45:22-03",
+  "modification_date": "2026-09-15T19:45:22-03",
+  "raw_creation_date": "D:20260915194522-03'00'",
+  "raw_modification_date": "D:20260915194522-03'00'",
+  "pages": "17",
+  "first_page_text": " Counterfactual Before Classification: Vaccine Injury and the False\n              Partition of Beneficiaries and Victims\n                                                Flyxion\n                                         Independent Researcher\n\n                                              September 2026\n\n\n                                                    Abstract\n          Public debate over vaccine safety is routinely conducted through a single rhetorical device:\n      a ratio between an estimate of lives saved and an estimate of injuries caused. Defenders of\n      vaccination use the ratio to argue that safety concerns are statistically negligible; critics use iso-\n      lated injury counts to suggest the opposite. Both sides accept a shared and largely unexamined\n      gloss on that ratio: that the vaccinated population divides cleanly into a set of beneficiaries\n      and a set of victims, so that a favorable ratio amounts to a moral census of mostly-helped and\n      rarely-harmed persons. That gloss is false, though the ratio itself is not. A serious adverse event\n      and a prevented death need not belong to disjoint groups of people. They are potential com-\n      ponents of the same person\u2019s counterfactual outcome, yet population-level marginal estimates\n      do not reveal how often they coincide or what any particular injured person\u2019s outcome would\n      have been without vaccination. This essay develops the argument in three stages: first, that\n      \u201cvaccine injury\u201d equivocates between an individual causal claim and a population-level policy\n      evaluation; second, that headline numerator figures for both harm and benefit are frequently\n      miscombined across incompatible time windows, causal standards, and evidentiary sources; and\n      third, and most fundamentally, that marginal benefit and harm counts, while legitimate for\n      population-level policy comparison, cannot identify a partition between beneficiaries and vic-\n      tims, the extent of overlap between those categories, or the net causal outcome of any particular\n      person classified as vaccine-injured.\n\n\n1 Two Scales of Description\n\nThe phrase \u201cvaccine injury\u201d names two different kinds of claim depending on the scale at which it\nis asserted. At the individual scale, it is an ordinary causal proposition: this administration of this\nvaccine produced this adverse outcome in this person. Pharmacovigilance, clinical case review, and\ncompensation adjudication all operate at this scale, and nothing about population-level reasoning\ninvalidates it. A person can be genuinely injured by a vaccine in the same sense that a person can\nbe genuinely injured by a medication, a surgical procedure, or a fall.\n    A vaccine is not, in the first instance, defined by its net population effect; the term names\na biological intervention intended to induce protective immunity, and an ineffective or even net-\nharmful vaccine would remain a vaccine in that biological sense. But vaccination as a policy is\nevaluated and justified by its epidemiological function: the net change it produces in the distribution\nof disease outcomes across a population when deployed at scale. When a critic asserts that \u201cvaccine\ninjury\u201d undermines the case for vaccination as a policy, the claim being made is necessarily a\npopulation-level claim, comparing the vaccinated world to the counterfactual unvaccinated world.\nBut the evidence marshaled for that claim, an individual case report, a compensation claim total,\na passive-surveillance count, is evidence generated at the individual scale. The rhetorical move\n\n                                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-15T19:45:22-03\nModDate:         2026-09-15T19:45:22-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       144602 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260915194522-03'00'\nModDate:         D:20260915194522-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       144602 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

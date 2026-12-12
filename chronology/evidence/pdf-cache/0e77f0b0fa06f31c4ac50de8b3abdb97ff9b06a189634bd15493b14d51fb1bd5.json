@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0e77f0b0fa06f31c4ac50de8b3abdb97ff9b06a189634bd15493b14d51fb1bd5",
+  "size_bytes": 308904,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The Privatization of Existence",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-29T19:00:59-04",
+  "modification_date": "2026-11-29T19:00:59-04",
+  "raw_creation_date": "D:20261129190059-04'00'",
+  "raw_modification_date": "D:20261129190059-04'00'",
+  "pages": "19",
+  "first_page_text": "                         The Privatization of Existence\n    Hyper-Individualism, Duplicated Labour, and the Failure of Cooperation\n\n                                              Flyxion\n\n                                         November 2026\n\n\n                                             Abstract\n      Technological capability can grow while the ordinary conditions of life remain difficult\n      to secure. This essay examines the privatization of existence, meaning the placing\n      or keeping of responsibility for recurring needs at the level of the individual or\n      household. It compares independent with cooperative provision and shows that a\n      saving in aggregate labour is compatible with a loss for particular participants, so that\n      conditions on individual burdens and on quality are also required. It then considers\n      why available savings may go unrealized, including the cost of beginning to cooperate,\n      institutional overhead, the difficulty of establishing trust, the substitution of religious\n      membership for verification, and the unequal cost of defending a reputation. Unequal\n      purchasing power and fragmented time affect who can compensate for the absence\n      of shared provision, and these constraints can reach courtship and decisions about\n      family formation. Taking Dan Williams\u2019s argument about the direction of artificial\n      intelligence as its point of departure, the essay holds that even a correct forecast of\n      technological capability would leave the direction of human welfare open. The formal\n      expressions organize the questions at issue and are not empirical measurements.\n\n\n\nKeywords: social atomization, cooperative provision, domestic labour, time poverty,\ncourtship, family formation, institutional trust, distributive justice, technological progress\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Privatization of Existence\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-29T19:00:59-04\nModDate:         2026-11-29T19:00:59-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       308904 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Privatization of Existence\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261129190059-04'00'\nModDate:         D:20261129190059-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       308904 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

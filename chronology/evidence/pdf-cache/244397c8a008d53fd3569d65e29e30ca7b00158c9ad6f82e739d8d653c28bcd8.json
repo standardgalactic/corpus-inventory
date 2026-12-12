@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "244397c8a008d53fd3569d65e29e30ca7b00158c9ad6f82e739d8d653c28bcd8",
+  "size_bytes": 155089,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-04-30T18:40:07-03",
+  "modification_date": "2026-04-30T18:40:07-03",
+  "raw_creation_date": "D:20260430184007-03'00'",
+  "raw_modification_date": "D:20260430184007-03'00'",
+  "pages": "15",
+  "first_page_text": "                           C LOSURE OF C LOSURES\n            Life, Sheaves, and the Re-Gluing of Fractured Autonomy\n\n                                       Flyxion\n                              Independent Researcher\n\n\n                                      Abstract\n\nThis essay develops a field-theoretic and sheaf-theoretic formalization of biologi-\ncal life, beginning from the critique of physicochemical reductionism advanced\nin Frank, Gleiser, and Thompson\u2019s The Blind Spot and moving toward a frame-\nwork in which life is defined not as a special arrangement of matter but as a\nstructural invariant: the existence and stability of constraint-closure loops within\na field. The argument proceeds in five stages. First, we show that the standard\nphysicochemical ontology commits a projection error, proved as a non-invariance\nproposition: closure is a global topological property erased by any representation\nthat records only local state transitions. Second, we formalize life as a region of the\nRSVP field admitting a self-preserving endomorphism loop under entropy flow,\nand define endomorphism loops precisely as constraint-stabilizing fixed-point\nstructures in the category of admissible transformations. Third, we extend this to a\nsheaf-theoretic hierarchy of nested closures, introducing a graded notion of partial\nadmissibility that formally distinguishes health, compensated pathology, and\ncollapse. Fourth, we show that the CLIO operator is a gradient descent on cohomo-\nlogical obstruction, and connect it to recent results on recursive self-optimization\nunder uncertainty, establishing an empirical proxy for closure stability. Fifth,\nwe draw out the medical consequences: pathology is reconceived as obstruction\nin the closure sheaf, and therapeutic intervention as the re-gluing of fractured\nautonomous regions. The framework absorbs and formalizes the central claims\nof Varela, Rosen, Kauffman, and Mont\u00e9vil\u2013Mossio while anchoring them in the\nconstraint-admissibility machinery of RSVP and CLIO.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-04-30T18:40:07-03\nModDate:         2026-04-30T18:40:07-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       155089 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260430184007-03'00'\nModDate:         D:20260430184007-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       155089 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

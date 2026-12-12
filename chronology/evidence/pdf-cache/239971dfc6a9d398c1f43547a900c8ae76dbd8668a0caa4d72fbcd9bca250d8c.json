@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "239971dfc6a9d398c1f43547a900c8ae76dbd8668a0caa4d72fbcd9bca250d8c",
+  "size_bytes": 178640,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": "Principal",
+  "subject": null,
+  "creator": "Microsoft\u00ae Word 2010",
+  "producer": "Microsoft\u00ae Word 2010",
+  "creation_date": "2013-03-25T21:39:52-07",
+  "modification_date": "2013-03-25T21:39:52-07",
+  "raw_creation_date": "D:20130325213952-07'00'",
+  "raw_modification_date": "D:20130325213952-07'00'",
+  "pages": "22",
+  "first_page_text": "Mastering recursive programming\nLearning recursion yields maintainable, consistent, provably correct code\n\nJonathan Bartlett (johnnyb@eskimo.com), Director of Technology, New Medio\n\nSummary: Recursion is a tool not often used by imperative language developers, because it is\nthought to be slow and to waste space, but as the author demonstrates, there are several\ntechniques that can be used to minimize or eliminate these problems. He introduces the concept\nof recursion and tackle recursive programming patterns, examining how they can be used to\nwrite provably correct programs. Examples are in Scheme and C.\n\nTags for this article: programming, recursion\n\nTag this!\nUpdate My dW interests (Log in | What's this?) Skip to help for Update My dW interests\n\nDate: 16 Jun 2005\nLevel: Intermediate\n\nComments: 0 (View | Add comment - Sign in)\n\n                    Average rating (219 votes)\nRate this article\n\nFor new computer science students, the concept of recursive programming is often difficult.\nRecursive thinking is difficult because it almost seems like circular reasoning. It's also not an\nintuitive process; when we give instructions to other people, we rarely direct them recursively.\n\nFor those of you who are new to computer programming, here's a simple definition of recursion:\nRecursion occurs when a function calls itself directly or indirectly.\n\nA classic example of recursion\n\nThe classic example of recursive programming involves computing factorials. The factorial of a\nnumber is computed as that number times all of the numbers below it up to and including 1. For\nexample, factorial(5) is the same as 5*4*3*2*1, and factorial(3) is 3*2*1.\n\nAn interesting property of a factorial is that the factorial of a number is equal to the starting\nnumber multiplied by the factorial of the number immediately below it. For example,\nfactorial(5) is the same as 5 * factorial(4). You could almost write the factorial function\nsimply as this:\n\n\nListing 1. First try at factorial function\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Principal\nCreator:         Microsoft\u00ae Word 2010\nProducer:        Microsoft\u00ae Word 2010\nCreationDate:    2013-03-25T21:39:52-07\nModDate:         2013-03-25T21:39:52-07\nCustom Metadata: no\nMetadata Stream: no\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       178640 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Principal\nCreator:         Microsoft\u00ae Word 2010\nProducer:        Microsoft\u00ae Word 2010\nCreationDate:    D:20130325213952-07'00'\nModDate:         D:20130325213952-07'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       178640 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

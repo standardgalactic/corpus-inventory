@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fea1747da4ac350dc4ee26c904c693c17aa36df08e99fe84b945d6f776b0b050",
+  "size_bytes": 187816,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-10-20T22:11:51-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20261020221151-02'00'",
+  "raw_modification_date": null,
+  "pages": "13",
+  "first_page_text": "                      Specimens for a Procedural Typography\n                   The Galactic faces set against their own framework sentences\n\n                                                    Flyxion\n                                             Independent Researcher\n\n                                                October 2026\n\n\n                                                    Abstract\n      This essay sets the faces of the standardgalactic/fonts repository to work. Every specimen is\n      typeset live in the font it describes, using sentences taken from the titles of Flyxion\u2019s other essays,\n      and every specimen is paired with a statement about the font files that is either measured or marked\n      as an observation, so that what is shown and what is claimed stay apart. The specimens display five\n      things: one sentence in nine faces, the difference between stored text and displayed text, composition\n      in the Cistercian numeral block, the behaviour of independent sweeps under two schedules of decay,\n      and an order effect in which two operations at matched intensity leave the same summary statistics\n      and different outlines.\n\n\n1    Conventions\nA font is easy to describe and hard to judge in prose, because the properties that matter, such as rhythm,\ntexture, and the ease with which a sentence can be followed, appear only when text is set in it. The\nspecimens below are therefore not images pasted into a document. They are lines of ordinary text set by\nthe typesetter in the font files themselves, which means that every character shown is a character the font\nactually contains, and a specimen that required a missing character would have shown a gap, which the\nbuild log reports. Where a face lacks a character, the sentence has been chosen or adjusted to avoid it,\nand the text says so.\n    The sentences are the titles of other essays by Flyxion, among them the phrases \u201carrival is not acqui-\nsition,\u201d \u201cincrements are not contributions,\u201d and \u201cretraction is an operation.\u201d They were chosen because\neach names a distinction that the specimen next to it can display, and the pairing of a sentence with a face\nis an editorial choice made for that reason. It is not a claim that the essays themselves argue from these\nfonts. One further sentence, \u201cintensity does not determine state,\u201d belongs to the companion essay on the\nrepository and states the idea that organizes the later sections: a font produced by a process is not fixed\nby the strength of that process alone.\n    Measurements come from the font files at the repository snapshot with the commit hash beginning\n0d57718, read with FontTools. Advance widths are in font units, and a figure is quoted with its unit-per-\nem value where the comparison needs it. The experiment fonts used here are the Cursive Galactic wave\nsweep, the Cursive Galactic full-decay sequence, and the shapeform order-effect pairs, and the build file\nexpects the repository layout so that it can be compiled with XeLaTeX from the repository root.\n\n                                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-10-20T22:11:51-02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       187816 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20261020221151-02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       187816 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

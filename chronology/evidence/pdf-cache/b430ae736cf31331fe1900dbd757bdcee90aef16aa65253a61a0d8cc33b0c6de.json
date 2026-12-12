@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b430ae736cf31331fe1900dbd757bdcee90aef16aa65253a61a0d8cc33b0c6de",
+  "size_bytes": 28737,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:53-03",
+  "modification_date": "2026-08-29T14:07:53-03",
+  "raw_creation_date": "D:20260829140753-03'00'",
+  "raw_modification_date": "D:20260829140753-03'00'",
+  "pages": "3",
+  "first_page_text": "     A Ship\u2019s Deck Log Does Not Show a Gap: The Philadelphia\n                Experiment and Its Traceable Origin\n                                                 Flyxion\n                                         Independent Researcher\n\n\n\n                                                 Abstract\n          The Philadelphia Experiment legend holds that the United States Navy destroyer escort USS\n      Eldridge was rendered invisible and briefly teleported between Philadelphia and Norfolk during\n      a 1943 experiment involving Einstein\u2019s unified field theory, with severe and gruesome effects on\n      crew members exposed to the field. This paper traces the claim to its documented origin, a\n      series of anonymous and pseudonymous letters and annotations sent to UFO researcher Morris\n      K. Jessup beginning in 1955 by a person using the name Carlos Miguel Allende, argues that USS\n      Eldridge\u2019s own well-documented service record and deck logs from the relevant period place the\n      ship at a specific, ordinary East Coast convoy escort assignment inconsistent with the claimed\n      Philadelphia and Norfolk teleportation event, that Allende\u2019s own later statements to investiga-\n      tors grew progressively less specific and more difficult to verify under direct questioning, and\n      that no crew member of USS Eldridge, extensively tracked down and interviewed by researchers\n      in subsequent decades, has corroborated any element of the described experiment or its claimed\n      medical aftereffects.\n\n\n1   Introduction\nThe Philadelphia Experiment legend describes a purported 1943 United States Navy experiment\nintended to render USS Eldridge invisible to radar, based loosely on real, documented naval interest\nin degaussing and electromagnetic countermeasures during the period, but escalating in the popular\ntelling to full optical invisibility, teleportation between Philadelphia and Norfolk, and severe injuries\nincluding crew members fused into the ship\u2019s structure, a narrative that entered public circulation\nthrough letters sent to UFO researcher Morris K. Jessup beginning in 1955 by a correspondent\nusing the name Carlos Miguel Allende, who claimed to have witnessed the event from a nearby\nmerchant vessel.\n\n\n2   What the Ship\u2019s Own Documented Record Shows\nUSS Eldridge\u2019s official deck logs and war diary, subsequently examined by naval historians and by\nthe United States Naval Historical Center, which issued a formal statement addressing the claim\ndirectly, place the ship, during the specific period the legend describes, engaged in ordinary convoy\nescort operations along a documented route, with no gap in its logged position or activity consistent\nwith an unexplained absence, teleportation, or extended period unaccounted for, and Eldridge\u2019s full\nservice history, including its later transfer to the Greek Navy and eventual decommissioning, con-\ntains no documented incident, official inquiry, or crew casualty report consistent with any element\nof the claimed experiment.\n\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:53-03\nModDate:         2026-08-29T14:07:53-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28737 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140753-03'00'\nModDate:         D:20260829140753-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       28737 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

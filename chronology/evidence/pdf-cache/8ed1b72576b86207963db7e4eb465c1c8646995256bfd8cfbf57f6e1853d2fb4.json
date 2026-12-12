@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8ed1b72576b86207963db7e4eb465c1c8646995256bfd8cfbf57f6e1853d2fb4",
+  "size_bytes": 1031331,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2024-08-29T10:02:37-04",
+  "modification_date": "2024-08-29T10:02:37-04",
+  "raw_creation_date": "D:20240829100237-04'00'",
+  "raw_modification_date": "D:20240829100237-04'00'",
+  "pages": "252",
+  "first_page_text": "Introduction to Theory of Computation\n\n      Anil Maheshwari         Michiel Smid\n            School of Computer Science\n               Carleton University\n                     Ottawa\n                     Canada\n         {anil,michiel}@scs.carleton.ca\n\n\n               August 29, 2024\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2024-08-29T10:02:37-04\nModDate:         2024-08-29T10:02:37-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           252\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1031331 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20240829100237-04'00'\nModDate:         D:20240829100237-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           252\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1031331 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

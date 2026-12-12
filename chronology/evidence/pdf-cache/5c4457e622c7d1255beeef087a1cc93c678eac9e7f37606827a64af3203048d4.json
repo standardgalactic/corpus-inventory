@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5c4457e622c7d1255beeef087a1cc93c678eac9e7f37606827a64af3203048d4",
+  "size_bytes": 24153,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:07-03",
+  "modification_date": "2026-08-29T14:07:07-03",
+  "raw_creation_date": "D:20260829140707-03'00'",
+  "raw_modification_date": "D:20260829140707-03'00'",
+  "pages": "2",
+  "first_page_text": "The Ball That Fell Faster: Bruce DePalma\u2019s Spin Experiments and\n                       the Timing Problem\n                                                Flyxion\n                                        Independent Researcher\n\n\n\n                                                Abstract\n         Bruce DePalma\u2019s reported 1970s experiments, in which a rapidly spinning steel ball launched\n     vertically was claimed to rise higher and fall in less time than an identical non-spinning ball\n     launched with the same initial velocity, have circulated as evidence that rotation can alter an\n     object\u2019s inertial or gravitational mass. This paper argues that the reported result is best ex-\n     plained by systematic timing and launch-mechanism asymmetries between the spinning and\n     non-spinning trials rather than by any genuine alteration of gravitational behavior, that later,\n     better-controlled replications have failed to reproduce the effect, and that the proposed mech-\n     anism, insofar as DePalma specified one, does not identify any established channel by which\n     mechanical spin angular momentum could couple to gravitational mass.\n\n\n1   Introduction\nBruce DePalma, a former MIT researcher, reported in the mid-1970s that a steel ball spun to high\nangular velocity and launched vertically from a spring-loaded mechanism rose noticeably higher,\nand returned to the launch point in noticeably less time, than an otherwise identical non-spinning\nball launched from the same mechanism at nominally the same speed. DePalma interpreted this\nas evidence that rapid spin reduces an object\u2019s effective gravitational mass, a claim he connected\nto a broader proposed theory of rotational physics distinct from standard mechanics.\n\n\n2   The Launch Mechanism Problem\nThe reported experiment compared a spinning ball to a non-spinning ball launched from the same\nspring mechanism, but a ball\u2019s interaction with a mechanical launcher is not spin-independent: a\nrapidly spinning ball in contact with a launch cup or track experiences frictional and gyroscopic\ninteractions during the launch phase itself that a non-spinning ball does not, potentially imparting\na different effective launch velocity even when the spring mechanism\u2019s stored energy is nominally\nidentical between trials. DePalma\u2019s original reports do not describe launch-velocity measurement\nindependent of the timing results themselves, meaning the comparison assumes, rather than in-\ndependently confirms, that both balls left the launcher at the same speed, which is precisely the\nassumption a spin-dependent launch interaction would violate.\n\n\n3   What Controlled Replication Has Found\nSubsequent attempts to replicate the experiment with independently measured launch velocities,\nincluding work using high-speed photography to directly measure the balls\u2019 velocity immediately\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:07-03\nModDate:         2026-08-29T14:07:07-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       24153 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140707-03'00'\nModDate:         D:20260829140707-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       24153 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4184a040a023442f67c34121147ec1a3724f03b8f47a1a0800bfa84abd2ee75b",
+  "size_bytes": 35435,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2026.08.22:2144",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-08-22T21:44:23Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260822214423-00'00'",
+  "raw_modification_date": null,
+  "pages": "8",
+  "first_page_text": "             Vocabulary as Moat\nMicrosoft DOS and the Politics of Proprietary Convention\n\n\n                        Flyxion\n                  Independent Researcher\n\n                          2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2026.08.22:2144\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-08-22T21:44:23Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       35435 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2026.08.22:2144\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20260822214423-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       35435 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

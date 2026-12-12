@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "781d42f43ae93c74206b623c833c8dd747bbf42fa3531337aff19221554d124c",
+  "size_bytes": 39280,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.06.27:2226",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-06-27T22:26:54Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250627222654-00'00'",
+  "raw_modification_date": null,
+  "pages": "2",
+  "first_page_text": "1     TARTAN: Trajectory-Aware Recursive Tiling with Annotated\n      Noise\n1.1   Introduction\nThe Trajectory-Aware Recursive Tiling with Annotated Noise (TARTAN) framework is a multi-\nscale simulation and encoding paradigm designed to model the evolution of complex field sys-\ntems within the Relativistic Scalar Vector Plenum (RSVP) theory. TARTAN integrates scalar (\u03a6),\nvector (\u2291),\n        \u20d7 and entropy (S) fields to simulate recursive, memoryful dynamics across physical,\ncognitive, and cosmological domains. By leveraging recursive tiling, trajectory awareness, and\nannotated noise, TARTAN encodes spatiotemporal memory and semantic coherence, enabling\nthe study of emergent structures and adaptive behaviors. This essay outlines TARTAN\u2019s general\nprinciples and mathematical framework, emphasizing its role as a computational substrate for\nRSVP.\n\n\n1.2   General Principles\nTARTAN is built on five core components that facilitate the simulation of complex, adaptive sys-\ntems:\n\n    \u2022 Recursive Tiling: The simulation space is partitioned into a hierarchical grid of tiles (2D or\n      3D), with each tile containing sub-tiles. Higher-level tiles aggregate the dynamics of their\n      children, enabling multiscale resolution and coarse-grained emergent behavior.\n\n    \u2022 Trajectory Awareness: Field dynamics depend not only on current states but also on\n      historical configurations, including temporal derivatives, curvature, torsion, and entropic\n      flux. This ensures memoryful evolution and coherent flow structures.\n    \u2022 Annotated Noise: Perturbations are introduced as semantically tagged noise, carrying vec-\n      tor alignments or symbolic metadata. This enables meaningful disruptions (e.g., cognitive\n      intentions or physical stresses) that preserve system structure.\n    \u2022 Field Coupling and Cross-Tile Communication: Tiles interact via vector field coupling,\n      torsional fluxes, and entropy gradients, promoting coherent propagation of causal chains\n      across scales.\n\n    \u2022 Memory Encoding: Persistent vector alignments, entropy gradient trails, and topology-\n      preserving recursions enable long-term memory without external storage, supporting learn-\n      ing and adaptation.\n\n   TARTAN\u2019s design draws inspiration from multi-resolution analysis, perceptual control the-\nory, cellular automata, recursive semantic networks, and topological field theory. It serves as\na computational framework for RSVP, modeling phenomena such as cognitive semantic drift,\nthermodynamic relaxation, or cosmological structure formation.\n\n\n1.3   Mathematical Framework\nTARTAN models a system as a hierarchical graph G = (V, E), where vertices V represent tiles\n(field configurations) and edges E encode interactions. Each tile at level k is defined by a state\nvector sk (t) = [\u03a6k , \u2291\n                      \u20d7 k , Sk ], capturing local RSVP fields. The system evolves via a recursive update\nrule:\n                                    sk (t + 1) = Tk (sk (t), sk\u22121 (t), uk (t), nk (t)) ,             (1)\nwhere Tk is the transformation operator for level k, sk\u22121 (t) is the state of child tiles, uk (t) is an\nexternal input, and nk (t) is annotated noise with semantic tags.\n   The transformation Tk is governed by a topological action:\n                                          \u2211\u222b\n                                STARTAN =        \u03c9k (sk , \u2207sk , nk ) d\u00b5k ,                           (2)\n                                            k   Mk\n\n\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.06.27:2226\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-06-27T22:26:54Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       39280 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.06.27:2226\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250627222654-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       39280 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "18bacdbcbf12861702ec26ceadeadd038df22989280464fce153f6fba95caf9f",
+  "size_bytes": 166909,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-18T08:40:42-03",
+  "modification_date": "2026-09-18T08:40:42-03",
+  "raw_creation_date": "D:20260918084042-03'00'",
+  "raw_modification_date": "D:20260918084042-03'00'",
+  "pages": "9",
+  "first_page_text": "                                      Purple People Eaters\n                                                   Flyxion\n\n                                        Independent Researcher\n\n                                             September 2026\n\n                                                  Abstract\n         In 1850 Fr\u00e9d\u00e9ric Bastiat observed that a broken window generates visible economic activity,\n     the glazier is paid, while an unbroken window generates none, and that an accounting perspective\n     confined to visible expenditure can systematically mistake restoration after breakage for net gain.\n     The eight papers preceding this one are extended, formally disciplined instances of the same\n     observation, applied to cases Bastiat could not have anticipated: capital that should not have\n     been built, buildings held empty, repairs institutionally foreclosed, goods destroyed to defend\n     a price, distance travelled that buys no capability, landscapes maintained against their own\n     climate, wants manufactured by the party who profits from meeting them, and destruction\n     staged as the content of a celebration. This paper does not add a ninth mechanism to the list;\n     it asks why the list is not longer only by accident. Its claim is that an accounting or incentive\n     system, whichever one governs a given decision, cannot register durable capability delivered at\n     low or falling burden as an achievement in its own right, because that capability is a stock\n     available at a point in time and the burden required to sustain it is a declared vector, neither\n     of which a throughput-keyed instrument was built to see. Sufficiency does not compete with\n     growth and lose; it is largely illegible to the instrument keeping score. The title is not decorative.\n     Section 5 defines the term it names precisely enough to function as a technical class, and the\n     definition is owed to the reader before the paper is through with it.\n\n\n1   Introduction\nSimon Kuznets, presenting the first national income accounts to the United States Congress in\n1934, warned in the same report that introduced them that \u201dthe welfare of a nation can, therefore,\nscarcely be inferred from a measurement of national income as defined above.\u201d Robert Kennedy\u2019s\n1968 restatement of the same warning is more often quoted: gross national product counts cigarette\nadvertising, air pollution, and the ambulances that follow from both, and \u201dmeasures everything, in\nshort, except that which makes life worthwhile.\u201d Between them, eighty-four years apart, is Fr\u00e9d\u00e9ric\nBastiat\u2019s 1850 parable of the broken window: a shopkeeper\u2019s pane is smashed, a glazier is paid to\nreplace it, and an observer who stops at what is seen concludes that the breakage created work,\nwhen what is not seen is the coat, the book, or the tool the shopkeeper would otherwise have\nbought with the same money, and the fact that an unbroken window would have kept both the\nmoney and the window.\nThis paper\u2019s eight predecessors are that parable, disciplined into a common formal apparatus and\napplied across a wide range of contemporary cases the parable\u2019s original form does not cover. Each\nfound a version of the same signature: a large, avoidable burden, \u2206M \u001d 0, paired with a capability\ngain small enough, \u2206C \u2264 \u03b5, that a lower-burden alternative would have delivered nearly the same\nthing. Section 2 restates Bastiat\u2019s observation in this series\u2019 own notation. Section 3 walks the\n\n                                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-18T08:40:42-03\nModDate:         2026-09-18T08:40:42-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       166909 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260918084042-03'00'\nModDate:         D:20260918084042-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       166909 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

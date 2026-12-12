@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4079ca73e139c76e9ad5fd2d44b2aa599c8c7ff3a9200f194ff8a9a7d0d26ec4",
+  "size_bytes": 26654,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:02-03",
+  "modification_date": "2026-08-29T14:07:02-03",
+  "raw_creation_date": "D:20260829140702-03'00'",
+  "raw_modification_date": "D:20260829140702-03'00'",
+  "pages": "3",
+  "first_page_text": "        One Man and a Block and Tackle: Coral Castle and the\n                      Antigravity Attribution\n                                                Flyxion\n                                        Independent Researcher\n\n\n\n                                                Abstract\n         Edward Leedskalnin single-handedly quarried, carved, and assembled Coral Castle in Florida\n     between roughly 1923 and his death in 1951, moving and precisely placing coral limestone\n     blocks weighing up to thirty tons using methods he never demonstrated publicly and did not\n     fully document, giving rise to popular claims that he had discovered a form of magnetic or\n     antigravity levitation technique connected to lost knowledge of the pyramid builders. This paper\n     argues that the absence of a witnessed construction method is fully explained by Leedskalnin\u2019s\n     own well-documented preference for working alone at night, that surviving period photographs\n     and tools at the site are consistent with conventional, if labor-intensive, mechanical leverage\n     techniques including tripod hoists, block and tackle systems, and long lever arms rated for\n     exactly this scale of load, and that no antigravity or magnetic levitation mechanism has ever\n     been demonstrated to move stone at all, let alone the specific tonnages Leedskalnin handled,\n     leaving the extraordinary-technique hypothesis with no supporting method where the mundane\n     hypothesis has a complete and physically adequate one.\n\n\n1   Introduction\nEdward Leedskalnin, a Latvian immigrant, built Coral Castle over nearly three decades, ultimately\nrelocating the entire structure ten miles to its current site in the 1930s, moving multi-ton coral\nblocks in the process, all reportedly without assistance and without allowing observers to witness\nhis actual working methods, a genuinely unusual and impressive feat of solitary labor that has, since\nhis death, accumulated a substantial body of claims attributing the construction to a discovered\nantigravity or magnetic levitation principle, sometimes connected to broader claims about how the\nEgyptian pyramids or other megalithic structures were built.\n\n\n2   Why \u201dNo One Saw How\u201d Is Not Itself Evidence of an Exotic Method\nLeedskalnin was documented by contemporaries as deliberately private about his working meth-\nods, reportedly telling visitors and neighbors that he preferred to work only when unobserved,\na personal eccentricity independently attested by multiple period sources and consistent with a\nsolitary immigrant laborer\u2019s general reticence rather than requiring an ulterior motive to conceal\nan exotic technology. The absence of eyewitness testimony to a specific mundane technique is ad-\nequately explained by this well-documented preference for privacy, without needing to posit that\nLeedskalnin\u2019s secrecy specifically protected a physics breakthrough rather than simply being, as\nmultiple contemporaries described it, a personal quirk of an unusually solitary man.\n\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:02-03\nModDate:         2026-08-29T14:07:02-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26654 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140702-03'00'\nModDate:         D:20260829140702-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       26654 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

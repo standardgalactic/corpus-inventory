@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "dd684baf954099204f61774c78414c10f6cde5e5dc4675fe7cc4ed3a25d3fc35",
+  "size_bytes": 4604447,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Adobe Acrobat 7.08",
+  "producer": "Mac OS X 10.7.4 Quartz PDFContext",
+  "creation_date": "2012-09-11T02:29:16Z",
+  "modification_date": "2012-09-11T02:29:16Z",
+  "raw_creation_date": "D:20120911022916Z00'00'",
+  "raw_modification_date": "D:20120911022916Z00'00'",
+  "pages": "388",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Adobe Acrobat 7.08\nProducer:        Mac OS X 10.7.4 Quartz PDFContext\nCreationDate:    2012-09-11T02:29:16Z\nModDate:         2012-09-11T02:29:16Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           388\nEncrypted:       no\nPage size:       620.25 x 809.25 pts\nPage rot:        0\nFile size:       4604447 bytes\nOptimized:       no\nPDF version:     1.3\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Adobe Acrobat 7.08\nProducer:        Mac OS X 10.7.4 Quartz PDFContext\nCreationDate:    D:20120911022916Z00'00'\nModDate:         D:20120911022916Z00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           388\nEncrypted:       no\nPage size:       620.25 x 809.25 pts\nPage rot:        0\nFile size:       4604447 bytes\nOptimized:       no\nPDF version:     1.3\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

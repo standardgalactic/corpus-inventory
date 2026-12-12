@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6f29ef8ff9155b67d8699b01bc07a99d0fa43ea880d719d7ab2f04c810515174",
+  "size_bytes": 301773,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-12-08T22:05:14-04",
+  "modification_date": "2026-12-08T22:05:14-04",
+  "raw_creation_date": "D:20261208220514-04'00'",
+  "raw_modification_date": "D:20261208220514-04'00'",
+  "pages": "17",
+  "first_page_text": "            Recognition Without Understanding:\n Fragmentary Evidence and the Epistemics of Public Appraisal\n                                              Flyxion\n                                       Independent Researcher\n\n                                          December 2026\n\n\n                                              Abstract\n     Public recognition distributes a name, a face, or a fragment of speech far more readily than\n     it distributes the experience needed to interpret them. As a result, one person can be re-\n     garded as broadly benevolent by one audience and as an embodiment of evil by another, and\n     each audience can hold its verdict with complete confidence while judging what is, in effect,\n     a different constructed character. When a person\u2019s record is projected onto the fragments\n     that reach each audience, a verdict is exactly licensed only when the fragment received set-\n     tles the question being judged. The condition is symmetric: what disqualifies a verdict of\n     villain also disqualifies a verdict of saint, and nothing follows about who is right. Opposed\n     verdicts cannot all be correct, so at least one audience either lacks sufficient evidence or\n     misreads the evidence it has, without indication of which. Acquaintance differs from felt\n     familiarity, conspicuous achievement attracts hostility without requiring that the target be\n     correct, and interpretation depends on the order in which evidence arrives. Brand-building\n     advice carries an unstated precondition, that a person\u2019s compressed form be survivable.\n     That precondition holds cheaply for some people and fails for a describable class whose\n     accurate content does not survive compression, so the advice prices them out while the\n     survivors who give it remain the only observable cases. Platforms that distribute exposure\n     automatically while leaving context, correction, and repair to the exposed individual bear\n     a responsibility that rests on foreseeable risk and not on inevitable harm.\n\n\n\nKeywords: publicity, projection, moral judgment, acquaintance, context collapse, brand\nbuilding, platform responsibility\n\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-12-08T22:05:14-04\nModDate:         2026-12-08T22:05:14-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       301773 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261208220514-04'00'\nModDate:         D:20261208220514-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       301773 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

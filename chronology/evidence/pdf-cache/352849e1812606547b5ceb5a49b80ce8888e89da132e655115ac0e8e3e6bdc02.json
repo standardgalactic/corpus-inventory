@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "352849e1812606547b5ceb5a49b80ce8888e89da132e655115ac0e8e3e6bdc02",
+  "size_bytes": 76745,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-08-31T23:40:33Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260831234033-00'00'",
+  "raw_modification_date": null,
+  "pages": "11",
+  "first_page_text": "                          Spherepop on the Commodore\n            A Practical Introduction to PET and C64 Programming with VICE\n\n\n                                                 Flyxion\n\n                                              August 2026\n\n                                                 Abstract\n         This tutorial begins with a modern Ubuntu or WSL installation and ends with a tiny playable\n     Commodore 64 game. Along the way we install VICE, launch Commodore PET and C64 emu-\n     lators, enter short BASIC programs by hand, learn how to stop and clear programs, manipulate\n     C64 screen memory directly, read held keys, fire a projectile, detect a collision, animate a small\n     \u201cpop,\u201d and maintain a score. The final program is deliberately small enough to type into an\n     emulated C64 while still exposing the architecture of a real game loop.\n\n\n1 Why do this?\nThe Commodore machines are useful precisely because so little is hidden. A modern application\nmay pass through an operating system, graphical toolkit, browser engine, virtual machine, driver\nstack, and GPU before a visible character appears. On a Commodore 64, a BASIC program can\nplace a character on the display by writing a number directly into screen memory. The distance\nbetween an abstract rule and a physical-looking result is remarkably short.\nThis makes the machine a natural playground for Spherepop. We can begin with a few elementary\nstate changes\u2014position, creation, refusal at a boundary, collision, disappearance, and regeneration\u2014\nand watch them become a game. The final loop can be read as a tiny operational system: move,\nfire, advance, compare, pop, score, regenerate, repeat.\n\n\n2 Installing VICE on Ubuntu or WSL\nVICE is the Versatile Commodore Emulator. Ubuntu packages it as vice; Ubuntu 24.04, for ex-\nample, provides VICE 3.7.1 in the multiverse repository. The VICE manual identifies xpet as the\nPET emulator and x64sc as the accurate C64 emulator.\nOn Ubuntu or Ubuntu under WSL, begin with:\nsudo apt update\nsudo apt install vice\n\n\nCheck that the programs exist:\nwhich xpet\nwhich x64sc\nx64sc -version\n\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-08-31T23:40:33Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       76745 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20260831234033-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       76745 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

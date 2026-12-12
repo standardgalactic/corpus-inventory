@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e633cc83ecbee30b6a04a94d39a47f3f82f1599d8d0d5d1e781ee514962063cc",
+  "size_bytes": 173497,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:33:11-03",
+  "modification_date": "2026-08-29T14:33:11-03",
+  "raw_creation_date": "D:20260829143311-03'00'",
+  "raw_modification_date": "D:20260829143311-03'00'",
+  "pages": "15",
+  "first_page_text": "     The Attention Compiler: Prerequisite Routing,\n    Adaptive Curricula, and the Triage of Novel Ideas\n\n                                                 Flyxion\n                                          Independent Researcher\n\n\n                                              August 2026\n\n                                                 Abstract\n         This essay introduces a system through which many people can engage a single thinker, re-\n     search group, or institution without forcing every interaction into the same chronological queue.\n     Rather than functioning merely as a chatbot, search engine, FAQ, or educational platform,\n     the proposed device transforms heterogeneous submissions into answered questions, clarified\n     disagreements, developed conjectures, and compact packets of residual novelty. Previously re-\n     solved questions are routed through existing answers; underdeveloped ideas receive conceptual\n     and mathematical preparation; and genuinely unresolved contributions are escalated to scarce\n     human attention. Because such routing depends on determining what an interlocutor already\n     understands, the system maintains a provisional and continuously revised model of each partici-\n     pant\u2019s epistemic state. Subtle diagnostic feedback allows it to calibrate the level of explanation,\n     distinguish incomprehension from disagreement, and estimate when direct conversation between\n     a particular participant and recipient is likely to produce something neither the archive nor the\n     intermediary can generate alone. The system thereby treats attention as a limited computational\n     resource while preserving the possibility that strange, initially inarticulate ideas may become\n     important through structured development.\n\n\n1 The Many-to-One Problem of Intellectual Communication\nAn asymmetry sits at the root of this problem. The number of people who may wish to communicate\nwith a given individual has no fixed ceiling, while the individual\u2019s available attention does. Digital\ncommunication greatly increases access without increasing the recipient\u2019s time proportionally, and\nemail, comments, social media, and open submission systems collapse routine questions, personal\nrequests, familiar objections, and genuinely original ideas into a single chronological queue that\ntreats them all alike.\nThe central problem is not simply information overload. It is the repeated loss of previously\nperformed cognitive labor. When each interlocutor begins without access to the distinctions, argu-\nments, and corrections accumulated in earlier conversations, the recipient must repeatedly recon-\nstruct the same conceptual path with each new arrival.\nThe proposed device addresses this as a problem of conversational concurrency: how can many peo-\nple speak toward one intellectual center without requiring that center to restart every conversation\nfrom zero?\n\n\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:33:11-03\nModDate:         2026-08-29T14:33:11-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       173497 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829143311-03'00'\nModDate:         D:20260829143311-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       173497 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9a31982da96b7390b8556acc255f73fad19eeba5f88c6b4eac9660905bfb1dc8",
+  "size_bytes": 146271,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-18T22:08:10-03",
+  "modification_date": "2026-08-18T22:08:10-03",
+  "raw_creation_date": "D:20260818220810-03'00'",
+  "raw_modification_date": "D:20260818220810-03'00'",
+  "pages": "9",
+  "first_page_text": "                    Availability Before Residency:\n           A Free-Theorem Reading of Agent Skill Delivery\n\n                                                  Flyxion\n                                          Independent Researcher\n\n                                               August 2026\n\n\n                                                  Abstract\n          Yin et al. propose @skills, a protocol for delivering procedural knowledge to AI agents that\n      separates three functions long bundled together under the single operation of \u201cinstalling\u201d a skill:\n      obtaining its content, keeping a copy of it, and letting it fire without being asked. Their central\n      empirical claim is that only the third of these genuinely requires permanent occupancy of the\n      model\u2019s prompt, so the other two can be delivered on demand at zero standing cost. This paper\n      argues that free-theorem reasoning, drawn from Reynolds\u2019 relational parametricity and Wadler\u2019s\n      popularization of it, supplies a rigorous diagnostic vocabulary for exactly the architectural\n      separation @skills discovered empirically, without claiming the protocol is literally an instance\n      of Wadler\u2019s theorem. Reading and saving a skill behave, under this vocabulary, like head and\n      fst: their specifications never refer to where content is stored, so they respect any change\n      of representation without further hypothesis. Auto-triggering, within the prompt-mediated\n      architecture the paper studies, behaves like sort: its specification refers to residency directly,\n      so commutation with a representation change requires a hypothesis, that the change preserves\n      residency, which is exactly what the protocol\u2019s one-line .autotrigger entry purchases. The\n      central claim the analogy is built to support is broader than either function: a bundled interface\n      can force representation-independent operations to pay the cost of the most representation-\n      dependent operation it contains. The paper closes by generalizing that claim beyond skill\n      delivery to any system in which several logically independent operations, some free and some\n      hypothesis-bearing, arrive through a single interface priced at the hypothesis-bearing operation\u2019s\n      rate.\n\n\n1   Introduction\nYin et al. open from a specific, measurable pathology in contemporary agent tooling [1]. Agent skills,\nprocedural knowledge packaged as a directory containing a SKILL.md file, are published at scale,\n56,804 of them across 1,133 repositories by their July 2026 crawl, yet the dominant way to deliver\none to an agent is to install it, after which its description occupies the system prompt permanently,\ncompeting for what the authors argue, on independent evidence from the positional-attention\nliterature, is fewer than a hundred reliable slots per agent [4, 5]. The long tail of published skills\ntherefore has no practical path to use, and a team\u2019s own working procedures compete for the same\nscarce room as every public skill anyone has ever published.\n    Their diagnosis is that installation bundles three logically separate functions: obtaining a skill\u2019s\ncontent, keeping a copy of it for later, and letting it activate without the user or agent explicitly\nasking for it. Only the third, they argue, actually needs the resident prompt. The other two can\nbe delivered at the point of use, a path addressed and read exactly when needed, at zero standing\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-18T22:08:10-03\nModDate:         2026-08-18T22:08:10-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       146271 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260818220810-03'00'\nModDate:         D:20260818220810-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       146271 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

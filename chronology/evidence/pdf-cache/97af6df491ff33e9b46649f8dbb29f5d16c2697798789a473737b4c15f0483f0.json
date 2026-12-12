@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "97af6df491ff33e9b46649f8dbb29f5d16c2697798789a473737b4c15f0483f0",
+  "size_bytes": 17040,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-13T14:54:19Z",
+  "modification_date": "2026-09-13T14:54:19Z",
+  "raw_creation_date": "D:20260913145419Z",
+  "raw_modification_date": "D:20260913145419Z",
+  "pages": "1",
+  "first_page_text": "                                          AGI by [Year]\n\n                                                 Flyxion\n\n                                            September 2026\n\n\nArtificial general intelligence will arrive in eighteen months. This estimate has held steady for the better\npart of a decade, which should be the headline finding and never is.\n\nThe prediction is not falsified when the date passes uneventfully. The date was based on the old scaling\ncurve, the old benchmark suite, or an insufficiently generous definition of \"general,\" and the revised fore-\ncast, incorporating everything learned from the miss, lands eighteen months out again. A weather service\nthat missed this consistently would be replaced. A forecaster of elections who redefined \"winning\" every\ntime their candidate lost would be laughed out of the trade. This forecast does neither, because it was\nnever scored against the thing it named. It was scored against how confidently it was delivered, and\nconfidence, unlike accuracy, does not decay on a schedule.\n\nNotice the asymmetry doing the work. A hit is credited entirely to foresight. A miss is credited to\nnobody, because by the time it would be due for accounting the target has already moved and taken\nthe record of the original claim with it. A method that wins on both outcomes has stopped measuring\nthe world and started measuring the audience\u2019s patience for being told the same thing again with more\nurgency attached. The urgency is the tell. Genuine forecasts get calmer as they\u2019re refined by evidence.\nThis one gets more dire with every miss, because the miss itself is repackaged as proof that things are\naccelerating, which is the one interpretation of a null result that no other forecasting discipline on earth\nwould accept without asking what, specifically, accelerated.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-13T14:54:19Z\nModDate:         2026-09-13T14:54:19Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       17040 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260913145419Z\nModDate:         D:20260913145419Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       17040 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

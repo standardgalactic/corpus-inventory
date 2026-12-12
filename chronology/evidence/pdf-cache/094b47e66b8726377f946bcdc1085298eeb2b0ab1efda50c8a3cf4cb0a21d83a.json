@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "094b47e66b8726377f946bcdc1085298eeb2b0ab1efda50c8a3cf4cb0a21d83a",
+  "size_bytes": 246845,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-28T07:16:09-03",
+  "modification_date": "2026-10-28T07:16:09-03",
+  "raw_creation_date": "D:20261028071609-03'00'",
+  "raw_modification_date": "D:20261028071609-03'00'",
+  "pages": "33",
+  "first_page_text": "                  The Counterfeit Observation\nSynthetic Evidence, Industrialized Spectacle, and the Destruction of\n                              Observational Trust\n\n\n                                      Flyxion\n                           Independent Researcher\n\n                                  October 2026\n\n\n                                      Abstract\n\n  Mass-produced synthetic media does not merely lower the quality of online en-\n  tertainment. When it is presented in the manner of documentary recording, it\n  counterfeits the relationship between a representation and the event it claims to\n  preserve. This essay argues that three substitutions reinforce one another. Ob-\n  servation is replaced by fabrication, because what looks like evidence of the world\n  is generated without any corresponding worldly event. Discovery is replaced by\n  engagement selection, because what is published is determined by anticipated\n  audience reaction rather than by the significance of something actually found.\n  Human judgment is replaced by platform priority, because what a user has ex-\n  plicitly refused remains eligible for delivery. The essay distinguishes generative\n  technology from the institutions and incentives that govern its deployment, and it\n  directs its objection at the industrial production of counterfeit observations and\n  at the distribution systems that make them profitable, not at computational as-\n  sistance, fiction, fantasy, or automation as such. Four mathematical appendices\n  formalize the causal, selective, economic, and constraint-theoretic components of\n  the argument.\n\n\n\n\n                                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-28T07:16:09-03\nModDate:         2026-10-28T07:16:09-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       246845 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261028071609-03'00'\nModDate:         D:20261028071609-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           33\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       246845 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

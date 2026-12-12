@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0e3d790c170727815bf6c0ca8aa29714852f4fb8d1cdbe88bdc79a913e03a209",
+  "size_bytes": 39920,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-26T20:52:19-03",
+  "modification_date": "2026-08-26T20:52:19-03",
+  "raw_creation_date": "D:20260826205219-03'00'",
+  "raw_modification_date": "D:20260826205219-03'00'",
+  "pages": "9",
+  "first_page_text": "                           The Warrant Question:\n                   Three Cases of Guarded Crossing\n\n                                          Flyxion\n\n\n\n\nA parish priest in a Basque-adjacent Spanish village discovers he no longer believes in the\nresurrection he is paid to promise. An inquisitor sent to the Basque mountains to confirm\na wave of witchcraft discovers that the confessions he has been sent to ratify collapse the\nmoment they are tested. One is fiction, drawn from Unamuno\u2019s San Manuel Bueno, m\u00e1rtir;\nthe other is history, drawn from the tribunal reports of Alonso de Salazar Fr\u00edas. Nothing\nobliges these two men to be read together. But they are solving structurally the same\nproblem, from opposite sides of it, and setting them side by side clarifies something that\nneither case shows fully on its own: continuation of a community does not depend primarily\non what is true. It depends on discipline about what is permitted to become consequential.\n   Call this discipline admissibility. Not admissibility in the sense of what may be believed\nprivately, which no one can police, but admissibility in the narrower and more consequential\nsense of what is allowed to cross from a private epistemic state into a public, operative one:\ninto a verdict, a liturgy, a shared account of the world that other people will act inside.\nSalazar and Manuel are both, in effect, gatekeepers of this boundary. They differ only in\nwhich direction they are guarding it.\n\n\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-26T20:52:19-03\nModDate:         2026-08-26T20:52:19-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       39920 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260826205219-03'00'\nModDate:         D:20260826205219-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       39920 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

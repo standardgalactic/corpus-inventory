@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8831c94cc0799cfb3dc50f55de359d7589a621344210f4cf299054562521b645",
+  "size_bytes": 127449,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-11T22:19:14-03",
+  "modification_date": "2026-08-11T22:19:14-03",
+  "raw_creation_date": "D:20260811221914-03'00'",
+  "raw_modification_date": "D:20260811221914-03'00'",
+  "pages": "13",
+  "first_page_text": "                                    The North Setpoint\n                      Why Grievance Survives the Reduction of Suffering\n\n                                               Flyxion\n                                        Independent Researcher\n\n                                              August 2026\n\n\n                                                 Abstract\n      The reduction of suffering does not necessarily produce a proportional reduction in grievance.\n      This apparent paradox is often explained by appeal to hedonic adaptation, but adaptation of\n      affect and adaptation of the scale by which discrepancies are evaluated are not the same phe-\n      nomenon. This essay develops the idea of a north setpoint: as the lower bound and ordinary level\n      of experienced conditions improve, the reference frame against which deviations are registered\n      may migrate upward with them. Smaller discrepancies can consequently acquire greater rel-\n      ative salience even while their absolute harm declines. The argument is developed through a\n      simple model of reference-relative grievance and then tested against David Pearce\u2019s proposal\n      for information-sensitive gradients of bliss, where discrimination is retained while suffering\n      itself is abolished. The resulting distinction between negative valence, negative comparison,\n      negative judgment, and behavioral complaint permits a stronger conclusion than either pes-\n      simistic hedonic adaptation or naive utopianism. A sufficiently successful civilization might\n      eliminate agony without eliminating disagreement, dissatisfaction, criticism, or grievance. This\n      would not necessarily constitute a failure of suffering reduction. It may instead demonstrate\n      that information formerly carried by suffering has survived its disappearance.\n\n\n1   A Mountain Made of a Molehill\nConsider a public dispute over a single word.\n    Someone uses a term another person considers inappropriate. A correction follows. The\ncorrection is interpreted as accusation. The response to the correction becomes evidence of character.\nFriends choose sides. Screenshots circulate. A disagreement initially concerning a few characters\nof language becomes a referendum on whether one participant is cruel, dishonest, untrustworthy,\ndangerous, or morally compromised.\n    Nothing in this example requires deciding who was right.\n    The disputed word may genuinely matter. The correction may have been necessary. The response\nmay have revealed something important. The point is not that linguistic or interpersonal grievances\nare imaginary simply because they concern objects smaller than a burned house or a broken bone.\nThe point is the extraordinary amount of evaluative resolution that can become concentrated on a\nsmall discrepancy once sufficiently larger threats have receded.\n    For much of human history, a lasting social rupture might accompany a stolen herd, a destroyed\nharvest, the loss of shelter, physical assault, exile, or a threat to one\u2019s family\u2019s survival. In affluent\nand comparatively secure environments, relationships can fracture over events whose absolute\nmaterial consequences would scarcely have registered against those older backgrounds.\n    The tempting interpretation is moral decline. People have become spoiled. Having escaped\nserious problems, they manufacture trivial ones.\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-11T22:19:14-03\nModDate:         2026-08-11T22:19:14-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       127449 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260811221914-03'00'\nModDate:         D:20260811221914-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       127449 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

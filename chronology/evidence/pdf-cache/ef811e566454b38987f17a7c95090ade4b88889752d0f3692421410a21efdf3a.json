@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ef811e566454b38987f17a7c95090ade4b88889752d0f3692421410a21efdf3a",
+  "size_bytes": 143384,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-25T17:27:37Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251225172737-00'00'",
+  "raw_modification_date": null,
+  "pages": "27",
+  "first_page_text": "           Indivisibility and Entropy in Quantum Theory\n    Wave Functions as Compression Artifacts of a Thermodynamic\n                               Plenum\n                                                  Flyxion\n\n                                           December 25, 2025\n\n\n                                                 Abstract\n\n         Quantum mechanics, cosmology, and the theory of complex systems exhibit a common struc-\n     tural difficulty: their fundamental descriptions rely on formalisms that presuppose time-local\n     states, despite empirical phenomena that resist such factorization. Recent work on indivisible\n     stochastic dynamics shows that the wave function need not be a fundamental physical object, but\n     may instead arise as a representational artifact when non-Markovian processes are compressed\n     into time-local probabilistic form. Within this perspective, linearity, superposition, interference,\n     and unitary evolution function as elements of an analytical mechanics rather than as ontological\n     primitives.\n         The Relativistic Scalar\u2013Vector Plenum (RSVP) framework provides a physical substrate for\n     this indivisibility by modeling the universe as a continuous, entropy-bearing plenum governed\n     by irreversible lamphrodyne flow. Entropy gradients redistribute asymmetrically, generating\n     effective geometry, forces, and stochastic structure under coarse-graining. Spacetime expansion,\n     quantum coherence, and classicality appear as interface phenomena produced by attempts to\n     locally summarize globally constrained entropy flow.\n         Across scales, stars, planets, chemical networks, living systems, and cognitive agents may\n     be understood as dissipative structures stabilized by controlled entropy export. Autocatalytic\n     sets emerge as attractors in RSVP phase space, while entanglement corresponds to shared\n     lamphrodyne history rather than nonlocal influence. Physical theories are thereby situated as\n     compression interfaces imposed on an irreversible, history-laden universe that does not admit\n     time-local description.\n\n\n1   Introduction\nRecent work by Jacob Barandes proposes a radical reframing of quantum mechanics: the wave\nfunction is not a fundamental physical object but a derived mathematical structure arising from an\nunderlying stochastic process that is indivisible. The central claim is not merely interpretive but\nstructural. Quantum theory, on this view, is the linearized shadow cast when a history-dependent\nprocess is forcibly summarized by time-local probability assignments.\n    This essay advances a stronger identification. Barandes\u2019s indivisible stochastic dynamics corre-\nsponds precisely to the dynamics encoded by the Relativistic Scalar\u2013Vector Plenum (RSVP) frame-\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-25T17:27:37Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       143384 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251225172737-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       143384 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

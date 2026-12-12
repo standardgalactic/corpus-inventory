@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8e5379d179abf813ba8ea0bdce80bca14fed938677a0096044f24d6c4c7e7dfa",
+  "size_bytes": 432899,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The Crinkle-Cut Supercube",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T18:50:32-03",
+  "modification_date": "2026-08-29T18:50:32-03",
+  "raw_creation_date": "D:20260829185032-03'00'",
+  "raw_modification_date": "D:20260829185032-03'00'",
+  "pages": "84",
+  "first_page_text": "  The Crinkle-Cut Supercube\nConstraint-Directed Infolding, Hidden Surface Area,\n   and the Geometry of Emergent Boundaries\n\n\n\n                     Flyxion\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Crinkle-Cut Supercube\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T18:50:32-03\nModDate:         2026-08-29T18:50:32-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           84\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       432899 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Crinkle-Cut Supercube\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829185032-03'00'\nModDate:         D:20260829185032-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           84\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       432899 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

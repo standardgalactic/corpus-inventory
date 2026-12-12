@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b61a131fd50108589d59523e427773babcc8cd7d31867eb6261831660bcafb01",
+  "size_bytes": 2051442,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3",
+  "creation_date": "2024-02-13T17:30:47-04",
+  "modification_date": null,
+  "raw_creation_date": "D:20240213173047-04'00'",
+  "raw_modification_date": null,
+  "pages": "717",
+  "first_page_text": "The identity trap: a story of ideas and\npower in our time\nBy Yascha Mounk.\n\nNew York: Penguin Press, 2023\nIntroduction: The Lure and the Trap\nPART I\nThe Origins of the Identity Synthesis\n1. Postwar Paris and the Trial of Truth\n2. The End of Empire and the Embrace of\n\u201cStrategic Essentialism\u201d\n3. The Rejection of the Civil Rights\nMovement and the Rise of Critical Race\nTheory\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    2024-02-13T17:30:47-04\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           717\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       2051442 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    D:20240213173047-04'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           717\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       2051442 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

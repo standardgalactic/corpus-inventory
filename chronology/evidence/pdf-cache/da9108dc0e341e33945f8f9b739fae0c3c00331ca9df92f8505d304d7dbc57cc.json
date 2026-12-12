@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "da9108dc0e341e33945f8f9b739fae0c3c00331ca9df92f8505d304d7dbc57cc",
+  "size_bytes": 171043,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-16T15:25:21-03",
+  "modification_date": "2026-06-16T15:25:21-03",
+  "raw_creation_date": "D:20260616152521-03'00'",
+  "raw_modification_date": "D:20260616152521-03'00'",
+  "pages": "19",
+  "first_page_text": "                The Persistence Hierarchy\n              Adjective Order as Reachability Gradient\n\n                                    Flyxion\n                            Independent Researcher\n\n                                   June 2026\n\n\n                                    Abstract\n\nEvery native English speaker knows that a small red wooden box sounds right\nwhile a wooden red small box sounds wrong. Almost none can explain why. The\nstandard linguistic account lists a fixed sequence\u2014opinion, size, age, shape,\ncolour, origin, material, purpose, noun\u2014but offers no principled explanation\nof why this sequence and not another. This paper proposes that adjective order\nencodes a persistence hierarchy: the ordering reflects how deeply each property\nis coupled to the identity and continued existence of the object it modifies.\nProperties that survive more perturbations of the object sit closer to the noun;\nproperties that are observer-dependent, contextual, or easily altered sit further\naway. This account derives the standard ordering from a single explanatory\nprinciple rather than memorising a chart. It connects naturally to the Spanish\nser/estar distinction, which grammaticalises the same hierarchy through verb\nchoice rather than word order, and to a broader architectural principle visible\nin writing systems: that stable symbolic substrates support low-cost refine-\nments, with high-value distinctions encoded closest to the base and low-value\nannotations pushed outward. The Arabic script\u2019s consonantal skeleton and\ndiacritic layer instantiate this logic in orthographic form; the English adjective\nsequence instantiates it in positional order. A cross-linguistic analysis of Arabic\nnominal modification further reveals that the hierarchy connects to the classi-\ncal Arabic philosophical distinction between jawhar (substance, essence) and\ncarad (accident, contingent property)\u2014a distinction developed by Al-Farabi\nand Ibn Sina in which the English adjective-order rule participates implicitly.\nThe persistence hierarchy is further interpretable as a reachability gradient in\nthe sense of admissibility theory: properties closer to the noun have higher\nreachability divergence, meaning that losing the distinction they mark fore-\ncloses more futures for agents who depend on accurate object representation.\nNative speakers can navigate the persistence hierarchy without knowing the\nchart exists because they are tracking a genuine feature of the world\u2014the\ndifferential stability of object properties\u2014rather than applying an arbitrary\nsyntactic convention.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-16T15:25:21-03\nModDate:         2026-06-16T15:25:21-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       171043 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260616152521-03'00'\nModDate:         D:20260616152521-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       171043 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

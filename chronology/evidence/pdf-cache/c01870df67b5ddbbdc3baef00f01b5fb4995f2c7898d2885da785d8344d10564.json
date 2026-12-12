@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c01870df67b5ddbbdc3baef00f01b5fb4995f2c7898d2885da785d8344d10564",
+  "size_bytes": 94833,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.12.11:0139",
+  "producer": "xdvipdfmx (20150315)",
+  "creation_date": "2025-12-11T01:39:06Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251211013906-00'00'",
+  "raw_modification_date": null,
+  "pages": "20",
+  "first_page_text": "                       Magic Kingdom\n     Morlock Reconstruction of the Ancient Park Regions\n\n                                        Toru-9\n\n                              Circulation Year 14,772\n\n\n                                       Abstract\n\n   The ancient park is reconstructed here from its surviving regions. Each region\nprovides partial information; meanings arise only through their intersections. Where\nextension fails, illusion appears. Where local compatibility stabilizes, experience forms.\nThe park is not recovered as a whole but as a family of overlapping remnants whose\ncoherence must be inferred.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.12.11:0139\nProducer:        xdvipdfmx (20150315)\nCreationDate:    2025-12-11T01:39:06Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       94833 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.12.11:0139\nProducer:        xdvipdfmx (20150315)\nCreationDate:    D:20251211013906-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       94833 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

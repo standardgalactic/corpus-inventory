@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c9c45989810202f57481d229e128ccfc96dac31cbebff3213f74fd290d76217d",
+  "size_bytes": 56359,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-14T19:41:03-03",
+  "modification_date": "2026-06-14T19:41:03-03",
+  "raw_creation_date": "D:20260614194103-03'00'",
+  "raw_modification_date": "D:20260614194103-03'00'",
+  "pages": "12",
+  "first_page_text": "                Debunking Ephemera\n                Notes as Externalized Continuations\n\n                                  Flyxion\n                          Independent Researcher\n\n\n\n                                   Abstract\nThe standard theory of notes is passive: a note records something that\nhappened, preserving information that would otherwise be lost to mem-\nory. This paper argues that the passive theory is not merely incomplete\nbut structurally inverted. The most theoretically important function of a\nnote is not retrospective but prospective. A note is an artifact that stabilizes\na trajectory\u2014a device that preserves access to a continuation that would\notherwise become fragile, expensive, or impossible to reconstruct. This\nreframing unifies phenomena that the passive theory treats as disparate:\nthe to-do list, the blueprint, the theorem, the source code repository, the\nplaylist, the photograph, the archive, and language itself all perform the\nsame underlying operation. The concept of ephemerality, which the pas-\nsive theory uses to dismiss certain notes as low-value, is shown to invert\nnaturally under the continuation account: an ephemeral note is not a failed\nnote but a successful one, whose continuation was executed and therefore\nno longer required. The essay concludes by connecting note-taking to re-\npair theory and proposing that civilization itself is best understood not as\nan accumulation of knowledge but as a distributed system for preserving\ncontinuations across generations.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-14T19:41:03-03\nModDate:         2026-06-14T19:41:03-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       56359 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260614194103-03'00'\nModDate:         D:20260614194103-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       56359 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

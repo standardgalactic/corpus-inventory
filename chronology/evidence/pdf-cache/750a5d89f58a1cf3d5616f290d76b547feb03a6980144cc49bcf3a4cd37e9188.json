@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "750a5d89f58a1cf3d5616f290d76b547feb03a6980144cc49bcf3a4cd37e9188",
+  "size_bytes": 51846,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.08.18:0244",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-08-18T02:44:36Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250818024436-00'00'",
+  "raw_modification_date": null,
+  "pages": "2",
+  "first_page_text": "Appendix: CMB Dipole Constraints in RSVP (Entropic Redshift\nForm)\nA.1 Fields, Normalization, and \u039bCDM Dictionary\nThe RSVP framework employs the following plenum fields:\n   \u2022 Scalar capacity \u039e (drives outward expansion),\n   \u2022 Matter density \u03b4\u03c1m (drives inward gravitational attraction),\n   \u2022 Bulk flow u (peculiar velocity).\n   The entropic redshift potential is defined as:\n\n                                               \u03a5 \u2261 \u03b4\u03a6 \u2212 \u03b2(\u03b7) \u03c6m\n\n                                             4\u03c0G a2 (\u03b7) \u03c1\u0304m (\u03b7)\n                             \u03c6m (k, \u03b7) =                        Tm (k, \u03b7) \u03b4m (k, \u03b7)\n                                                    k2\nwhere \u03b4\u03a6 is the scalar potential perturbation, \u03c6m is the dimensionless matter potential, \u03b2(\u03b7) is a\ntime-dependent coupling, a(\u03b7) is the scale factor, \u03c1\u0304m (\u03b7) is the mean matter density, Tm (k, \u03b7) is the\nmatter transfer function, and \u03b4m (k, \u03b7) is the matter density contrast.\n   Convention. The potential \u03a5 is normalized such that the instantaneous Sachs\u2013Wolfe contri-\nbution at decoupling (denoted by subscript \u2217 ) is:\n                                                 \u0012         \u0013\n                                                     \u2206T                 1\n                                                                    =     \u03a5\u2217\n                                                      T        SW       3\n\n                                                                    2\nFor consistency with \u039bCDM, we set \u03b2(\u03b7\u2217 ) = 4\u03c0G a (\u03b7k\u22172) \u03c1\u0304m (\u03b7\u2217 ) Tm (k, \u03b7\u2217 ) at last scattering, ensuring\n\u03a5\u2217 = \u03b4\u03a6\u2217 \u2212 \u03b1m \u03b4\u03c1m with \u03b1m = \u03b2(\u03b7\u2217 ).\n\n\nA.2 Large-Angle Anisotropy in RSVP Form\nFor a sightline n\u0302, the CMB temperature anisotropy is:\n                                                                                            Z \u03b70\n                        \u2206T                        u0                    1\n                           (n\u0302) =            n\u0302 \u00b7                      + \u03a5\u2217 (n\u0302) + 2             \u03a5\u0307 d\u03b7\n                         T                   | {zc}                     3\n                                                                        | {z } |             \u03b7\u2217\n                                                                                               {z }\n                                    kinematic dipole \u03b5kin \u223c10       \u22123   entropic SW\n                                                                                           entropic ISW\n\n\nThe intrinsic dipole amplitude, after subtracting the kinematic contribution, is:\n                                        \u0012        \u0013int\n                                            \u2206T\n                                                           \u2261 \u03b5int few \u00d7 10\u22125\n                                            T        \u2113=1\n\n\n\nA.3 Super-Horizon Gradient Bound\nA beyond-horizon inhomogeneity is modeled as a nearly uniform gradient:\n\n                               \u03a5(x, \u03b7) \u2243 \u03a50 (\u03b7) + G(\u03b7) \u00b7 x,                    \u2225G\u2225R\u2217 \u226a 1\n\nwhere R\u2217 is the radius of the observable patch at decoupling. The intrinsic dipole contribution\nis:                                                 \u0012Z        \u0013\n                                       1\n                                 Dint \u2248 \u2225G\u2217 \u2225R\u2217 + O     \u03a5\u0307 d\u03b7\n                                       3\nThe gradient bound is:\n                                                                                   3\u03b5int\n                                    \u2225\u2207\u03a5\u2217 \u2225R\u2217 3\u03b5int              \u21d0\u21d2         \u2225G\u2217 \u2225\n                                                                                    R\u2217\n\n                                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.08.18:0244\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-08-18T02:44:36Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       51846 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.08.18:0244\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250818024436-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       51846 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

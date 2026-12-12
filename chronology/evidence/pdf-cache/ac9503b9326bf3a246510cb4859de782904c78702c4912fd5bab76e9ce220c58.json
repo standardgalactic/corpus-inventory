@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ac9503b9326bf3a246510cb4859de782904c78702c4912fd5bab76e9ce220c58",
+  "size_bytes": 118943,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-02-19T23:21:55-04",
+  "modification_date": "2026-02-19T23:21:55-04",
+  "raw_creation_date": "D:20260219232155-04'00'",
+  "raw_modification_date": "D:20260219232155-04'00'",
+  "pages": "26",
+  "first_page_text": "               Distributed Centrality\nSymmetry Preservation in Nonequilibrium Semantic Substrates\n\n\n                                 Flyxion\n\n                           February 19, 2026\n\n\n                                  Abstract\n\n    This paper establishes a formal correspondence between nonequilibrium\nthermodynamics, differential geometry, and institutional structure in digital\ncoordination systems. We model the digital substrate as a measurable dy-\nnamical system (\u03a9, \u2131 , \ud835\udf07\ud835\udc61 ) coupled to a differentiable manifold \u2133 endowed\nwith a time-dependent metric \ud835\udc54\ud835\udc61 and curvature field \ud835\udc3e\ud835\udc61 . Sustained gradients\nof attention, capital, and computational throughput deform the probability\nmeasure and induce attractor formation, rendering certain execution traces\ndynamically favored.\n    Within this framework, contemporary platform extraction is interpreted\nas curvature concentration: a metric deformation that collapses distributed\ncoordinate charts into a centralized atlas and induces failure of categorical\ndescent. We formalize distributed centrality as a perspectival symmetry\ncondition requiring that local coordinate domains retain nontrivial overlap\nand that global semantic objects remain reconstructible from compatible\nlocal sections.\n    Reinterpreting the Boltzmann Brain paradox through nonequilibrium\nattractor theory, we argue that observer-centered coordinate systems are\nnot statistical anomalies but structural necessities of gradient-driven dissi-\npation. The preservation of such centers requires entropy internalization\nconstraints and curvature dissipation mechanisms that prevent supercritical\nreinforcement. We introduce a curvature order parameter \ud835\udf05(\ud835\udc61) and identify\na critical threshold \ud835\udf05\ud835\udc50 beyond which semantic atlas collapse occurs.\n    The resulting framework recasts institutional design as an invariance\nproblem. A viable semantic substrate is one in which admissible transforma-\ntions preserve descent integrity, close entropy budgets locally, and maintain\ninterpretive reconstructibility under dynamical flow. Stability is thus not\nequilibrium but symmetry preservation across time in a nonequilibrium\nmanifold of observers.\n\n\n\n\n                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-02-19T23:21:55-04\nModDate:         2026-02-19T23:21:55-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       118943 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260219232155-04'00'\nModDate:         D:20260219232155-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       118943 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

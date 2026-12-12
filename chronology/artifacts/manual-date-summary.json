@@ -1,0 +1,14 @@
+{
+  "version": "manual-date-evidence-v1",
+  "input_sha256": "22a2af254a33aac82e8d2519d149a207a4b17df6ef2039668d9515a0a489049b",
+  "counts": {
+    "sources_examined": 124,
+    "sources_with_date_candidates": 74,
+    "date_observations": 85,
+    "sources_without_date_candidates": 50
+  },
+  "precision": {
+    "year": 41,
+    "month": 44
+  }
+}

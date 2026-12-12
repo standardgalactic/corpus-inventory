@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "376398fbbf361bd17703d6d1be9f5833e55a649d679d7d180715f74bc7812ac9",
+  "size_bytes": 253626,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-25T15:49:05-04",
+  "modification_date": "2026-11-25T15:49:05-04",
+  "raw_creation_date": "D:20261125154905-04'00'",
+  "raw_modification_date": "D:20261125154905-04'00'",
+  "pages": "11",
+  "first_page_text": "Corporate Authorship and Verification Externalities\n      in Automated Mathematical Research\n                                       Flyxion\n                             Independent Researcher\n\n                                  November 2026\n\n\n                                       Abstract\n\n     Corporate laboratories now release mathematical manuscripts generated with\n     language model systems in volumes that raise the question whether indepen-\n     dent verification can keep pace. This essay separates two questions that public\n     discussion of the November 2026 releases has tended to run together. The first\n     concerns the practical significance of an asymptotic result, here the claim that\n     the matrix multiplication exponent equals 9/4, and is answered by familiar facts\n     about galactic algorithms. The second concerns the institutional arrangement\n     under which claims are produced, verified, and attributed. A simple accounting\n     model shows that when the rate of claim production persistently exceeds the\n     rate of responsible verification, the verification backlog grows without bound.\n     Where verification is undertaken by independent researchers, its costs may be\n     borne disproportionately by parties who neither control production nor capture\n     the principal reputational returns, and the essay states the conditions under\n     which this is an externality and not merely an expenditure. Four verification\n     obligations are distinguished, concerning assertion, encoding, derivation, and\n     semantic correspondence, and it is argued that machine checking of a derivation\n     does not discharge the last. Corporate attribution is shown to be information-\n     ally impoverished, in that many distinct contribution histories map to one\n     byline. The central proposition is that ownership of a generative infrastructure\n     does not transfer the epistemic credit later established by collective scholarly\n     labour. The argument is conditional and holds whether or not any particular\n     theorem in the releases proves correct.\n\n\n\nKeywords: automated mathematics, corporate authorship, formal verification, ver-\nification externalities, matrix multiplication exponent, scholarly attribution\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-25T15:49:05-04\nModDate:         2026-11-25T15:49:05-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       253626 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261125154905-04'00'\nModDate:         D:20261125154905-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       253626 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

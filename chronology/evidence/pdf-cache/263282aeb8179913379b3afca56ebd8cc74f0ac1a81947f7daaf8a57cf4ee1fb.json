@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "263282aeb8179913379b3afca56ebd8cc74f0ac1a81947f7daaf8a57cf4ee1fb",
+  "size_bytes": 259240,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-08T08:53:58-04",
+  "modification_date": "2026-11-08T08:53:58-04",
+  "raw_creation_date": "D:20261108085358-04'00'",
+  "raw_modification_date": "D:20261108085358-04'00'",
+  "pages": "26",
+  "first_page_text": "               Metered Memory:\nUnpaid Labour and the Administration of Personal\n                   Archives\n                                       Flyxion\n                            Independent Researcher\n\n                                  November 2026\n\n\n                                       Abstract\n\n  Digital platforms invite people to entrust them with correspondence, photographs,\n  and notes, charge for the continued existence of those records, and later instruct\n  the same people to remove material in order to remain within an allocation. This\n  essay argues that the maintenance of personal memory under such arrangements is\n  a recurring form of unpaid labour, concealed by interface language that presents it\n  as a trivial chore. The central difficulty is epistemic: pruning requires a prediction\n  of future relevance, and relevance is partly produced by events that have not yet\n  occurred. The essay distinguishes three claims that are often run together, namely\n  that deletion demands judgment, that an observed judgment can serve as a learning\n  signal, and that a particular provider uses it for a specified purpose. It sets the\n  labour argument against published evidence on the pricing of storage and compute:\n  the gap between rent and hardware cost, the cost of leaving, free tiers that gather\n  records and later count new deposits against an allowance, quotas that bill copies\n  by visible volume, and hardware prices that small buyers cannot negotiate. It\n  examines retention without usable access, the limits of account export, and the\n  gap between a visible deletion and its propagated consequences. It concedes that\n  storage has real costs, and proposes a baseline of storage and compute provided free\n  at the point of use, portable, not revocable, and legible, funded as infrastructure.\n  It concludes that an archive should be judged by how well it preserves the freedom\n  to defer judgment about what mattered.\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-08T08:53:58-04\nModDate:         2026-11-08T08:53:58-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       259240 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261108085358-04'00'\nModDate:         D:20261108085358-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       259240 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

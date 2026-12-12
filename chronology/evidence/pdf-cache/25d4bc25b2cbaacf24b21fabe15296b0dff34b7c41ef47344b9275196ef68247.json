@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "25d4bc25b2cbaacf24b21fabe15296b0dff34b7c41ef47344b9275196ef68247",
+  "size_bytes": 403515,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-13T07:33:06-04",
+  "modification_date": "2026-11-13T07:33:06-04",
+  "raw_creation_date": "D:20261113073306-04'00'",
+  "raw_modification_date": "D:20261113073306-04'00'",
+  "pages": "27",
+  "first_page_text": "                            Hierarchical Synchronization\n             Local Training, Global State, and the Composition of Updates\n\n\n                                           Flyxion\n                                    Independent Researcher\n\n                                              Abstract\n         Geographically distributed training trades communication cost against optimization\n     quality. Frequent synchronization limits divergence but depends on bandwidth and uniform\n     participation, while infrequent synchronization lets sites work independently at the cost of\n     reconciliation. This paper asks under what conditions independently produced changes can\n     be composed into an authorized transition of a shared state. Records of what each observer\n     has seen are kept apart from the numerical combination of shifts and from the dynamics\n     of repeated transitions. Submission views form a sheaf under equality on overlaps, and a\n     flat information order joins consistent but unequal views. Receipt, rejection and timeout\n     are observer-indexed events. Numerical summaries cannot be glued: a plain weighted sum\n     double counts a retransmission, and a merge that requires disjoint contributor sets certifies\n     counting once only for a tree evaluated from validated leaves, not for what a remote relay\n     reports. Null Convention Logic separates a received zero shift from an absent contribution\n     and full receipt from policy closure, and the commit certificate records which claims rest\n     on which assumption about relays. A two-site quadratic example shows that exact, fully\n     participated reduction converges to a point that depends on the local horizon and, for\n     unequal curvatures, differs from the minimizer. An idealized control-variate correction\n     with the exact global gradient removes the bias, and the mean local shift at a reference\n     solution diagnoses it. A two-worker simulation with modeled costs reaches its target at 500\n     local steps on a mildly heterogeneous task, a modeled saving of about 5.5 over 50 steps that\n     follows from the cost model once the target is reached. On strongly heterogeneous shards\n     the same runs miss the target at long intervals and the mean local shift at the reference\n     increases the validation loss, with the same pattern under memoryless SGD. A prototype\n     with a relay hierarchy and quorum closure is specified and has not been built.\n\n\n1    The Problem of a Shared Training State\n\nConsider a collection of training sites, each with enough local capacity to hold a model and\nexecute an optimizer. A site may be a desktop with a single GPU or a data centre whose\naccelerators synchronize internally. The sites differ in network capacity, access to data, and the\namount of work they can complete within a given interval. They periodically receive a common\ncheckpoint, train from it, and return a description of the change they produced. Intermediate\nnodes can combine contributions and pass summaries upstream. The root decides when the\navailable contributions justify closing the round and publishing a successor checkpoint.\nThe assumption of a global state is compatible with local ignorance. During an open round,\ndifferent sites may know different facts about the current computation. A relay can know\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-13T07:33:06-04\nModDate:         2026-11-13T07:33:06-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       403515 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261113073306-04'00'\nModDate:         D:20261113073306-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       403515 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

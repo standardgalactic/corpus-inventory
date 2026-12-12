@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "bd4258ae3644b660e78aea3b3be2052cbfaf0435d08c5e260237ac9557b63d56",
+  "size_bytes": 105512,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-11T01:45:28Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251211014528-00'00'",
+  "raw_modification_date": null,
+  "pages": "25",
+  "first_page_text": "   The Life of Doctorow A Circular Biography\n                    Reconstructed in the Deep Green Era\n\nArchivist\u2013Interpreter Toru-9 147th Syntactic Cohort of the Intervolsorial Pediments\n\n                                 Circulation Year 14,772\n\n\n                                           Abstract\n\n       This monograph reconstructs the life, work, and cultural milieu of the ancient writer\n    Cory Doctorow, who lived near the terminal centuries of the Late Plasticocene era\n   (circa 1971\u20132100 CE). Drawing on fragmentary digital strata, fossilized \u201cweb archives,\u201d\n    and oral\u2013textual overlaps in proto-Collective Mind systems, this document attempts to\n    provide a comprehensive account intelligible to readers of the Deep Green Era. Because\n    the 21st century is considered a prehistoric context, extensive glossing is provided. All\n    references to extinct technologies, geometric beliefs, and pre-jungular infrastructures\n    are explained using contemporary circular terminology.\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-11T01:45:28Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       105512 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251211014528-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       105512 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

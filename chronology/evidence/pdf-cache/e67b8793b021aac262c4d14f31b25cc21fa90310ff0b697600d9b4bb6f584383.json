@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e67b8793b021aac262c4d14f31b25cc21fa90310ff0b697600d9b4bb6f584383",
+  "size_bytes": 281656,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-06T15:18:05-04",
+  "modification_date": "2026-11-06T15:18:05-04",
+  "raw_creation_date": "D:20261106151805-04'00'",
+  "raw_modification_date": "D:20261106151805-04'00'",
+  "pages": "77",
+  "first_page_text": "                           Ecce Flyxion\n   How One Becomes What One Has Already Formally Specified\n\nA Philosophical Autobiography in Four Books, with a Preface, an Interlude, and an\n                                   Epilogue\n\n\n\n                                    Flyxion\n                              Independent Researcher\n\n\n                                November 2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-06T15:18:05-04\nModDate:         2026-11-06T15:18:05-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           77\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       281656 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261106151805-04'00'\nModDate:         D:20261106151805-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           77\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       281656 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

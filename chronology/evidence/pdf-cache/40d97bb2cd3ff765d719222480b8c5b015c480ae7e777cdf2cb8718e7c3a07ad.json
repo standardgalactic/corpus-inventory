@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "40d97bb2cd3ff765d719222480b8c5b015c480ae7e777cdf2cb8718e7c3a07ad",
+  "size_bytes": 66230,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-16T18:30:33-03",
+  "modification_date": "2026-10-16T18:30:33-03",
+  "raw_creation_date": "D:20261016183033-03'00'",
+  "raw_modification_date": "D:20261016183033-03'00'",
+  "pages": "11",
+  "first_page_text": "                                   Metered Memory:\n        Storage, Compute, and the Argument for Charging Nothing for Either\n\n                                           Flyxion\n                                    Independent Researcher\n\n                                           October 2026\n\n\n                                               Abstract\n     Storage and compute are sold to the public by the month, by the gigabyte, by the second\n     and by the token, at prices set by the handful of firms that dominate the market and en-\n     forced by the threat of deletion. This essay argues that both should instead be provided\n     free at the point of use, up to a baseline sufficient for a person\u2019s lifelong record and ordi-\n     nary computation, funded as infrastructure in the way roads, libraries and water mains\n     are funded. The argument rests on five mechanisms. The price of stored data is not deter-\n     mined by the price of the disks that hold it. The charge for taking data out places the cost\n     of leaving on the customer at the moment of leaving, and Europe has scheduled the end\n     of such switching charges for January 2027. Free tiers gather the public\u2019s records and later\n     make further deposits count against a finite allowance. Quotas count what the customer\n     can see and not what the provider must store, so copies and revisions are billed by their\n     visible volume. And hardware prices rise in ways the smallest buyers cannot negotiate,\n     plausibly because the largest orders set the price. Each is set against published sources,\n     and the limits of those sources are stated. Underneath the economics sits a normative ar-\n     gument that does not depend on them: a service that is competitively priced and efficiently\n     run is still an unsuitable foundation for a lifelong record when continued access depends\n     on individual purchasing power. The essay then argues that free capacity is not enough\n     unless the means of rebuilding it are published and taught, says what free should mean,\n     answers the strongest objections, and concedes where the case is incomplete.\n\n\n1   The Meter\nA meter turns a relationship into a quantity. Before the meter, a person who kept a shoebox\nof letters kept them; after it, the same person rents shelf space for the letters from a landlord\nwho may raise the rent, change the terms, or close the account. The rent is small on any single\nday, which is how it works. The sums are set to be too small to fight and too regular to escape,\nand they accumulate for as long as the person wishes to remember anything.\n   The thesis of this essay is that the meter should come off. The premise of the essay is\nthat storage, which is the capacity to keep a record, and compute, which is the capacity to\ntransform one, have become the medium in which a person writes, argues, remembers, learns\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-16T18:30:33-03\nModDate:         2026-10-16T18:30:33-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       66230 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261016183033-03'00'\nModDate:         D:20261016183033-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       66230 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

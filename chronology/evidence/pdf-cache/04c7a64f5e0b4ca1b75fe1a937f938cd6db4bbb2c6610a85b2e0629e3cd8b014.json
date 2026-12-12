@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "04c7a64f5e0b4ca1b75fe1a937f938cd6db4bbb2c6610a85b2e0629e3cd8b014",
+  "size_bytes": 743007,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-26T21:27:33-03",
+  "modification_date": "2026-06-26T21:27:33-03",
+  "raw_creation_date": "D:20260626212733-03'00'",
+  "raw_modification_date": "D:20260626212733-03'00'",
+  "pages": "256",
+  "first_page_text": "         Persistence Before Truth\n\n   Recoverable Distinction as the Condition of\n      Reference, Explanation, and Knowledge\n\n                                   Flyxion\n\n                                 June 2026\n\n\n                                   Abstract\n\n   The dominant traditions of logic, epistemology, information theory, and\nthe sciences typically begin with objects, propositions, measurements, rep-\nresentations, or states. Truth is then introduced as a relation among these\nentities, while explanation is treated as a mechanism for connecting them.\nThis ordering of concepts has proved extraordinarily productive, yet it con-\nceals a prior question that is seldom investigated directly. Before an object can\nbe referred to, before a proposition can be evaluated, before a measurement\ncan be interpreted, and before an explanation can be offered, there must exist\nsome structure that remains sufficiently identifiable through transformation\nto support comparison, communication, and reconstruction. The present\nwork argues that this prior condition is not truth but recoverable distinction.\n   The central thesis developed throughout this monograph is that knowledge-\nbearing practices presuppose the existence of distinctions that remain in-\nvariant or recoverable under an admissible family of transformations. The\nrelevant notion of persistence is therefore broader than classical invariance.\nA distinction need not survive pointwise in order to remain epistemically\navailable. Biological repair, error-correcting codes, archaeological reconstruc-\ntion, memory retrieval, phylogenetic inference, scientific measurement, and\nhistorical scholarship all exhibit situations in which information is altered,\nfragmented, compressed, or degraded while nevertheless remaining recon-\nstructible through suitable procedures. The fundamental object of study is\ntherefore not preservation alone but recoverable persistence.\n\n\n                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-26T21:27:33-03\nModDate:         2026-06-26T21:27:33-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           256\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       743007 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260626212733-03'00'\nModDate:         D:20260626212733-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           256\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       743007 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

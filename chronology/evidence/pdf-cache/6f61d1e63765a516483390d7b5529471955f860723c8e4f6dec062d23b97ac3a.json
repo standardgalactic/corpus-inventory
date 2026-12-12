@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6f61d1e63765a516483390d7b5529471955f860723c8e4f6dec062d23b97ac3a",
+  "size_bytes": 90067,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-24T22:19:46-03",
+  "modification_date": "2026-09-24T22:19:46-03",
+  "raw_creation_date": "D:20260924221946-03'00'",
+  "raw_modification_date": "D:20260924221946-03'00'",
+  "pages": "6",
+  "first_page_text": "                                        Certified Chance\n               What a Physical Entropy Source Has to Prove, and to Whom\n\n                                              Flyxion\n                                       Independent Researcher\n\n                                            September 2026\n\n\n                                                  Abstract\n          A spintronic Ising machine replaces pseudo-random number generation with the stochastic\n      switching of magnetic tunnel junctions, and supports the substitution with several kinds\n      of evidence: statistical randomness tests, a sigmoidal switching curve, cycle-to-cycle and\n      device-to-device measurements, an endurance test, a projected lifetime, and optimization\n      performance. The same paper reports that a deterministic 16-bit linear-feedback shift register\n      matches the junctions\u2019 optimization performance. This essay takes that result seriously. If\n      a predictable source performs as well as a physical one on the task, then what the task\n      consumes is not unpredictability, and the physical source is vindicated by its cost rather than\n      by the quality of its chance. The essay separates seven properties that the word \u201crandom\u201d\n      collects, identifies which evidence certifies which property for which audience, and draws on\n      the complexity-theoretic definition of pseudorandomness, in which a source is random only\n      relative to a class of tests it must fool. Two further observations follow. The logistic switching\n      curve is a fit over a pulse-width window rather than a law of the device, and the paper\u2019s\n      two versions report different values at its midpoint. And the 13-year lifetime is a statement\n      about a usage model: at the device\u2019s own update speed, the tested endurance of 1013 cycles\n      corresponds to under three hours of continuous switching. Certifications of chance are not\n      degrees of one quality. They are answers to different questions asked by different consumers.\n\n\n1   What Randomness Is For\nEvery probabilistic Ising machine needs a source of chance. At each update, a spin must flip with\na probability set by its energy change and the current temperature, and something has to make\nthat decision. Conventional digital machines make it with pseudo-random number generators,\nlookup tables for the sigmoid, and comparators. The machine discussed here makes it with\nphysics: a voltage pulse of controlled width across a magnetic tunnel junction produces a switch\nwith a probability that rises smoothly with the width [1]. The pulse is the decision.\n    To justify the substitution, the paper offers a range of evidence. The junctions pass the\nNational Institute of Standards and Technology randomness tests. Their switching probability\nfollows a sigmoid in pulse width, symmetric between the two magnetic states. Cycle-to-cycle\nvariation over 1,000 sweeps is negligible, and device-to-device variation is characterized over more\nthan 1,000 devices. The junctions survive 1013 switching cycles, with testing continuing, and an\noperational lifetime of 13 years is estimated. And the machine solves routing problems with a\nsuccess probability comparable to that obtained with a 16-bit linear-feedback shift register, at ten\ntimes the speed, a hundred and fiftieth of the energy, and a three-thousandth of the transistors\nof an FPGA implementation [1].\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-24T22:19:46-03\nModDate:         2026-09-24T22:19:46-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       90067 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260924221946-03'00'\nModDate:         D:20260924221946-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       90067 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

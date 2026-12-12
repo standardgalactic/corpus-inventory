@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "32deac2c19e52735185e02891fc35b8ecbc427bc413543c599c1bf86493783a0",
+  "size_bytes": 270772,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-19T20:47:32-03",
+  "modification_date": "2026-10-19T20:47:32-03",
+  "raw_creation_date": "D:20261019204732-03'00'",
+  "raw_modification_date": "D:20261019204732-03'00'",
+  "pages": "12",
+  "first_page_text": "     Graded Evidence for Prehistoric Music:\nLithophones, Tuning Methods, and Experimental\n                  Paradigms\n                                 Flyxion\n                          Independent Researcher\n                                 October 2026\n\n\n                                     Abstract\n\n Claims about the origin of music rest on very thin material, and the strength of\n a claim depends on which kind of material supports it. This essay arranges the\n principal evidence for prehistoric music in four grades: instruments whose iden-\n tity is broadly accepted, objects whose identity is disputed, structures for which\n an acoustic reading is one hypothesis among several, and indirect inferences from\n cave acoustics and ethnographic analogy. It then takes the Bruniquel stalagmite\n structures, which belong to the third grade, as a limiting case, and examines the\n hypothesis that they were lithophones. The bending-mode physics of free and\n fixed bars is set out, with a worked calculation that shows how support conditions\n change both pitch and partial structure, so that fundamental frequency, partial\n amplitudes, decay, and perceptual discriminability must be considered together.\n Four tuning procedures based on perceptual feedback are reviewed, and two fur-\n ther procedures are proposed: suspension and rotation of fragments on cords,\n and sorting of fragments by their partials against a tunable membrane. A set\n of experimental paradigms follows, each with a stated prediction and a stated\n outcome that would count against the particular version of the hypothesis that\n it tests, since a tuned lithophone, an untuned percussion array, acoustic selection\n of fragments, and coordinated performance are distinct claims. The essay holds\n throughout that a demonstrated feasibility is not evidence of occurrence, and that\n the claim which each grade of evidence can bear should be stated at the scope the\n evidence supports.\n\n\n\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-19T20:47:32-03\nModDate:         2026-10-19T20:47:32-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       270772 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261019204732-03'00'\nModDate:         D:20261019204732-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           12\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       270772 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

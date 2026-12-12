@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "910f776222e4c6a2be7a63de731175b3316578fde149763887230874deaf67ab",
+  "size_bytes": 213076,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Mundus Subterraneus: A Formal Screenplay",
+  "author": "Flyxion",
+  "subject": "Experimental Filmography / Athanasius Kircher",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-28T19:01:58-03",
+  "modification_date": "2026-05-28T19:01:58-03",
+  "raw_creation_date": "D:20260528190158-03'00'",
+  "raw_modification_date": "D:20260528190158-03'00'",
+  "pages": "64",
+  "first_page_text": "Mundus Subterraneus\n The World Beneath the World\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Mundus Subterraneus: A Formal Screenplay\nSubject:         Experimental Filmography / Athanasius Kircher\nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-28T19:01:58-03\nModDate:         2026-05-28T19:01:58-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           64\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       213076 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Mundus Subterraneus: A Formal Screenplay\nSubject:         Experimental Filmography / Athanasius Kircher\nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260528190158-03'00'\nModDate:         D:20260528190158-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           64\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       213076 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

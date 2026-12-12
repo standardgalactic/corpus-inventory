@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "403f3297acbe16ac6be922fd45035d87854f798b6effbef580f10c19496adfa8",
+  "size_bytes": 479657,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-23T09:42:54-03",
+  "modification_date": "2026-10-23T09:42:54-03",
+  "raw_creation_date": "D:20261023094254-03'00'",
+  "raw_modification_date": "D:20261023094254-03'00'",
+  "pages": "36",
+  "first_page_text": "               The Cost of Future Admissibility:\n     Compression, Policy Revision, and the Limits of Retained\n                             History\n                                            Flyxion\n                                     Independent Researcher\n\n                                         October 23, 2026\n\n\n                                              Abstract\n         Runtime verification and enforcement systems for agentic AI judge an execution through\n     a compressed representation of its history, usually chosen for the policy in force when the\n     history is recorded. Recent work on formal enforcement, evolving guardrails, and auditable\n     claims treats the governing policy as fixed or as revisable, but it does not develop what a\n     revision requires of the history already retained. This essay states that requirement. For\n     one policy, a compression suffices if and only if it merges no histories the policy separates,\n     a condition already present in the literature. We extend it to families of policies and\n     to online, incrementally maintained compression: the coarsest sufficient compression is a\n     quotient whose logarithmic cardinality, when finite, is monotone and subadditive in the\n     family; a family that separates all histories forces injectivity; the minimal incremental\n     state is the intersection of the individual Nerode congruences, with index between the\n     largest and the product of the individual indices; and the set of revisions that remain\n     evaluable is fixed by the partition the compression induces. A corollary bounds the error\n     of any verifier that sees only the compressed state and prices conservative rejection in\n     lost availability. We read five recent preprints and a conceptual ledger-based specification\n     through the framework, and propose a sufficiency gate to sit beside the structural and\n     evidential checks of evolving-policy systems, together with a recognition audit for the case\n     in which information is retained but not consulted. We also state a preservation relation\n     and show that a measured improvement on a test family does not entail sufficiency for\n     the family a system is answerable for, and we apply it to five reported boundaries at\n     which retention, behavior or authority changed. We then separate three mechanisms that\n     look alike in institutions, namely information loss, non-recognition of retained information,\n     and strategic erasure, and add elementary economic propositions on dependency, hold-\n     up, and retention, including a complementarity result for compression and revision under\n     stated assumptions. The theorems are elementary; the claim is that the ability to revise a\n     constraint is itself constrained by what the system has kept.\n\n\n1    Introduction\nA system that enforces a rule at runtime does not, in general, consult the full history of what\nhas happened. It consults a representation of that history: a monitor state, a projected and\nabstracted event stream, a window of recent actions, a summary produced by a language model,\nor a set of predicates maintained by an observability service. The representation exists because\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-23T09:42:54-03\nModDate:         2026-10-23T09:42:54-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           36\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       479657 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261023094254-03'00'\nModDate:         D:20261023094254-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           36\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       479657 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

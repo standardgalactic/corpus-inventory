@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8619ae93d51743998a08fe791a4efc15a13ad7b0b3a2e5ad76aed7df4d17002d",
+  "size_bytes": 320761,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-22T16:51:53-03",
+  "modification_date": "2026-09-22T16:51:53-03",
+  "raw_creation_date": "D:20260922165153-03'00'",
+  "raw_modification_date": "D:20260922165153-03'00'",
+  "pages": "15",
+  "first_page_text": "                                   The Value of Floods\n                       Private Protection and Differential Survivability\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                          September 2026\n\n\n                                               Abstract\n         Naomi Klein and Astra Taylor\u2019s End Times Fascism and the Fight for the Living World\n     (2026) argues that the contemporary far right is not a recurrence of twentieth-century fas-\n     cism but a development of its logic under conditions of planetary-scale crisis. This essay\n     reconstructs the book\u2019s argument in structural terms. The central claim is that a declared\n     catastrophe does not determine a politics; a politics supplies the mapping from catastrophe\n     to the set of lives, claims, and futures that remain admissible. On this reading, the coalition\n     Klein and Taylor describe is held together not by shared doctrine but by a shared operator:\n     the contraction of the continuation set toward a protected subset. The essay introduces\n     differential survivability as a property of the distribution of continuation sets across a pop-\n     ulation, one that can be materially instantiated without anyone declaring who deserves to\n     survive. Its central mechanism is an asymmetry: the relative value of private protection\n     rises as common conditions deteriorate, and when those who hold exit options also shape\n     investment in common systems, the asymmetry can become a reinforcing loop. The point\n     at which continuation shifts from being supplied by common systems to being purchased\n     privately marks what the essay calls the expensive future. The book\u2019s own diagnosis, that\n     end times fascism is a crisis of impunity born of concentrated power, is read as naming the\n     precondition of the mechanism: impunity is the insensitivity of one\u2019s own survivability to\n     the condition of the common world. Their positive concept of remaining, or \u201chereness,\u201d is\n     then legible as a refusal to let contraction become a principle for sorting human worth. A\n     formal sketch distinguishes forced from selected contraction, separates insulation from pref-\n     erence for deterioration, and gives evidentiary tests for claims that exclusion was imposed\n     by constraint.\n\n\n1    Catastrophe Does Not Choose Its Politics\nA forecast of disaster, however accurate, underdetermines what follows from it. The same\nprojection of sea level, temperature, or conflict can license adaptation, redistribution, retreat,\nfortification, or indifference. What converts a forecast into a program is an interpretation: a\njudgment about which obligations survive the forecast and which are cancelled by it.\n    Klein and Taylor\u2019s book is organized around this gap between prediction and interpretation.\nIts target is not people who believe the world faces severe danger. That belief is shared, in\nvarying degrees, by climate scientists, insurers, defense planners, and the authors themselves.\nIts target is a political formation that receives the danger as confirmation, and in some cases as\nopportunity: a sign that history is unfolding correctly, that a purification is coming, and that\nthe relevant task is to be among those who reach the other side.\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-22T16:51:53-03\nModDate:         2026-09-22T16:51:53-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       320761 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260922165153-03'00'\nModDate:         D:20260922165153-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       320761 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

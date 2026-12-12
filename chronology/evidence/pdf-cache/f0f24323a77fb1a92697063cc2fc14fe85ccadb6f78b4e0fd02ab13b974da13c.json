@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f0f24323a77fb1a92697063cc2fc14fe85ccadb6f78b4e0fd02ab13b974da13c",
+  "size_bytes": 130031,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Scalar Extraction in Platform Capitalism",
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-11-11T09:31:00Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251111093100-00'00'",
+  "raw_modification_date": null,
+  "pages": "18",
+  "first_page_text": "    Scalar Extraction in Platform Capitalism:\n        A Field-Theoretic, Economic, and Algorithmic Theory of\n      Extractive Social Networks and Their Non-Extractive Redesign\n\n                                               Flyxion\n                                     Independent Researcher\n                                       X: @galactromeda\n\n                                        November 11, 2025\n\n\n                                               Abstract\n         We present a unified theoretical framework describing social media platforms as extrac-\n     tive dynamical systems that concentrate visibility potential \u03a6, suppress agency vectors v,\n     and amplify informational entropy S. This monograph extends scalar-vector field model-\n     ing from phenomenological analogy to a mathematically precise theory of platform power,\n     incentive gradients, and information thermodynamics. We prove necessary and su\ufb00icient\n     conditions for extraction, introduce Lyapunov stability criteria for non-extractive equilibria,\n     characterize failure modes (informational black holes, entropy whirlpools, attention death\n     spirals), and formalize intervention mechanisms including scalar caps, entropy damping, re-\n     ciprocal ranking operators, cooperative credit economies, and governance constraints. We\n     further situate the model within auction theory, behavioral economics, regulatory theory,\n     adversarial game dynamics, and decentralized institutional design. The result is the first\n     end-to-end treatment of platform capitalism as a closed mathematical system with falsi-\n     fiable predictions, measurable diagnostics, and a constructive blueprint for non-extractive\n     redesign.\n\nKeywords: attention economics, entropy regulation, algorithmic governance, network field\ntheory, auction markets, extractive platforms, cooperative ranking, digital institutional design.\n\n\nContents\n\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Scalar Extraction in Platform Capitalism\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-11-11T09:31:00Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       130031 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Scalar Extraction in Platform Capitalism\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20251111093100-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       130031 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

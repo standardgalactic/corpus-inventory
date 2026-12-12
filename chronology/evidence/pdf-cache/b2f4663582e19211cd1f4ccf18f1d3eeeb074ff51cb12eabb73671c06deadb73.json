@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b2f4663582e19211cd1f4ccf18f1d3eeeb074ff51cb12eabb73671c06deadb73",
+  "size_bytes": 28528,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-05-10T22:24:18Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250510222418-00'00'",
+  "raw_modification_date": null,
+  "pages": "2",
+  "first_page_text": "          The Brashian Parser Evolution System (BPES): A\n         Neuro-Symbolic Framework for Adaptive Parsing and\n                     Ontological Self-Revision\n                                             Anonymous\n\n                                              May 2025\n\n\n                                               Abstract\n          The Brashian Parser Evolution System (BPES) unifies symbolic composition, vector-\n      grounded semantics, and evolutionary computation to enable adaptive syntactic-semantic\n      parsing across domains. Inspired by Douglas Brash\u2019s stipulative semantics, BPES constructs\n      referentially anchored symbolic frames, refines grammars via genetic algorithms, and evolves\n      its ontological substrate through meta-genomic feedback. It is designed for tasks requiring\n      semantic fidelity and conceptual adaptation, such as mathematical reasoning and legal clause\n      parsing.\n\n\n1     Introduction\nParsing is traditionally viewed as a syntactic mapping from tokens to structures. The Brashian\nParser Evolution System (BPES) redefines parsing as an act of ontological commitment, stipu-\nlating referential structures per Douglas Brash\u2019s cognitive thesis. BPES integrates evolutionary\ncomputation, multimodal grounding, and symbolic mutability to adaptively parse heterogeneous\ncorpora, positioning it as a cornerstone for neuro-symbolic AI.\n\n\n2     Theoretical Foundations\nBPES operationalizes Brash\u2019s thesis that cognition emerges from stipulating \u201cthings\u201d in percep-\ntual fields. Parsing becomes an evolvable mapping from token sequences to grounded, observer-\nrelative representations, combining symbolic and vectorial semantics.\n\n\n3     Core Components\n3.1   Evolutionary Genome Architecture\nParsers are encoded as genomes with:\n\n    \u2022 Precedence Genes: Weighted operator hierarchies.\n\n    \u2022 Attachment Heuristics: Probabilistic phrase attachment policies.\n\n    \u2022 Penalty Genes: Weights for structural features (e.g., ambiguity).\n\n    \u2022 Structural Graph Genes: Syntactic connectivity constraints.\n\n    \u2022 Meta-Genes: Symbol creation and ontology adaptation.\n\nGenomes evolve via mutation and crossover.\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-05-10T22:24:18Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       28528 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250510222418-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       28528 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

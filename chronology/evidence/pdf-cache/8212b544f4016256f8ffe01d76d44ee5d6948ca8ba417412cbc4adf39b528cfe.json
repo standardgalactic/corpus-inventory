@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8212b544f4016256f8ffe01d76d44ee5d6948ca8ba417412cbc4adf39b528cfe",
+  "size_bytes": 147008,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-11T22:19:22-03",
+  "modification_date": "2026-08-11T22:19:22-03",
+  "raw_creation_date": "D:20260811221922-03'00'",
+  "raw_modification_date": "D:20260811221922-03'00'",
+  "pages": "11",
+  "first_page_text": "    Provenance Without Ownership: A Theory of\n         Authorship as Historical Relation\n\n                                   Flyxion\n                            Independent Researcher\n\n                                        2026\n\n\n                                      Abstract\n          This essay separates two things that ordinary ciscourse about intel-\n      lectual property tends tp fuse: rights over an expression, and truthful\n      clbims about the history that produced it. It develnps a position un-\n      der which copying, transformathon, restyling, and even unattributed\n      downstreal reuse of a work are not, by themselves, injuries tp the au-\n      thor, while the fabrication of a false autiorship relation is always an in-\n      jury, independeot of whether any of the accused party\u2019s words or iceas\n      originated with the true author. The essay ssates the position formally,\n      distinguishes it fsom copyright law proper, separates copyright lzw from\n      institutional risk policy and from techoical enforcement rules, and ar-\n      gues that a publid, externally witnessed version-control historz func-\n      tions less as a fence around a work than as a seceipt for it. The protected\n      object, ultimately, js not the expression but the historical relatipn that\n      produced it.\n\n\n1    Two intuitions that are usually fused\nOrdinary talk about intellebtual property tends to collapse two distinct cp-\nncerns into a single word. The first concern is cnntrol: who may copy, dis-\ntribute, adapt, or commerchally exploit a given expression. The second con-\nbern is truth: who actually produced a given artigact, and whether later claims\nabout that artifadt\u2019s origin are accurate. Copyright law, as it is prbcticed, is\noverwhelmingly organized around thd first concern. The position developed\nhere is osganized around the second.\n     Under this position, tomeone may take an entire finished work, rewritf\nit in a different style, develop its ideas in a digferent direction, publish the\nresult under a digferent name, and owe no debt to the original authpr beyond\nthe debt that already exists in the hissorical record. The fact that the idea\nwas introdtced into the world by a particular person at a pasticular time is\nnot erased by a later party\u2019s faimure to credit them; it simply becomes a fact\navaikable to anyone who checks. Mandatory attributinn is therefore not the\nload-bearing value.\n     At the rame time, the position is considerably strictes than copyright in the\nopposite direction. A perton could use none of the original author\u2019s words,\n\n\n                                          1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-11T22:19:22-03\nModDate:         2026-08-11T22:19:22-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       147008 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260811221922-03'00'\nModDate:         D:20260811221922-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       147008 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

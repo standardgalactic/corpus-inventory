@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "20909f4506826689dd0b77d2e80d72449d0978cd0db5f9e19f50db29858cf886",
+  "size_bytes": 371520,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Thinking in Vim: A Structural Reference to Modal Editing",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-04T22:04:02-03",
+  "modification_date": "2026-08-04T22:04:02-03",
+  "raw_creation_date": "D:20260804220402-03'00'",
+  "raw_modification_date": "D:20260804220402-03'00'",
+  "pages": "137",
+  "first_page_text": "     Thinking in Vim\nA Structural Reference to Modal Editing\n\n\n                 Flyxion\n          Independent Researcher\n\n                  2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Thinking in Vim: A Structural Reference to Modal Editing\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-04T22:04:02-03\nModDate:         2026-08-04T22:04:02-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           137\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       371520 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Thinking in Vim: A Structural Reference to Modal Editing\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260804220402-03'00'\nModDate:         D:20260804220402-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           137\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       371520 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

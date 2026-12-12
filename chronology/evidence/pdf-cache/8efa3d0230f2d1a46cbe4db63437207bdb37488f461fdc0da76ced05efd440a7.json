@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8efa3d0230f2d1a46cbe4db63437207bdb37488f461fdc0da76ced05efd440a7",
+  "size_bytes": 96692,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-19T20:32:38-03",
+  "modification_date": "2026-08-19T20:32:38-03",
+  "raw_creation_date": "D:20260819203238-03'00'",
+  "raw_modification_date": "D:20260819203238-03'00'",
+  "pages": "11",
+  "first_page_text": "                        The Epistemology of Repair\n\n\n                                             Flyxion\n                                     Independent Researcher\n\n\n                                               2026\n\n\n                                             Abstract\n\n         A working system withholds most of its own internal structure, because too many\n     possible internal arrangements are compatible with the single fact of currently function-\n     ing correctly. Failure changes this. This essay argues that breakage is not merely the loss\n     of function but an information-producing event, and that repair is best understood as a\n     repeatable procedure of inference conducted under severe information constraints: ob-\n     serve a failure, infer a narrowed space of hypotheses about inaccessible state, choose an\n     intervention selected for what it will distinguish among those hypotheses rather than\n     for how completely it restores function, and read the system\u2019s subsequent behavior\n     as evidence. The argument is developed across three registers within software specifi-\n     cally, dependency resolution, memory corruption, and race conditions, chosen because\n     their internal dynamics are largely invisible even to people who use the software daily.\n     From there the essay develops a distinction between the restorative and discriminatory\n     value of an intervention, treats the ordinary workaround as an underappreciated form\n     of causal knowledge, and considers what determines whether diagnostic information,\n     once produced, survives to be useful again.\n\n\n\n1   The Problem with Working Systems\n\nA system that has been running correctly for a long time provides surprisingly little evi-\ndence about its own internal structure. Sustained correct operation does rule some arrange-\nments out, particularly once the system has encountered a wide range of inputs, but it re-\nmains comparatively weak at discriminating among whatever arrangements survive that\nfiltering. Uptime is compatible with a surprisingly large class of underlying structures, so\nlong as each one happens to produce the right external behavior on whatever the system\nhas actually been asked to do so far. A dependency graph that resolves cleanly might be\ndoing so because its versions are genuinely compatible, or because a conflict exists but has\nnever been triggered by any input the system has processed yet, or because two separate\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-19T20:32:38-03\nModDate:         2026-08-19T20:32:38-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       96692 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260819203238-03'00'\nModDate:         D:20260819203238-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       96692 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

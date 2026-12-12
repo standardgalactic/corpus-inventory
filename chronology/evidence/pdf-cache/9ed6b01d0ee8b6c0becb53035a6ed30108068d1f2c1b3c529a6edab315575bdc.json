@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9ed6b01d0ee8b6c0becb53035a6ed30108068d1f2c1b3c529a6edab315575bdc",
+  "size_bytes": 387363,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-12T11:42:51-03",
+  "modification_date": "2026-10-12T11:42:51-03",
+  "raw_creation_date": "D:20261012114251-03'00'",
+  "raw_modification_date": "D:20261012114251-03'00'",
+  "pages": "50",
+  "first_page_text": "                                    Drifting Scripts\n  Visual Substitution, Glyph Interpolation, and the Receptive Acquisition of New\n                                  Orthographies\n\n                                              Flyxion\n                                      Independent Researcher\n\n                                          October 2026\n\n\n                                              Abstract\n     A writing system pairs a conventional assignment of marks to linguistic units with a\n     perceptual structure that the assignment leaves untouched, and the second of these\n     governs how easily the first can be changed. This essay develops that distinction through\n     a family of constructions: visual substitution ciphers, in which each letter is replaced by\n     one that resembles it; fonts that separate the stored character from the displayed glyph;\n     and books whose script drifts gradually over the course of a single volume so that a reader\n     may acquire the destination forms receptively while reading content in the ordinary way.\n     The treatment is organised by the status of its claims. Counting results fix the size of the\n     design space of reciprocal alphabets, about 5.3 \u00d7 1014 out of 4.0 \u00d7 1026 permutations of\n     the Latin capitals. A computed resemblance experiment across four typefaces shows that\n     the best global pairing is strongly font dependent, that only six of thirteen pairs survive\n     in all four fonts, and that a pixel-overlap measure disagrees with intuition about several\n     pairs the design literature would call close. Two geometric results concern intermediate\n     forms: any continuous exchange of two letters by linear interpolation passes through a\n     state in which both letters have the same glyph, and this collapse is removed by a detour\n     through a third direction in shape space, of which Arabic letter dotting is a historical\n     analogue. A scheduling analysis shows that the exposure a reader receives is governed\n     by letter frequency, so that the rarest letter of a model book of eighty thousand words is\n     seen about 278 times in total, and that starting rare letters first attains a lower bound on\n     the length of a drift. The essay closes with formal interpretations in category theory, type\n     theory and sheaf theory, each stated with explicit definitions, including a precise sense in\n     which a drifting alphabet defines a compatible family of local decodings that does not\n     glue to a global key. Successful acquisition is treated throughout as a hypothesis, and an\n     empirical programme is specified to test it.\n\n\nKeywords: writing systems, arbitrariness of the sign, substitution ciphers, variable fonts,\nperceptual learning, receptive learning, sheaf theory, edition provenance.\n\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-12T11:42:51-03\nModDate:         2026-10-12T11:42:51-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           50\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       387363 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261012114251-03'00'\nModDate:         D:20261012114251-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           50\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       387363 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

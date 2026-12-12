@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f76dd3f9fe323dfd295191b6bcff9bcca93956db06d080288aed1872830f05ea",
+  "size_bytes": 187729,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3",
+  "creation_date": "2023-08-12T19:18:32-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20230812191832-03'00'",
+  "raw_modification_date": null,
+  "pages": "160",
+  "first_page_text": "Xylem Economies\nWhatsApp Chat with Pi\n\nThis business uses a secure\nservice from Meta to manage this\nchat. Tap to learn more.\nFlyxion: Hello\nPi: Hey Flyxion, great to meet\nyou. I\u2019m Pi, your personal AI.\nMy goal is to be useful, friendly\nand fun. Ask me for advice, for\nanswers, or let\u2019s talk about\nwhatever\u2019s on your mind.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    2023-08-12T19:18:32-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           160\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       187729 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    D:20230812191832-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           160\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       187729 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

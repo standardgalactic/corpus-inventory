@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ccbe9705f5363a1212c91499471c22bc5f8911083ecdd1fbfbb72fcfb3c53fd2",
+  "size_bytes": 571566,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-06-26T21:52:50Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260626215250-00'00'",
+  "raw_modification_date": null,
+  "pages": "257",
+  "first_page_text": "         Persistence Before Truth\n\n   Recoverable Distinction as the Condition of\n      Reference, Explanation, and Knowledge\n\n                                   Flyxion\n\n                                 June 2026\n\n\n                                   Abstract\n\n   The dominant traditions of logic, epistemology, information theory, and\nthe sciences typically begin with objects, propositions, measurements, repre-\nsentations, or states. Truth is then introduced as a relation among these enti-\nties, while explanation is treated as a mechanism for connecting them. This\nordering of concepts has proved extraordinarily productive, yet it conceals a\nprior question that is seldom investigated directly. Before an object can be\nreferred to, before a proposition can be evaluated, before a measurement can\nbe interpreted, and before an explanation can be offered, there must exist\nsome structure that remains sufficiently identifiable through transformation\nto support comparison, communication, and reconstruction. The present\nwork argues that this prior condition is not truth but recoverable distinction.\n   The central thesis developed throughout this monograph is that knowledge-\nbearing practices presuppose the existence of distinctions that remain invari-\nant or recoverable under an admissible family of transformations. The rel-\nevant notion of persistence is therefore broader than classical invariance. A\ndistinction need not survive pointwise in order to remain epistemically avail-\nable. Biological repair, error-correcting codes, archaeological reconstruction,\nmemory retrieval, phylogenetic inference, scientific measurement, and his-\ntorical scholarship all exhibit situations in which information is altered, frag-\nmented, compressed, or degraded while nevertheless remaining reconstructible\nthrough suitable procedures. The fundamental object of study is therefore\nnot preservation alone but recoverable persistence.\n\n\n                                       1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-06-26T21:52:50Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           257\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       571566 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260626215250-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           257\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       571566 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

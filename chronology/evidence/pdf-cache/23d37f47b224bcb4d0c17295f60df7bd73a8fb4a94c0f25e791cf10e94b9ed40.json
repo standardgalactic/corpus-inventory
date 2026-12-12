@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "23d37f47b224bcb4d0c17295f60df7bd73a8fb4a94c0f25e791cf10e94b9ed40",
+  "size_bytes": 416213,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Morphology as Computation",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-22T15:20:52-03",
+  "modification_date": "2026-05-22T15:20:52-03",
+  "raw_creation_date": "D:20260522152052-03'00'",
+  "raw_modification_date": "D:20260522152052-03'00'",
+  "pages": "47",
+  "first_page_text": "Morphology as Computation\n             Topology, Criticality, and Structured Intelligence\n\n                  Across Biological and Artificial Systems\n\n\n                                      Flyxion\n                              Independent Researcher\n\n                                Working Paper, 2026\n\n\n\n\n                                      Abstract\n\n\nA convergent shift is visible across contemporary scientific literature: from module-\ncentric, locally-causal, and purely statistical descriptions of intelligence toward\nframeworks organized by distributed constraint, topological geometry, and critical\ndynamics. This paper argues that the convergence is not coincidental. Drawing on ten\nrecent papers spanning neural dynamics, graph-based pathology analysis, stretchable\nneuromorphic electronics, nonlinear optomechanics, protein self-assembly, intracel-\nlular transport topology, tremor-network connectomics, paleoclimate reconstruction,\nontology-augmented classification, and explainable clinical AI, we demonstrate a\ncommon underlying architecture: coherent global organization emerges from local in-\nteractions constrained by admissibility geometry operating near critical or metastable\nthresholds. We interpret this pattern through the Relativistic Scalar-Vector Plenum\n(RSVP) framework, the Constraint-Leveraged Inference and Optimization (CLIO)\nmodel, and the Trajectory-Aware Recursive Tiling with Annotated Noise (TARTAN)\nformalism, arguing that these frameworks collectively provide a unified mathematical\nlanguage for the shift from content-primary to constraint-primary ontologies. The\npaper proceeds through four movements: (I) the physics of constraint-mediated emer-\ngence, (II) the topology of distributed cognition and cellular organization, (III) the\nepistemology of structured inference and hybrid symbolic-statistical architectures, and\n(IV) a unifying account of the admissibility principle as a cross-domain invariant.\nFormal definitions, theorems, and proofs are provided throughout.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Morphology as Computation\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-22T15:20:52-03\nModDate:         2026-05-22T15:20:52-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           47\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       416213 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Morphology as Computation\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260522152052-03'00'\nModDate:         D:20260522152052-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           47\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       416213 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

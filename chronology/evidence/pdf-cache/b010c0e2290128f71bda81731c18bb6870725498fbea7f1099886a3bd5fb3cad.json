@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b010c0e2290128f71bda81731c18bb6870725498fbea7f1099886a3bd5fb3cad",
+  "size_bytes": 77414,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-10T21:03:42Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251210210342-00'00'",
+  "raw_modification_date": null,
+  "pages": "17",
+  "first_page_text": "     Codex of the Doctorow\u2013Magic\n          Kingdom Corpus\nHarmonized Deep-Green Edition (Circulation Year 480,000 CE)\n\n                    Compiled in the Reconstruction Stratum\n                    Curators of the Fifth Radiance Registry\n\n\n                                       Abstract\n\n     This volume presents the stabilized form of all documents descending from the\n  Doctorow\u2013Magic Kingdom corpus, including the surviving narrative strata, Eloi-derived\n  categorical formalizations, Morlock sheaf-layer recensions, fragments L and Q, and\n  the reconstructed genealogical stemma. A full chronological reconstruction and strati-\n  graphic register are included. The present manuscript reflects the consensus edition\n  of the Reconstruction Stratum (circa 480,000 CE).\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-10T21:03:42Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       77414 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251210210342-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       77414 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

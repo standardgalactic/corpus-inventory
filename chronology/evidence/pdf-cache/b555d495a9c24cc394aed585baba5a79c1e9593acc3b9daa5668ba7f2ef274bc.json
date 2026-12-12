@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b555d495a9c24cc394aed585baba5a79c1e9593acc3b9daa5668ba7f2ef274bc",
+  "size_bytes": 183735,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-30T16:50:53-03",
+  "modification_date": "2026-09-30T16:50:53-03",
+  "raw_creation_date": "D:20260930165053-03'00'",
+  "raw_modification_date": "D:20260930165053-03'00'",
+  "pages": "10",
+  "first_page_text": "                           Disagreement Has Four Causes\n                                                 Flyxion\n                                         Independent Researcher\n\n\n\n                                          30 September 2026\n\n\n                                                Abstract\n         Two people who say \u0010that is wrong\u0011 and \u0010that is right\u0011 about the same claim are often in\n         one of four quite di\u001berent situations. Nothing has been argued at the place in question.\n         Two arguments oppose each other on equal footing. An argument stands or falls on an\n         attack on its method that nobody has answered. Or the two sides are speaking about\n         di\u001berent parts of the territory and never meet. Each situation leaves a distinct signature\n         in a record that keeps what has been argued apart from what stands, and each calls for a\n         di\u001berent kind of move. This guide states the four signatures, gives a \u001dowchart for telling\n         them apart, and gives one short invented example of each, including a methodological\n         attack recorded as a one-sided state. It is written for editors, moderators and working\n     scientists. The signatures are a result of the monograph Adversaria: A Speci\u001ccation for\n     a Public Claim Graph ; the advice about moves is practice and not a theorem. Naming\n         the situation does not settle the dispute, and the four situations are not claimed to\n         cover every kind of disagreement.\n\n\n\n\n1 Why diagnose before arguing\nMost stalled disputes stall because the participants are answering a question the other side\ndid not ask. One party keeps adding sources, the other keeps saying the sources are beside\nthe point. One party asks for a ruling, the other says the question is ill-posed. A moderator\nwho sees only the heat of the exchange can do little except ask for calm or pick a side.\n\nA record that separates two things can do better. The \u001crst is what has been put on the\ntable:    which arguments exist, for which claims, over which region.             The second is what\nstands: which of those arguments survive every objection that has been \u001cled against them,\nunder a stated way of preferring one argument to another.                 When those two layers are\nkept apart, the pattern of the dispute shows in the pair of them, and the pattern tells the\nparticipants what kind of move could change anything.\n\nThis guide is about four patterns. They are not a theory of why people disagree in general.\nThey are four situations that a claim graph can distinguish mechanically, and that cover the\ncases an editor most often meets. A dispute that matches none of them is reported as such,\nand Section 7 says how.\n\n\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-30T16:50:53-03\nModDate:         2026-09-30T16:50:53-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       183735 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260930165053-03'00'\nModDate:         D:20260930165053-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       183735 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

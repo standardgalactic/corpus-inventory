@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "542effcc43aee94c9cd5bda86e9112b356baa4920179c0753751b5b5c91f17de",
+  "size_bytes": 25986244,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "ISO 15930 - Electronic document file format for prepress digital data exchange (PDF/X)",
+  "author": null,
+  "subject": null,
+  "creator": "DVIPSONE 2.2.3  http://www.YandY.com",
+  "producer": "Acrobat Distiller 10.0.0 (Windows)",
+  "creation_date": "2015-06-22T15:04:30Z",
+  "modification_date": "2016-11-21T15:15:58+02",
+  "raw_creation_date": "D:20150622150430Z",
+  "raw_modification_date": "D:20161121151558+02'00'",
+  "pages": "1030",
+  "first_page_text": "The Princeton Companion to Applied Mathematics\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Keywords:        \nCreator:         DVIPSONE 2.2.3  http://www.YandY.com\nProducer:        Acrobat Distiller 10.0.0 (Windows)\nCreationDate:    2015-06-22T15:04:30Z\nModDate:         2016-11-21T15:15:58+02\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            AcroForm\nJavaScript:      no\nPages:           1030\nEncrypted:       no\nPage size:       576 x 720 pts\nPage rot:        0\nFile size:       25986244 bytes\nOptimized:       yes\nPDF version:     1.5\nPDF subtype:    PDF/X-1:2001\n    Title:         ISO 15930 - Electronic document file format for prepress digital data exchange (PDF/X)\n    Abbreviation:  PDF/X-1:2001\n    Subtitle:      Part 1: Complete exchange using CMYK data (PDF/X-1 and PDF/X-1a)\n    Standard:      ISO 15930-1\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Keywords:        \nCreator:         DVIPSONE 2.2.3  http://www.YandY.com\nProducer:        Acrobat Distiller 10.0.0 (Windows)\nCreationDate:    D:20150622150430Z\nModDate:         D:20161121151558+02'00'\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            AcroForm\nJavaScript:      no\nPages:           1030\nEncrypted:       no\nPage size:       576 x 720 pts\nPage rot:        0\nFile size:       25986244 bytes\nOptimized:       yes\nPDF version:     1.5\nPDF subtype:    PDF/X-1:2001\n    Title:         ISO 15930 - Electronic document file format for prepress digital data exchange (PDF/X)\n    Abbreviation:  PDF/X-1:2001\n    Subtitle:      Part 1: Complete exchange using CMYK data (PDF/X-1 and PDF/X-1a)\n    Standard:      ISO 15930-1\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "10f338ba107ba20bf17adb3d2d0638220752cd78684c9c9d6e40697c3e3d6122",
+  "size_bytes": 78300,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-18T08:54:19-03",
+  "modification_date": "2026-10-18T08:54:19-03",
+  "raw_creation_date": "D:20261018085419-03'00'",
+  "raw_modification_date": "D:20261018085419-03'00'",
+  "pages": "5",
+  "first_page_text": "                 A Staged Pilot for Corrective Navigation:\n                 Separating the Ledger from the Geometry\n                                           Flyxion\n                                    Independent Researcher\n\n                                           October 2026\n\n\n                                              Abstract\n     This document specifies a first, narrow study that sits inside the typed-graph family of the\n     experimental program for corrective navigation. The program compares five navigation\n     conditions, and its full corrective-geometry condition bundles a repair ledger with a spatial\n     corrective layout, so a positive result for that condition cannot say which component\n     produced it. The pilot separates them in a four-arm factorial crossover, in which the ledger\n     and the geometry are independent switches over one shared substrate. It fixes independent\n     ground truth, dependent-level binary outcomes for precision and recall, a mixed-effects\n     primary analysis, and a restricted role for causal-inference tooling. The status of the\n     document is a design specification: nothing described here has been built or run, and every\n     statement below is a commitment about how a later study is to be conducted, not a finding.\n\n\n1   Purpose and relation to the experimental program\nThe experimental program defines five conditions, C1 through C5, five tasks, and a set of single-\ninvariant ablations. Its condition C5 implements the whole specification, and its comparison\nagainst C4, the typed graph without the new machinery, is described there as the most\ninformative contrast for the claim that the specification matters. That contrast is informative\nabout the bundle. It is silent about the parts, because C5 adds at once a participant-visible\nrecord of repairs and their completeness, and a spatial layout with path history. A result\nfavoring C5 over C4 is compatible with the ledger doing the work, with the layout doing the\nwork, or with the two doing it only in combination, and the single-invariant ablations of the\nprogram do not discriminate among these since each removes a property of the specification\nand not a whole component.\n    The pilot is therefore a refinement of one part of the program and not a replacement\nfor it. The directory, keyword, and embedding conditions remain in the full evaluation and\nare excluded here. The task definitions, the planted ground truth, and the notion of honest\ncompleteness are taken from the program: the pilot uses its tasks T2 (dependency discovery),\nT3 (recovery), and T4 (repair consequences), and the out-of-scope dependents planted there\nsupply the ground truth for completeness. The correction-coupling diagnostic stays a research\nhypothesis and plays no role in any analysis below.\n\n\n\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-18T08:54:19-03\nModDate:         2026-10-18T08:54:19-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       78300 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261018085419-03'00'\nModDate:         D:20261018085419-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       78300 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

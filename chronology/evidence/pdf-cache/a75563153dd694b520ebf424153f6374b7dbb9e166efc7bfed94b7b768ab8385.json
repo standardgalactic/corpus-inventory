@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "a75563153dd694b520ebf424153f6374b7dbb9e166efc7bfed94b7b768ab8385",
+  "size_bytes": 129273,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-18T22:04:32-03",
+  "modification_date": "2026-08-18T22:04:32-03",
+  "raw_creation_date": "D:20260818220432-03'00'",
+  "raw_modification_date": "D:20260818220432-03'00'",
+  "pages": "7",
+  "first_page_text": "                     Exposure Before Evidence:\n        The Statistical Epistemology of AI Incident Ledgers\n\n                                                  Flyxion\n                                          Independent Researcher\n\n                                               August 2026\n\n\n                                                  Abstract\n          The Machine Intelligence Research Institute maintains a public ledger titled \u201cSupporting\n      Evidence,\u201d [2] a running catalogue of incidents intended to substantiate the thesis that advanced\n      artificial intelligence poses an existential risk to humanity [1]. This essay grants, for the sake\n      of argument, that the great majority of entries in that ledger are accurately reported. It argues\n      nonetheless that the inference commonly drawn from such a ledger, from an expanding count\n      of worrying incidents to an increasing probability of catastrophic outcomes, is not supported by\n      the evidentiary form the ledger takes. An incident count without an exposure denominator, a\n      detection-effort adjustment, and a comparison against a genuine counterfactual is compatible\n      with declining risk, constant risk, or rising risk in roughly equal measure. The essay develops\n      this claim formally, distinguishes existence evidence from frequency evidence, identifies a com-\n      positionality error in which properties demonstrated separately across many distinct models are\n      silently unified into a single hypothetical successor system, and situates the resulting argument\n      alongside two companion pieces in the same research program without repeating their claims.\n      The aim is not to dismiss the underlying incidents, several of which are genuinely concerning,\n      but to specify what would have to be added to a ledger of this kind before it could support the\n      conclusion it is typically used to support.\n\n\n1   An Evidentiary Object, Not a Single Claim\nMIRI\u2019s Supporting Evidence page is unusual among artifacts in the AI-risk debate because it is not\nan argument in the ordinary sense. It does not advance a chain of premises toward a conclusion; it\naccumulates. Under headings such as capabilities advancement, alien chains of thought, reward\nhacking, shutdown resistance, evaluation awareness, sandbox escape, and psychological harm, the\npage assembles several hundred short entries, each linking to a source of variable quality, ranging\nfrom peer-reviewed evaluations to press quotations, anecdotes, and expressions of subjective\nprobability by named individuals. The document itself warns that its sources \u201cvary in quality\u201d and\nshould be vetted before citation, an honest caveat that nonetheless does little to constrain how the\npage is actually used, which is as a single visual mass whose cumulative weight is meant to exceed\nthe sum of its individually inspectable parts.\n    That structure deserves to be treated as an object of study in its own right, independent of\nwhether any particular entry is true. A ledger of this kind performs at least four distinct operations\nbefore a reader ever reaches a conclusion. It selects incidents according to a criterion of worryingness.\nIt aggregates properties demonstrated by different systems, in different laboratories, under different\nexperimental conditions. It reconstructs, largely in the reader\u2019s imagination, a single hypothetical\n\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-18T22:04:32-03\nModDate:         2026-08-18T22:04:32-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       129273 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260818220432-03'00'\nModDate:         D:20260818220432-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       129273 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

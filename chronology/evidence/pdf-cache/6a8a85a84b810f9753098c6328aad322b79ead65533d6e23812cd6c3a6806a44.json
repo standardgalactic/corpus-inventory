@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6a8a85a84b810f9753098c6328aad322b79ead65533d6e23812cd6c3a6806a44",
+  "size_bytes": 167715,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-10-04T18:47:38-03",
+  "modification_date": "2026-10-04T18:47:38-03",
+  "raw_creation_date": "D:20261004184738-03'00'",
+  "raw_modification_date": "D:20261004184738-03'00'",
+  "pages": "7",
+  "first_page_text": "                     Same Backbone, Different Everything\n    Attributing a Benchmark Gain to an Interface, a Search Budget, and a Test-Time\n                                      Portfolio\n\n                                           Flyxion\n                                    Independent Researcher\n\n                                           October 2026\n\n\n                                             Abstract\n      A recent framework for automated heuristic design reports an average score of 0.945 on a\n      set of 36 combinatorial optimization problems, against 0.571 for the same language model\n      prompted directly, and locates the improvement in the framework and not in the model.\n      The comparison holds the model fixed and varies everything else: the way the problem\n      is specified, a library of verified tools, a search over many candidate programs scored on\n      development instances, and a final stage in which ten programs run in parallel on each\n      test instance and the best result is kept. A gap between two arms that differ in all of\n      these cannot be apportioned among them, and when the factors interact there is no unique\n      apportionment even in principle. This essay lays out the factorial structure, shows with\n      a small mechanistic model that the increments attributed to each factor depend on the\n      order in which they are added, that a portfolio effect of the size reported in the paper\u2019s\n      own ablation arises from ordinary instance-level variation among programs, and that scores\n      defined relative to the best method compared have a ceiling that limits what they can\n      show. The paper\u2019s design has real strengths, including a held-out test set, a development\n      set separate from it, a matched candidate-generation budget, and candid limitations. The\n      conclusion is not that the framework is unsound but that the sentence locating the gain is\n      stronger than the experiments, as reported, can support, and the experiments that would\n      support it are identified.\n\n\n1     A sentence about location\nThe abstract of the paper (Gong et al., 2026) describes a framework in which a language model\nconstructs, from a natural-language problem description, an input schema, an output schema,\nand a library of domain tools, and then evolves a portfolio of heuristic programs under a time\nbudget. Across 36 benchmark problems it reports an average score of 0.945, compared with\n0.870 for the strongest existing language-model-based method, 0.797 for a classical solver suite,\nand 0.571 for direct prompting of the same model, and concludes that the gain lies \u201cin the\n\n                                                  1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-10-04T18:47:38-03\nModDate:         2026-10-04T18:47:38-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       167715 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261004184738-03'00'\nModDate:         D:20261004184738-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       167715 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

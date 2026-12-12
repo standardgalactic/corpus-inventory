@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "368de84beea5b29c413653a864da47dff78bceead49739f2ab31b5efe2ec787b",
+  "size_bytes": 95914,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2026.10.17:1630",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2026-10-17T16:30:26-02",
+  "modification_date": null,
+  "raw_creation_date": "D:20261017163026-02'00'",
+  "raw_modification_date": null,
+  "pages": "6",
+  "first_page_text": "       CURRICULUM OVERVIEW\n\n\n\n  One Year,\n Five Series\nForty-five short books for ages 9 to 11\n\n\n\n\nMULTIX // HELLO\nFive subjects, nine books each, read side by side in\nnine units. I ride along in every one.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2026.10.17:1630\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2026-10-17T16:30:26-02\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       504 x 720 pts\nPage rot:        0\nFile size:       95914 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2026.10.17:1630\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20261017163026-02'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       504 x 720 pts\nPage rot:        0\nFile size:       95914 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

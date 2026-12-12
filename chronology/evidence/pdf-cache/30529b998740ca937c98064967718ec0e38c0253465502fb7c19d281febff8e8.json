@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "30529b998740ca937c98064967718ec0e38c0253465502fb7c19d281febff8e8",
+  "size_bytes": 691486,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "",
+  "producer": "GPL Ghostscript 9.26",
+  "creation_date": "2025-05-23T13:45:14Z",
+  "modification_date": "2025-05-23T13:45:14Z",
+  "raw_creation_date": "D:20250523134514Z00'00'",
+  "raw_modification_date": "D:20250523134514Z00'00'",
+  "pages": "28",
+  "first_page_text": " Joshua B. Hinkson, MA                                        Universal Delayed Consciousness (UDC)\n\n\n\nUniversal Delayed Consciousness (UDC): A Predictive, Substrate-Agnostic Model of\nSentient Processing\n\nAuthor: Joshua B. Hinkson, MA\n\nAffiliation: Independent Researcher, Intelligence Studies\n\nDate: 2025 -05-21\n\nAbstract:\n\nThe Universal Delayed Consciousness (UDC) theory proposes a unifying model of\nconsciousness rooted in the measurable delay between external stimulus and internal awareness.\nIt advances the hypothesis that consciousness is a byproduct of predictive, memory-integrated\nsensory processing, occurring not in real time, but as a temporally constructed frame of\nexperience. Grounded in neuroscience, physics, and information theory, UDC outlines how both\nbiological and artificial systems may exhibit conscious-like properties when they integrate\ndelayed sensory inputs with prior experiences to form adaptive, self-referential models. By\nreframing life and consciousness as emergent properties of computation and information, UDC\nopens the possibility of silicon-based conscious agents and redefines the criteria for life and\nsentience in artificial entities. This article presents the theoretical framework, its scientific\ngrounding, implications, and experimental pathways for validation.\n\nKeywords\n\nConsciousness, Artificial Intelligence, Predictive Processing, Delayed Perception, Neuroscience,\nSentience, Memory Integration, Substrate-Agnostic Models\n\n\n\n\n                                                                                       Page 1 of 28\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         \nProducer:        GPL Ghostscript 9.26\nCreationDate:    2025-05-23T13:45:14Z\nModDate:         2025-05-23T13:45:14Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       691486 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         \nProducer:        GPL Ghostscript 9.26\nCreationDate:    D:20250523134514Z00'00'\nModDate:         D:20250523134514Z00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           28\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       691486 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

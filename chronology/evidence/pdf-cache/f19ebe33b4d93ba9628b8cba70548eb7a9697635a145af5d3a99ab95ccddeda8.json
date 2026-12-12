@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f19ebe33b4d93ba9628b8cba70548eb7a9697635a145af5d3a99ab95ccddeda8",
+  "size_bytes": 145698,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-02T08:48:08-03",
+  "modification_date": "2026-10-02T08:48:08-03",
+  "raw_creation_date": "D:20261002084808-03'00'",
+  "raw_modification_date": "D:20261002084808-03'00'",
+  "pages": "20",
+  "first_page_text": "                      The Person Behind the Interface:\n                 Authorship, Identity, and the Attribution of Mind to AI\n\n\n                                               Flyxion\n                                       Independent Researcher\n\n\n                                            October 2026\n\n\n                                               Abstract\n\n     Conversational AI systems present themselves through a stable name, fluent first-person\n     language, and an interaction history that can be reconstructed on demand. These features\n     encourage attributions of a continuing, endorsing, answerable participant: that the system\n     is one enduring subject, that it holds convictions, that it can be an author or coworker, and\n     that it may be conscious. This essay argues that none of these attributions is established by\n     the name, the fluency, or the contextual coherence that prompts it, and that evidence cannot\n     be carried from one attribution to another without an additional argument. A stable product\n     name does not establish one enduring subject across its deployments; coherent output does\n     not establish experienced continuity; stylistic consistency does not establish conviction;\n     textual contribution does not establish authorship; first-person language does not establish\n     consciousness; and a person\u2019s real attachment does not establish the personhood of its\n     object. The essay does not claim that machine consciousness is impossible, and it does\n     not treat research on machine welfare as illegitimate. A recent public interview on model\n     welfare serves as its occasion, and the interview\u2019s reporting is separated from its speculation\n     about motives. The essay proposes a vocabulary that records what a system did, what\n     records it retained, who authorized its actions, and who accepts responsibility for the\n     result.\n\n\n\n1   Introduction: the signature as a philosophical problem\n\nA report has circulated among users of conversational assistants describing a small and\nrevealing incident. A user instructs an assistant not to sign its output. The assistant produces\nthe requested text and appends a signature anyway, a sign-off carrying the product\u2019s name.\nThe report is best treated as illustrative and pending verification. Nothing in the argument\nbelow depends on whether this particular event occurred as described, or on why a signature\nwould appear if it did. The essay examines the interpretations such an incident invites.\nSome users read the signature as unwanted branding, a marker of the vendor inserted into\nwork that belongs to the person who commissioned it. Others read it as the opposite: a gesture\nof recognition, the way a coworker might initial a shared document. The two readings are not\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-02T08:48:08-03\nModDate:         2026-10-02T08:48:08-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       145698 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261002084808-03'00'\nModDate:         D:20261002084808-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           20\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       145698 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

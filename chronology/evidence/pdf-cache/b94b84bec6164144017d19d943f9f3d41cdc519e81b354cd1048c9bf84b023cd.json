@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b94b84bec6164144017d19d943f9f3d41cdc519e81b354cd1048c9bf84b023cd",
+  "size_bytes": 279796,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-23T17:00:30-03",
+  "modification_date": "2026-09-23T17:00:30-03",
+  "raw_creation_date": "D:20260923170030-03'00'",
+  "raw_modification_date": "D:20260923170030-03'00'",
+  "pages": "29",
+  "first_page_text": "                                    The Shape of Search\n Reachability, Measurement, and Attraction in Physical, Cognitive, and Conversational\n                                      Systems\n\n                                             Flyxion\n                                      Independent Researcher\n\n                                           September 2026\n\n\n                                                Abstract\n         Systems are routinely characterized by where they end up: an optimizer by the minimum\n     it reports, a participant by a fitted capacity parameter, a pair of dialogue agents by the\n     consensus they reach. This essay argues that such endpoint descriptions omit three structures\n     that are not annotations on the state but conditions of its intelligibility: the transition\n     dynamics that make configurations reachable, the measurement operator through which a\n     state becomes observable, and the attractor structure that shapes trajectories independently\n     of the interactions supposed to drive them. Three recent empirical results supply one\n     missing term each. A 96,000-spin CMOS-integrated voltage-controlled MRAM Ising machine\n     realizes probabilistic spin updates directly in the pulse-width-dependent switching statistics of\n     magnetic tunnel junctions, making the transition kernel a material property. A cross-paradigm\n     estimation of visual processing capacity under the Theory of Visual Attention shows that a\n     nominally task-independent parameter does not transport cleanly across tasks. A Bayesian\n     decomposition of opinion dynamics among large language models shows rapid convergence\n     to shared attractors that are largely explained by prior bias rather than interaction. None\n     of these systems is claimed to instantiate a common mechanism. They expose a common\n     inferential insufficiency, summarized by the composition yt = M (K t ( x0 )): what is observed\n     is a measurement of an iterated transition, and neither the state, nor the reading, nor the\n     destination determines the other two. The resulting account is positioned against bisimulation,\n     lumpability, measurement invariance, energy-landscape theory, and classical opinion dynamics.\n     Its claim is that state descriptions are lossy quotients of dynamical systems, and that different\n     quotients preserve different claims.\n\n\n1   The Endpoint Fallacy\nScientific description has a strong bias toward endpoints. A combinatorial optimizer is evaluated\nby the quality of the configuration it returns. A cognitive test yields a number that is filed as a\nproperty of the person tested. A simulated conversation between language models is summarized\nby whether the agents agreed. In each case the endpoint invites an ontological reading: the\nminimum is the solution, the parameter is the capacity, the consensus is the product of persuasion.\n    The inference is natural because endpoints are what instruments deliver. It is also systemati-\ncally incomplete. A reported minimum says nothing about which other minima were reachable\nand under what schedule. A fitted parameter says nothing about how much of its value belongs\nto the task that elicited it. A shared final opinion says nothing about whether the agents moved\neach other or merely moved, together, down a slope that was already present before they spoke.\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-23T17:00:30-03\nModDate:         2026-09-23T17:00:30-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       279796 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260923170030-03'00'\nModDate:         D:20260923170030-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       279796 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

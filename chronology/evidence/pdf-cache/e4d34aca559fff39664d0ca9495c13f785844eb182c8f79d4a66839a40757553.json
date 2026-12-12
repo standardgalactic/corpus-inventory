@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e4d34aca559fff39664d0ca9495c13f785844eb182c8f79d4a66839a40757553",
+  "size_bytes": 45051,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.22.0",
+  "creation_date": "2025-12-14T17:03:31-04",
+  "modification_date": "2025-12-14T17:03:31-04",
+  "raw_creation_date": "D:20251214170331-04'00'",
+  "raw_modification_date": "D:20251214170331-04'00'",
+  "pages": "5",
+  "first_page_text": "                     Abstraction as Stabilized Replay:\n                  Memory, Equivalence, and Semantic Depth\n                                                 Flyxion\n\n                                          December 14, 2025\n\n\n                                                Abstract\n         Much contemporary work in artificial intelligence and cognitive theory conflates abstraction\n     with compression, and understanding with representation. This paper argues that such conflations\n     obscure a deeper structural distinction: compression reduces construction cost, while abstraction\n     stabilizes semantic effects under variation. We develop a memory-first framework in which\n     meaning is grounded in causally ordered events and abstraction emerges through equivalence\n     under deterministic replay. On this view, reasoning is not symbolic manipulation but controlled\n     reconstruction, and understanding corresponds to the stabilization of semantic outcomes across\n     counterfactual histories. The framework provides a substrate-neutral account of abstraction that\n     operates below language, explains the limits of purely representational systems, and clarifies the\n     structural conditions under which intelligence-like behavior becomes possible.\n\n\n1   Introduction\nThe history of intelligence research is marked by a recurring ambiguity concerning the nature of\nabstraction. At various times, abstraction has been identified with compression, with generalization,\nwith symbol manipulation, or with representational economy. Each of these notions captures an\nimportant aspect of intelligent behavior, yet none adequately distinguishes abstraction from mere\ndata reduction or memorization.\n    This ambiguity has practical consequences. Systems that excel at compressing large corpora\nof experience often fail to exhibit understanding, while systems that manipulate abstract symbols\nfrequently lack grounding. These failures suggest that abstraction is neither reducible to compression\nnor fully captured by representation.\n    This paper advances a structural account of abstraction grounded in memory and replay. The\ncentral claim is that abstraction consists in the stabilization of semantic effects under variation,\nachieved through equivalence relations induced by construction history. Compression reduces\nthe number of events required to build a structure; abstraction reduces the number of distinct\nrepresentatives required to produce a given semantic outcome. The two operations are orthogonal.\n    To articulate this distinction, we adopt a memory-first ontology in which events precede\nrepresentations, and reasoning consists in deterministic reconstruction rather than symbolic inference.\nThis perspective reframes intelligence as a property of organized construction rather than expressive\noutput.\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    2025-12-14T17:03:31-04\nModDate:         2025-12-14T17:03:31-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       45051 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.22.0\nCreationDate:    D:20251214170331-04'00'\nModDate:         D:20251214170331-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       45051 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

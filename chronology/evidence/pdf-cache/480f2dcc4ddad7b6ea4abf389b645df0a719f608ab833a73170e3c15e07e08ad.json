@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "480f2dcc4ddad7b6ea4abf389b645df0a719f608ab833a73170e3c15e07e08ad",
+  "size_bytes": 3686505,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "bulerite",
+  "author": "",
+  "subject": null,
+  "creator": "ocrmypdf 9.6.0+dfsg / Tesseract OCR-PDF 4.1.1",
+  "producer": "pikepdf 1.10.3+dfsg",
+  "creation_date": "2023-12-01T18:59:29Z",
+  "modification_date": "2023-12-01T23:02:16Z",
+  "raw_creation_date": "20231201185929",
+  "raw_modification_date": "20231201230216+00'00'",
+  "pages": "34",
+  "first_page_text": "NATE GUIMOND\n2022/2023\n\n\n\n\n            Le] Ta)\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           bulerite\nAuthor:          \nCreator:         ocrmypdf 9.6.0+dfsg / Tesseract OCR-PDF 4.1.1\nProducer:        pikepdf 1.10.3+dfsg\nCreationDate:    2023-12-01T18:59:29Z\nModDate:         2023-12-01T23:02:16Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       538.8 x 736.8 pts\nPage rot:        0\nFile size:       3686505 bytes\nOptimized:       yes\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           bulerite\nAuthor:          \nCreator:         ocrmypdf 9.6.0+dfsg / Tesseract OCR-PDF 4.1.1\nProducer:        pikepdf 1.10.3+dfsg\nCreationDate:    20231201185929\nModDate:         20231201230216+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           34\nEncrypted:       no\nPage size:       538.8 x 736.8 pts\nPage rot:        0\nFile size:       3686505 bytes\nOptimized:       yes\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

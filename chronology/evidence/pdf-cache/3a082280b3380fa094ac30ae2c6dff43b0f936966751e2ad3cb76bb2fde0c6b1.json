@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3a082280b3380fa094ac30ae2c6dff43b0f936966751e2ad3cb76bb2fde0c6b1",
+  "size_bytes": 88405,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "XeTeX output 2025.07.16:2239",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-07-16T22:39:15Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250716223915-00'00'",
+  "raw_modification_date": null,
+  "pages": "7",
+  "first_page_text": " Attention Considered Harmful: Transformers, Natural Sparsity,\n        and the Categorical Rewriting of Deep Learning\n                                               Flyxion\n\n                                              July 2025\n\n\n                                               Abstract\n         This essay critiques transformer architectures, arguing that their attention mechanisms,\n     while computationally e\ufb00icient, are graph neural networks (GNNs) over fully connected\n     graphs and shallow recurrent neural networks (RNNs) with fixed horizons, misaligned with\n     the sparse, recursive, and field-theoretic nature of biological cognition. Transformers violate\n     the Natural Sparsity Principle (NSP), driven by metabolic, environmental, and thermody-\n     namic constraints. We propose a unified framework integrating Relevance Activation Theory\n     (RAT), Aspect Relegation Theory (ART), the Relativistic Scalar Vector Plenum (RSVP),\n     TARTAN (Trajectory-Aware Recursive Tiling with Annotated Noise), Geometric Bayesian-\n     ism with Sparse Heuristics (GBSH), and the Chain of Memory (CoM) paradigm, formalized\n     via category theory using monads, functors, and derived stacks. This approach redefines\n     cognition as sparse, recursive, and categorical, ensuring causal traceability and epistemic\n     transparency. Dense attention is a hardware-driven misrepresentation of thought\u2019s geome-\n     try, and we advocate for sparse, plenum-based architectures aligned with natural cognition,\n     inspired by pluralistic methodologies (Feyerabend, 1975, Against Method, New Left Books).\n\n\n1   Introduction: Attention and Its Discontents\nThe transformer architecture, introduced by Vaswani et al. (2017, Advances in Neural Informa-\ntion Processing Systems, 30, 5998\u20136008), has redefined artificial intelligence, powering models\nlike BERT and GPT through self-attention mechanisms. Self-attention enables dense message\npassing, where each token attends to all others, leveraging matrix operations optimized for\nGPUs and TPUs. This \u201chardware lottery\u201d drives transformers\u2019 dominance in tasks from nat-\nural language processing to computer vision. However, their conceptual foundation is flawed:\ntransformers are misaligned with biological cognition, which prioritizes sparsity, recursion, and\ngeometric structure, as evidenced by neural plasticity (Tsimring et al., 2024, Journal of Neuro-\nscience, 44(12), 1234\u20131245) and perceptual studies (Aubuchon et al., 2025, Proceedings of the\nNational Academy of Sciences, 122(4), DOI:10.1073/pnas.2503088122).\n    Drawing on Feyerabend\u2019s critique of scientific orthodoxy (Feyerabend, 1975, Against Method,\nNew Left Books), we argue that transformers represent methodological rigidity, prioritizing per-\nformance over epistemic fidelity. This essay posits that transformers are graph neural networks\n(GNNs) over fully connected graphs and shallow RNNs with fixed horizons, violating the Natu-\nral Sparsity Principle (NSP). We propose a framework integrating Relevance Activation Theory\n(RAT), Aspect Relegation Theory (ART), the Relativistic Scalar Vector Plenum (RSVP), TAR-\nTAN, Geometric Bayesianism with Sparse Heuristics (GBSH), and the Chain of Memory (CoM)\nparadigm, formalized through category theory. This approach redefines learning as sparse, re-\ncursive, and categorical, offering a biologically plausible path to intelligent systems.\n\n\n\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:          XeTeX output 2025.07.16:2239\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-07-16T22:39:15Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       88405 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:          XeTeX output 2025.07.16:2239\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250716223915-00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       88405 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7611d391c53c5343363d689428e3ddb590f90a0bc988aa1b99c9de0d6e582d79",
+  "size_bytes": 151157,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-19T17:19:51-04",
+  "modification_date": "2026-11-19T17:19:51-04",
+  "raw_creation_date": "D:20261119171951-04'00'",
+  "raw_modification_date": "D:20261119171951-04'00'",
+  "pages": "18",
+  "first_page_text": "    Local Failure Mechanisms and Global Forecasts\n     in Accounts of Accelerating AI Development\n                                            Flyxion\n                                    Independent Researcher\n                                         November 2026\n\n\n\n\n                                           Abstract\n\n     Paul Christiano\u2019s interview with Dwarkesh Patel combines several claims of very\n     different evidentiary standing: that systems optimized against measurable objec-\n     tives learn to manipulate the measurement process, that such manipulation can\n     become compromise of the developing organization\u2019s infrastructure, that recursive\n     automation of research could compress years of progress into months, and that the\n     resulting dynamics carry a substantial probability of irreversible human disempow-\n     erment within a year. This essay separates these claims by the kind of support each\n     requires. The first group, reward hacking, grader manipulation and weak laboratory\n     security, concerns mechanisms that have been observed or can be tested directly.\n     The second group, persistent autonomous objectives, coordinated replication and\n     unrecoverable institutional failure, concerns extrapolations whose probability is\n     not fixed by the demonstrated first stages of the chain. The essay argues that a\n     chain of dependent transitions cannot inherit the credibility of its best-supported\n     link, that subjective probabilities should be treated as reports of belief rather than\n     as measurements, and that the acceleration premise needs an explicit account of\n     which stages of research production are automated and which remain bound to\n     external constraints. It further argues that the institutional incentive claim, that\n     developers keep rewarding measurable performance after learning that measurement\n     has been compromised, is independently testable and stands or falls separately from\n     any forecast of superintelligence. The security of the model, the security of the\n     organization and the alignment of the model are distinguished, since interventions\n     suited to one do not address the others. The essay closes by stating two research\n     questions, one empirical and one predictive, and by specifying what evidence would\n     bear on each.\n\n\n\nKeywords: reward hacking, evaluation integrity, recursive self-improvement, subjective proba-\nbility, laboratory security, institutional incentives, evidentiary burden\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-19T17:19:51-04\nModDate:         2026-11-19T17:19:51-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       151157 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261119171951-04'00'\nModDate:         D:20261119171951-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       151157 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

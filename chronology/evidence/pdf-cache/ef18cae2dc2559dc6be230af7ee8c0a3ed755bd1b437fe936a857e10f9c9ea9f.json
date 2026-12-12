@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ef18cae2dc2559dc6be230af7ee8c0a3ed755bd1b437fe936a857e10f9c9ea9f",
+  "size_bytes": 186878,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2026-04-19T10:17:49Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20260419101749-00'00'",
+  "raw_modification_date": null,
+  "pages": "31",
+  "first_page_text": "                   Throwing the Game:\nRefusal, Event-Driven Cognition, and the Survival of Value\n            Beyond Autoregressive Intelligence\n                                            Flyxion\n\n                                     December 20, 2025\n                                   Revised: April 19, 2026\n\n\n                                            Abstract\n    Recent advances in autoregressive artificial intelligence suggest that cognition may be re-\nducible to the extension of statistical regularities over sequences. On this view, intelligence\nconsists in the compression and continuation of history, with no need for explicit world mod-\nels, commitments, or irreversibility. This paper argues that such accounts fail to capture a\nstructurally distinct class of cognitive acts: refusals.\n    A refusal is not a preference, constraint, or optimization tradeoff. It is an event that elimi-\nnates admissible futures and binds an agent to a history. Where autoregressive systems preserve\noptionality, refusal spends it. To make this precise, the paper introduces Spherepop, a minimal\nevent calculus in which agents operate over branching future spaces via irreversible operators\nsuch as Refuse, Pop, Bind, and Collapse.\n    Within this framework, we prove a formal impossibility result: refusal cannot be represented\nas utility maximization over a fixed triple (A, U, \u03c0) without encoding event-history as a primitive\nstate variable. This requires explicitly distinguishing the representing utility U from the agent\u2019s\nrecognized instrumental evaluation functional V \u2014a distinction that standard decision theory\ncollapses. We further prove that Collapse is the unique admissibility-expanding operator in\nthe calculus, and show that its idempotence (C \u25e6 C = C) connects Spherepop to the theory of\nidempotent monads and Karoubi envelopes. Revocation is shown not to be the inverse of refusal\nbut to require a Collapse operation that destroys historical differentiation, and \u201cfake refusal\u201d\nis characterized as behavior that preserves a collapse path restoring eliminated futures.\n    An information-theoretic analysis sharpens a key distinction: refusal is not Bayesian updating\n(conditioning on observation) but an endogenous modification of the sample space itself\u2014a de-\nliberate reduction of future entropy whose cost is conserved as constraint rather than dissipated\nas error. We identify three equivalent characterizations of the same underlying phenomenon\u2014\nentropy reduction, future-space pruning, and accumulation of non-commutativity\u2014and show\nthat worldhood is the obstruction to commutativity, the structure that cannot be rearranged.\nActive inference is reinterpreted: refusal is incompatible with free-energy minimization un-\nless the generative model includes commitment variables as latent structure. We introduce\na stabilization-based halting criterion grounded in the exhaustion of world-relevant distinctions\nand relate the event algebra to IIT, assembly theory, and the phenomenology of commitment.\n    The central claim is that intelligence is not exhausted by prediction. It also consists in the\ncapacity to close worlds. Refusal is one of the events by which such closure becomes possible.\n\n\n                                                1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2026-04-19T10:17:49Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           31\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       186878 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20260419101749-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           31\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       186878 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

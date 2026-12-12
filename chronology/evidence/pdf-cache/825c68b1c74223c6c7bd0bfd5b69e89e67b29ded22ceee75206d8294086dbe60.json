@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "825c68b1c74223c6c7bd0bfd5b69e89e67b29ded22ceee75206d8294086dbe60",
+  "size_bytes": 18909,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.2",
+  "creation_date": "2026-10-04T16:34:26-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261004163426-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "                     no propagation                   weak propagation                   strong propagation\n          100                               100                                100\n\n\n           80                                80                                 80\n\n\n           60                                60                                 60\nmtarget\n\n\n\n\n           40                                40                                 40\n\n\n           20                                20                                 20\n\n\n            0                                 0                                  0\n\n                0   25    50     75   100         0   25    50     75    100         0   25     50      75    100\n                         medge                             medge                               medge\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    2026-10-04T16:34:26-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       532.8 x 187.2 pts\nPage rot:        0\nFile size:       18909 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    D:20261004163426-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       532.8 x 187.2 pts\nPage rot:        0\nFile size:       18909 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

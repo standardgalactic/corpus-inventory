@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c4e16b1c73ae4f9655cb8eee1f79c6ca6fcb8fd71ecb3baf3a3a237cebddfccd",
+  "size_bytes": 171497,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-07T06:42:17-03",
+  "modification_date": "2026-09-07T06:42:17-03",
+  "raw_creation_date": "D:20260907064217-03'00'",
+  "raw_modification_date": "D:20260907064217-03'00'",
+  "pages": "15",
+  "first_page_text": "                            Remainders and Residuals\n           Parser Combinators, Sparse Pursuit, and What a Result Leaves Out\n\n\n                                                 Flyxion\n                                         Independent Researcher\n\n\n\n\n                                                 Abstract\n      A short functional-programming lecture on parser combinators, of the kind taught in intro-\n      ductory Haskell courses, turns out to contain a compact and technically precise anticipation\n      of a much later formal vocabulary: the four operations POP, REFUSE, BIND, and COLLAPSE\n      that organize the Spherepop calculus. The connection is not that parsing happens to need\n      these operations as tools. It is that the parser type itself, once its remainder component is\n      taken seriously, already distinguishes extraction from refusal, sequencing from insertion,\n      and controlled collapse from mere success. This essay works through that correspondence\n      in detail, using the standard list-of-pairs parser type as a case study, and argues that the re-\n      curring theoretical concern with what a computation preserves versus what it destroys was\n      visible, in miniature, in one of the most ordinary corners of functional programming.\n\n\n1   An ordinary lecture, an unusual amount of structure\nParser combinators are a standard early topic in functional programming courses [5]. A lecturer\nintroduces a type, defines a handful of small functions over it, opens an interpreter, and shows\nthat the definitions behave as expected on a few example strings. Nothing about the presenta-\ntion announces itself as foundational. The running example is deliberately playful: a string of\ncoffee-cup icons stands in for an unparsed sequence of characters, and the lecturer jokes about\na clicker misbehaving whenever the word \u201cmonad\u201d is mentioned.\n    Beneath that informality sits a type that repays close reading [6]:\n\n                                Parser(A) = String \u2212\u2192 [(A, String)].\n\nA parser takes a string and returns a list of pairs. Each pair holds a value of type A, the thing\nrecognized, together with the portion of the string that was not consumed in recognizing it. The\nlecture arrives at this type by successive refinement: first a bare function from strings to trees,\nthen a function returning a single pair to account for leftover input, then a list of pairs to account\nfor ambiguity or failure, and finally a type parameterized over an arbitrary result rather than a\nfixed tree.\n    Read quickly, this looks like ordinary type engineering, the kind of incremental generaliza-\ntion any functional-programming text performs on the way to a working parser library. Read\ncarefully, it already contains a discipline that later, independently developed theoretical work\nreturns to under different names: the discipline of never letting a result stand in for the whole\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-07T06:42:17-03\nModDate:         2026-09-07T06:42:17-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       171497 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260907064217-03'00'\nModDate:         D:20260907064217-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           15\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       171497 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

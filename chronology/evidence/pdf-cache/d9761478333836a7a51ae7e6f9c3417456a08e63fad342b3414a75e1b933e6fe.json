@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "d9761478333836a7a51ae7e6f9c3417456a08e63fad342b3414a75e1b933e6fe",
+  "size_bytes": 271944,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-05T23:45:12Z",
+  "modification_date": "2026-08-05T23:45:12Z",
+  "raw_creation_date": "D:20260805234512Z",
+  "raw_modification_date": "D:20260805234512Z",
+  "pages": "1",
+  "first_page_text": "    A History of\n\nMachine\nLearning\n     Flyxion\n\n\n\n\nIndependent Researcher\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-05T23:45:12Z\nModDate:         2026-08-05T23:45:12Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       432 x 648 pts\nPage rot:        0\nFile size:       271944 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260805234512Z\nModDate:         D:20260805234512Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       432 x 648 pts\nPage rot:        0\nFile size:       271944 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

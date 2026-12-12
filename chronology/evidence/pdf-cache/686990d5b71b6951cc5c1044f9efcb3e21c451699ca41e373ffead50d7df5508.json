@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "686990d5b71b6951cc5c1044f9efcb3e21c451699ca41e373ffead50d7df5508",
+  "size_bytes": 93898,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-18T22:04:08-03",
+  "modification_date": "2026-08-18T22:04:08-03",
+  "raw_creation_date": "D:20260818220408-03'00'",
+  "raw_modification_date": "D:20260818220408-03'00'",
+  "pages": "5",
+  "first_page_text": "                       Accommodation Before Prediction\n                                                  Flyxion\n                                          Independent Researcher\n\n                                               August 2026\n\n\n                                                  Abstract\n           An incident ledger\u2019s persuasive force depends on an assumption its format never states: that\n      its entries constitute independent pieces of evidence whose rhetorical weight can be added. This\n      essay argues that assumption is false in two distinct ways, and that a third, more consequential\n      problem sits behind both of them. First, many entries in a ledger such as MIRI\u2019s \u201cSupporting\n      Evidence\u201d page are correlated manifestations of a small number of underlying mechanisms rather\n      than independent observations, so that treating their joint likelihood as a product of individual\n      likelihoods overstates the evidence by a wide margin. Second, the entries span qualitatively\n      incomparable categories of concern, sycophancy, benchmark exploitation, security vulnerabilities,\n      psychological harm, and expert testimony among them, and membership in a single list does not\n      supply the common metric needed to sum them. Third, and most consequential, a hypothesis\n      capable of reinterpreting any observation, compliance or defiance, strong performance or weak,\n      visible reasoning or its absence, as confirming evidence has lost the discriminating power that\n      makes accumulated evidence meaningful in the first place. The essay develops a test for this\n      failure mode by asking what observations the pre-deployment extinction model would have\n      found surprising, and finds that many of the most characteristic behaviors of contemporary\n      language systems, instruction sensitivity, persona instability, sycophancy, and strong dependence\n      on scaffolding, were accommodated after the fact rather than anticipated. The chapter closes\n      by proposing the question this diagnosis makes central to the whole program: not whether the\n      extinction hypothesis can explain an incident, but what incident would fail to.\n\n\n1   Incident Count Is Not Independent Evidence Count\nAn evidentiary ledger\u2019s visual force depends on an implicit statistical assumption that its format\nnever states and, once stated, is generally false. If E1 , . . . , En denote the ledger\u2019s entries and H the\nhypothesis they are meant to support, the accumulation is persuasive to the extent that a reader\ntreats the entries as roughly independent given H,\n                                                              n\n                                                              Y\n                                  Pr(E1 , . . . , En | H) \u2248         Pr(Ei | H).\n                                                              i=1\n\nIndependence of this kind is precisely what licenses the intuition that more entries mean more\nevidence in a compounding, multiplicative sense, an assumption ordinary Bayesian practice requires\njustifying rather than assuming [12]. But a single underlying model behavior can generate a\ntechnical paper, a laboratory report, several public demonstrations, press coverage, commentary\nfrom multiple researchers, and several differently titled ledger entries, all traceable to one event\nrather than to several. Likewise, categories presented as distinct, evaluation awareness, deception,\nsandbagging, shutdown resistance, and reward hacking, frequently describe overlapping behavioral\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-18T22:04:08-03\nModDate:         2026-08-18T22:04:08-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       93898 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260818220408-03'00'\nModDate:         D:20260818220408-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       93898 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

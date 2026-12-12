@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8dde3b3fe22285f06c0c4f1b227545d3a27dce5b9696a2abd8297dc4284ecd0f",
+  "size_bytes": 266681,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-06-02T20:02:45-03",
+  "modification_date": "2026-06-02T20:02:45-03",
+  "raw_creation_date": "D:20260602200245-03'00'",
+  "raw_modification_date": "D:20260602200245-03'00'",
+  "pages": "41",
+  "first_page_text": "                      The Projection Crisis\nPhenomenology, Political Economy, Ideology, and the Legal Form\nBrutal Realism, Automated Extraction, and the Topology of Accessible Futures\n\n\n\n                                          Flyxion\n\n                                      June 2026\n\n\n                Brutal realism is the restoration of constraint-sensitive\n                inference after prolonged optimization of socially\n                admissible projections.\n\n\n\n\n                                          Abstract\n\n     Contemporary culture exhibits a structural tendency toward what this es-\n     say calls projection supremacy: the progressive displacement of full human\n     trajectories by their compressed, economically and socially legible represen-\n     tations. Four convergent lines of analysis establish and then formally unify\n     this claim. First, cultural criticism drawing on Goffman, Fromm, Hollis,\n     and de Mello reveals how adaptation to markets and platforms colonizes\n     identity itself, producing a pathology in which suffering is misattributed\n     to individual deficiency rather than to systemic field distortion\u2014what one\n     source calls brutal realism as the corrective epistemic stance. Second, an\n     analysis of the political economy of artificial intelligence shows that AI\n     is most precisely understood not as a replacement for human beings but\n     as the industrialization of projection extraction: the automation of the eco-\n     nomically useful manifold that capitalism already uses to interact with\n     persons. Third, Boucher and McAvan\u2019s analysis of techno-libertarian ide-\n     ology reveals a third form of projection capture operating at civilizational\n     scale: AI elites draw on science-fictional imaginaries\u2014particularly Iain\n     M. Banks\u2019s Culture series\u2014to project a future of post-scarcity abundance\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-06-02T20:02:45-03\nModDate:         2026-06-02T20:02:45-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           41\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       266681 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260602200245-03'00'\nModDate:         D:20260602200245-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           41\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       266681 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

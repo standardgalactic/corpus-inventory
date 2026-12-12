@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "23bcd844c48a266a838cdc6c2edeca61cff7f05814a3633eebbb96f4a0b5a260",
+  "size_bytes": 158859,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "LaTeX with hyperref package",
+  "producer": "XeTeX 0.99992",
+  "creation_date": "2025-12-11T01:40:52Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251211014052-00'00'",
+  "raw_modification_date": null,
+  "pages": "48",
+  "first_page_text": "                        Magic Kingdom\n        A Companion Treatise to The Life of Doctorow\n\n                           Archivist\u2013Interpreter Toru-9\n          147th Syntactic Cohort of the Intervolsorial Pediments\n\n                              Circulation Year 14,772\n\n\n                                        Abstract\n\n   This companion text develops the structures embedded in the historical sites once\nknown as Magic Kingdoms. These complexes, remnants of the Late Plasticocene, reveal\nearly patterns of movement, attention, and desire shaped through rigid architecture and\nscripted enchantment. Though dismantled long ago, their logic persists within recovered\ndiagrams, preserved walkways, and narrative devices. This treatise approaches them\nthrough the ordinary scholarly mode: beginning where the surviving evidence speaks\nplainly, reformulating its forms to reveal underlying correspondences, and grounding\nthese forms in local behaviors where remnants of their ancient design are still discernible.\n\n\n\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    2025-12-11T01:40:52Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           48\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       158859 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         LaTeX with hyperref package\nProducer:        XeTeX 0.99992\nCreationDate:    D:20251211014052-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           48\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       158859 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

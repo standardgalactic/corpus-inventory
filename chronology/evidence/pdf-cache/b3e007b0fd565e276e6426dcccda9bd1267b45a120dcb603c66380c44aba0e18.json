@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b3e007b0fd565e276e6426dcccda9bd1267b45a120dcb603c66380c44aba0e18",
+  "size_bytes": 289498,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-18T18:50:05-04",
+  "modification_date": "2026-11-18T18:50:05-04",
+  "raw_creation_date": "D:20261118185005-04'00'",
+  "raw_modification_date": "D:20261118185005-04'00'",
+  "pages": "13",
+  "first_page_text": "                                    Lossless Projection\n                           Factorization, Fibers, and Recoverability\n\n                                                Flyxion\n                                        Independent Researcher\n\n                                           November 2026\n\n\n                                               Abstract\n     A projection from a set of states to a set of descriptions may identify many states and still\n     preserve everything needed to answer a given question. This paper makes that observation\n     exact. For maps p : X \u2192 Y and q : X \u2192 Z, the projection p is called lossless relative to\n     q when q factors through p. The paper proves that this holds precisely when the kernel\n     of p refines the kernel of q, equivalently when every fiber of p lies inside a single fiber of\n     q, and that the coarsest description sufficient for q is the quotient of X by the kernel of q.\n     The lattice of partitions of X organizes the consequences. The descriptions sufficient for a\n     question form a principal ideal, a family of questions is answered jointly exactly when the\n     kernel of the description refines the meet of their kernels, and the content determined by\n     every member of a family is governed by the join.\n     Further results treat composition of projections, where loss is shown to be irreversible and its\n     first stage is located exactly; impossibility for deterministic and randomized postprocessing;\n     universal losslessness, which is shown to coincide with injectivity already when only two-\n     valued questions are considered; an exact formula for the optimal worst-case recovery error\n     in terms of Chebyshev radii of fiber images; measure-theoretic and entropic formulations;\n     and a stability theorem that determines exactly which refinements of a question a given\n     description can still answer.\n\n\n\nKeywords: projection, factorization, quotient, partition lattice, recoverability, sufficiency\n\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-18T18:50:05-04\nModDate:         2026-11-18T18:50:05-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       289498 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261118185005-04'00'\nModDate:         D:20261118185005-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       289498 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

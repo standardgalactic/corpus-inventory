@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c5a4f1110868d32d1654a61003b13a1b82260c569e35e9df458eef470a28ac24",
+  "size_bytes": 18033725,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The Future Is Fungi",
+  "author": "Michael Lim;Yun Shu;",
+  "subject": null,
+  "creator": "calibre 7.4.0",
+  "producer": "calibre 7.4.0",
+  "creation_date": "2025-10-02T04:42:16Z",
+  "modification_date": "2025-10-02T04:42:16Z",
+  "raw_creation_date": "D:20251002044216+00'00'",
+  "raw_modification_date": "D:20251002044216+00'00'",
+  "pages": "213",
+  "first_page_text": "\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Future Is Fungi\nAuthor:          Michael Lim;Yun Shu;\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    2025-10-02T04:42:16Z\nModDate:         2025-10-02T04:42:16Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           213\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       18033725 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Future Is Fungi\nAuthor:          Michael Lim;Yun Shu;\nCreator:         calibre 7.4.0\nProducer:        calibre 7.4.0\nCreationDate:    D:20251002044216+00'00'\nModDate:         D:20251002044216+00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           213\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       18033725 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

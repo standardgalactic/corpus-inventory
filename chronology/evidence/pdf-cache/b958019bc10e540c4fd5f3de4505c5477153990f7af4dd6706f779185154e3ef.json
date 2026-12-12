@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b958019bc10e540c4fd5f3de4505c5477153990f7af4dd6706f779185154e3ef",
+  "size_bytes": 434319,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3",
+  "creation_date": "2024-02-28T07:01:21-04",
+  "modification_date": null,
+  "raw_creation_date": "D:20240228070121-04'00'",
+  "raw_modification_date": null,
+  "pages": "37",
+  "first_page_text": "Experience\nBy B. A. Farrell\nSource: Mind , Apr., 1950, Vol. 59, No. 234 (Apr., 1950), pp. 170-198\nPublished by: Oxford University Press on behalf of the Mind\nAssociation\nStable URL: https://www.jstor.org/stable/2250659\nII.-EXPERIENCE\n BY B. A. FARRELL\n I WANT to deal with a question that bothers physiologists and\n psychologists. It is a familiar question for philosophers, but I\n want to deal with it as it appears to them, not to us. Consequently,\n I shall begin by explaining at some length how the\n problem does arise for them.\nAdrian, in The Basis of Sensation, said many years ago that\n\"whatever our views about the relation between mind and\nbody, we cannot escape the fact that there is an unsatisfactory\ngap between two such events as the sticking of a pin into my\nfinger and the appearance of a sensation of pain in my consciousness.\nPart of the gap is obviously made up of events in\nmy sensory nerves and brain.\" In his Waynflete lectures,\nThe Physical Background of Perception, he purports to fill the\ngap even further by telling us about the structure and activity\nof the brain. He discusses the nature of the mechanism which\nwould be needed to copy the activity of the brain-in particular,\nthe activity of recognising significant relations and of learning\nskilled movements. After suggesting the sort of material events\nand changes that must occur in the brain to account for this\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    2024-02-28T07:01:21-04\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           37\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       434319 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3\nCreationDate:    D:20240228070121-04'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           37\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       434319 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

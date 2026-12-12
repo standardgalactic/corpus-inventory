@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6616d3df855165896678d6949a097818b460d1d7d05b2982103a81980d059530",
+  "size_bytes": 221889,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Apple Keynote 4.0.3",
+  "producer": "Mac OS X 10.5.6 Quartz PDFContext",
+  "creation_date": "2009-03-05T20:59:57Z",
+  "modification_date": "2009-03-05T20:59:57Z",
+  "raw_creation_date": "D:20090305205957Z00'00'",
+  "raw_modification_date": "D:20090305205957Z00'00'",
+  "pages": "77",
+  "first_page_text": "VIM for (PHP)\nProgrammers\n        Andrei Zmievski\n      Open Source Fellow, Digg\n            Twitter: @a\n       http://gravitonic.com/\n\nPHP Qu\u00e9bec Conf \u2053 March 5, 2009\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Apple Keynote 4.0.3\nProducer:        Mac OS X 10.5.6 Quartz PDFContext\nCreationDate:    2009-03-05T20:59:57Z\nModDate:         2009-03-05T20:59:57Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           77\nEncrypted:       no\nPage size:       800 x 600 pts\nPage rot:        0\nFile size:       221889 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Apple Keynote 4.0.3\nProducer:        Mac OS X 10.5.6 Quartz PDFContext\nCreationDate:    D:20090305205957Z00'00'\nModDate:         D:20090305205957Z00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           77\nEncrypted:       no\nPage size:       800 x 600 pts\nPage rot:        0\nFile size:       221889 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

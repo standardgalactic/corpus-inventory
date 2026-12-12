@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6eb6523db3909de5f177a4210bc8edf02383bac9f0f66f99dd39adfdc54fb7a3",
+  "size_bytes": 2004028,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "The Collapse of Epistemic Coherence",
+  "author": "Flyxion",
+  "subject": "Epistemology, Philosophy of Science, Language Models",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-05-17T19:47:39-03",
+  "modification_date": "2026-05-17T19:47:39-03",
+  "raw_creation_date": "D:20260517194739-03'00'",
+  "raw_modification_date": "D:20260517194739-03'00'",
+  "pages": "335",
+  "first_page_text": "The Collapse of Epistemic\n       Coherence\n\n     Language Models, Synthetic\n            Formalism,\nand the Industrialization of Intellectual\n            Atmosphere\n\n\n\n                 Flyxion\n\n           Independent Researcher\n\n\n\n\n                   2026\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Collapse of Epistemic Coherence\nSubject:         Epistemology, Philosophy of Science, Language Models\nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-05-17T19:47:39-03\nModDate:         2026-05-17T19:47:39-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           335\nEncrypted:       no\nPage size:       432 x 648 pts\nPage rot:        0\nFile size:       2004028 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           The Collapse of Epistemic Coherence\nSubject:         Epistemology, Philosophy of Science, Language Models\nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260517194739-03'00'\nModDate:         D:20260517194739-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           335\nEncrypted:       no\nPage size:       432 x 648 pts\nPage rot:        0\nFile size:       2004028 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "558a2119d8c0f10e9c2de2ce77e22bc6ed6edd00f87602a18a44642968edf15f",
+  "size_bytes": 199931,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "urfn-ccfa-constitutional-spec.md",
+  "author": null,
+  "subject": null,
+  "creator": "Chromium",
+  "producer": "Skia/PDF m150",
+  "creation_date": "2026-07-15T18:31:21Z",
+  "modification_date": "2026-07-15T18:31:21Z",
+  "raw_creation_date": "D:20260715183121+00'00'",
+  "raw_modification_date": "D:20260715183121+00'00'",
+  "pages": "17",
+  "first_page_text": "Universal Resource and\nFabrication Network (URFN)\n\nalso referred to as: Commons Compute and\nFabrication Architecture (CCFA)\n\nWorking draft \u2014 constitutional architecture specification\n\n\n\n\n1. Founding Statement\n\nThe system exists to make digital information and\ncomputation broadly available without charging users for\npossession, storage, retrieval, or ordinary virtual\ntransformation. It does so by converting distributed idle\nstorage, computation, and bandwidth into a verified shared\nresource fabric; by organizing uploaded material through\ncontent-sensitive hashing, segmentation, semantic\nclassification, and manifold structure; and by financing the\nresulting digital commons through the sale of scarce\nphysical realizations.\n\nThe architecture treats informational abundance and\nphysical scarcity asymmetrically:\n\n    Digital objects may be copied, analyzed, transformed,\n    and related at negligible marginal user cost.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           urfn-ccfa-constitutional-spec.md\nCreator:         Chromium\nProducer:        Skia/PDF m150\nCreationDate:    2026-07-15T18:31:21Z\nModDate:         2026-07-15T18:31:21Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       199931 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           urfn-ccfa-constitutional-spec.md\nCreator:         Chromium\nProducer:        Skia/PDF m150\nCreationDate:    D:20260715183121+00'00'\nModDate:         D:20260715183121+00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       199931 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

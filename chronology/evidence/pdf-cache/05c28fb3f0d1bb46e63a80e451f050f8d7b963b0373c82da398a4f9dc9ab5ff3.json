@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "05c28fb3f0d1bb46e63a80e451f050f8d7b963b0373c82da398a4f9dc9ab5ff3",
+  "size_bytes": 109351,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-04T09:12:36-03",
+  "modification_date": "2026-09-04T09:12:36-03",
+  "raw_creation_date": "D:20260904091236-03'00'",
+  "raw_modification_date": "D:20260904091236-03'00'",
+  "pages": "8",
+  "first_page_text": "                 Sleep Architecture as Record and Commit\n                  Against a purely hydraulic reading of NREM/REM cycling\n\n                                                  Flyxion\n                                         Independent Researcher\n\n                                           September 4, 2026\n\n\n                                                  Abstract\n          Adult human sleep is usually described as a sequence of four to six NREM/REM cycles lasting\n      roughly 90\u2013110 minutes, with early-night slow-wave sleep and late-night REM predominance.\n      In one respect that description is plainly correct. In another, it is often framed by an unexamined\n      metaphor: sleep pressure builds and is discharged, as though the architecture of the night were\n      fundamentally a regulated pressure-release system. This essay argues that such language is\n      indispensable for one part of sleep science but insufficient for another. Homeostatic sleep\n      pressure, formalized in Borb\u00e9ly\u2019s two-process model as Process S, captures a real monotonic\n      variable. But the content-sensitive work described by active systems consolidation does not\n      look like mere discharge. Slow-wave NREM, especially when slow oscillations, spindles, and\n      hippocampal ripples are coordinated, is better read as a repair-like interval in which recently\n      encoded traces are reactivated, cross-checked, and selectively rendered admissiblefor longer-\n      term cortical integration. REM sleep is then comparatively commit-like: not the whole of\n      consolidation, and not a universally settled mechanism, but a distinct phase in which what\n      has survived prior reactivation is further integrated, especially for procedural and emotional\n      material. Targeted memory reactivation experiments, REM-emotion studies, and the stubborn\n      counterevidence of Process S together show where the hydraulic picture works, where it fails,\n      and why the night\u2019s architecture is better understood as alternating continuation passes than as\n      one prolonged discharge event.\n\n\n1    Introduction\nA healthy adult night of sleep is structured rather than homogeneous. NREM sleep proceeds through\nlighter and deeper stages, with slow-wave sleep concentrated especially in N3, while REM sleep is\nmarked by rapid eye movements, skeletal muscle atonia, and a low-voltage, mixed-frequency EEG\noften described as relatively desynchronized compared with deep NREM. Across a typical night,\nthese states alternate in cycles of roughly an hour and a half to a little under two hours, with more\nslow-wave sleep early and more REM later. What is less often noticed is the picture of what the\nalternation is for. Even outside popular writing, sleep is frequently described by a pressure metaphor:\npressure accumulates during wake, deep sleep pays it down, REM either accompanies the process or\ncompletes the discharge in a different register.\n    That metaphor is not invented out of nothing. Borb\u00e9ly\u2019s two-process model gave sleep science a\ndurable and fruitful account of homeostatic sleep need and circadian timing. Process S really does\nrise with waking and decline in sleep, and slow-wave activity is one of its best-known physiological\n\n                                                      1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-04T09:12:36-03\nModDate:         2026-09-04T09:12:36-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       109351 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260904091236-03'00'\nModDate:         D:20260904091236-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       109351 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e9c9ae7465acb017607517143548c9e7c4bcd84a64d32eacec55fe1573e9a4e1",
+  "size_bytes": 189491,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "Nate Guimond",
+  "subject": "",
+  "creator": "WPS Writer",
+  "producer": "",
+  "creation_date": "2023-07-13T17:20:12+20:20",
+  "modification_date": "2023-07-13T17:20:12+20:20",
+  "raw_creation_date": "D:20230713172012+20'20'",
+  "raw_modification_date": "D:20230713172012+20'20'",
+  "pages": "107",
+  "first_page_text": "Zen and\nRationality\nby Gordon Seidoh Worley\n1. Zen and Rationality:\nDon't Know Mind\n2. Zen and Rationality:\nTrust in Mind\n3. Zen and Rationality:\nMap and Territory\n4. Zen and Rationality:\nJust This Is It\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Nate Guimond\nCreator:         WPS Writer\nProducer:        \nCreationDate:    2023-07-13T17:20:12+20:20\nModDate:         2023-07-13T17:20:12+20:20\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           107\nEncrypted:       no\nPage size:       595.3 x 841.9 pts (A4)\nPage rot:        0\nFile size:       189491 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          Nate Guimond\nCreator:         WPS Writer\nProducer:        \nCreationDate:    D:20230713172012+20'20'\nModDate:         D:20230713172012+20'20'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           107\nEncrypted:       no\nPage size:       595.3 x 841.9 pts (A4)\nPage rot:        0\nFile size:       189491 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

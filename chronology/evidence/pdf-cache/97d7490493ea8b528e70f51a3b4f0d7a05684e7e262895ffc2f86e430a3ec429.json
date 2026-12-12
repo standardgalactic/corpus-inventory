@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "97d7490493ea8b528e70f51a3b4f0d7a05684e7e262895ffc2f86e430a3ec429",
+  "size_bytes": 18029,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-13T14:54:20Z",
+  "modification_date": "2026-09-13T14:54:20Z",
+  "raw_creation_date": "D:20260913145420Z",
+  "raw_modification_date": "D:20260913145420Z",
+  "pages": "1",
+  "first_page_text": "                          Please Verify That You\u2019re Human\n\n                                                  Flyxion\n\n                                             September 2026\n\n\nThe challenge arrives mid-task, uninvited, and it does not ask who you are. It asks you to prove what\nyou are not, which turns out to be a much stranger demand, because the proof it accepts is a small unpaid\nact of labeling. Click every square containing a bicycle. Click every square containing a traffic light.\nSomewhere downstream, a system that could not previously distinguish a bicycle from a shadow is being\ntaught the difference, one interrupted person at a time, and the interruption is billed to you as a courtesy,\na chance to demonstrate your humanity rather than what it actually is, which is a shift you did not apply\nfor at a job you did not take.\n\nThe suspicion runs in only one direction. The machine doubts you constantly and resolves the doubt by\nextracting a little more training data each time. You are not permitted to doubt it back, to ask it to verify\nthat it is not, itself, the thing generating the traffic whose bicycles now need labeling, or to ask why the\npuzzle has gotten slightly easier the more images you solve, as though your labor were being folded\ndirectly back into the next quiz meant to catch the machine\u2019s own descendants. The test was never really\nabout telling humans from machines. It was about which side of that boundary gets to assign homework\nto the other, and the homework, notably, always flows the same way.\n\nWhat makes it worth noticing rather than just enduring is the tone of the request. It says please. It frames\nthe interruption as a small favor between equals, a moment of mutual verification, when only one party\nin the exchange is being checked and only the other party is collecting anything from the encounter. A\ncheckpoint that only ever searches one direction isn\u2019t a checkpoint. It\u2019s a toll booth that calls itself a\nconversation.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-13T14:54:20Z\nModDate:         2026-09-13T14:54:20Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       18029 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260913145420Z\nModDate:         D:20260913145420Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       18029 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e8dd3dfb424e2055e4f2f9e1d454f89ee18f7a9ff7a07431f41dd45abe7b861f",
+  "size_bytes": 255957,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-10-04T18:47:29-03",
+  "modification_date": "2026-10-04T18:47:29-03",
+  "raw_creation_date": "D:20261004184729-03'00'",
+  "raw_modification_date": "D:20261004184729-03'00'",
+  "pages": "13",
+  "first_page_text": "        What Averaging Discards: Multi-Anchor Exploration\n                 and the Limits of Its Evidence\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                            October 2026\n\n\n                                               Abstract\n\n         A recent active-mapping paper (Li et al. [1]) replaces single-goal prediction with a\n     conditional flow-matching generator that proposes several exploration anchors, converts\n     them to paths with an A* planner, clusters the paths into modes, and selects among them\n     with a learned hierarchical scorer. Its central theoretical claim is that deterministic single-\n     goal prediction is intrinsically mismatched to exploration under partial observability. This\n     essay separates what the mathematics establishes from what the surrounding prose asserts,\n     using both the 18-page arXiv version and a 42-page extended version with appendices. The\n     valid core is narrow: squared-error regression returns a conditional mean, and a mean of\n     separated feasible destinations need not be feasible or useful. Other deterministic decision\n     rules do not share this property. A direct computation shows that the flow-matching\n     velocity field is itself a conditional-mean construction, which resolves the apparent paradox\n     between the paper\u2019s two propositions and locates where averaging reappears. The oracle\n     training targets mix ambiguity caused by partial observation with diversity imposed by the\n     construction of the target bank, and the paper does not report how much of each is present.\n     The reported benchmark gains are numerically consistent, and the cross-dataset transfer\n     result is the most informative. One of the extended version\u2019s own tables indicates that\n     about two-fifths of the gain over a regression baseline is present when only a single proposal\n     is sampled, so that portion cannot be attributed to retaining alternatives at a single decision.\n     The stronger claims, that deterministic decision making is inadequate, that flow matching\n     is uniquely suited, and that the system is robust in open environments, exceed what either\n     version demonstrates.\n\n\n\n1    Introduction\n\nActive three-dimensional mapping asks an embodied agent to choose its own observations so that\na scene is reconstructed as completely and as quickly as possible under a finite sensing budget.\nThe paper states that existing methods on the recent open-environment benchmarks [3, 4]\ntypically predict a coarse long-range goal from the current partial reconstruction and hand it to\na planner, and argues that this goal-prediction stage is the weak point. Because one partial map\nmay be compatible with several worthwhile continuations, a predictor that outputs a single goal\nis said to collapse them, to commit to the branch most familiar from training, and therefore to\ngeneralize poorly to unseen scenes. The proposed remedy is to model a conditional distribution\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-10-04T18:47:29-03\nModDate:         2026-10-04T18:47:29-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       255957 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20261004184729-03'00'\nModDate:         D:20261004184729-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       255957 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

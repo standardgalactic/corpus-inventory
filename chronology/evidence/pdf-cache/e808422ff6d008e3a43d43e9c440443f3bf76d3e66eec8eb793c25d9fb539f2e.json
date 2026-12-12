@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "e808422ff6d008e3a43d43e9c440443f3bf76d3e66eec8eb793c25d9fb539f2e",
+  "size_bytes": 25035,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:12-03",
+  "modification_date": "2026-08-29T14:07:12-03",
+  "raw_creation_date": "D:20260829140712-03'00'",
+  "raw_modification_date": "D:20260829140712-03'00'",
+  "pages": "2",
+  "first_page_text": "A Feasibility Study Is Not a Discovery: Boeing\u2019s GRASP Program\n             and the Antigravity Rumor It Generated\n                                                Flyxion\n                                        Independent Researcher\n\n\n\n                                                Abstract\n         Reports in the early 2000s that Boeing\u2019s Phantom Works division had established a research\n     effort, popularly referred to as GRASP, to investigate gravity modification circulated widely\n     as evidence that a major aerospace contractor had found a credible path to gravity control\n     propulsion. This paper argues that the available public record supports a considerably more\n     modest reading: an internal feasibility review of an already speculative and largely discredited\n     literature, undertaken as routine technology-scouting due diligence, which found nothing worth\n     pursuing and was quietly discontinued, and that the persistence of the antigravity reading owes\n     to the gap between what a large company\u2019s internal exploratory review actually is and what\n     public reporting on leaked or rumored internal programs tends to imply.\n\n\n1   Introduction\nTrade press reporting around 2002, most notably in Jane\u2019s Defence Weekly, described a Boeing\nresearch effort referred to internally as GRASP, said to be investigating gravity modification tech-\nnologies including some of the claims surveyed elsewhere in this series, such as Podkletnov\u2019s rotating\nsuperconductor work. The reporting, and much of the subsequent circulation of it, framed the exis-\ntence of this internal effort as evidence that a serious aerospace engineering organization considered\ngravity control technically credible, and by implication as third-party validation of the underlying\nantigravity claims themselves.\n\n\n2   What Large Engineering Organizations Actually Do With Speculative\n    Claims\nAerospace and defense contractors of Boeing\u2019s size maintain technology-scouting functions whose\nexplicit purpose is to review emerging and even speculative claims across a wide range of fields,\nprecisely so that a genuine breakthrough is not missed and so that competitors cannot claim\nexclusive awareness of a promising lead. The overwhelming majority of what such a function\nreviews does not pan out, and a review being conducted is evidence only that the claim was judged\nworth a bounded, low-cost look, not that the claim was judged likely to be true. Public reporting on\ninternal corporate research efforts, especially when sourced from limited leaked documentation or\nfrom statements by researchers eager for their work to be taken seriously, systematically overstates\nthe significance of a company having looked at something relative to a company having found\nsomething.\n\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:12-03\nModDate:         2026-08-29T14:07:12-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       25035 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140712-03'00'\nModDate:         D:20260829140712-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           2\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       25035 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "bc0264d21b4f9311c50e016680c3572dc928e1ab058ac34dad13858de701cea5",
+  "size_bytes": 1391688,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-24T15:36:28-04",
+  "modification_date": "2026-11-24T15:36:28-04",
+  "raw_creation_date": "D:20261124153628-04'00'",
+  "raw_modification_date": "D:20261124153628-04'00'",
+  "pages": "263",
+  "first_page_text": "     The Geometry of Computational Obstruction\n          Tensor Networks, Algebraic Complexity, Mathematical Verification,\n                     and the Continuity of Intellectual Agency\n\n                                                Flyxion\n                                      Independent Researcher\n                                         November 24, 2026\n\n\n\n\n                                              Abstract\n\nMathematical difficulty is not necessarily an enduring property of a proposition. The discovery\nof a proof transforms an unresolved search problem into an explicitly organized structure whose\nverification, transmission, and subsequent application may require substantially less expenditure\nthan its original construction. This distinction provides the starting point for an investigation of\ncomputational obstruction, algebraic complexity, and the geometry of distributed dependence.\n    Taking the recently reported separation of VP from VNP as a principal mathematical case\nstudy, the work develops the relationship between arithmetic circuits, tensor restrictions, spectral\nfunctionals, induced pseudometrics, and nonpositive curvature. Particular attention is given to the\nemergence of geometrical constraints from algebraic transformation laws, the distinction between flat\nand contracting regimes, and the role of network decomposability in establishing computational lower\nbounds. The limitations of these arguments under Boolean evaluation, representational quotienting,\nand nonconstructive existence proofs are examined explicitly.\n    The mathematical analysis is extended into a general investigation of admissibility-preserving\nabstraction, global compatibility, resource-bounded reconstruction, and the amortization of mathe-\nmatical discovery. Formal verification is distinguished from constructive accessibility, explanatory\nunderstanding, and the reproducibility of discovery processes.\n     Finally, the work develops an account of intellectual authorship grounded in continuity, responsibil-\nity, corrigibility, and the maintenance of publicly inspectable mathematical artifacts. Computational\nassistance is treated as a component of intellectual production rather than as sufficient evidence of\npersonal agency. The independence of mathematical knowledge from its production circumstances\nis connected to the independence of the researcher from externally imposed urgency, compulsory\ninterruption, and institutional control over the temporal organization of inquiry.\n    This version is a developmental manuscript: Chapters 1 to 49 and the appendices are developed,\nthe reported separation remains an inherited result throughout, and the reconstructions of the\ninherited results are not complete.\n\nKeywords: arithmetic circuit complexity; tensor restrictions; asymptotic spectrum; nonpositive\ncurvature; formal verification; admissibility-preserving abstraction; intellectual authorship.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-24T15:36:28-04\nModDate:         2026-11-24T15:36:28-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           263\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1391688 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261124153628-04'00'\nModDate:         D:20261124153628-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           263\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1391688 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

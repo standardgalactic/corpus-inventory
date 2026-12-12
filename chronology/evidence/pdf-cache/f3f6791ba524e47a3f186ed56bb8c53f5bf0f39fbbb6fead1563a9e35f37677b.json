@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "f3f6791ba524e47a3f186ed56bb8c53f5bf0f39fbbb6fead1563a9e35f37677b",
+  "size_bytes": 27399,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-29T14:07:23-03",
+  "modification_date": "2026-08-29T14:07:23-03",
+  "raw_creation_date": "D:20260829140723-03'00'",
+  "raw_modification_date": "D:20260829140723-03'00'",
+  "pages": "3",
+  "first_page_text": "A Ground State Is Not a Suggestion: Randell Mills, Hydrinos, and\n                       BlackLight Power\n                                                Flyxion\n                                        Independent Researcher\n\n\n\n                                                Abstract\n         Randell Mills has, since the 1990s, proposed the existence of a \u201dhydrino,\u201d a hypothetical\n     form of hydrogen with an electron bound in an orbital below the conventional ground state,\n     and has built a series of companies, most recently Brilliant Light Power, claiming to commer-\n     cialize energy release from hydrogen\u2019s transition into this state. This paper argues that the\n     hydrino hypothesis directly contradicts a foundational and extraordinarily well-confirmed result\n     of quantum mechanics, that the hydrogen ground state energy is a boundary condition of the\n     Schrodinger equation rather than an empirically discovered minimum awaiting revision, that\n     three decades of claimed commercial energy devices have not resulted in a single independently\n     verified, continuously operating power-generating product despite repeated funding rounds and\n     repeated announced timelines, and that peer review of Mills\u2019s specific theoretical framework,\n     where it has been conducted, has identified mathematical errors in the model\u2019s core derivation\n     rather than a mere disagreement over interpretation.\n\n\n1   Introduction\nRandell Mills\u2019s \u201dGrand Unified Theory of Classical Physics\u201d proposes that the hydrogen atom\u2019s\nelectron can occupy a series of states below the conventional ground state, called hydrinos, releasing\nenergy as it transitions into each progressively lower state, in violation of the standard quantum\nmechanical result that the ground state represents the lowest possible energy configuration for the\nelectron-proton system. Mills has raised substantial private investment, reported in the hundreds of\nmillions of dollars across multiple company iterations since the 1990s, and has repeatedly announced\nimminent commercial energy-generating products based on catalyzed hydrino transitions, none of\nwhich has reached independently verified commercial deployment.\n\n\n2   Why the Ground State Is Not an Empirical Floor Waiting to Be Lowered\nThe hydrogen ground state energy is not an experimentally measured minimum that a sufficiently\nclever catalytic process might undercut, the way a chemist might find a lower-energy reaction\npathway than previously known; it is a direct mathematical consequence of solving the Schrodinger\nequation for the hydrogen atom\u2019s Coulomb potential, with the ground state emerging as the lowest-\nenergy bound solution consistent with the wave function\u2019s normalizability and boundary conditions.\nA state below this energy is not merely undiscovered, it is mathematically excluded by the same\nequation whose other solutions, including the entire structure of atomic spectra, have been con-\nfirmed to extraordinary precision across a century of spectroscopy, chemistry, and quantum elec-\ntrodynamics. Proposing a state below it does not extend the existing theory; it requires replacing\nthe theory\u2019s foundational mathematical structure, and Mills\u2019s classical reformulation, intended to\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-29T14:07:23-03\nModDate:         2026-08-29T14:07:23-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27399 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260829140723-03'00'\nModDate:         D:20260829140723-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           3\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       27399 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

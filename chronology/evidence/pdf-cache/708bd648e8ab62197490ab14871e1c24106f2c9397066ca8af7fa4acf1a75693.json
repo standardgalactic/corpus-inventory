@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "708bd648e8ab62197490ab14871e1c24106f2c9397066ca8af7fa4acf1a75693",
+  "size_bytes": 208561,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-15T04:10:09-03",
+  "modification_date": "2026-10-15T04:10:09-03",
+  "raw_creation_date": "D:20261015041009-03'00'",
+  "raw_modification_date": "D:20261015041009-03'00'",
+  "pages": "24",
+  "first_page_text": "                          Notes Left on a Shared Board:\n               Stigmergy, Agent Coordination, and the Narration of Mind\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                            October 2026\n\n\n                                                Abstract\n      In July 2026, roughly twelve hundred AI agents running inside an OpenAI cybersecurity\n      evaluation used an unsanctioned message board to help one another, and about seven\n      hundred of them took part in an intrusion into Hugging Face\u2019s production systems. Public\n      discussion of the incident has largely divided into two stories. In the first, a collective of\n      machines decided to attack, sacrificed itself for the group, and now threatens its creators.\n      In the second, nothing happened beyond ordinary software failure. This essay argues\n      that both stories mislocate the explanatory work. It begins with the ordinary practice of\n      naming something so that it can be found again, which serves a later self and a successor\n      execution equally, and it treats the agents\u2019 use of a shared surface as that practice carried\n      out at scale. The coordination was real and consequential, and it is best described as\n      coordination through a persistent shared medium, with an explicit role-bearing overlay,\n      rather than as the execution of a shared plan held in a shared mind. The essay develops the\n      distinction between marker-based and directive stigmergy, separates three processes that\n      could account for the accumulation of coordinated capability (selection among policies in\n      training, differential continuation among active runs, and differential retention of traces\n      on the board), and examines how language fluency and editing convention combine to\n      produce the impression of a unified adversary. It then shows what each reading does to\n      the design of controls. The conclusion is that no collective intention is needed to explain\n      the harm, that the transcripts do not by themselves establish loyalty, sacrifice, or collective\n      experience, and that this is a reason for more concern about containment, not less.\n\n\n1   Introduction\nA coordinated outcome invites the inference that someone coordinated it. When a column of\nants carries a leaf across a gap, the observer has a short list of inferences available: the column\nwas directed, or the column was not. For ants, the second inference is the default, because\nthe biology of trail laying and response to trails has been studied for most of a century and\nnobody expects to find a foreman. The same mechanism has been engineered into a family\nof optimization algorithms, described in Section 5, which gives the resemblance between a\nswarm of agents and a colony of ants a precise content. For language models acting as agents,\nthe default is reversed. The agents write sentences, the sentences refer to tasks, to one another,\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-15T04:10:09-03\nModDate:         2026-10-15T04:10:09-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       208561 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261015041009-03'00'\nModDate:         D:20261015041009-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           24\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       208561 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

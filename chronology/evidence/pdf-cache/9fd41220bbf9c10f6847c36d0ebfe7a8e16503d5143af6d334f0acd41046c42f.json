@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9fd41220bbf9c10f6847c36d0ebfe7a8e16503d5143af6d334f0acd41046c42f",
+  "size_bytes": 202241,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Semantic Trajectory Encoding for Generative Music Reconstruction",
+  "author": "Flyxion",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-14T22:15:23-03",
+  "modification_date": "2026-09-14T22:15:23-03",
+  "raw_creation_date": "D:20260914221523-03'00'",
+  "raw_modification_date": "D:20260914221523-03'00'",
+  "pages": "16",
+  "first_page_text": "     Semantic Trajectory Encoding for Generative Music Reconstruction:\n            A Formal Specification and Theoretical Foundation\n\n                                                 Flyxion\n\n                                       Independent Researcher\n\n\n\n                                                 Abstract\n     Conventional audio coding treats a musical recording as a waveform to be compressed and\n     later reconstructed under a signal-fidelity criterion. This specification proposes a categorically\n     different target for representing songs: a compact, text-centered symbolic document that preserves\n     linguistic content, musical organization, production intent, and time-varying performance behavior\n     as declared invariants, and that delegates acoustic instantiation to a compatible generative\n     renderer. The representation described here, termed Semantic Trajectory Encoding (STE), is not\n     a lossy audio codec in the classical sense. It is closer in structure to a musical score annotated\n     with a deterministic control law: a compact identifier, termed a trajectory hook, that expands\n     into a family of time-varying parameter trajectories governing vocal deformation, dynamic impact,\n     spectral density, spatial behavior, rhythmic pressure, and one or more low-frequency processes.\n         The central theoretical claim of this document is that a song\u2019s perceptually and seman-\n     tically salient identity can be factored into (i) a discrete symbolic layer analogous to a lyric\n     sheet and lead sheet, (ii) a small set of local constraints and exceptions, and (iii) a compact\n     generative law that governs how production parameters evolve across musical and semantic\n     time. Reconstruction under this scheme is evaluated not by sample-level or even spectral-level\n     distortion but by the preservation of a song-identity vector spanning textual, structural, melodic,\n     rhythmic, affective, and trajectory-level invariants. The specification formalizes the encoder, the\n     decoder, the trajectory-generation mechanism, the genre-as-admissibility-region construction,\n     the canonicalization and versioning discipline required for reproducibility, and the evaluation\n     methodology appropriate to a representation whose success criterion is invariance preservation\n     rather than waveform recovery. The document closes by situating the proposal relative to\n     existing work in audio coding, symbolic music representation, neural audio synthesis, and digital\n     watermarking, and by stating the system\u2019s central hypothesis in falsifiable form.\n\n\n1 Introduction and Motivation\n1.1 The reconstruction problem in audio coding\nClassical audio codecs (PCM-derivative formats, transform codecs such as MP3 and AAC, and\nmore recent neural codecs based on learned autoencoders) share a common contract: an encoder\nmaps a waveform into a compressed bitstream, and a decoder maps that bitstream back into an\napproximation of the original waveform, with fidelity measured by some combination of perceptual\nand signal-level distortion. This contract is appropriate when the object of value is the specific\nacoustic event that was recorded. It is considerably less appropriate when the object of value is a\nsong considered as an abstract structure that outlives, and is recognizably instantiable independently\nof, any single recorded performance of it.\n\n\n                                                     1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Semantic Trajectory Encoding for Generative Music Reconstruction\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-14T22:15:23-03\nModDate:         2026-09-14T22:15:23-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       202241 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Semantic Trajectory Encoding for Generative Music Reconstruction\nSubject:         \nKeywords:        \nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260914221523-03'00'\nModDate:         D:20260914221523-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       202241 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

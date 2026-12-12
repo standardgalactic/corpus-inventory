@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "8630ce4c53c00f0655d1080de663f92db1342a8d7695bfdead064bd7a960a611",
+  "size_bytes": 54921,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-07-15T13:57:59-03",
+  "modification_date": "2026-07-15T13:57:59-03",
+  "raw_creation_date": "D:20260715135759-03'00'",
+  "raw_modification_date": "D:20260715135759-03'00'",
+  "pages": "8",
+  "first_page_text": "                       Developmental Opacity\n\n                                        Flyxion\n                                Independent Researcher\n\n                                       July 2026\n\n\n                       A response to Eliza Filby\u2019s Inheritocracy\n\n\n\n                                        Abstract\nEliza Filby\u2019s Inheritocracy argues that opportunity has become increasingly conditioned\non parental wealth rather than wages or educational attainment. This essay accepts\nthat diagnosis but relocates its mechanism: institutions rely on wealth-correlated prox-\nies \u2014 credentials, networks, prestige signals \u2014 not merely out of bureaucratic inertia\nor status competition, but because human competence is genuinely difficult and often\nunsafe to observe directly while it is still developing. Building on signaling theory,\ncredential-inflation theory, cultural capital, and the employer-learning literature, the\nessay isolates a second axis largely absent from that literature: not only how fast com-\npetence is revealed, but who bears the cost when an early revelation proves wrong.\nElite institutions bundle at least four distinct functions \u2014 teaching, protected practice,\ncertification, and networking \u2014 and because development and proxy-generation are\nroutinely co-located in the same institution, wealth that buys access to the proxy can\nbe empirically indistinguishable from wealth that buys access to genuine competence-\nbuilding, even though only the latter does anything for the person\u2019s actual ability. This\nbundling problem, rather than any single theory of signaling or capital, is what makes\nthe existing empirical literature on elite-university earnings premiums so difficult to in-\nterpret. The essay closes with a falsifiable prediction distinguishing a wealth-transfer\naccount from a proxy-reliance account, and with an open question about who controls\nthe machinery that decides which developing capacities are allowed to become legible\nin the first place.\n\n\n\n\n                                            1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-07-15T13:57:59-03\nModDate:         2026-07-15T13:57:59-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       54921 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260715135759-03'00'\nModDate:         D:20260715135759-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       54921 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

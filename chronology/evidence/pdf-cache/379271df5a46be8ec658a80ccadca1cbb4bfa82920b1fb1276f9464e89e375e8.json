@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "379271df5a46be8ec658a80ccadca1cbb4bfa82920b1fb1276f9464e89e375e8",
+  "size_bytes": 199344,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-30T17:59:18-03",
+  "modification_date": "2026-09-30T17:59:18-03",
+  "raw_creation_date": "D:20260930175918-03'00'",
+  "raw_modification_date": "D:20260930175918-03'00'",
+  "pages": "10",
+  "first_page_text": "                                 Dialogue on the Unit\n\n                                             Flyxion\n                                     Independent Researcher\n\n\n                                      30 September 2026\n\n\n                                             Abstract\n\n     Three invented speakers argue about what one entry in a shared knowledge base should\n     be. An editor defends the page, a statistician defends the statement and then the\n     argued proposition, and a skeptic presses the strongest objection: that a well-edited\n     page is enough. The dialogue reaches the thesis of the essay The Unit of Knowledge: the\n     choice of unit fixes which failures a shared record can express, and a unit carrying scope,\n     warrant and objection can localize a conflict, tell an attack on evidence from an attack\n     on inference, keep a narrower claim alive, and compute standing from records and a\n     declared policy. The skeptic\u2019s objection receives a full reply and is partly conceded. The\n     speakers are invented. The formal statements are proved in the monograph Adversaria:\n     A Specification for a Public Claim Graph.\n\nA reading room with a long table. Three speakers: Maren, who edits a reference work made of\npages; Teodor, a statistician; Sabine, who distrusts new machinery. All examples they use are\ninvented.\n\n\n\n1    What a unit is\n\nSabine. Maren tells me you have a proposal for her pages, Teodor. I have not yet heard\nwhat is wrong with them.\nTeodor. Nothing is wrong with them as pages. The proposal concerns what the smallest\nthing in the system ought to be. Let me ask you both something. When Maren\u2019s staff fix\nan error, what is it that they fix?\nMaren. An article. Sometimes a paragraph inside one, but the article is the thing with a\ntitle, an author history, a review status. That is what we create, cite and correct.\nTeodor. Then the article is your unit. A unit is simply the smallest thing that can be\ncreated, cited, disputed and corrected. A structured data store has a different one, the\nstatement: a subject, a property, a value, and some note on where the value came from. A\njournal has the paper, a forum the post, a court the opinion.\nSabine. A taxonomy of containers. I see no argument yet.\n\n\n                                                 1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-30T17:59:18-03\nModDate:         2026-09-30T17:59:18-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       199344 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260930175918-03'00'\nModDate:         D:20260930175918-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       199344 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

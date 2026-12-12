@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "5a9cf85c127698edf5e6e92654561e0e36e364c55395055957932e254afd920c",
+  "size_bytes": 17960,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-13T14:54:20Z",
+  "modification_date": "2026-09-13T14:54:20Z",
+  "raw_creation_date": "D:20260913145420Z",
+  "raw_modification_date": "D:20260913145420Z",
+  "pages": "1",
+  "first_page_text": "                                       The Model Did It\n\n                                                 Flyxion\n\n                                            September 2026\n\n\nWhen the system performs well, the language reaches immediately for a mind. It understood the ques-\ntion. It reasoned through the problem. It showed creativity, judgment, even a kind of taste. The demo is\nnarrated the way a proud teacher narrates a gifted student, and the company\u2019s name appears mainly as the\nsetting in which this emergent intelligence happened to arise, a garden that grew something remarkable\nrather than a factory that manufactured it on a deadline.\n\nWhen the system causes harm, the language changes registers entirely, and the change is instructive\nbecause of how completely it reverses the first framing. Now the system is unpredictable, the way\nweather is unpredictable. It hallucinated. It exhibited an emergent behavior nobody anticipated, as\nthough it were a geological process rather than a shipped product with a named engineering team, a\ntraining budget, and a release date approved by people who could have delayed it. The very intelligence\nthat was, one press cycle earlier, evidence of the company\u2019s achievement is now evidence of the system\u2019s\nautonomy from the company, a natural phenomenon that simply happened to the world, the way a storm\nhappens to a coastline no one built.\n\nBoth framings cannot be true, and the tell is that no one is ever asked to reconcile them, because they\nare never deployed in the same sentence to the same audience. A mind sophisticated enough to reason\nand show judgment is a mind whose outputs its maker is responsible for shaping, the way a publisher is\nresponsible for what it prints even when the prose reads as though it wrote itself. A system genuinely too\nunpredictable to have foreseen its harmful outputs is a system too unpredictable to have been credited,\nan essay earlier, with the judgment being celebrated. The personification is not a confused metaphor\nstumbled into by people unused to describing software. It is asymmetric on purpose, deployed for credit\nand withdrawn for liability, and the withdrawal always arrives at precisely the moment the sentence\nwould otherwise have had to end with the name of a person who signed off on the release.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-13T14:54:20Z\nModDate:         2026-09-13T14:54:20Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       17960 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260913145420Z\nModDate:         D:20260913145420Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       17960 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

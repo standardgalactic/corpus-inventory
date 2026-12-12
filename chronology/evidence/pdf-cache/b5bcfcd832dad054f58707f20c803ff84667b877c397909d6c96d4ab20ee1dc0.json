@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "b5bcfcd832dad054f58707f20c803ff84667b877c397909d6c96d4ab20ee1dc0",
+  "size_bytes": 125457,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2026-02-07T20:56:08Z",
+  "modification_date": "2026-02-07T20:56:08Z",
+  "raw_creation_date": "D:20260207205608Z",
+  "raw_modification_date": "D:20260207205608Z",
+  "pages": "27",
+  "first_page_text": "                         THE INCOHERENCE\n\n                                         Written by\n                                          Flyxion\n\n                                      Draft Version 01\n                                      February 7, 2026\n\n\n\n\nLogline In 12th-century C\u00f3rdoba, a philosopher\u2013judge confronts a wave of apparent miracles\nthat threaten to dissolve law, medicine, and reason itself; when he uncovers that the signs\nare engineered by the state to manage belief, he must decide whether clarity is worth exile,\ndisgrace, and the loss of everything he loves.\n\n\nScreenplay This document is formatted as a readable, production-facing screenplay draft in\nLATEX. Scene headings follow standard conventions. Action is written for the camera and\nsound to carry philosophical meaning without explanatory weight.\n\n\nFADE IN:\n\n\n1. EXT. C\u00d3RDOBA \u2014 COURTYARD OF A MEDICAL SCHOOL \u2014 DAY\n\nMidday light cuts hard edges into white stone. The air is hot, dry, and exact. In the courtyard,\na low table stands under a thin shade cloth. A brass basin of water reflects a slice of sky\nwith clinical indifference.\n\nIBN RUSHD (AVERROES), early 60s, ink-stained fingertips, physician\u2019s composure, sits\nwith a patient. His posture is precise, not gentle. His attention is gentleness.\n\nA STUDENT circle forms: Muslim, Jewish, Christian, a few too young to shave, some older\nwith tradesman hands. In the periphery, a hooded figure in a student djellaba watches closely.\nThis is A\u00ccSHA BINT RUSHD, disguised, stillness practiced.\n\nAverroes takes the patient\u2019s wrist. The sound of pulse is not literal, but we hear his internal\ncount as a faint rhythmic emphasis, more felt than heard. He releases. He looks at the basin,\nat the light, at the patient\u2019s breath.\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    2026-02-07T20:56:08Z\nModDate:         2026-02-07T20:56:08Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       125457 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20260207205608Z\nModDate:         D:20260207205608Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       125457 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

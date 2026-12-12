@@ -1,0 +1,10 @@
+{
+  "unadmitted_source_population": 2372,
+  "distinct_candidate_sources": 124,
+  "counts": {
+    "pdfs_examined": 238,
+    "pdfs_still_unmatched": 119,
+    "pdfs_with_candidates": 119,
+    "candidate_relationships": 134
+  }
+}

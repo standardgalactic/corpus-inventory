@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "6912d4262bfddd9ef1b4730ea9a7a737cd3e558327a66ccfe725e1fbb1c44560",
+  "size_bytes": 17392,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "pdfTeX-1.40.25",
+  "creation_date": "2026-09-13T14:54:21Z",
+  "modification_date": "2026-09-13T14:54:21Z",
+  "raw_creation_date": "D:20260913145421Z",
+  "raw_modification_date": "D:20260913145421Z",
+  "pages": "1",
+  "first_page_text": "                                      You\u2019re All Caught Up\n\n                                                 Flyxion\n\n                                            September 2026\n\n\nFor half a second, the feed tells the truth. There is nothing left. You have reached the actual end of the\nactual content that actually existed at the moment you asked, a small honest fact rendered in a friendly\nsans-serif font, accompanied sometimes by an illustration of a cheerful animal resting, as if to say the\nday\u2019s obligations have been met and rest has been earned.\n\nThen more appears. Not new content that arrived in the interval, though the interface is careful never to\nspecify that it wasn\u2019t, but content that was always available and simply hadn\u2019t been shown yet, held back\nso the caught-up moment could be sold to you honestly the first time and then quietly withdrawn the\nsecond. The satisfaction was real for exactly as long as it took the system to decide it had been expressed\nfor a plausible enough duration, and no longer, because a feed that let the caught-up feeling last would\neventually have to confront a user who closed the app and did not reopen it, which is the one outcome\nthe architecture exists to prevent.\n\nCompletion, in most of human experience, is a stable state. A meal finishes. A book ends. A task, once\ndone, stays done until a new one is chosen. Here completion is rendered as a loading state, a screen\nyou pass through rather than arrive at, indistinguishable in duration from the buffering icon it resembles,\nbecause the two are doing the same job: filling the gap between one piece of content and the next in a\nway that keeps you present for both. You were told, correctly, that you were caught up. You were not\ntold that being caught up was never going to be allowed to be the end of anything.\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    2026-09-13T14:54:21Z\nModDate:         2026-09-13T14:54:21Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       17392 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        pdfTeX-1.40.25\nCreationDate:    D:20260913145421Z\nModDate:         D:20260913145421Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       17392 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

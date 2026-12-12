@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fc14e709fdc1a98bf618838606888281d86fd9df008dabd26a5437eb017395cc",
+  "size_bytes": 942847,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Writer",
+  "producer": "LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)",
+  "creation_date": "2025-04-30T16:52:10-03",
+  "modification_date": "2025-04-30T12:52:29-07",
+  "raw_creation_date": "D:20250430165210-03'00'",
+  "raw_modification_date": "D:20250430125229-07'00'",
+  "pages": "336",
+  "first_page_text": "Psychocinema\nHelen Rollins\nPolity\nCopyright \u00a9 Helen Rollins 2024\nThe right of Helen Rollins to\nbe identified as Author of this\nWork has been asserted in\naccordance with the UK\nCopyright, Designs and Patents\nAct 1988.\n\n\nFirst published in 2024 by Polity\nPress\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    2025-04-30T16:52:10-03\nModDate:         2025-04-30T12:52:29-07\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           336\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       942847 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Writer\nProducer:        LibreOffice 7.3; modified using iTextSharp\u2122 5.5.13 \u00a92000-2018 iText Group NV (AGPL-version)\nCreationDate:    D:20250430165210-03'00'\nModDate:         D:20250430125229-07'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           336\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       942847 bytes\nOptimized:       no\nPDF version:     1.6\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

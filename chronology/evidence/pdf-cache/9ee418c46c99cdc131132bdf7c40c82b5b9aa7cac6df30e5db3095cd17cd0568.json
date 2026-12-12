@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9ee418c46c99cdc131132bdf7c40c82b5b9aa7cac6df30e5db3095cd17cd0568",
+  "size_bytes": 153225,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-20T18:16:14-03",
+  "modification_date": "2026-08-20T18:16:14-03",
+  "raw_creation_date": "D:20260820181614-03'00'",
+  "raw_modification_date": "D:20260820181614-03'00'",
+  "pages": "13",
+  "first_page_text": "                  Deployment-Native Ternary Learning\n                     Reproducible Training, Executable Model Streams,\n                       and Continuously Curated Synthetic Corpora\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                                 2026\n\n\n                                                Abstract\n     This monograph develops a systems architecture for training compact ternary neural models\n     under the same numerical and operational constraints used at inference time. It combines five\n     ideas: quantization-aware learning over the alphabet {\u22121, 0, +1}; a versioned model capsule\n     that binds weights, bytecode, tokenizer state, scales, and runtime requirements; message chan-\n     nels that transport executable model descriptions rather than passive records; reproducible,\n     customer-controlled deployment through declarative environments; and a continuously op-\n     erating data loop that produces silver-label question\u2013answer examples under explicit valida-\n     tion and provenance rules. The central claim is limited but consequential: when the deployed\n     forward operator is treated as part of the training specification, representation drift between\n     optimization and execution becomes measurable and reducible. The resulting system is not\n     automatically accurate, secure, private, or efficient. Those properties require separate tests.\n     A reference architecture, formal model, failure analysis, security boundary, and experimental\n     program are provided so that the proposal can be evaluated without relying on metaphor or\n     promotional terminology.\n\n\nScope and status of claims\nEstablished results on ternary-weight transformers, quantization-aware training, optimized low-\nbit inference, declarative software environments, and synthetic-data curation motivate the design.\nThe integration proposed here is an engineering hypothesis. In particular, transporting a model\ncapsule through a channel does not itself create a new computational primitive; its value must come\nfrom constrained representation, verifiable execution, isolation, and composability. Likewise, a\nself-generated corpus is useful only to the extent that its validation process predicts performance\non independently collected data.\n\n\n1 The deployment-gap problem\nA conventional model pipeline often contains several non-identical machines. Optimization uses\nfloating-point shadow weights and training kernels; export applies quantization and layout conver-\nsion; inference invokes a separate runtime; and deployment adds platform-specific tokenization,\nscaling, memory, and scheduling behavior. Every transformation can preserve average benchmark\nperformance while changing individual outputs, numerical stability, latency, or failure behavior.\nThe relevant object is therefore not merely a parameter tensor \u03b8, but the complete deployed com-\nputation.\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-20T18:16:14-03\nModDate:         2026-08-20T18:16:14-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       153225 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260820181614-03'00'\nModDate:         D:20260820181614-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           13\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       153225 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

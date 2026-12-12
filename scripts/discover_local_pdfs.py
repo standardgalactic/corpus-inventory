@@ -13,22 +13,22 @@ ROOT = Path(__file__).resolve().parents[1]
 
 SOURCE = (
     ROOT / "chronology/artifacts/"
-    "manuscript-provenance.jsonl"
+    "manuscript-provenance-v2.jsonl"
 )
 
 OUTPUT = (
     ROOT / "chronology/relationships/"
-    "local-pdf-candidates.jsonl"
+    "local-pdf-candidates-v2.jsonl"
 )
 
 EXPANDED = (
     ROOT / "chronology/artifacts/"
-    "manuscript-provenance-expanded.jsonl"
+    "manuscript-provenance-v2-expanded.jsonl"
 )
 
 SUMMARY = (
     ROOT / "chronology/artifacts/"
-    "local-pdf-discovery-summary.json"
+    "local-pdf-discovery-v2-summary.json"
 )
 
 EXCLUDED = {
@@ -212,7 +212,7 @@ with OUTPUT.open("w", encoding="utf-8") as relations, \
         all_candidates.update(combined)
 
 summary = {
-    "version": "local-pdf-discovery-v1",
+    "version": "local-pdf-discovery-v2",
     "counts": dict(counts),
     "distinct_normalized_pdf_names":
         len(pdf_index),

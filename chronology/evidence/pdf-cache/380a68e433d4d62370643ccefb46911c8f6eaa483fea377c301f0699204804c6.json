@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "380a68e433d4d62370643ccefb46911c8f6eaa483fea377c301f0699204804c6",
+  "size_bytes": 223833,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-30T17:57:56-04",
+  "modification_date": "2026-11-30T17:57:56-04",
+  "raw_creation_date": "D:20261130175756-04'00'",
+  "raw_modification_date": "D:20261130175756-04'00'",
+  "pages": "11",
+  "first_page_text": "Manufactured Leisure and the Neglect of the Living World\n                                         Flyxion\n                                 Independent Researcher\n\n                                    November 2026\n\n\n                                         Abstract\n\n  Large online communities are devoted to theme parks, cruises and branded resorts,\n  where members count down to departures, compare accommodation and plan the next\n  purchase. This essay argues that such communities show a wider imbalance: industrial\n  societies are highly capable of building, financing and promoting artificial worlds\n  of abundance, and far less dependable in maintaining the living systems and basic\n  provisions on which a good life rests. The argument concerns manufactured leisure,\n  meaning free time whose central activity is the purchase of an experience that a firm\n  has designed, enclosed and priced. It examines the interest of advertising platforms in\n  such enthusiasm, the different positions of artificial and living environments as objects\n  of investment, the unequal competence with which wants and needs are supplied, and\n  the real goods that fans find in their communities. It then returns to arguments for\n  sufficiency published in the 1970s and developed since, and proposes that leisure be\n  judged by what it uses up and what it leaves behind.\n\n\n  Keywords: leisure; consumer culture; tourism; ecology; sufficiency; social media\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-30T17:57:56-04\nModDate:         2026-11-30T17:57:56-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       223833 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261130175756-04'00'\nModDate:         D:20261130175756-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       223833 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

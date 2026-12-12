@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "35cc64292f29f6d74f982550d355db391157e2276f5d9d58423d2fd71c6ee591",
+  "size_bytes": 137686,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-08-06T23:00:50Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250806230050-00'00'",
+  "raw_modification_date": null,
+  "pages": "14",
+  "first_page_text": " Simulated Agency: Consciousness as a Sparse\n             Projection Engine\n                                     Flyxion\n                                 August 2025\n\n\n                                    Abstract\n    This paper presents a mathematical framework for consciousness as a sparse pro-\njection engine, a Bayesian heuristic system that simulates agency through constraint-\ndriven inference. Consciousness is modeled as a function C : E \u2192 A, mapping an\nepistemic fiber bundle E to a Banach manifold of semantic trajectories A, minimiz-\ning surprise with sparse and coherent priors. Integrating prior frameworks\u2014scalar-\nvector-entropy fields, monoidal agency, quantum immanentization, and xyloarchy\u2014\nthe model employs stochastic differential equations (SDEs), functorial composi-\ntions, quantum projectors, and sheaf structures. Enhanced with detailed con-\nvergence proofs, information-theoretic metrics, topological analysis, and empirical\npredictions, the framework unifies biological, artificial, and institutional agency.\nComparisons to Global Workspace Theory (GWT), Integrated Information The-\nory (IIT), and the Free Energy Principle highlight its novelty, while applications in\nneuroscience, AI, and computational psychiatry provide practical grounding. The\nframework prioritizes mathematical rigor and empirical testability to advance the\nstudy of consciousness.\n\n\n\n\n                                         1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-08-06T23:00:50Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       137686 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250806230050-00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           14\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       137686 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

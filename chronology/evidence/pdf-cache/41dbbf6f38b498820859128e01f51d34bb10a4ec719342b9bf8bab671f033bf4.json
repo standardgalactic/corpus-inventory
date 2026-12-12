@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "41dbbf6f38b498820859128e01f51d34bb10a4ec719342b9bf8bab671f033bf4",
+  "size_bytes": 26460,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+  "producer": "Matplotlib pdf backend v3.11.2",
+  "creation_date": "2026-10-04T16:26:28-03",
+  "modification_date": null,
+  "raw_creation_date": "D:20261004162628-03'00'",
+  "raw_modification_date": null,
+  "pages": "1",
+  "first_page_text": "                                      Shift in F\u2212P from one F\u2212N trial                                          Larger reported effects are down-weighted only mildly\n                         0.0                                                                                  10\n\n\n\n\n                                                                                    inverse-variance weight\nshift in F\u2212P estimate\n\n                        \u22120.5                                                                                  8\n                        \u22121.0\n                                                                                                              6\n                        \u22121.5\n                                                               direct F\u2212P SE 0.40\n                        \u22122.0                                   direct F\u2212P SE 0.65                             4\n                                                               direct F\u2212P SE 1.00\n                                                               direct F\u2212P SE 1.50\n\n                                 \u221212.5 \u221210.0 \u22127.5 \u22125.0 \u22122.5                                                        0        1       2         3       4       5\n                               reported F\u2212N difference in the single trial                                             standardized effect d (n = 20 per arm)\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    2026-10-04T16:26:28-03\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       518.4 x 201.6 pts\nPage rot:        0\nFile size:       26460 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         Matplotlib v3.11.2, https://matplotlib.org\nProducer:        Matplotlib pdf backend v3.11.2\nCreationDate:    D:20261004162628-03'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       518.4 x 201.6 pts\nPage rot:        0\nFile size:       26460 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

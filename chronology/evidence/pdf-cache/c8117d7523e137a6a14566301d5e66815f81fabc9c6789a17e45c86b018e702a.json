@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "c8117d7523e137a6a14566301d5e66815f81fabc9c6789a17e45c86b018e702a",
+  "size_bytes": 371195,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-22T16:10:53-04",
+  "modification_date": "2026-11-22T16:10:53-04",
+  "raw_creation_date": "D:20261122161053-04'00'",
+  "raw_modification_date": "D:20261122161053-04'00'",
+  "pages": "29",
+  "first_page_text": "                    Representational Complexity:\n           Documentary, Dramatization, and the\n        Grammaticalization of Historical Agency\n                                              Flyxion\n                                    Independent Researcher\n                                         November 2026\n\n\n\n\n                                            Abstract\n\n     A short documentary montage can require archival discovery, authentication, rights\n     clearance, restoration, and editorial assembly out of all proportion to its running\n     time, yet the finished sequence looks continuous and simple. This essay asks how the\n     informational cost of a historical representation relates to the commitments it makes\n     and to the ease with which an audience recognizes what it is being told. It adapts the\n     representational complexity of Rommens, Traversa, Ferraz de Arruda, and Moreno, who\n     show for networked dynamical systems that no exact structure-plus-rule description can\n     fall below the intrinsic description length of the dynamics, that unrestricted languages\n     are therefore informationally interchangeable, and that meaningful comparison begins\n     only when the admissible structures and rules are restricted. The adaptation replaces\n     the exactly recoverable dynamical map with an evidence-supported answer profile over a\n     declared class of historical questions, and replaces exact reproduction with a tolerance on\n     query-relative distortion, so that the central object becomes a constrained minimization\n     of description length subject to bounded distortion. Documentary, dramatization, and\n     grammaticalization are then treated as three families of representational constraints,\n     each distributing information differently among source records, narrative structure, and\n     interpretive rules, rather than as three rungs of increasing complexity. The principal\n     results are a non-monotonicity proposition for description length across the three families,\n     a default-filling proposition showing that overreach can be strictly cheaper to encode than\n     explicit reservation, a complexity inversion in which a familiar narrative grammar lowers\n     the cost of communicating a story while raising the cost of justifying its implications,\n     and a non-injectivity theorem showing that a grammaticalization operator destroys\n     exactly those distinctions on which a historical question depends whenever causally\n     different records map to the same output. A case study of the opening sequence of an\n     artificial-intelligence documentary, together with a provenance audit, a commitment\n     audit, a counterfactual editing test, and a role-substitution test, indicates how the\n     framework can be applied without claiming to measure the Kolmogorov complexity of\n     any film.\n\n\nKeywords: representational complexity, algorithmic information theory, documentary\ntheory, narrative grammar, query-relative sufficiency, historical representation\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-22T16:10:53-04\nModDate:         2026-11-22T16:10:53-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       371195 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261122161053-04'00'\nModDate:         D:20261122161053-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           29\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       371195 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

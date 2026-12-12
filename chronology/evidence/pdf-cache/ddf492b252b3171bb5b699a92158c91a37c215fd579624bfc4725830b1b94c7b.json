@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "ddf492b252b3171bb5b699a92158c91a37c215fd579624bfc4725830b1b94c7b",
+  "size_bytes": 271377,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-31T15:20:51-03",
+  "modification_date": "2026-10-31T15:20:51-03",
+  "raw_creation_date": "D:20261031152051-03'00'",
+  "raw_modification_date": "D:20261031152051-03'00'",
+  "pages": "9",
+  "first_page_text": "       The Ajar Door and the Ideal of Intermediate Aperture\n                                             Flyxion\n                                      Independent Researcher\n\n                                             October 2026\n\n\n                                                Abstract\n      This paper investigates whether the ajar state of a door is reducible to the closed state\n      and the open state. The question is treated in classical propositional logic, in intuitionistic\n      logic by means of a two-world Kripke model, and in commutative algebra by means of\n      a Gr\u00f6bner basis computation, a resultant, a Rabinowitsch certificate, and a half-angle\n      parametrization. The principal formal result is that, in any theory that takes the ajar\n      predicate as primitive and obeys the obvious axioms, the ajar state is equivalent to the\n      conjunction of the negations of the closed and open states, which refutes the hypothesis\n      that the paper set out to establish. A secondary result shows that the ajar locus is not an\n      algebraic variety, which supports a different hypothesis that nobody proposed. A tertiary\n      result shows that two natural measures of ajarness disagree about which hinge angle is the\n      most ajar, by fifteen degrees, and the paper declines to adjudicate. The paper does not\n      support its hypothesis. It does not support its hypothesis in the logical sections, it does\n      not support its hypothesis in the algebraic sections, and it concludes by not supporting its\n      hypothesis once more.\n\n\n1    Introduction\nA door that is neither shut nor wide has long been described in ordinary language as ajar,\nand ordinary language has never been asked to defend this usage under a formal regime. The\npresent paper supplies that regime. The motivating thought, which is stated here in order\nthat it may be disclaimed, is that the ajar state occupies a position in the space of door\nconfigurations that is not exhausted by the closed state and the open state, in the way that\na third truth value is not exhausted by truth and falsity. The thought is formalized below as\nHypothesis 2.1. The paper then proceeds to prove, in the second section, that Hypothesis 2.1\nis false in its classical reading, and to show, in the third section, that it fares no better in its\nintuitionistic reading, where it is not so much false as evasive. The fourth and fifth sections\ndevelop a polynomial treatment of the door in which every state of interest is a point, a variety,\nor a localization, and in which the ajar state is shown to be a Zariski open set that is not closed,\na result that is true, is proved, and is irrelevant to Hypothesis 2.1.\n    The reader is asked to note at the outset that the paper does not support Hypothesis 2.1.\nThis is not a modest disclaimer of the kind that precedes a result. It is a statement of the\nfindings. The apparatus assembled in the following pages is considerably larger than any of\nthe claims it manages to establish, and the ratio of machinery to conclusion is itself offered as\na contribution, although the paper does not support the claim that it is a contribution either.\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-31T15:20:51-03\nModDate:         2026-10-31T15:20:51-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       271377 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261031152051-03'00'\nModDate:         D:20261031152051-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       271377 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

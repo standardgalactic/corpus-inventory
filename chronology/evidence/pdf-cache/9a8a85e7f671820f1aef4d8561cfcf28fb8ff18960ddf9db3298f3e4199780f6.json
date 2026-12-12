@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "9a8a85e7f671820f1aef4d8561cfcf28fb8ff18960ddf9db3298f3e4199780f6",
+  "size_bytes": 80056,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-08-30T19:57:44-03",
+  "modification_date": "2026-08-30T19:57:44-03",
+  "raw_creation_date": "D:20260830195744-03'00'",
+  "raw_modification_date": "D:20260830195744-03'00'",
+  "pages": "19",
+  "first_page_text": "               The Privatization of Competence:\nCivilizational Memory, Institutional Knowledge, and\n           the Purpose of Technological Progress\n\n                                      Flyxion\n                               Independent Researcher\n\n                                       August 2026\n\n\n                                          Abstract\n\n      Technological progress has traditionally been understood as the cumulative ex-\n  pansion of human capability through the diffusion of knowledge. Literacy, engineer-\n  ing, mathematics, scientific method, and computation all originated within relatively\n  small communities before becoming ordinary cultural competencies. Their greatest\n  contribution was not merely the production of useful artifacts but the enlargement\n  of civilization\u2019s collective capacity to reconstruct, modify, and extend those artifacts\n  independently of the institutions that first created them.\n      This essay argues that an increasing fraction of contemporary technological innova-\n  tion follows a different trajectory. Rather than converting institutional expertise into\n  public competence, many modern platforms transform technical understanding into\n  proprietary infrastructure. The resulting economy distributes the outputs of knowledge\n  while retaining the representations from which those outputs are generated. Users\n  become increasingly productive while simultaneously becoming less capable of inde-\n  pendently reproducing the systems upon which they rely.\n      Using examples ranging from content-sensitive hashing and cloud infrastructure to\n  artificial intelligence, software design, and educational practice, this essay develops the\n  concept of civilizational memory as a measure of technological progress. Civilizational\n  memory is defined not as the preservation of artifacts but as the distribution of recon-\n  structive competence throughout society. From this perspective, the most important\n  question facing technological civilization is no longer whether innovations increase\n  productivity, but whether they permanently enlarge humanity\u2019s capacity to understand,\n  recreate, and extend its own achievements.\n\n\n\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-08-30T19:57:44-03\nModDate:         2026-08-30T19:57:44-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       80056 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260830195744-03'00'\nModDate:         D:20260830195744-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       80056 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

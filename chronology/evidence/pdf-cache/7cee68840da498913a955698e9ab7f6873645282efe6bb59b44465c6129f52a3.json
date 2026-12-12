@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "7cee68840da498913a955698e9ab7f6873645282efe6bb59b44465c6129f52a3",
+  "size_bytes": 196913,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-11-16T18:54:57-04",
+  "modification_date": "2026-11-16T18:54:57-04",
+  "raw_creation_date": "D:20261116185457-04'00'",
+  "raw_modification_date": "D:20261116185457-04'00'",
+  "pages": "6",
+  "first_page_text": "    Compute Access and Research Diversity\n                                    Flyxion\n                        Independent Researcher\n\n                              November 2026\n\n\n                                   Abstract\n\nDebate over the sale of advanced accelerators to Chinese buyers is usually\nconducted as a contest over who holds the lead. This opinion piece proposes a\ndifferent mechanism as the one that matters most: export policy changes where\nexpertise accumulates. A chip gives a laboratory hardware for a few years,\nwhile the kernels, debugging habits, and teaching practices built around that\nhardware last much longer, and a restriction can slow a laboratory today while\ngiving it a reason to build tools that make the restricted platform less necessary\ntomorrow. Because the field is still unsettled at the level of basic method, the\nessay argues for wide access to compute together with portability away from any\nsingle platform, so that common infrastructure widens participation without\nnarrowing the range of experiments that are easy to run. It also argues that\nconcern about misuse is best assessed instrument by instrument, by asking\nwhat a given restriction prevents and what research it forecloses.\n\n\n\n\nKeywords: export controls, compute access, accelerators, CUDA, toolchain\nportability, technological lock-in, epistemic diversity, research policy\n\n\n\n\n                                        1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-11-16T18:54:57-04\nModDate:         2026-11-16T18:54:57-04\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       196913 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261116185457-04'00'\nModDate:         D:20261116185457-04'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       196913 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

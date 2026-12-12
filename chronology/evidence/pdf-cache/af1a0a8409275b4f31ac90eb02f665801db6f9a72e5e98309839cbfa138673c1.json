@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "af1a0a8409275b4f31ac90eb02f665801db6f9a72e5e98309839cbfa138673c1",
+  "size_bytes": 105172,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref package",
+  "producer": "pdfTeX-1.40.16",
+  "creation_date": "2025-12-05T01:44:32Z",
+  "modification_date": "2025-12-05T01:44:32Z",
+  "raw_creation_date": "D:20251205014432Z",
+  "raw_modification_date": "D:20251205014432Z",
+  "pages": "8",
+  "first_page_text": "         Foundations of the Amplistwistor Program:\n        Conceptual, Logical, and Formal Descriptions\n                                           Flyxion\n                                    December 5, 2025\n\n\n                                           Abstract\n\n         This essay describes the goals, motivations, and formalization strategy underlying\n     the Amplistwistor Program. Our objective is to explain, in accessible language and\n     with increasing levels of formal rigor, what amplistwistors are meant to model, why\n     they matter for a mathematical description of cortical computation, and how we intend\n     to translate these concepts into first-order logic, Lean, and finally into SpherePOP, a\n     domain-specific calculus for semantic computation.\n         The document proceeds in four layers: a common-language conceptual overview,\n     a first-order logical reconstruction, a Lean specification intended for mechanized ver-\n     ification, and a SpherePOP implementation sketch. Each layer expresses the same\n     underlying ideas but with progressively stricter constraints and clearer commitments.\n\n\n1    Introduction: What We Are Trying to Achieve\nThe work described here aims to build a rigorous and fully formal model of a central idea:\nthat cortical computation can be described as a combination of local nonlinear transforma-\ntions (amplistwistors) and global geometric or spectral constraints (eigenmodes, resonances,\nand field interactions).\n    While previous essays have developed the mathematics of amplitwistors, semigroup meth-\nods, and eigenmode structures, we now seek to build an integrated formal program. The goal\nis to translate intuitive neurocomputational ideas into:\n\n (a) a clear conceptual narrative understandable without mathematical training,\n\n (b) a first-order logical theory describing the essential commitments,\n\n (c) a Lean formalization supporting mechanized reasoning,\n\n (d) a SpherePOP model expressing these concepts in executable semantics.\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    2025-12-05T01:44:32Z\nModDate:         2025-12-05T01:44:32Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       105172 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        pdfTeX-1.40.16\nCreationDate:    D:20251205014432Z\nModDate:         D:20251205014432Z\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           8\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       105172 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

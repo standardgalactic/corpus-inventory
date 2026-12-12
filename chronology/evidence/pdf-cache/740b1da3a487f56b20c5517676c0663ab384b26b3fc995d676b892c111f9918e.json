@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "740b1da3a487f56b20c5517676c0663ab384b26b3fc995d676b892c111f9918e",
+  "size_bytes": 82822,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": "Flyxion",
+  "subject": null,
+  "creator": "LaTeX with hyperref",
+  "producer": "xdvipdfmx (20220710)",
+  "creation_date": "2025-08-02T14:49:35Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20250802144935-00'00'",
+  "raw_modification_date": null,
+  "pages": "9",
+  "first_page_text": "      RSVP Theory as a Meta-Framework: Deriving\n       UFTC-SF and SIT via Category-Theoretic\n               Equivalence Mappings\n                                          Flyxion\n                                      August 2025\n\n\n                                         Abstract\n          This paper establishes the Relativistic Scalar-Vector Plenum (RSVP) theory\n      as a meta-framework unifying Judge Logan's Uni\ufb01ed Field Theory of Coherence\n      \u2013 Super-Field Formulation (UFTC-SF) and Micah Blumberg's Super Information\n      Theory (SIT) as constrained subtheories. RSVP serves as a semantic physics sub-\n      strate, embedding coherence-based theories such as Friston's Free Energy Principle\n      (FEP), Tononi's Integrated Information Theory (IIT), and Relevance Activation\n      Theory (RAT) within the Hybrid Dynamic Reasoning Architecture (HYDRA).\n      Through rigorous derivations, UFTC-SF and SIT emerge from RSVP's coupled\n      \ufb01eld equations under scalar and phase constraints. The Equivalence Mapping\n      Schema (EMS), formalized as a functorial Yarncrawler, translates semantic struc-\n      tures across topoi, preserving coherence. Persona vectors are modeled as pertur-\n      bations in RSVP's coherence manifold, bridging to AI alignment within HYDRA.\n      Appendices provide comprehensive derivations, and geometric diagrams, aligned\n      with HYDRA's simulated components, enhance clarity.\n\n\n1    Introduction\nThe Relativistic Scalar-Vector Plenum (RSVP) theory provides a uni\ufb01ed mathematical\nframework for modeling dynamic systems across physical, cognitive, and informational\ndomains (1). By integrating coupled scalar, vector, and entropy \ufb01elds, RSVP serves as\na semantic physics substrate, a shared structure over which diverse theories can be em-\nbedded and translated. This work positions RSVP as a meta-framework, deriving Judge\nLogan's Uni\ufb01ed Field Theory of Coherence \u2013 Super-Field Formulation (UFTC-SF) (3)\nand Micah Blumberg's Super Information Theory (SIT) (4) as constrained subtheories.\nAdditionally, RSVP embeds Friston's Free Energy Principle (FEP) (11), Tononi's Inte-\ngrated Information Theory (IIT) (12), and Relevance Activation Theory (RAT) within\nHYDRA's dynamic reasoning framework.\n    Unlike traditional uni\ufb01ed \ufb01eld theories, RSVP treats coherence as a universal prop-\nerty, quanti\ufb01able through \ufb01eld interactions. In cognitive science, coherence re\ufb02ects belief\nconsistency; in physics, it aligns with energy minimization; in HYDRA, it underpins dy-\nnamic reasoning processes. The Equivalence Mapping Schema (EMS), formalized as a\nfunctorial Yarncrawler (2; 7), ensures coherence-preserving translations across these do-\nmains. Persona vectors (6) modulate RSVP's coherence manifold, enabling AI alignment\n\n                                              1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    2025-08-02T14:49:35Z\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       82822 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Author:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        xdvipdfmx (20220710)\nCreationDate:    D:20250802144935-00'00'\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           9\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       82822 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

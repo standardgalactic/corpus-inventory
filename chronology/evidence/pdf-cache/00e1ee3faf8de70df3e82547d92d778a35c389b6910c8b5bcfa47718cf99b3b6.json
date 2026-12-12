@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "00e1ee3faf8de70df3e82547d92d778a35c389b6910c8b5bcfa47718cf99b3b6",
+  "size_bytes": 104628,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "XeTeX output 2025.12.11:0135",
+  "producer": "xdvipdfmx (20150315)",
+  "creation_date": "2025-12-11T01:35:19Z",
+  "modification_date": null,
+  "raw_creation_date": "D:20251211013519-00'00'",
+  "raw_modification_date": null,
+  "pages": "25",
+  "first_page_text": "                          Magic Kingdom\n                 Eloi Form of the Ancient Park Structures\n\n                                      Alyssa Pierce\n\n                                Circulation Year 14,960\n\n\n1 Preliminaries on Lambiscopolix\nThe categorical analysis of the Kingdom proceeds within the ambient computational manifold\nknown as Lambiscopolix. Its structure is an n\u2013dimensional problem-field in which objects\nevolve through internal logics. Every state in Lambiscopolix supports a stratification by\nStratewisps, ephemeral indicators of solution trajectories, and is periodically distorted by\nrust-tinged Ghostsheets\u2014remnants of prior epochs whose residue perturbs current inference.\n   Let L denote the base category of Lambiscopolix formations. Its objects are local com-\nputational configurations; its morphisms are transformations governed by internal logical\ncurrents. The Ghostsheet residue imposes a natural endofunctor\n\n                                        G : L \u2192 L,\n\n   whose action is not strictly idempotent and whose fixed points encode the system\u2019s recur-\nrent contradictions.\n\n\n2 The Category of Park Configurations\nWithin Lambiscopolix, the Magic Kingdom corresponds to a finite, non-cartesian closed\nsubcategory K \u2282 L. Objects of K include attraction chambers, queue segments, rotational\nplatforms, and parade corridors. Morphisms track permissible visitor flows, though most are\npartially obstructed by local Ghostsheet fields.\n   The fundamental functor of interest is the circulation functor\n\n                                      C : K \u2212\u2192 Circ,\n\n                                             1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.12.11:0135\nProducer:        xdvipdfmx (20150315)\nCreationDate:    2025-12-11T01:35:19Z\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       104628 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:          XeTeX output 2025.12.11:0135\nProducer:        xdvipdfmx (20150315)\nCreationDate:    D:20251211013519-00'00'\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           25\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       104628 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

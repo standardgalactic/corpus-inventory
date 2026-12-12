@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "0578689d300bfdadf57561b0e6e99a25b7ef379110f8f352ea417e1e85cced36",
+  "size_bytes": 99521,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-24T22:20:19-03",
+  "modification_date": "2026-09-24T22:20:19-03",
+  "raw_creation_date": "D:20260924222019-03'00'",
+  "raw_modification_date": "D:20260924222019-03'00'",
+  "pages": "7",
+  "first_page_text": "                                       The Easy Phase\n            Instance Hardness, Released Data, and a Photonic Ising Machine\n\n                                             Flyxion\n                                      Independent Researcher\n\n                                           September 2026\n\n\n                                                Abstract\n         A photonic Ising machine reported in Nature partitions sets of up to 256 integers with a\n     100% success rate, fits an exponential curve to its time-to-solution, and contrasts both with\n     a quantum annealer that fails beyond 32 variables. The paper releases its experiment code\n     and figure data, which makes the claim checkable. Counting exactly, the released 256-integer\n     instance has about 1.2 \u00d7 1075 ground-state spin configurations, roughly 1% of all 2256 ; the 64-\n     and 128-integer instances are at 2.1% and 1.3%. The instances lie deep in the easy phase of\n     number partitioning, where perfect partitions are abundant and a uniformly random guess\n     succeeds about once in a hundred tries. The annealer comparison used instances selected\n     to have a unique solution, a class that does not occur at these sizes under the integer range\n     the paper states for its own instances. The fitted time-to-solution curve predicts negative\n     times for problems smaller than about 24 integers, including one the paper reports. None\n     of this bears on the device, whose modulators, digital signal processing, and noise injection\n     are measured carefully. It bears on what a benchmark instance certifies. The essay places\n     the result beside three other documents: a 1997 paper that locates its own advantage with\n     unusual candor, a 2026 perspective in which the machine\u2019s projected figures reappear as its\n     measured ones, and a correction that repaired the paper\u2019s drawings of amino acids. It ends\n     on the release itself, which is what made every check here possible.\n\n\n1   A Benchmark Previously Unaddressed\nThe cascaded-modulator Ising machine of Al-Kayed and colleagues encodes spins as symbols\non a thin-film lithium niobate modulator at 106 gigabaud, multiplies them optically against a\nflattened coupling matrix on a second modulator, and closes the loop through analogue-to-digital\nconversion, signal processing, and digital-to-analogue conversion [1]. Among its demonstrations,\nthe paper presents number partitioning and lattice protein folding as benchmarks that photonic\nsystems had not previously addressed. For number partitioning, it reports ground-state solutions\nfor sets of 16 to 256 integers, a 100% success rate up to 256 in experiment, an exponential fit to\ntime-to-solution, and a comparison with a D-Wave annealer whose success probability falls to\n0.03% at 32 variables and to zero beyond [1].\n    The claims are specific, and the paper supports them with a public repository containing its\nMATLAB experiment scripts and the data behind every main and supplementary figure, alongside\na separate simulator [3]. That is the release practice the essay Replottable, Not Rerunnable\nargued for [8]. It also means the instances themselves can be examined. The question this essay\nasks is the one that a benchmark instance should answer before a solver\u2019s performance on it\nmeans anything: how hard is it?\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-24T22:20:19-03\nModDate:         2026-09-24T22:20:19-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       99521 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260924222019-03'00'\nModDate:         D:20260924222019-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       99521 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

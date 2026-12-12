@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "161f23c9990479d8f2cbf9eadc9588641bcff0f18afb4f743bc13f54275ea5ca",
+  "size_bytes": 441307,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-21T19:56:10-03",
+  "modification_date": "2026-09-21T19:56:10-03",
+  "raw_creation_date": "D:20260921195610-03'00'",
+  "raw_modification_date": "D:20260921195610-03'00'",
+  "pages": "21",
+  "first_page_text": "                     Following the Evaluator:\n          An ASCII Language for Bounded State Transition\n                                            Flyxion\n                                     Independent Researcher\n\n                                          September 2026\n\n\n                                               Abstract\n         Programming languages usually treat punctuation as a device for disambiguating parse\n     trees. This essay develops the opposite discipline for a small symbolic language: every prim-\n     itive symbol must correspond to a distinct restriction on the transitions the evaluator may\n     perform. The starting point is the circles-of-evaluation notation used to teach nested ex-\n     pressions in Lisp-family languages. Extending the circle to a bounded region within which\n     a proposed state transition is evaluated yields an ASCII language whose layout mirrors its\n     execution structure. The essay separates concrete syntax, abstract syntax, and operational\n     semantics, and proves a chain of properties for a deliberately small core calculus: unique\n     parsing with canonical round trip, determinism, traversal decomposition, boundary locality\n     with staged effects, legality of ledger histories with prefix extension, preservation of state\n     under refusal and fault, verified commit, a two-directional correspondence between com-\n     mits and valid witness records, threaded compositionality, and monotone narrowing under\n     restrictive enclosing boundaries. These are combined in a single soundness theorem for\n     bounded transitions. Beneath the proof chain lies a second chain of non-collapse principles,\n     each instantiated in the calculus: representation is not referent, proposal is not realization,\n     evaluation is not exposure, admission is not verification, event is not witness, refusal is not\n     absence, persistence is not truth. Novelty is claimed only for the conjunction of individually\n     familiar components.\n\n\n1    Introduction: From Notation to Motion\nIn most languages a parenthesis is a grouping symbol. It resolves ambiguity in a string of\ntokens and then disappears into the syntax tree. In Lisp-family languages the parenthesis is\nthe visible edge of a region of computation, and the nesting of parentheses is the nesting of\nevaluation. Teaching notations that draw expressions as nested circles make this explicit: to\nevaluate the outer circle, the evaluator first enters each inner circle, reduces it to a value, and\nhands that value outward.\n   That observation raises a design question narrower than the usual concerns of syntax design.\n\n     What would a programming language look like if its symbolic vocabulary were\n     chosen according to restrictions on evaluator transitions rather than conventional\n     syntactic categories?\n\n    The answer developed here is a small language over printable ASCII. Its governing con-\nstraint is exclusionary: a symbol enters the language only if it corresponds to a restriction or\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-21T19:56:10-03\nModDate:         2026-09-21T19:56:10-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       441307 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260921195610-03'00'\nModDate:         D:20260921195610-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       441307 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

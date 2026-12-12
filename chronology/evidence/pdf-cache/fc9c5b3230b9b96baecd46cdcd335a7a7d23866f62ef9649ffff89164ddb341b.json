@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "fc9c5b3230b9b96baecd46cdcd335a7a7d23866f62ef9649ffff89164ddb341b",
+  "size_bytes": 165638,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "",
+  "author": "",
+  "subject": "",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-18T08:40:38-03",
+  "modification_date": "2026-09-18T08:40:38-03",
+  "raw_creation_date": "D:20260918084038-03'00'",
+  "raw_modification_date": "D:20260918084038-03'00'",
+  "pages": "7",
+  "first_page_text": "     Merchants of Lack: Advertising and the Construction of the\n                         Reference State\n                                                Flyxion\n\n                                       Independent Researcher\n\n                                           September 2026\n\n                                                Abstract\n         A diamond engagement ring, once diamonds become the socially recognized proof of an\n     adequate courtship, really does deliver that proof; the capability is not hallucinated. What this\n     paper argues is not that perceived capability exceeds actual capability, but that an interested\n     seller can participate in constructing the reference system, the convention of what counts as\n     adequate, against which capability is subsequently evaluated, and can capture the purchases\n     required to meet the standard it helped move. This paper separates functional capability, CF (x),\n     from social or positional capability under a convention, CS (x | R), and defines manufactured\n     want as a documented, seller-driven shift in the reference state R0 \u2192 Rg that raises the felt\n     inadequacy of an unchanged possession without any corresponding decline in its functional\n     capability. Two historical cases are examined for their unusually direct documentary record: the\n     De Beers-N.W. Ayer diamond engagement ring campaign of 1938 to 1947, and General Motors\u2019\n     annual model-year styling change. Neither case requires treating the resulting satisfaction as\n     illusory; the claim is narrower and, this paper argues, stronger: the actor who moved the\n     standard of adequacy was also positioned to capture the purchases required to meet it.\n\n\n1   Introduction\nOnce a convention exists in which a diamond ring signals an adequate engagement, the ring\u2019s ability\nto signal that is a real capability, not a mistaken estimate of one. The interesting question this\npaper pursues is therefore not whether consumers overestimate what a purchase does for them; it\nis who moved the standard the purchase is measured against, and whether that mover was also the\nparty who profits from the purchases the new standard requires.\nSection 2 separates functional capability from capability conferred by a social convention, and\ndefines a reference-dependent purchase decision in those terms. Section 3 develops the formal\nconsequences: how a felt lack grows when the reference point moves rather than when the possessed\nobject changes, how commercial investment, peer transmission, and institutional reinforcement\njointly sustain or shift the reference state, how a shifted reference state raises replacement hazard\nand connects directly to the throughput the companion paper The Economy of Replaced Things\ndescribes, and why a firm can rationally invest in moving the reference point even where doing so\ncreates more system burden than a capability-based accounting would accept. Sections 4 and 5\napply the apparatus to two documented cases. Section 6 states this paper\u2019s evidentiary limits.\n\n\n\n\n                                                    1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-18T08:40:38-03\nModDate:         2026-09-18T08:40:38-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       165638 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260918084038-03'00'\nModDate:         D:20260918084038-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       165638 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

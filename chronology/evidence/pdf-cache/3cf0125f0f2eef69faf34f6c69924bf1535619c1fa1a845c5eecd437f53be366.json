@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "3cf0125f0f2eef69faf34f6c69924bf1535619c1fa1a845c5eecd437f53be366",
+  "size_bytes": 164696,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": null,
+  "author": null,
+  "subject": null,
+  "creator": "TeX",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-10-16T18:30:36-03",
+  "modification_date": "2026-10-16T18:30:36-03",
+  "raw_creation_date": "D:20261016183036-03'00'",
+  "raw_modification_date": "D:20261016183036-03'00'",
+  "pages": "16",
+  "first_page_text": "                      Nineteen Million Possible Essays:\n    Recombining a Corpus, and What a Count of Combinations Does and Does Not\n                                     Count\n\n                                            Flyxion\n                                     Independent Researcher\n\n                                            October 2026\n\n\n                                               Abstract\n      A corpus of several hundred essays contains a very large number of unordered pairs and\n      triples, and a small program can draw from them at random, attach one of several relations\n      between the drawn works, and assemble the source excerpts needed to prepare an outline\n      for a new essay that requires every drawn work. For the snapshot examined here, and un-\n      der a provisional rule for deciding what counts as one work, the arithmetic gives 118,828\n      pairs and 19,250,136 triples. This essay describes the generator, works through one drawn\n      pairing, and argues that the large number measures the corpus\u2019s capacity for juxtaposi-\n      tion and not its capacity to yield essays. Three distinctions carry the argument: between\n      a combination, a brief and an essay; between a bridge that the sources support and one\n      that a fluent model supplies; and between enumerating combinations and sampling them.\n      The essay proposes a stable address for each combination, a pre-specified study of how\n      often a drawn combination supports a genuine argument, and a rule that excludes gener-\n      ated briefs from the pool from which sources are drawn, admitting a developed essay only\n      through explicit review and accession. It makes no claim about the rate at which combina-\n      tions succeed, and it treats that rate as the quantity the whole procedure exists to measure.\n      Two appendices give a complete specification of the generator and the program\u2019s source.\n\n\n1    Counting the Unwritten\nA collection of n works contains n2 = n(n \u2212 1)/2 unordered pairs and n3 = n(n \u2212 1)(n \u2212 2)/6\n                                    \u0001                                      \u0001\n\nunordered triples. The corpus snapshot examined here, after works sharing a normalized title\nor an identical body are grouped, yields 488 eligible groups. That gives 118,828 pairs and\n19,250,136 triples, or 19,368,964 unordered combinations of two or three works. The figure of\nnineteen or twenty million follows from the triples, since the pairs are less than one percent\nof the total, and it follows from nothing else about the corpus except its size.\n   The growth rate is worth stating, because it shapes how the count should be read. The\nnumber of triples grows with the cube of the corpus. Adding a single work to a corpus of\n488 adds as many new triples as the corpus previously contained pairs, which is 118,828, and\na corpus of 500 groups would contain 20,708,500 triples, about 1.46 million more than the\n\n                                                   1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-10-16T18:30:36-03\nModDate:         2026-10-16T18:30:36-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       164696 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Creator:         TeX\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20261016183036-03'00'\nModDate:         D:20261016183036-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       164696 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}

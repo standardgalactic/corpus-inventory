@@ -1,0 +1,31 @@
+{
+  "version": "pdf-evidence-v1",
+  "pdf_sha256": "4a46306d42081a63ec01863c54642a74fc64a5a2b9e2851c068a631848fe6b83",
+  "size_bytes": 1575143,
+  "metadata_status": "ok",
+  "first_page_status": "ok",
+  "title": "Making Thought Visible: Goodnow, Fan, and the Two Directions of a Drawing",
+  "author": "Flyxion",
+  "subject": "Children's drawing, visual abstraction, and the process theory of inscription",
+  "creator": "LaTeX with hyperref",
+  "producer": "LuaTeX-1.17.0",
+  "creation_date": "2026-09-28T17:43:53-03",
+  "modification_date": "2026-09-28T17:43:53-03",
+  "raw_creation_date": "D:20260928174353-03'00'",
+  "raw_modification_date": "D:20260928174353-03'00'",
+  "pages": "27",
+  "first_page_text": "                        Making Thought Visible\n              Goodnow, Fan, and the Two Directions of a Drawing\n\n                                           Flyxion\n                                   Independent Researcher\n\n                                   September 28, 2026\n\n\n                                           Abstract\nJacqueline Goodnow and Judith Fan are separated by nearly fifty years, yet both treat chil-\ndren\u2019s drawings as organized cognitive achievements rather than defective pictures awaiting\nadult realism. Both also assign drawing a reciprocal epistemic function. For Fan, a drawing\nmakes otherwise inaccessible structure (a category, a mechanism, a data relation) visible\nto a viewer. For Goodnow, the order and arrangement of a child\u2019s marks make otherwise\ninaccessible cognitive organization visible to the researcher. A drawing therefore faces in\ntwo directions: outward toward what it represents, and backward toward the activity that\nproduced it. This essay argues that the two programs offer complementary decompositions\nof the same act. Goodnow decomposes a drawing into recurring graphic units and the order\nin which they are produced; Fan decomposes it into semantic parts and the distinctions\nthey allow a viewer to recover. The difference is not between qualitative and quantitative\nresearch, nor between an obsolete and a modern psychology, but between a theory of how\na drawing can be continued and a theory of what it can communicate. Three problems\norganize the comparison: decomposition (what counts as a unit), continuation (what may\nfollow the marks already made), and address (which distinctions another mind must be\nable to recover). A formal treatment of continuation shows that, when marks accumulate\nwithout erasure, the images reachable by a drawer depend on order as well as on value,\nand that measures defined on finished images cannot establish that two drawers, human or\nartificial, share an abstraction policy. Children\u2019s drawings are organized twice: prospectively,\nby rules governing which marks can follow those already made, and retrospectively, by the\ndistinctions a viewer can recover from the completed image. Neither organization alone\nyields a theory of graphic development.\n\n\n\n\n                                               1\n\f",
+  "metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Making Thought Visible: Goodnow, Fan, and the Two Directions of a Drawing\nSubject:         Children's drawing, visual abstraction, and the process theory of inscription\nKeywords:        children's drawing, Goodnow, Fan, visual abstraction, admissibility, sequence, cognitive tools\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    2026-09-28T17:43:53-03\nModDate:         2026-09-28T17:43:53-03\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1575143 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "raw_metadata_command": {
+    "status": "ok",
+    "returncode": 0,
+    "stdout": "Title:           Making Thought Visible: Goodnow, Fan, and the Two Directions of a Drawing\nSubject:         Children's drawing, visual abstraction, and the process theory of inscription\nKeywords:        children's drawing, Goodnow, Fan, visual abstraction, admissibility, sequence, cognitive tools\nAuthor:          Flyxion\nCreator:         LaTeX with hyperref\nProducer:        LuaTeX-1.17.0\nCreationDate:    D:20260928174353-03'00'\nModDate:         D:20260928174353-03'00'\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           27\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1575143 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  },
+  "first_page_errors": ""
+}
