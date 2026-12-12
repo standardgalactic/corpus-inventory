@@ -2,7 +2,7 @@
 
 Provisional authorial catalogue, December 2026.
 
-Dates represent recovered documentary evidence, not necessarily dates of original composition.
+Dates represent recovered documentary evidence, not necessarily original composition dates.
 
 
 ## 2023
@@ -34,6 +34,7 @@ Dates represent recovered documentary evidence, not necessarily dates of origina
 - **2025-06-28** — Semantic Recursion as Entropic Smoothing: A Field-Theoretic Model of Intelligence in RSVP
 - **2025-07-02** — Amplitwist Cascades: Recursive Epistemic Geometry in Cultural-Semantic Evolution
 - **2025-07-03** — Cognitive Fiber Dynamics: Entropic Descent and Modal Reflex in RSVP Field Space
+- **2025-07-04** — Amplitwist Cascades - FAQ
 - **2025-07-04** — Media Quines and the RSVP Manifold: Modality Reconstruction via Semantic Field Coherence
 - **2025-07-04** — Research Portfolio
 - **2025-07-04** — The Codex of Infinite Optimism: A Biocentric Framework for Post-Extractive Urban Metabolism
@@ -210,6 +211,7 @@ Dates represent recovered documentary evidence, not necessarily dates of origina
 - **2025-10-30** — [Title unresolved]
 - **2025-10-30** — [Title unresolved]
 - **2025-10-30** — [Title unresolved]
+- **2025-10-30** — principia_ratio
 - **2025-10-30** — principia_ratio_entropica
 - **2025-10-30** — principia_ratio_entropica_vol2
 - **2025-10-30** — principia_ratio_entropica_vol3
@@ -406,9 +408,9 @@ Dates represent recovered documentary evidence, not necessarily dates of origina
 - **2026** — Abundance Without Distribution Labor, Substitution, and the Field-Theoretic Limit of Capitalist Stability
 - **2026** — Contradiction and Continuation: A Constraint-Theoretic Derivation of Non-Classical Logic
 - **2026** — From NAND to Xanadu: Logic at the Corners of a Continuous Relational Space
+- **2026-01-01** — Negative One Indexing: On Intentional Regression, Cognitive Safety, and the Ethics of Deletion
 - **2026** — Spherepop Experiment Spec: Multi-Timescale Continuation
 - **2026** — Temporal Diversification Weekly Playbook
-- **2026-01-01** — Negative One Indexing: On Intentional Regression, Cognitive Safety, and the Ethics of Deletion
 - **2026-01-01** — The Geometry of Outrage: A Field-Theoretic Analysis of the Attention Economy
 - **2026-01-01** — The Relativistic Scalar–Vector Plenum Constraint, History, and Entropy in a Non-Expanding Universe
 - **2026-01-04** — Constraint Before Optimization: Toward a Thermodynamics of Trust and Meaning
@@ -714,6 +716,8 @@ Dates represent recovered documentary evidence, not necessarily dates of origina
 - **2026-06-10** — Waves of Collapse Compression as the Geometry of Reachable Description A Monograph on Hierarchical Templates, Continual Rematching, and the Convergence of Archives into World Models
 - **2026-06-11** — A PARABLE OF IDENTITY, PURSUIT, AND THE GEOMETRY OF ESCAPE
 - **2026-06-12** — Activation Manifolds as Admissibility Fields: Reachability Geometry in Large Language Models
+- **2026-06-12** — Against Latent Fundamentalism: Prediction, Compression, and the Limits of Representation-Centric AI
+- **2026-06-12** — Against Latent Fundamentalism: The Projection Problem and the Limits of Representation-Centric AI
 - **2026-06-12** — Beyond Prediction Reachability, Admissibility, and the Geometry of Future Preservation
 - **2026-06-12** — Distinction Before Objects Projection, Reachability, and the Hidden Geometry of Reality
 - **2026-06-12** — Distinguishability Geometry: Projection, Embedding, Revision, and Transport
@@ -786,8 +790,8 @@ Dates represent recovered documentary evidence, not necessarily dates of origina
 - **2026-06-29** — Collected Works
 - **2026-06-29** — Procedural Generation of Attention: Gaze Trajectories and the Grammar of Cinematic Space
 - **2026-06-29** — States Without Histories: Latent Reasoning as Admissibility-Field Traversal
-- **2026-07** — Consistency Constraints and the Geometry of Learned Representations
 - **2026-07-01** — Autobiographical Erasure in Scientific Writing Interpretive Drift, Compression, and the Search for Invariants
+- **2026-07** — Consistency Constraints and the Geometry of Learned Representations
 - **2026-07-01** — Containers Before Contents Boundary Dynamics, Selective Permeability, and the Mathematics of Inside
 - **2026-07-01** — Copies Before Originals Convergence, Admissibility, and the Explanatory Status of the First Instance
 - **2026-07-01** — Intelligence as Perspectival Convergence
@@ -1362,11 +1366,11 @@ Dates represent recovered documentary evidence, not necessarily dates of origina
 - **2026-11** — A Cinema of Individual Editions Chapter Three: Histories, Folds, and What a Scene Commits To Working Draft
 - **2026-11** — A Cinema of Individual Editions Chapter Twelve: Ledgers, Archives, and the Release Slider Working Draft
 - **2026-11** — A Cinema of Individual Editions Chapter Two: Perceptual Equivalence and the Measurement of Difference Working Draft
-- **2026-11** — Hypernormal Cinema Individual Editions and the Limits of Correction Outline of the Monograph
-- **2026-11** — Specification Is Not Realisation An Inventory of the Arguments in a Proposed Solution to Normative Superalignment
 - **2026-11-01** — Computation Without Extraction A Treatise on Distributed Intelligence, Thermodynamic Work, and the Long-Term Economics of Existing Infrastructure
+- **2026-11** — Hypernormal Cinema Individual Editions and the Limits of Correction Outline of the Monograph
 - **2026-11-01** — Reasonless Computation Manifold-Aligned Generative Inference, Computational Faithfulness, and the Limits of Statistical Authority
 - **2026-11-01** — Reasons Are Not Permissions: Admissibility, Statistical Authority, and the Agentic Execution Boundary
+- **2026-11** — Specification Is Not Realisation An Inventory of the Arguments in a Proposed Solution to Normative Superalignment
 - **2026-11-01** — What Memory Cannot Supply: Budgeted Repair and Convention Inheritance in Small Systems
 - **2026-11-02** — Altered Records and Available Actions: Counterfactual Search in Knowledge Tracing and the Limits of Educational Recourse
 - **2026-11-02** — Consciousness as Constrained Continuation Worldhood, Admissibility, and the Limits of a Structural Account
@@ -1483,11 +1487,4 @@ Dates represent recovered documentary evidence, not necessarily dates of origina
 - **2026-12-11** — accounting-traps-summary
 - **2026-12-11** — Authored Titles
 - **2026-12-11** — The Compositional Keyboard Modal Editing and Programmable Environments
-- **2026-12-12** — Against Latent Fundamentalism: Prediction, Compression, and the Limits of Representation-Centric AI
-- **2026-12-12** — Against Latent Fundamentalism: The Projection Problem and the Limits of Representation-Centric AI
 - **2026-12-12** — The Filesystem as Lexicon Names, Streams and the Command-Line Environment
-
-## Undated
-
-- **Undated** — Amplitwist Cascades - FAQ
-- **Undated** — principia_ratio

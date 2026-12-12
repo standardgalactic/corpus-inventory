@@ -1,0 +1,41 @@
+{
+  "version": "augmented-chronology-v6",
+  "corrections_applied": [
+    {
+      "title": "Against Latent Fundamentalism: Prediction, Compression, and the Limits of Representation-Centric AI",
+      "previous_date": "2026-12-12",
+      "corrected_date": "2026-06-12",
+      "basis": "original_pdf_creation_metadata"
+    },
+    {
+      "title": "Against Latent Fundamentalism: The Projection Problem and the Limits of Representation-Centric AI",
+      "previous_date": "2026-12-12",
+      "corrected_date": "2026-06-12",
+      "basis": "retrospective_authorial_dating"
+    },
+    {
+      "title": "Amplitwist Cascades - FAQ",
+      "previous_date": null,
+      "corrected_date": "2025-07-04",
+      "basis": "remote_git_path_history"
+    },
+    {
+      "title": "principia_ratio",
+      "previous_date": null,
+      "corrected_date": "2025-10-30",
+      "basis": "remote_git_path_history"
+    }
+  ],
+  "bibliographic_entries": 1472,
+  "dated_entries": 1472,
+  "undated_entries": 0,
+  "annual_distribution": {
+    "2023": 7,
+    "2024": 1,
+    "2025": 381,
+    "2026": 1083
+  },
+  "input_sha256": "e38ec92a12f67d1433cab8723ab367baaadbb89c48c430d6eff927e9bdf78e24",
+  "correction_ledger_sha256": "a676b003bbf498295067ec14610741786b49711bb1a79c12602f6c9de797452d",
+  "output_sha256": "0661228dfceb1ffdebbb5f6c598d23422b5e194df227aa8c1360ea666fe75842"
+}

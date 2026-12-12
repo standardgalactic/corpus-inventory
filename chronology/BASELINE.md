@@ -12,7 +12,7 @@ or publication status.
 
 The current derived chronology is:
 
-    chronology/derived/augmented-chronology-v5.jsonl
+    chronology/derived/augmented-chronology-v6.jsonl
 
 The stable human-readable exports are:
 
