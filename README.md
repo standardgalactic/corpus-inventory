@@ -52,3 +52,37 @@ from the subsequently repurposed userland repository.
 
 Publication artifact identity is established through
 historical Git blobs and SHA-256 content hashes.
+
+## Historical Identity and Lexical Concordance
+
+Exact artifact identity, textual similarity, titular correspondence,
+intellectual identity, and historical continuity are distinct relations.
+
+The corpus-engine reconciliation experiment identified three instructive
+cases:
+
+| Case | Word-fivegram Jaccard | Interpretation |
+|---|---:|---|
+| Automap specification | 0.00% | Developmental continuity |
+| Eloi treatises | 2.32% | Probable independent compositions |
+| Watermarked authorship essay | 24.54% | Known representational transformation |
+
+In the watermark case, 98.2075% positional character identity was
+preserved despite substantial attenuation of lexical concordance.
+
+Consequently, neither identical titles nor low lexical overlap can
+independently establish whether two artifacts constitute the same work.
+
+Archival adjudication must distinguish manuscript revisions,
+translations, adaptations, supporting components, composite works,
+independent compositions, and deliberate representational transformations.
+
+Historical records and original artifacts remain preserved while
+proposed corrections are recorded in separate adjudication overlays.
+Candidate discovery does not itself authorize chronological admission,
+record separation, or source replacement.
+
+See [Corpus Engine](https://github.com/standardgalactic/corpus-engine)
+for the quantitative reconciliation experiments and
+[Syntropy](https://github.com/standardgalactic/syntropy)
+for the original watermark case.
