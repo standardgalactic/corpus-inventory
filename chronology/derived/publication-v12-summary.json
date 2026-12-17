@@ -1,0 +1,92 @@
+{
+  "version": "publication-v12",
+  "alphabetical_previous": 1086,
+  "alphabetical_current": 1095,
+  "chronological_previous": 1439,
+  "chronological_current": 1448,
+  "bibliography_previous": 1469,
+  "bibliography_current": 1478,
+  "new_titles": [
+    "The Preservation of Heterogeneity",
+    "Commercial Attenuation of Material Utility in Retail Markets",
+    "Conversion Pathways in Food Systems",
+    "Partial Evaluation Without Semantic Guarantees",
+    "Relationally Preservative Compression: Organizational Complementarity and the Limits of Similarity-Sensitive Diversity",
+    "The Counterfeiting of Participation",
+    "The Attrition of Human Capability",
+    "The Unfinished Commodity",
+    "Participatory Economies at Scale"
+  ],
+  "historical_entries_removed": 0,
+  "historical_entries_reordered": 0,
+  "author_note_modified": false,
+  "alphabetical_placements": [
+    {
+      "title": "The Attrition of Human Capability",
+      "letter": "A",
+      "previous_line": "\\entry{Attentional Cladistics Revisited: Evolutionary Thresholds in Multi-Agent Learning Environments}",
+      "following_line": "\\entry{Authoritative History and the Limits of Autoregressive Intelligence}"
+    },
+    {
+      "title": "Commercial Attenuation of Material Utility in Retail Markets",
+      "letter": "C",
+      "previous_line": "\\entry{The Combinatorial Impossibility of Universal Self-Promotion: Reciprocal Audiences, Finite Attention, and the Cost of Justification}",
+      "following_line": "\\entry{Commercial Light Cones and the Endogenous Geometry of Industrial Boundaries: The Grabby Corporation and the Limits of Industrial Forecasting}"
+    },
+    {
+      "title": "Conversion Pathways in Food Systems",
+      "letter": "C",
+      "previous_line": "\\entry{Contrast as Control: Proxy Teachers and Prioritized Semantic Attention}",
+      "following_line": "\\entry{The Coordinate-System Error: Misdiagnosis in the Theories of Attention, Efficiency, and Technological Progress}"
+    },
+    {
+      "title": "The Counterfeiting of Participation",
+      "letter": "C",
+      "previous_line": "\\entry{The Counterfeit Observation: Synthetic Evidence, Industrialized Spectacle, and the Destruction of Observational Trust}",
+      "following_line": "\\entry{Counting Edges and Counting Equations: What the Dimension-Matching Result Establishes, and What the Network Experiments Can and Cannot Confirm}"
+    },
+    {
+      "title": "Partial Evaluation Without Semantic Guarantees",
+      "letter": "P",
+      "previous_line": "\\entry{Parliament on a Plenum: Augmenting Paperbot Parliament with HYDRA Architecture}",
+      "following_line": "\\entry{Participation Without Guarantee: A Field-Theoretic Critique of Upwork as a Probabilistic Marketplace}"
+    },
+    {
+      "title": "Participatory Economies at Scale",
+      "letter": "P",
+      "previous_line": "\\entry{Participation Without Guarantee: A Field-Theoretic Critique of Upwork as a Probabilistic Marketplace}",
+      "following_line": "\\entry{The Patent Office Was Right the First Time: Joe Newman's Energy Machine}"
+    },
+    {
+      "title": "The Preservation of Heterogeneity",
+      "letter": "P",
+      "previous_line": "\\entry{The Preservation of Corrective Processes: Selection, Evidence, and the Transmission of Inquiry}",
+      "following_line": "\\entry{Preservation Without Collapse: Distinction Holonomy, Silence, and Reorientation in Biological and Artificial Memory}"
+    },
+    {
+      "title": "Relationally Preservative Compression: Organizational Complementarity and the Limits of Similarity-Sensitive Diversity",
+      "letter": "R",
+      "previous_line": "\\entry{Rehearsable Abstraction: Editable Expansion as a Regime of Implementation Visibility}",
+      "following_line": "\\entry{Relativistic Scalar Vector Plenum: Unified Encodings Across Physics, Cognition, and Semantic Systems}"
+    },
+    {
+      "title": "The Unfinished Commodity",
+      "letter": "U",
+      "previous_line": "\\entry{Unfinishable Games: Real-Time Structure as a Distinct Mechanism of Extraction}",
+      "following_line": "\\entry{Unfinishedness as Interface: Completion, Restraint, and Projection in Open Source Corpora}"
+    }
+  ],
+  "source_hashes": {
+    "/home/bonobo/standardgalactic/authored-titles.tex": "92cb778cf5594476fc50989df631e6ba9b742f0a13ccb4ff54598d212ec1593c",
+    "/home/bonobo/standardgalactic/authored-titles-chronological.tex": "4c7c3bbd1f160c8de857fa6aa5fc30bcc40804df148b0a6afc2c5d459565ddae",
+    "/home/bonobo/corpus-inventory/chronological-bibliography-corrected-v11.tsv": "923765f1abe5871a6f33872677ce995006824713bd7faef71d99d37d579a4f5f",
+    "/home/bonobo/corpus-inventory/chronological-bibliography-corrected-v11.md": "963b5611b402b6627e28e5c304222ea4d99057b730481cc5c0b4802e33c7fdfa"
+  },
+  "output_hashes": {
+    "/home/bonobo/corpus-inventory/authored-titles-v12.tex": "6e17ae8942ab602b42c7e8b5e2147769bbe312618ea25ad0b106998d27c83419",
+    "/home/bonobo/corpus-inventory/authored-titles-chronological-v12.tex": "a031e3f0427aebab457a3ec94dd779f0026b5f80bfe5c1f0a1c27f03c347c9aa",
+    "/home/bonobo/corpus-inventory/chronological-bibliography-corrected-v12.tsv": "f5bc47ad3e2787e3aa8efc0bb89414a34a19abbd4f3d8ab2873dd3b6fbb22080",
+    "/home/bonobo/corpus-inventory/chronological-bibliography-corrected-v12.md": "93efd861412ad7fd2262c20f85ec74b706b93130762ef5081c0c61217d1d9c1d"
+  },
+  "chronology_sha256": "fe26c341d993ca8cfa5b0a6f55cba7d67f8c4723c72325d4628c35a9bfaee85c"
+}

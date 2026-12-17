@@ -1483,3 +1483,12 @@ Dates represent recovered documentary evidence, not necessarily verified dates o
 - 2026-12-11: The Accounting Traps Secretly Driving Modern Waste: Five Insights from the Catalogue of Purple People Eaters
 - 2026-12-11: The Compositional Keyboard Modal Editing and Programmable Environments
 - 2026-12-12: The Filesystem as Lexicon Names, Streams and the Command-Line Environment
+- 2026-12-13: The Preservation of Heterogeneity
+- 2026-12-13: Commercial Attenuation of Material Utility in Retail Markets
+- 2026-12-13: Conversion Pathways in Food Systems
+- 2026-12-13: Partial Evaluation Without Semantic Guarantees
+- 2026-12-13: Relationally Preservative Compression: Organizational Complementarity and the Limits of Similarity-Sensitive Diversity
+- 2026-12-14: The Counterfeiting of Participation
+- 2026-12-14: The Attrition of Human Capability
+- 2026-12-15: The Unfinished Commodity
+- 2026-12-16: Participatory Economies at Scale
