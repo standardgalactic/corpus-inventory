@@ -1,0 +1,30 @@
+{
+  "version": "incremental-integration-v12",
+  "historical_authorial_records": 1631,
+  "successor_authorial_records": 1640,
+  "historical_artifacts": 3219,
+  "successor_artifacts": 3237,
+  "historical_chronology_records": 1473,
+  "successor_chronology_records": 1482,
+  "new_manuscripts": 9,
+  "new_latex_artifacts": 9,
+  "new_pdf_artifacts": 9,
+  "historical_records_removed": 0,
+  "historical_records_modified": 0,
+  "historical_indices_preserved": 1472,
+  "historical_indices_shifted": 1,
+  "historical_hashes": {
+    "/home/bonobo/corpus-inventory/chronology/artifacts/authorial-document-registry-v5.jsonl": "cebef0698d837142460863f7955c36811bd489f36612ffed070e309a2d92a9a0",
+    "/home/bonobo/corpus-inventory/chronology/derived/unified-chronology-v7.jsonl": "ea8c70f1c7168d4222743ba43e7f49385459f2a2bb44b941d036b80597a9f042",
+    "/home/bonobo/corpus-inventory/chronology/derived/augmented-chronology-v11.jsonl": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba"
+  },
+  "successor_hashes": {
+    "/home/bonobo/corpus-inventory/chronology/artifacts/authorial-document-registry-v6.jsonl": "cd86590f0faafa231f9e7b2d6ae5850e797e7308c6ee900a3c85c5c6ad03a0fe",
+    "/home/bonobo/corpus-inventory/chronology/derived/unified-chronology-v8.jsonl": "f23ec9c58a56dfa3f01b4b360658e37b6d1d39482a5cd5d1199379b68b99d8b6",
+    "/home/bonobo/corpus-inventory/chronology/derived/augmented-chronology-v12.jsonl": "fe26c341d993ca8cfa5b0a6f55cba7d67f8c4723c72325d4628c35a9bfaee85c",
+    "/home/bonobo/corpus-inventory/chronology/derived/chronology-index-crosswalk-v11-v12.jsonl": "dcf57c6b97b7bcc57fb4736a26497d6525cc7d97ac967984187b3806c6042bbf"
+  },
+  "representation_registry_sha256": "740f520959834f94eba9edd45e1c6c67f15b56cac7d674632bc84e575e78584b",
+  "bibliographic_identity_fully_verified": false,
+  "composition_dates_verified": false
+}
