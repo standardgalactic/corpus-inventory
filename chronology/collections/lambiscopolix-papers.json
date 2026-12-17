@@ -8,7 +8,7 @@
   "publication_commit_prefix": "f3111fb",
   "publication_commit_message": "Lambiscopolix Papers",
   "collection_type": "composite_literary_work",
-  "compilation_status": "not_yet_assembled",
+  "compilation_status": "abridged_harmonized_edition_identified",
   "intended_compilation": true,
   "fictional_attributions_permitted": true,
   "fictional_dates_permitted": true,
@@ -268,5 +268,53 @@
       "historical_blob_verified": true,
       "status": "present"
     }
-  ]
+  ],
+  "compiled_volume_identified": false,
+  "compiled_volume_search_completed": false,
+  "related_works": [
+    {
+      "work_id": "glass-meridian",
+      "title": "The Glass Meridian: A Symbolic Reading of Methodological Crisis",
+      "author": "Flyxion",
+      "repository": "standardgalactic/laboratory",
+      "path": "processing/glass-meridian.tex",
+      "earliest_located_commit": "bb4a7e3e674e6e959a6ca055106d8ec4ac562d5b",
+      "earliest_located_commit_date": "2026-08-21T23:02:09-03:00",
+      "citation_revision_commit": "f03c085aea5021913d32e682ccb8d9a499a3ccf2",
+      "relationship_type": "shared_literary_terminology",
+      "shared_term": "Lambiscopolix",
+      "relationship_verified": true,
+      "collection_membership_verified": false,
+      "compilation_evidence": false
+    }
+  ],
+  "comprehensive_compilation_verified": false,
+  "existing_edition": {
+    "path": "Corpus-Codex.pdf",
+    "title": "Codex of the Doctorow–Magic Kingdom Corpus",
+    "subtitle": "Harmonized Deep-Green Edition",
+    "edition_type": "abridged_fictional_critical_edition",
+    "actual_author": "Flyxion",
+    "fictional_attribution": "Curators of the Fifth Radiance Registry",
+    "fictional_date": "480,000 CE",
+    "pages": 17,
+    "extracted_words": 2281,
+    "contains_chronological_reconstruction": true,
+    "contains_genealogical_stemma": true,
+    "contains_mathematical_recensions": true,
+    "contains_fragmentary_material": true,
+    "contains_chronological_appendices": true,
+    "appendix_designations": [
+      "T",
+      "U"
+    ],
+    "comprehensive_component_coverage": false
+  },
+  "editorial_order_evidence": {
+    "codex_internal_order_verified": true,
+    "complete_collection_order_verified": false,
+    "diegetic_chronology_preserved": true,
+    "calendar_equivalence_verified": false,
+    "textual_variants_require_preservation": true
+  }
 }
