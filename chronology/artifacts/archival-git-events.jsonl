@@ -1,0 +1,2 @@
+{"repository":"flyxion-corpus","commit":"358e06338cdd32ecdac11c21281e59d2e0538f81","date":"2026-08-19","subject":"Deploying Page","affected_paths":2157,"event_type":"archival_ingestion","composition_date_eligible":false}
+{"repository":"flyxion-corpus","commit":"9454db996814aca1b7ed54ae72df6ca6aa3b67ed","date":"2026-12-09","subject":"Consolidate local and remote LaTeX research corpus","affected_paths":2913,"event_type":"archival_ingestion","composition_date_eligible":false}
