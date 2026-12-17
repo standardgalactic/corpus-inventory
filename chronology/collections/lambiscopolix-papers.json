@@ -1,0 +1,272 @@
+{
+  "schema_version": "authorial-collection-v1",
+  "collection_id": "lambiscopolix-papers",
+  "title": "Lambiscopolix Papers",
+  "actual_author": "Flyxion",
+  "authorship_status": "author_confirmed",
+  "repository": "standardgalactic/userland",
+  "publication_commit_prefix": "f3111fb",
+  "publication_commit_message": "Lambiscopolix Papers",
+  "collection_type": "composite_literary_work",
+  "compilation_status": "not_yet_assembled",
+  "intended_compilation": true,
+  "fictional_attributions_permitted": true,
+  "fictional_dates_permitted": true,
+  "fictional_dates_used_for_historical_chronology": false,
+  "component_preservation_required": true,
+  "component_abstract_eligibility": "individual_assessment",
+  "component_order_verified": false,
+  "author_confirmation_date": "2026-12-17",
+  "authorial_note": "The documents were grouped under a common publication commit and intended for eventual compilation into a long document. Some components may contain fictional author names, character attributions, or dates situated far in the future. Missing conventional titles or author declarations do not invalidate their authorship.",
+  "publication_commit": "f3111fb2308f87f2aab8dfa1cef866f4e2b065c8",
+  "publication_author_date": "2025-12-10T21:54:11-04:00",
+  "publication_committer_date": "2025-12-10T21:59:26-04:00",
+  "original_publication_commit_resolved": true,
+  "historical_repository_local_archive": "/home/bonobo/backup-userland",
+  "publication_manifest_basis": "original_local_git_commit",
+  "publication_files": [
+    {
+      "path": "Al-Majik-Kingdum.pdf",
+      "artifact_type": "pdf",
+      "git_blob_sha": "0d16c85d62493c425463b5fadf538972c53e1d22",
+      "sha256": "feafa97658a8bf3b3b6e8f41bf8e70431978b2c09cfb6e33f7e5ed8d45afadd8",
+      "size_bytes": 116732,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Al-Majik-Kingdum.tex",
+      "artifact_type": "tex",
+      "git_blob_sha": "b20eff9642a143e27d9e1de1bafcd5e4080688b2",
+      "sha256": "85308527199ff8b1b00c66abd8825cdfa7cee7e4f0305f2364cd6ee16dd88818",
+      "size_bytes": 44763,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Appendices - Morlock Sheaf Theory.pdf",
+      "artifact_type": "pdf",
+      "git_blob_sha": "e7384c0f657beee85adfd4081a65de79f39f28a7",
+      "sha256": "1fc2746e5f07dd45d6e24d693e0b9397c2394760771210adb0c80e76103540b9",
+      "size_bytes": 174240,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Comparative-commentary.pdf",
+      "artifact_type": "pdf",
+      "git_blob_sha": "28af3e3335bbbafc53aca837ec7485bdb0abd77f",
+      "sha256": "81cad7eb58f8aebe3867974e60b81dffb6c6d753039b4edd9850636d0fa7c438",
+      "size_bytes": 44441,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Corpus-Codex.pdf",
+      "artifact_type": "pdf",
+      "git_blob_sha": "3308966df30209599458b3c9878d0c20ab726d85",
+      "sha256": "b010c0e2290128f71bda81731c18bb6870725498fbea7f1099886a3bd5fb3cad",
+      "size_bytes": 77414,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Facsimile Plates.pdf",
+      "artifact_type": "pdf",
+      "git_blob_sha": "28e198416c26cc267e9b72a99478c4dd55702034",
+      "sha256": "6a5730decd16d41ccbdb5967363205c999f90bb5ee4a9b0efd916c5d36263ab0",
+      "size_bytes": 46250,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Fragment A.pdf",
+      "artifact_type": "pdf",
+      "git_blob_sha": "12409d7f3fd74e10a5c467eb633f74f8a74b0ad9",
+      "sha256": "4ec98b7dc54b125bca144d6dcb73fa8721cf8710383fe7892398bffa8c518b0f",
+      "size_bytes": 108831,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Fragment L.pdf",
+      "artifact_type": "pdf",
+      "git_blob_sha": "aba10462a0252c5191a7661ab8110b984fda9ea1",
+      "sha256": "a867982e22078fb58d3514f4dd80270ca9ff20c946465c2c68c62baaee1cfee8",
+      "size_bytes": 161500,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Fragment M.pdf",
+      "artifact_type": "pdf",
+      "git_blob_sha": "db2c3f887b0e1e0754ea99983341623fa4503104",
+      "sha256": "49791c76a1fc06db4790899875b1bad2678a55e2a7c3c2ee9fe1d2403dbb91d2",
+      "size_bytes": 170215,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Fragment N.pdf",
+      "artifact_type": "pdf",
+      "git_blob_sha": "39b8bc64b569e11d161a3e9e60b0dab5ccc7ac37",
+      "sha256": "b91416eb3134f8a70044f1fac344dba8e0d041719a3e675294020fc187ff64d2",
+      "size_bytes": 112420,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Fragment Q.pdf",
+      "artifact_type": "pdf",
+      "git_blob_sha": "9d7e1d16934112bd284a9aec7bb3936efded3cb7",
+      "sha256": "95f0a9fc6e586bb476e8436d019910eb98bc829f3704d9a67b56fe23786b5ce2",
+      "size_bytes": 21908,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Fragment Tree.pdf",
+      "artifact_type": "pdf",
+      "git_blob_sha": "05b7df31f5a01debc70316f1e65d945f66fed165",
+      "sha256": "e123dd186750a977135880db459a6f53de8ec23ad6760b2df7d51cf66c76b444",
+      "size_bytes": 18955,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Life of Doctorow.pdf",
+      "artifact_type": "pdf",
+      "git_blob_sha": "d930976a7844da8c908f1462e69d3e15252817fb",
+      "sha256": "bd4258ae3644b660e78aea3b3be2052cbfaf0435d08c5e260237ac9557b63d56",
+      "size_bytes": 105512,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Life of Doctorow.tex",
+      "artifact_type": "tex",
+      "git_blob_sha": "e3a747a2c4e727bc00302ec6e00ec794d6354d50",
+      "sha256": "2489bddcf3f37f62c2b6d03c5e946c72451e7c46e056f084d715392b66bd5826",
+      "size_bytes": 41680,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Magic Kingdom - Eloi Categorical Analysis.pdf",
+      "artifact_type": "pdf",
+      "git_blob_sha": "278d5de70d8aa2ef8db220b3066f6ba4661f55a7",
+      "sha256": "00e1ee3faf8de70df3e82547d92d778a35c389b6910c8b5bcfa47718cf99b3b6",
+      "size_bytes": 104628,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Magic Kingdom - Eloi Categorical Analysis.tex",
+      "artifact_type": "tex",
+      "git_blob_sha": "eaccc26a0eec63a41c4afc5045ba86a1d0cf66d9",
+      "sha256": "59b05af5be8235a79dafc44d17d6ec13891715c674e1e85cf4dcf36dcafe83c8",
+      "size_bytes": 43868,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Magic Kingdom - Eloi Interpretation.pdf",
+      "artifact_type": "pdf",
+      "git_blob_sha": "2c2b7883c7b273ec80144e1462c835684597d3f5",
+      "sha256": "2b5021cd592d91952bbff0430bbd9dad9d851844ef6d0df7bb157a20a90878d1",
+      "size_bytes": 42724,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Magic Kingdom - Eloi Interpretation.tex",
+      "artifact_type": "tex",
+      "git_blob_sha": "92224675bacec9ea2957e1b032ddc4c4413cfcbd",
+      "sha256": "87f2b7949357fb17ebff18a2aa5622cd56e7672b2cd8c5baf8ae8bcc075e0fe9",
+      "size_bytes": 6723,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Magic Kingdom - Morlock Reconstruction.pdf",
+      "artifact_type": "pdf",
+      "git_blob_sha": "a5e6535b50dcd3a0375cd96a780697621135fec5",
+      "sha256": "c01870df67b5ddbbdc3baef00f01b5fb4995f2c7898d2885da785d8344d10564",
+      "size_bytes": 94833,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Magic Kingdom.pdf",
+      "artifact_type": "pdf",
+      "git_blob_sha": "aeb45bff22383593a5857e950f3b80d05273f587",
+      "sha256": "23bcd844c48a266a838cdc6c2edeca61cff7f05814a3633eebbb96f4a0b5a260",
+      "size_bytes": 158859,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Magic Kingdom.tex",
+      "artifact_type": "tex",
+      "git_blob_sha": "27f76f65627099f10e172ea4364fc7fd508c0f95",
+      "sha256": "bffd8cd0c369d7958123ccea09b4d512f4ae7f0a2c9a8bc2312f5a30d11f09ef",
+      "size_bytes": 108298,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Paleographic Report.pdf",
+      "artifact_type": "pdf",
+      "git_blob_sha": "cb0532efded722b977a1ea03288e6b805ee76cfa",
+      "sha256": "33d419460300e9e672af293346bba4c9664508e0c7c24388dd24d4b0abb5eaeb",
+      "size_bytes": 66513,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Sheaf-of-flow-obstructions.pdf",
+      "artifact_type": "pdf",
+      "git_blob_sha": "64feb5ee25aca99a69189027b1ec4e651252ab3c",
+      "sha256": "51352387b94eadb0f0ed27a1c36f49522f4d1b4f4183daef66abf19ee1e4896a",
+      "size_bytes": 279782,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "Spectral Readings.pdf",
+      "artifact_type": "pdf",
+      "git_blob_sha": "f2969131c116f59644472b87a4f6b995fbdd66a8",
+      "sha256": "d2b03c162b406bba2d06c69390ad3880133ee22bc4018da52529754198e743a7",
+      "size_bytes": 39704,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "appendices-morlock-sheaf-theory.tex",
+      "artifact_type": "tex",
+      "git_blob_sha": "b47d00d7ee1cbb528d5b2dad4cddba2b07bab882",
+      "sha256": "d9f71e921d1945f7132874bad4cba67fb7c94b7d5bbaba12faa187dd88b52c5c",
+      "size_bytes": 13906,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "magic-kingdom-morlock-reconstruction.tex",
+      "artifact_type": "tex",
+      "git_blob_sha": "e2a077a5aab1d9d93d7d045a30a7c630dedc80ae",
+      "sha256": "ca80ce639683ead5181db009d810fd13ab685fa63cf812e310c3148ad9c1bba9",
+      "size_bytes": 34220,
+      "historical_blob_verified": true,
+      "status": "present"
+    },
+    {
+      "path": "sheaf-of-flow-obstructions.tex",
+      "artifact_type": "tex",
+      "git_blob_sha": "7e9d43e6447a95276afd00a7e3bddc19a2091e67",
+      "sha256": "1a637d0e23b11e68dd3b167e9be390586d9f017d4390ebbbacf587f7b9a4c5fe",
+      "size_bytes": 22286,
+      "historical_blob_verified": true,
+      "status": "present"
+    }
+  ]
+}

@@ -28,3 +28,27 @@ Absence of explicit attribution does not establish
 external authorship.
 
 Author: Flyxion
+
+### Recovered Lambiscopolix publication history
+
+The original userland repository was recovered from the
+local archive at `~/backup-userland`.
+
+The commit `f3111fb`, dated December 10, 2025, and titled
+"Lambiscopolix Papers", introduced 19 PDF documents and
+8 LaTeX sources, comprising 27 publication artifacts
+and 7,917 inserted lines of LaTeX.
+
+The publication constitutes an author-confirmed collection
+intended for eventual assembly into an extended composite
+literary work.
+
+Eleven PDF documents have no corresponding LaTeX source
+in the publication commit. Their compiled representations
+are therefore independently important to corpus preservation.
+
+The original repository history is retained separately
+from the subsequently repurposed userland repository.
+
+Publication artifact identity is established through
+historical Git blobs and SHA-256 content hashes.
